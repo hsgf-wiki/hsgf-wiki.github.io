@@ -27,6 +27,7 @@ nav:
       - Golfers: game/golfers.md
       - Caddies: game/caddies.md
       - Music: game/music.md
+      - Typefaces: game/typefaces.md
       - Courses:
           - game/courses/index.md
           - Mt. Sakura: game/courses/mt-sakura.md
