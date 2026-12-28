@@ -148,3 +148,10 @@ body { background: var(--back) repeating-linear-gradient(135deg, var(--stripe) 0
 
 /* A page's headings, listed under it in the left menu */
 .md-sidebar--primary .md-nav--secondary { margin: .1rem 0 .4rem .25rem; border-left: 2px solid var(--frame); font-size: .94em; }
+
+/* The top bar always shows the wiki's name, never the page's */
+.md-header__title { font-family: Signpost, var(--head); font-size: 1.05rem; }
+.md-header__topic { font-weight: 400; }
+.md-header__title .md-header__topic:first-child, .md-header__title--active .md-header__topic:first-child { opacity: 1; transform: none; pointer-events: auto; z-index: 0; }
+.md-header__title .md-header__topic + .md-header__topic { display: none; }
+@media (max-width: 30em) { .md-header__title { margin: 0; font-size: min(.86rem, calc(10vw - 21.4px)); } }
