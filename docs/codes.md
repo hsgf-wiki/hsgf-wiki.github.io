@@ -1,10 +1,17 @@
 # PCSX2 codes
 
-Each code goes in a `.pnach` file with the name shown, in PCSX2's cheats folder.
+Download the cheat file for your game, or copy single codes below.
+
+## How to use them
+
+1. Put the file in PCSX2's `cheats` folder. Keep the file name.
+2. If you already have a file with that name, don't replace it. Paste the codes you want at the end of it.
+3. In PCSX2, right-click the game, then choose **Properties > Cheats** and tick the codes.
+4. Restart the game. Don't load an old save state.
 
 ## USA version
 
-File: `SCUS-97401_D7F42600.pnach`
+[Download SCUS-97401_D7F42600.pnach](downloads/SCUS-97401_D7F42600.pnach){ .md-button .md-button--primary download }
 
 ### Sam and Hubert near-hole lines
 
@@ -46,7 +53,14 @@ patch=1,EE,2057EBF0,extended,02442818
 patch=1,EE,2057EBF4,extended,02643018
 patch=1,EE,2057EBF8,extended,AC659984
 patch=1,EE,2057EBFC,extended,AC669988
+~~~~
 
+### Hardware renderer dark bar fix
+
+Fixes the dark shot meter, Course Select name bars and Confirmation screen caddie bar in hardware renderers.
+
+~~~~text
+[Hardware renderer dark bar fix]
 // DARK BAR FIX FOR PCSX2'S HARDWARE RENDERERS. CONFIRMED IN PLAY by a player (2026-11-30): all three
 // areas are fixed. Also tested in PCSX2 2.1.47 with save states (results below).
 // It fixes the dark shot meter, the dark course name bars on Course Select, and the dark caddie bar on the
@@ -60,14 +74,6 @@ patch=1,EE,2057EBFC,extended,AC669988
 // * It adds code at 000C0000-000C01B7 and uses 000C01F0 for data. Don't use it with a cheat that uses those
 //   addresses, or one that changes 00263C90, 00263CE4 or 00263CE8.
 // * After turning it on or off, restart the game. Don't load a save state made while it was on if it's now off.
-~~~~
-
-### Hardware renderer dark bar fix
-
-Fixes the dark shot meter, Course Select name bars and Confirmation screen caddie bar in hardware renderers.
-
-~~~~text
-[Hardware renderer dark bar fix]
 description=Fixes the dark shot meter, Course Select name bars and Confirmation screen caddie bar in hardware renderers.
 patch=1,EE,E06C0F68,extended,00263CF0
 patch=1,EE,E06B0C09,extended,00263CF2
@@ -178,12 +184,6 @@ patch=1,EE,200C01B4,extended,0240202D
 patch=1,EE,20263CE8,extended,00000000
 patch=1,EE,20263CE4,extended,08030020
 patch=1,EE,20263C90,extended,08030000
-
-// GIVE ME SOME SUGAR! (caddies only) UNTESTED IN PLAY. Just for fun: every caddie line during a round becomes
-// Bertha's "Give me some sugar!" (cu_ber3, entry 3). Golfers keep their own lines.
-// The caddie's voice set has to load again, so restart the game and start a new round (no old save states).
-// The game drops a repeated caddie line within about 2 seconds, and Kayla still skips some lines.
-// Keep the lines in order. After turning it off, restart the game.
 ~~~~
 
 ### Give me some sugar - caddies only
@@ -192,6 +192,11 @@ Untested in play. Every caddie line during a round becomes "Give me some sugar!"
 
 ~~~~text
 [Fun\Give me some sugar - caddies only]
+// GIVE ME SOME SUGAR! (caddies only) UNTESTED IN PLAY. Just for fun: every caddie line during a round becomes
+// Bertha's "Give me some sugar!" (cu_ber3, entry 3). Golfers keep their own lines.
+// The caddie's voice set has to load again, so restart the game and start a new round (no old save states).
+// The game drops a repeated caddie line within about 2 seconds, and Kayla still skips some lines.
+// Keep the lines in order. After turning it off, restart the game.
 description=Untested in play. Every caddie line during a round becomes "Give me some sugar!" Golfers keep their own lines.
 patch=1,EE,E00AD990,extended,0057EB6C
 patch=1,EE,E009C421,extended,0057EB6E
@@ -204,13 +209,6 @@ patch=1,EE,205CE518,extended,24060001
 patch=1,EE,205CE558,extended,24060001
 patch=1,EE,205CE590,extended,24080001
 patch=1,EE,205DCE38,extended,24070003
-
-// ===== Uncapped wind =====
-// The game rolls each hole's wind as usual (course, season and the game's wind setting); then the result is scaled so that a natural 9
-// becomes 227-255, an 8 198-226, and so on down to 0. Calm courses stay calmer: in Summer Mt. Sakura gets 0-170 and Day Dream 57-255.
-// Turn it on BEFORE the round starts: the wind for all 18 holes is rolled at round start.
-// Practice mode: the random re-roll and the manual wind go up to 255.
-// Do not use together with another cheat that sets the wind.
 ~~~~
 
 ### Wind up to 255
@@ -219,6 +217,12 @@ Scales the normal wind so a 9 becomes up to 255. Turn on before the round. Not w
 
 ~~~~text
 [Uncap\Wind up to 255]
+// ===== Uncapped wind =====
+// The game rolls each hole's wind as usual (course, season and the game's wind setting); then the result is scaled so that a natural 9
+// becomes 227-255, an 8 198-226, and so on down to 0. Calm courses stay calmer: in Summer Mt. Sakura gets 0-170 and Day Dream 57-255.
+// Turn it on BEFORE the round starts: the wind for all 18 holes is rolled at round start.
+// Practice mode: the random re-roll and the manual wind go up to 255.
+// Do not use together with another cheat that sets the wind.
 description=Scales the normal wind so a 9 becomes up to 255. Turn on before the round. Not with another cheat that sets the wind.
 patch=1,EE,E0180001,extended,0055B214
 patch=1,EE,E017A068,extended,0055B216
@@ -245,10 +249,6 @@ patch=1,EE,20548AC0,extended,91C60007
 patch=1,EE,20548AC4,extended,91C50008
 patch=1,EE,20548AFC,extended,90650001
 patch=1,EE,2029B8F0,extended,90420000
-
-// ===== Uncapped chip-in bonus =====
-// Chip-in for birdie or better = 40 + the flat distance to the pin in yards. The game stops at 300 (260 yd); this removes the limit.
-// Holes-in-one are not chip-ins in the game: they still get 400 for the score.
 ~~~~
 
 ### Chip-in bonus over 300 points
@@ -257,15 +257,13 @@ A long chip-in for birdie or better earns 40 + its yards, with no 300 limit. Wor
 
 ~~~~text
 [Uncap\Chip-in bonus over 300 points]
+// ===== Uncapped chip-in bonus =====
+// Chip-in for birdie or better = 40 + the flat distance to the pin in yards. The game stops at 300 (260 yd); this removes the limit.
+// Holes-in-one are not chip-ins in the game: they still get 400 for the score.
 description=A long chip-in for birdie or better earns 40 + its yards, with no 300 limit. Works with any other cheat.
 patch=1,EE,E00216E0,extended,0060E464
 patch=1,EE,E0018C26,extended,0060E466
 patch=1,EE,206B16E0,extended,000F423F
-
-// ===== Minigolf without point limits (for players) =====
-// For your own putting: it doesn't putt for you. A hole in one normally stops at 50 points and a second putt at 5.
-// This removes both limits, so every putt that drops is worth its metres + 1. Mini-golf 1 and 2 only.
-// Scores with it aren't normal records, so use a spare memory card if you care about yours.
 ~~~~
 
 ### Minigolf points - no 50 or 5 limit
@@ -274,6 +272,10 @@ For players. Your minigolf putts earn their full distance: no 50-point limit on 
 
 ~~~~text
 [Uncap\Minigolf points - no 50 or 5 limit]
+// ===== Minigolf without point limits (for players) =====
+// For your own putting: it doesn't putt for you. A hole in one normally stops at 50 points and a second putt at 5.
+// This removes both limits, so every putt that drops is worth its metres + 1. Mini-golf 1 and 2 only.
+// Scores with it aren't normal records, so use a spare memory card if you care about yours.
 description=For players. Your minigolf putts earn their full distance: no 50-point limit on the first putt and no 5-point limit on the second.
 patch=1,EE,E0050705,extended,0051BC90
 patch=1,EE,E004D990,extended,0057EB6C
@@ -287,11 +289,6 @@ patch=1,EE,E003C421,extended,0057EB6E
 patch=1,EE,E0023F00,extended,0057EB68
 patch=1,EE,E001900A,extended,00565A28
 patch=1,EE,20565A28,extended,00000000
-
-// GALLERY FREEZE FIX. The game can freeze on "Now Loading" at hole 1 in PCSX2 when the gallery is on, because PCSX2 rounds a
-// number differently from a real PS2 and the game then asks for spectators that are not in the loaded file.
-// This picks only spectators that are in it. It does not turn the gallery on or off.
-// Tested on hole 1 of Mt. Sakura in Spring, with Division Rounding Mode on Nearest (3 of 3 loads) and Chop/Zero (3 of 3).
 ~~~~
 
 ### Gallery freeze fix
@@ -300,6 +297,10 @@ Stops rounds freezing on Now Loading with the gallery on.
 
 ~~~~text
 [Gallery freeze fix]
+// GALLERY FREEZE FIX. The game can freeze on "Now Loading" at hole 1 in PCSX2 when the gallery is on, because PCSX2 rounds a
+// number differently from a real PS2 and the game then asks for spectators that are not in the loaded file.
+// This picks only spectators that are in it. It does not turn the gallery on or off.
+// Tested on hole 1 of Mt. Sakura in Spring, with Division Rounding Mode on Nearest (3 of 3 loads) and Chop/Zero (3 of 3).
 description=Stops rounds freezing on Now Loading with the gallery on.
 comment=Picks only spectators whose pictures are in the loaded crowd file.
 patch=1,EE,E028BC91,extended,00543A7C
@@ -343,7 +344,14 @@ patch=1,EE,205439A4,extended,1440FFDF
 patch=1,EE,205439A8,extended,00000000
 patch=1,EE,205439AC,extended,10000032
 patch=1,EE,205439B0,extended,00000000
+~~~~
 
+### Copy victory poses in replays
+
+Hole out, press Square for the replay, then hold a stick all the way as the ball drops to copy another golfer's victory pose. Needs a golfer with loyalty 5 or more. Not in rounds the computer plays.
+
+~~~~text
+[Fun\Copy victory poses in replays]
 // ===== Copy victory poses (Japanese replay trick) =====
 // The Japanese game lets you copy another golfer's victory pose in a replay (its Hot Tip 4). The US game lost that code; this puts it back.
 // How: hole out, press Square for the replay, then push one stick all the way and hold it until the ball drops.
@@ -353,14 +361,6 @@ patch=1,EE,205439B0,extended,00000000
 // Right stick, the same way: Mel, Allan, Tiffany, (left) Kamala, Toni, T-Bone, (down) Lin, Louise, Zeus, (right) Hubert, Ratchet, Jak.
 // It does nothing in rounds the computer plays.
 // CONFIRMED IN PLAY by a player (2026-12-25). Also tested in PCSX2 with Z, Maya and Falcon; the other golfers have not been checked one by one.
-~~~~
-
-### Copy victory poses in replays
-
-Hole out, press Square for the replay, then hold a stick all the way as the ball drops to copy another golfer's victory pose. Needs a golfer with loyalty 5 or more. Not in rounds the computer plays.
-
-~~~~text
-[Fun\Copy victory poses in replays]
 description=Hole out, press Square for the replay, then hold a stick all the way as the ball drops to copy another golfer's victory pose. Needs a golfer with loyalty 5 or more. Not in rounds the computer plays.
 patch=1,EE,200C2000,extended,27BDFF20
 patch=1,EE,200C2004,extended,FFBF0000
@@ -1255,7 +1255,7 @@ patch=1,EE,2057DA28,extended,00000000
 
 ## May 2004 alpha
 
-File: `SCUS-97401_235155D7.pnach`
+[Download SCUS-97401_235155D7.pnach](downloads/SCUS-97401_235155D7.pnach){ .md-button .md-button--primary download }
 
 ### Unlock All Menus
 

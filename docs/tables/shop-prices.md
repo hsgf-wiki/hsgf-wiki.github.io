@@ -1,4 +1,10 @@
+---
+hide: [toc]
+---
+
 # Shop prices
+
+[Download as CSV](../downloads/shop-prices.csv)
 
 | item id | category | item | price (points) |
 | --- | --- | --- | --- |

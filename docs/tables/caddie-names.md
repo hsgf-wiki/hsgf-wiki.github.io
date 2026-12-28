@@ -1,4 +1,10 @@
+---
+hide: [toc]
+---
+
 # Caddie names
+
+[Download as CSV](../downloads/caddie-names.csv)
 
 | caddie code | voice code | name |
 | --- | --- | --- |

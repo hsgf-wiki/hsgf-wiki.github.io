@@ -1,360 +1,370 @@
 # Credits
 
-~~~~text
-HOT SHOTS GOLF FORE! - CREDITS
-==============================
-Who made the game and who did the voices. The staff names were copied by reading the ending movies, and are
-spelled the way the game spells them. "credits.csv" has every name from all the versions, with the Japanese
-names in Japanese. "voice cast.csv" has the voice actors.
+<p class="source-title">HOT SHOTS GOLF FORE! - CREDITS</p>
 
-The credits don't say who played who. The roles come from Behind The Voice Actors, a fan site. We checked
-them against the credits: every credited actor has a role, and every role below went to a credited actor.
-  https://www.behindthevoiceactors.com/video-games/Hot-Shots-Golf-Fore/
+<p>Who made the game and who did the voices. The staff names were copied by reading the ending movies, and are spelled the way the game spells them. "<a href="../../tables/credits/">credits.csv</a>" has every name from all the versions, with the Japanese names in Japanese. "<a href="../../tables/voice-cast/">voice cast.csv</a>" has the voice actors.</p>
 
-GOOD TO KNOW
-------------
-* Masashi Muramori is credited as producer, game designer, course design supervisor and executive producer.
-* Shingo Okumura is the only person credited for the music, in every version.
-* Ratchet, Clank, Jak and Daxter are voiced by James Arnold Taylor, David Kaye, Mike Erwin and Max Casella.
-* Tara Strong, John Kassir and Jess Harnell each voice three American golfers.
-* The Japanese credits thank the Ape Escape team. Pipo Monkey is a caddie in that version.
-* The thanks include Fujisankei Communications Group. Kawana's hole 17 has a Fujisankei Classic sign.
-* All versions say some photos came from Palladium Associates and Sleeping Bear Press, and that a 3D model
-  library by De Espona was used.
+<p class="line">The credits don't say who played who. The roles come from Behind The Voice Actors, a fan site. We checked them against the credits: every credited actor has a role, and every role below went to a credited actor.</p>
+<p class="line" style="margin-left:1em"><a href="https://www.behindthevoiceactors.com/video-games/Hot-Shots-Golf-Fore/">https://www.behindthevoiceactors.com/video-games/Hot-Shots-Golf-Fore/</a></p>
 
-HOW THE VERSIONS DIFFER
------------------------
-* NORTH AMERICA has its own credits, with scenes from the American game. They add Sony's American staff.
-* EUROPE AND KOREA have the same credits, in English, with Sony's European staff. Korea's credits don't name
-  anybody from Korea.
-* Europe credits two extra Clap Hanz people, Kazuya Azuma (menu programmer) and Daisuke Takagi (thanks). Six
-  people credited with a job in North America are only thanked in Europe.
-* Europe's credits have a different list of American voice actors, 28 names long. Only John Kassir is in
-  both lists. Four others are Sony staff from the American credits: Susan Nourai, Mark Valledor, Taku Imasaki
-  and Greg deBeer. We don't know why.
-* JAPAN has two ending movies with the same names. One shows some Mini Golf scenes in the middle. We haven't
-  checked when each one plays. They are identical in v1.04 and v2.00.
-* Japan credits its testers, manual, package and logo designers, and the character designer (Masakazu Hoshi,
-  who is only thanked in the other versions).
-* THE AMERICAN BETA still has both Japanese endings, so none of the American staff are credited in it. The
-  demo has no ending movie.
+## GOOD TO KNOW
 
-VOICE CAST: NORTH AMERICA
--------------------------
-Golfers
-  Phoebe        Julie Benz                Mel           John Kassir
-  Mike          Daniel Capallero          Allan         Jess Harnell
-  Emma          Tara Strong               Tiffany       Tara Strong
-  Sam           Dave Boat                 Kamala        Debra Wilson
-  Misaki        Kim Mai Guest             Toni          John Kassir
-  Brad          Scott Bullock             T-Bone        Billy Brown
-  Chaos         Scott Bullock             Lin           Kim Mai Guest
-  Regis         Jess Harnell              Louise        John Kassir
-  Maya          Tara Strong               Zeus          Steve Blum
-  Falcon        Dave Boat                 Hubert        Jess Harnell
-  Renee         Dory Rosenthal            Ratchet       James Arnold Taylor
-  Z             Billy Brown               Jak           Mike Erwin
-Caddies
-  Amy           Julie Benz                Sophie        Nika Futterman
-  Bertha        Debra Wilson              Kaz           Dave Boat
-  Kayla         Nika Futterman            Mochi         none found
-  Greg          Dave Boat                 Clank         David Kaye
-  Simon         Anthony Crivello          Daxter        Max Casella
+<ul>
+<li>Masashi Muramori is credited as producer, game designer, course design supervisor and executive producer.
+</li>
+<li>Shingo Okumura is the only person credited for the music, in every version.
+</li>
+<li>Ratchet, Clank, Jak and Daxter are voiced by James Arnold Taylor, David Kaye, Mike Erwin and Max Casella.
+</li>
+<li>Tara Strong, John Kassir and Jess Harnell each voice three American golfers.
+</li>
+<li>The Japanese credits thank the Ape Escape team. Pipo Monkey is a caddie in that version.
+</li>
+<li>The thanks include Fujisankei Communications Group. Kawana's hole 17 has a Fujisankei Classic sign.
+</li>
+<li>All versions say some photos came from Palladium Associates and Sleeping Bear Press, and that a 3D model library by De Espona was used.
+</li></ul>
 
-VOICE CAST: JAPAN
------------------
-The character names are the ones used in our English patch.
-Golfers
-  Aya           Mari Yoshikura            Suzuki        Tomomichi Nishimura
-  Kazuma        Makiko Omoto              Hitomi        Aya Hisakawa
-  Purin         Kurumi Mamiya             Sylvia        Hiromi Nishida
-  Musashi       Kazuya Nakai              Leila         Yumi Toma
-  Sakura        Mariko Suzuki             Cougar        Shuichi Ikeda
-  Garuda        Joji Yanami               Vader         Kenji Utsumi
-  Bronson       Daisuke Gori              Nanako        Mariko Koda
-  Doggie        Naoki Tatsuta             Gonzou        Mugihito
-  Marion        Misa Watanabe             Shark         Jurota Kosugi
-  Falcon        Hozumi Goda               Gloria        Kikuko Inoue
-  Nina          Masako Katsuki            Rin           Yuko Nagashima
-  Z             Kenji Utsumi              Rose          Ai Orikasa
-Caddies
-  Mari          Akemi Kanda               Sandy         Miki Narahashi
-  Aimi          Makiko Omoto              Gantetsu      Seizo Kato
-  Yumippe       Konami Yoshida            Butch         none found
-  Sean          Tomomichi Nishimura       Obaa          Tomi Taira
-  Ozzie         Jurota Kosugi             Pipo Monkey   none found
+## HOW THE VERSIONS DIFFER
 
-VOICE CAST: EUROPE (ENGLISH)
-----------------------------
-Korea uses Europe's voice files. We couldn't find the other European roles. The site puts some matching
-characters on one page, so Aimi, Yumi and Arthur are LIKELY.
-Golfers
-  Aya           Maria Darling             Vader         Eric Myers
-  Kazuma        Alex Kelly                Billie        Alex Kelly
-  Prin          Emma Tate                 Gonzo         Lewis Mcleod
-  Garuda        Lewis Mcleod              Shark         Peter Dickson
-  Suzuki        Peter Dickson             Gloria        Maria Darling
-  Layla         Sarah Hadland             Lin           Maria Darling
-  Cougar        Eric Myers                Rose          Emma Tate
-Caddies
-  Mari          Maria Darling             Sandy         Alex Kelly
-  Aimi          Emma Tate                 Arthur        Peter Dickson
-  Yumi          Maria Darling
+<ul>
+<li>NORTH AMERICA has its own credits, with scenes from the American game. They add Sony's American staff.
+</li>
+<li>EUROPE AND KOREA have the same credits, in English, with Sony's European staff. Korea's credits don't name anybody from Korea.
+</li>
+<li>Europe credits two extra Clap Hanz people, Kazuya Azuma (menu programmer) and Daisuke Takagi (thanks). Six people credited with a job in North America are only thanked in Europe.
+</li>
+<li>Europe's credits have a different list of American voice actors, 28 names long. Only John Kassir is in both lists. Four others are Sony staff from the American credits: Susan Nourai, Mark Valledor, Taku Imasaki and Greg deBeer. We don't know why.
+</li>
+<li>JAPAN has two ending movies with the same names. One shows some Mini Golf scenes in the middle. We haven't checked when each one plays. They are identical in v1.04 and v2.00.
+</li>
+<li>Japan credits its testers, manual, package and logo designers, and the character designer (Masakazu Hoshi, who is only thanked in the other versions).
+</li>
+<li>THE AMERICAN BETA still has both Japanese endings, so none of the American staff are credited in it. The demo has no ending movie.
+</li></ul>
 
+## VOICE CAST: NORTH AMERICA
 
-NORTH AMERICAN CREDITS
-======================
-In the order they appear.
+<p class="line">Golfers</p>
+<table>
+<tr><td>Phoebe</td><td>Julie Benz</td><td>Mel</td><td>John Kassir</td></tr>
+<tr><td>Mike</td><td>Daniel Capallero</td><td>Allan</td><td>Jess Harnell</td></tr>
+<tr><td>Emma</td><td>Tara Strong</td><td>Tiffany</td><td>Tara Strong</td></tr>
+<tr><td>Sam</td><td>Dave Boat</td><td>Kamala</td><td>Debra Wilson</td></tr>
+<tr><td>Misaki</td><td>Kim Mai Guest</td><td>Toni</td><td>John Kassir</td></tr>
+<tr><td>Brad</td><td>Scott Bullock</td><td>T-Bone</td><td>Billy Brown</td></tr>
+<tr><td>Chaos</td><td>Scott Bullock</td><td>Lin</td><td>Kim Mai Guest</td></tr>
+<tr><td>Regis</td><td>Jess Harnell</td><td>Louise</td><td>John Kassir</td></tr>
+<tr><td>Maya</td><td>Tara Strong</td><td>Zeus</td><td>Steve Blum</td></tr>
+<tr><td>Falcon</td><td>Dave Boat</td><td>Hubert</td><td>Jess Harnell</td></tr>
+<tr><td>Renee</td><td>Dory Rosenthal</td><td>Ratchet</td><td>James Arnold Taylor</td></tr>
+<tr><td>Z</td><td>Billy Brown</td><td>Jak</td><td>Mike Erwin</td></tr>
+</table>
+<p class="line">Caddies</p>
+<table>
+<tr><td>Amy</td><td>Julie Benz</td><td>Sophie</td><td>Nika Futterman</td></tr>
+<tr><td>Bertha</td><td>Debra Wilson</td><td>Kaz</td><td>Dave Boat</td></tr>
+<tr><td>Kayla</td><td>Nika Futterman</td><td>Mochi</td><td>none found</td></tr>
+<tr><td>Greg</td><td>Dave Boat</td><td>Clank</td><td>David Kaye</td></tr>
+<tr><td>Simon</td><td>Anthony Crivello</td><td>Daxter</td><td>Max Casella</td></tr>
+</table>
 
-CLAP HANZ
----------
-Producer & Game Design: Masashi Muramori
-Product Management: Takashi Muramori
-Menu System:
-  Hiroyuki Yagi, Chief Director
-  Yasuhiro Matsumoto, Programmer
-  Tatsuya Taguchi, Programmer
-  Tatsunori Yumoto, Programmer
-  Keiichiro Goto, Programmer
-  Hitoshi Tanaka, Programmer
-Game System:
-  Tetsuhiro Akiyama, Director
-  Jinichi Fuyuki, Director
-  Toshiyuki Kuwabara, Chief Programmer
-  Masaru Hatsuyama, Programmer
-  Hideki Maeda, R&D Programmer
-Graphics:
-  Keisuke Futami, Chief Artist
-  Hirofumi Hashimoto, Chief Artist
-  Kazumasa Ohira, Artist
-  Toshiaki Tanaka, Artist
-  Tetsuya Tanabe, Artist
-  Kazuha Tanaka, Artist
-  Kazuhiro Kurihara, Artist
-  Masahiko Toda, Artist
-  Shinya Yoda, Artist
-  Daisuke Hatanaka, Artist
-  Rumiko Shinoda, Artist
-  Kuniko Endou, Artist
-  Masahisa Watanabe, Artist
-  Chisato Kawahigashi, Artist
-Course Design Supervisor: Masashi Muramori
-Special Thanks: Yasunori Araki, Yuji Anzo, Ken'ichi Ohkawa, Yasuhiro Shibuya
+## VOICE CAST: JAPAN
 
-MUSIC & SOUND EFFECTS
----------------------
-Music: Shingo Okumura
-Sound Effects: Shingo Okumura, Taichi Soejima, Musashi Nakajima, Akiko Muto (Soundbox)
+<p class="line">The character names are the ones used in our English patch.</p>
+<p class="line">Golfers</p>
+<table>
+<tr><td>Aya</td><td>Mari Yoshikura</td><td>Suzuki</td><td>Tomomichi Nishimura</td></tr>
+<tr><td>Kazuma</td><td>Makiko Omoto</td><td>Hitomi</td><td>Aya Hisakawa</td></tr>
+<tr><td>Purin</td><td>Kurumi Mamiya</td><td>Sylvia</td><td>Hiromi Nishida</td></tr>
+<tr><td>Musashi</td><td>Kazuya Nakai</td><td>Leila</td><td>Yumi Toma</td></tr>
+<tr><td>Sakura</td><td>Mariko Suzuki</td><td>Cougar</td><td>Shuichi Ikeda</td></tr>
+<tr><td>Garuda</td><td>Joji Yanami</td><td>Vader</td><td>Kenji Utsumi</td></tr>
+<tr><td>Bronson</td><td>Daisuke Gori</td><td>Nanako</td><td>Mariko Koda</td></tr>
+<tr><td>Doggie</td><td>Naoki Tatsuta</td><td>Gonzou</td><td>Mugihito</td></tr>
+<tr><td>Marion</td><td>Misa Watanabe</td><td>Shark</td><td>Jurota Kosugi</td></tr>
+<tr><td>Falcon</td><td>Hozumi Goda</td><td>Gloria</td><td>Kikuko Inoue</td></tr>
+<tr><td>Nina</td><td>Masako Katsuki</td><td>Rin</td><td>Yuko Nagashima</td></tr>
+<tr><td>Z</td><td>Kenji Utsumi</td><td>Rose</td><td>Ai Orikasa</td></tr>
+</table>
+<p class="line">Caddies</p>
+<table>
+<tr><td>Mari</td><td>Akemi Kanda</td><td>Sandy</td><td>Miki Narahashi</td></tr>
+<tr><td>Aimi</td><td>Makiko Omoto</td><td>Gantetsu</td><td>Seizo Kato</td></tr>
+<tr><td>Yumippe</td><td>Konami Yoshida</td><td>Butch</td><td>none found</td></tr>
+<tr><td>Sean</td><td>Tomomichi Nishimura</td><td>Obaa</td><td>Tomi Taira</td></tr>
+<tr><td>Ozzie</td><td>Jurota Kosugi</td><td>Pipo Monkey</td><td>none found</td></tr>
+</table>
 
-SONY COMPUTER ENTERTAINMENT JAPAN
----------------------------------
-Producer: Daisaku Ikejiri
-Assistant Producer: Katsumoto Tatsukawa
-Online Contents Development Support Dept.: Keiichiro Suzuki, Tomomi Nakamura, Yoshihiro Matsuo
-Overseas Coordination: Masaaki Doi, Mika Sugiyama
-Executive Producers: Yasuhide Kobayashi, Masashi Muramori (ClapHanz)
-Executive Directors: Akira Satoh, Fumiya Takeno, Masatsuka Saeki, Tomikazu Kirita
-Special Thanks:
-  Masakazu Hoshi
-  Masaji Noda (SSE)
-  Shuichiro Ishigami (HAKUHODO Inc.)
-  Kusanagi Corporation
-  Xenool Corp.
-  Nihon Self Co., Ltd.
-  VIVID productions
-  On-You
-  Ogane Survey & Design Co., Ltd.
-  APPLIED TECHNOLOGY CO., LTD.
-  Sumisho Electronics Co., Ltd.
-  MORITANI & CO., LTD.
-  RIEGL Japan Ltd.
-  HAKUHODO Inc.
-  Fujisankei Communications Group
-  KOKUDO CORPORATION
-  FUJI KANKO KAIHATSU Co., Ltd.
+## VOICE CAST: EUROPE (ENGLISH)
 
-SCEA SANTA MONICA STUDIOS
--------------------------
-Producer: Taku Imasaki
-Assistant Producer: Maya Rogers
-Director, Product Development: Allan Becker
-Vice President, Product Development: Shuhei Yoshida
-Senior Producer: Barbara House
-Technical Director: Jon Steele
-Character Design:
-  Origin Studios
-  Maya Rogers
-  SemoLogic, Inc.
-Translation & Localization: Y's LLC, Kazumi Imasaki
+<p class="line">Korea uses Europe's voice files. We couldn't find the other European roles. The site puts some matching characters on one page, so Aimi, Yumi and Arthur are LIKELY.</p>
+<p class="line">Golfers</p>
+<table>
+<tr><td>Aya</td><td>Maria Darling</td><td>Vader</td><td>Eric Myers</td></tr>
+<tr><td>Kazuma</td><td>Alex Kelly</td><td>Billie</td><td>Alex Kelly</td></tr>
+<tr><td>Prin</td><td>Emma Tate</td><td>Gonzo</td><td>Lewis Mcleod</td></tr>
+<tr><td>Garuda</td><td>Lewis Mcleod</td><td>Shark</td><td>Peter Dickson</td></tr>
+<tr><td>Suzuki</td><td>Peter Dickson</td><td>Gloria</td><td>Maria Darling</td></tr>
+<tr><td>Layla</td><td>Sarah Hadland</td><td>Lin</td><td>Maria Darling</td></tr>
+<tr><td>Cougar</td><td>Eric Myers</td><td>Rose</td><td>Emma Tate</td></tr>
+</table>
+<p class="line">Caddies</p>
+<table>
+<tr><td>Mari</td><td>Maria Darling</td><td>Sandy</td><td>Alex Kelly</td></tr>
+<tr><td>Aimi</td><td>Emma Tate</td><td>Arthur</td><td>Peter Dickson</td></tr>
+<tr><td>Yumi</td><td>Maria Darling</td><td></td><td></td></tr>
+</table>
 
-SCEA AUDIO PRODUCTION GROUP
----------------------------
-Sound Design Manager: David Murrant
-Dialog Coordinator: Greg deBeer
-Dialog Editor: Ellen Lurie, Erik Buensuceso
+## NORTH AMERICAN CREDITS
 
-VOICE PRODUCTION
-----------------
-Casting and Voice Production:
-  Dawn Hershey, C.S.A. (Blindlight)
-  Jamie Simone (Blindlight)
-Voice Actors:
-  Julie Benz
-  Steve Blum
-  Dave Boat
-  Billy Brown
-  Scott Bullock
-  Daniel Capallero
-  Max Casella
-  Anthony Crivello
-  Mike Erwin
-  Nika Futterman
-  Kim Mai Guest
-  Jess Harnell
-  John Kassir
-  David Kaye
-  Dory Rosenthal
-  Tara Strong
-  James Arnold Taylor
-  Debra Wilson
-Script Writing: Blindlight
-Cinematics: SemoLogic, Inc.
+<p>In the order they appear.</p>
 
-SCEA ONLINE TECHNOLOGY GROUP
-----------------------------
-Director: Glen Van Datta
-Program Manager: Erika Kato
-SCE-RT Engineers: Trang Ho, Baylor Triplett
+## CLAP HANZ
 
-SCEA 1ST PARTY QUALITY ASSURANCE
---------------------------------
-Director: Michael Blackledge
-Senior Manager: Ritchard Markelz
-Test Managers: Sam Bradley, Bill Person
-Technology Manager: Kevin Simmons
-Lab Technician: Ara Demirjian
-Release Coordinator: Eric Ippolito
-Lead Analyst: Chris Johnson, Jeremy Hunter
-Analysts:
-  Tarik Najdawi
-  Lee Vieera
-  Neil Musser
-  Jason Garcia
-  Mitchel Lindsay
-  Miguel Zamora
-  Cory Wilkening
-  Samir Gupta
-  Catalin Todor
-  Tobias Tenney
-  Alex Trinidad
-  Jon Rishworth
-  Justin Manzano
-  Jamal Carter
-  Olivia Totten
-  Aaron Ard
+<p class="line">Producer &amp; Game Design: Masashi Muramori</p>
+<p class="line">Product Management: Takashi Muramori</p>
+<p class="line">Menu System:</p>
+<p class="line" style="margin-left:1em">Hiroyuki Yagi, Chief Director</p>
+<p class="line" style="margin-left:1em">Yasuhiro Matsumoto, Programmer</p>
+<p class="line" style="margin-left:1em">Tatsuya Taguchi, Programmer</p>
+<p class="line" style="margin-left:1em">Tatsunori Yumoto, Programmer</p>
+<p class="line" style="margin-left:1em">Keiichiro Goto, Programmer</p>
+<p class="line" style="margin-left:1em">Hitoshi Tanaka, Programmer</p>
+<p class="line">Game System:</p>
+<p class="line" style="margin-left:1em">Tetsuhiro Akiyama, Director</p>
+<p class="line" style="margin-left:1em">Jinichi Fuyuki, Director</p>
+<p class="line" style="margin-left:1em">Toshiyuki Kuwabara, Chief Programmer</p>
+<p class="line" style="margin-left:1em">Masaru Hatsuyama, Programmer</p>
+<p class="line" style="margin-left:1em">Hideki Maeda, R&amp;D Programmer</p>
+<p class="line">Graphics:</p>
+<p class="line" style="margin-left:1em">Keisuke Futami, Chief Artist</p>
+<p class="line" style="margin-left:1em">Hirofumi Hashimoto, Chief Artist</p>
+<p class="line" style="margin-left:1em">Kazumasa Ohira, Artist</p>
+<p class="line" style="margin-left:1em">Toshiaki Tanaka, Artist</p>
+<p class="line" style="margin-left:1em">Tetsuya Tanabe, Artist</p>
+<p class="line" style="margin-left:1em">Kazuha Tanaka, Artist</p>
+<p class="line" style="margin-left:1em">Kazuhiro Kurihara, Artist</p>
+<p class="line" style="margin-left:1em">Masahiko Toda, Artist</p>
+<p class="line" style="margin-left:1em">Shinya Yoda, Artist</p>
+<p class="line" style="margin-left:1em">Daisuke Hatanaka, Artist</p>
+<p class="line" style="margin-left:1em">Rumiko Shinoda, Artist</p>
+<p class="line" style="margin-left:1em">Kuniko Endou, Artist</p>
+<p class="line" style="margin-left:1em">Masahisa Watanabe, Artist</p>
+<p class="line" style="margin-left:1em">Chisato Kawahigashi, Artist</p>
+<p class="line">Course Design Supervisor: Masashi Muramori</p>
+<p>Special Thanks: Yasunori Araki, Yuji Anzo, Ken'ichi Ohkawa, Yasuhiro Shibuya</p>
 
-SCEA INFORMATION TECHNOLOGY
----------------------------
-  Charles Connoy, Information Technology Director
-  Ken Kribs, Online Games Manager
-  Ron Andres, Sr. Systems Administrator
-  Richard Bennett, Sr. Database Administrator
-  Chip Capelik, Principal Systems Administrator
-  Michael Thompson, Sr. Database Administrator
-  Madhukar Yedulapuram, Sr. Database Administrator
-  Tom Perrine, Infrastructure Manager
-  Sven Nielson, Sr. Systems Administrator
-  Chris Dudley, Network Engineer
-  Derrell Jenkins, Network Engineering Manager
+## MUSIC &amp; SOUND EFFECTS
 
-SCEA MARKETING
---------------
-Senior Manager, Product Marketing: Susan Nourai
-Product Manager: Mark Valledor
+<p class="line">Music: Shingo Okumura</p>
+<p>Sound Effects: Shingo Okumura, Taichi Soejima, Musashi Nakajima, Akiko Muto (Soundbox)</p>
 
-SPECIAL THANKS
---------------
-  Richard Watts (Origin Studios)
-  Matt Case (Blindlight)
-  Lev Chapelsky (Blindlight)
-  Michael F.X. Daley (Blindlight)
-  Yoshiteru Sagiya (Y's LLC)
-  Jongbo Kim (SemoLogic)
-  Taka Yasuda (SemoLogic)
-  Masayuki Kasuya (SemoLogic)
-  Yumi Yang
-  Mike Giam
-  Jim Williams
-  Suzanne Williams
-  Christine DeNezza
-  Shelly Gayner
-  Grady Hunt
-  Sam Thompson
-  Greg Phillips
-  Ami Blaire
-  Misako Usui
-  Michael Tyau
-  Spouses/Significant Others and families of the development team
+## SONY COMPUTER ENTERTAINMENT JAPAN
 
+<p class="line">Producer: Daisaku Ikejiri</p>
+<p class="line">Assistant Producer: Katsumoto Tatsukawa</p>
+<p class="line">Online Contents Development Support Dept.: Keiichiro Suzuki, Tomomi Nakamura, Yoshihiro Matsuo Overseas Coordination: Masaaki Doi, Mika Sugiyama</p>
+<p class="line">Executive Producers: Yasuhide Kobayashi, Masashi Muramori (ClapHanz)</p>
+<p class="line">Executive Directors: Akira Satoh, Fumiya Takeno, Masatsuka Saeki, Tomikazu Kirita</p>
+<p class="line">Special Thanks:</p>
+<p class="line" style="margin-left:1em">Masakazu Hoshi</p>
+<p class="line" style="margin-left:1em">Masaji Noda (SSE)</p>
+<p class="line" style="margin-left:1em">Shuichiro Ishigami (HAKUHODO Inc.)</p>
+<p class="line" style="margin-left:1em">Kusanagi Corporation</p>
+<p class="line" style="margin-left:1em">Xenool Corp.</p>
+<p class="line" style="margin-left:1em">Nihon Self Co., Ltd.</p>
+<p class="line" style="margin-left:1em">VIVID productions</p>
+<p class="line" style="margin-left:1em">On-You</p>
+<p class="line" style="margin-left:1em">Ogane Survey &amp; Design Co., Ltd.</p>
+<p class="line" style="margin-left:1em">APPLIED TECHNOLOGY CO., LTD.</p>
+<p class="line" style="margin-left:1em">Sumisho Electronics Co., Ltd.</p>
+<p class="line" style="margin-left:1em">MORITANI &amp; CO., LTD.</p>
+<p class="line" style="margin-left:1em">RIEGL Japan Ltd.</p>
+<p class="line" style="margin-left:1em">HAKUHODO Inc.</p>
+<p class="line" style="margin-left:1em">Fujisankei Communications Group</p>
+<p class="line" style="margin-left:1em">KOKUDO CORPORATION</p>
+<p class="line" style="margin-left:1em">FUJI KANKO KAIHATSU Co., Ltd.</p>
 
-EUROPE AND KOREA
-================
-Only the parts that aren't in the American credits. The testers are in "credits.csv".
+## SCEA SANTA MONICA STUDIOS
 
-Voice actors listed under "Music & Sound FX (US)":
-  John Kassir
-  Susan Nourai
-  Jonnie Forster
-  Gary Barth
-  Linda Jo
-  Shelly Ashitomi
-  Mark Valledor
-  Kelly Yamamoto
-  Jessica Brunelle
-  Marcie Hendersom
-  Phil Salas
-  Chuck Lacson
-  JuJu
-  Bruce Cochrane
-  Nathan Brenholdt
-  Brian Matt
-  Lynda Vaitai
-  Bob Johnson
-  Charlotte Panther
-  JS Gilbert
-  Evan Forster
-  Taku Imasaki
-  Rick Kane
-  Grant Luke
-  Maggie Rojas
-  Maria Hernandez
-  Quinn Le
-  Greg deBeer
+<p class="line">Producer: Taku Imasaki</p>
+<p class="line">Assistant Producer: Maya Rogers</p>
+<p class="line">Director, Product Development: Allan Becker</p>
+<p class="line">Vice President, Product Development: Shuhei Yoshida</p>
+<p class="line">Senior Producer: Barbara House</p>
+<p class="line">Technical Director: Jon Steele</p>
+<p class="line">Character Design:</p>
+<p class="line" style="margin-left:1em">Origin Studios</p>
+<p class="line" style="margin-left:1em">Maya Rogers</p>
+<p class="line" style="margin-left:1em">SemoLogic, Inc.</p>
+<p>Translation &amp; Localization: Y's LLC, Kazumi Imasaki</p>
 
-Sony Computer Entertainment Europe:
-  Producer: Alison Lau
-  Senior Product Manager: Jon Anning
-  European PR Manager: Rebecca Rice
-  European Release Manager: Louise Welch
-  New Release Administrator: Lisa Callow
-  Manual & Packaging Design: Steve O'Neill
-  Junior Copywriter: Alex Pavey
-  Packaging Buyer: Chris Gorman
-  Internal QA Manager: Dave Parkinson
-  Internal QA Supervisor: Phil Green
-  Lead Testers: Ian McEvoy, Craig Hopper
-  TRC Supervisor: Paul French
-  Network TRC Tester: Dan Giles
-  Standard TRC Tester: John Hale
-  Localisation Supervisor: Nadine Martin
-  Localisation Lead Tester: Katharina Tropf
+## SCEA AUDIO PRODUCTION GROUP
 
-Music & Sound FX (Europe):
-  Dialogue Production: Side UK Ltd
-  Voice Casting: Andy Emery
-  Voice Direction: Olivier Deslandes
-  Sound Engineer: Ant Hales
-  Actors: Sarah Hadland, Eric Myers, Lewis Mcleod, Maria Darling, Alex Kelly, Peter Dickson, Emma Tate
-  Dialogue Translation: Intac UK
-  Special Thanks: Sean Kelly, Simon Roberts, Tim Darby, Hugh Spencer
-~~~~
+<p class="line">Sound Design Manager: David Murrant</p>
+<p class="line">Dialog Coordinator: Greg deBeer</p>
+<p>Dialog Editor: Ellen Lurie, Erik Buensuceso</p>
+
+## VOICE PRODUCTION
+
+<p class="line">Casting and Voice Production:</p>
+<p class="line" style="margin-left:1em">Dawn Hershey, C.S.A. (Blindlight)</p>
+<p class="line" style="margin-left:1em">Jamie Simone (Blindlight)</p>
+<p class="line">Voice Actors:</p>
+<p class="line" style="margin-left:1em">Julie Benz</p>
+<p class="line" style="margin-left:1em">Steve Blum</p>
+<p class="line" style="margin-left:1em">Dave Boat</p>
+<p class="line" style="margin-left:1em">Billy Brown</p>
+<p class="line" style="margin-left:1em">Scott Bullock</p>
+<p class="line" style="margin-left:1em">Daniel Capallero</p>
+<p class="line" style="margin-left:1em">Max Casella</p>
+<p class="line" style="margin-left:1em">Anthony Crivello</p>
+<p class="line" style="margin-left:1em">Mike Erwin</p>
+<p class="line" style="margin-left:1em">Nika Futterman</p>
+<p class="line" style="margin-left:1em">Kim Mai Guest</p>
+<p class="line" style="margin-left:1em">Jess Harnell</p>
+<p class="line" style="margin-left:1em">John Kassir</p>
+<p class="line" style="margin-left:1em">David Kaye</p>
+<p class="line" style="margin-left:1em">Dory Rosenthal</p>
+<p class="line" style="margin-left:1em">Tara Strong</p>
+<p class="line" style="margin-left:1em">James Arnold Taylor</p>
+<p class="line" style="margin-left:1em">Debra Wilson</p>
+<p class="line">Script Writing: Blindlight</p>
+<p>Cinematics: SemoLogic, Inc.</p>
+
+## SCEA ONLINE TECHNOLOGY GROUP
+
+<p class="line">Director: Glen Van Datta</p>
+<p class="line">Program Manager: Erika Kato</p>
+<p>SCE-RT Engineers: Trang Ho, Baylor Triplett</p>
+
+## SCEA 1ST PARTY QUALITY ASSURANCE
+
+<p class="line">Director: Michael Blackledge</p>
+<p class="line">Senior Manager: Ritchard Markelz</p>
+<p class="line">Test Managers: Sam Bradley, Bill Person</p>
+<p class="line">Technology Manager: Kevin Simmons</p>
+<p class="line">Lab Technician: Ara Demirjian</p>
+<p class="line">Release Coordinator: Eric Ippolito</p>
+<p class="line">Lead Analyst: Chris Johnson, Jeremy Hunter</p>
+<p class="line">Analysts:</p>
+<p class="line" style="margin-left:1em">Tarik Najdawi</p>
+<p class="line" style="margin-left:1em">Lee Vieera</p>
+<p class="line" style="margin-left:1em">Neil Musser</p>
+<p class="line" style="margin-left:1em">Jason Garcia</p>
+<p class="line" style="margin-left:1em">Mitchel Lindsay</p>
+<p class="line" style="margin-left:1em">Miguel Zamora</p>
+<p class="line" style="margin-left:1em">Cory Wilkening</p>
+<p class="line" style="margin-left:1em">Samir Gupta</p>
+<p class="line" style="margin-left:1em">Catalin Todor</p>
+<p class="line" style="margin-left:1em">Tobias Tenney</p>
+<p class="line" style="margin-left:1em">Alex Trinidad</p>
+<p class="line" style="margin-left:1em">Jon Rishworth</p>
+<p class="line" style="margin-left:1em">Justin Manzano</p>
+<p class="line" style="margin-left:1em">Jamal Carter</p>
+<p class="line" style="margin-left:1em">Olivia Totten</p>
+<p class="line" style="margin-left:1em">Aaron Ard</p>
+
+## SCEA INFORMATION TECHNOLOGY
+
+<p class="line" style="margin-left:1em">Charles Connoy, Information Technology Director</p>
+<p class="line" style="margin-left:1em">Ken Kribs, Online Games Manager</p>
+<p class="line" style="margin-left:1em">Ron Andres, Sr. Systems Administrator</p>
+<p class="line" style="margin-left:1em">Richard Bennett, Sr. Database Administrator</p>
+<p class="line" style="margin-left:1em">Chip Capelik, Principal Systems Administrator</p>
+<p class="line" style="margin-left:1em">Michael Thompson, Sr. Database Administrator</p>
+<p class="line" style="margin-left:1em">Madhukar Yedulapuram, Sr. Database Administrator</p>
+<p class="line" style="margin-left:1em">Tom Perrine, Infrastructure Manager</p>
+<p class="line" style="margin-left:1em">Sven Nielson, Sr. Systems Administrator</p>
+<p class="line" style="margin-left:1em">Chris Dudley, Network Engineer</p>
+<p class="line" style="margin-left:1em">Derrell Jenkins, Network Engineering Manager</p>
+
+## SCEA MARKETING
+
+<p class="line">Senior Manager, Product Marketing: Susan Nourai</p>
+<p>Product Manager: Mark Valledor</p>
+
+## SPECIAL THANKS
+
+<p class="line" style="margin-left:1em">Richard Watts (Origin Studios)</p>
+<p class="line" style="margin-left:1em">Matt Case (Blindlight)</p>
+<p class="line" style="margin-left:1em">Lev Chapelsky (Blindlight)</p>
+<p class="line" style="margin-left:1em">Michael F.X. Daley (Blindlight)</p>
+<p class="line" style="margin-left:1em">Yoshiteru Sagiya (Y's LLC)</p>
+<p class="line" style="margin-left:1em">Jongbo Kim (SemoLogic)</p>
+<p class="line" style="margin-left:1em">Taka Yasuda (SemoLogic)</p>
+<p class="line" style="margin-left:1em">Masayuki Kasuya (SemoLogic)</p>
+<p class="line" style="margin-left:1em">Yumi Yang</p>
+<p class="line" style="margin-left:1em">Mike Giam</p>
+<p class="line" style="margin-left:1em">Jim Williams</p>
+<p class="line" style="margin-left:1em">Suzanne Williams</p>
+<p class="line" style="margin-left:1em">Christine DeNezza</p>
+<p class="line" style="margin-left:1em">Shelly Gayner</p>
+<p class="line" style="margin-left:1em">Grady Hunt</p>
+<p class="line" style="margin-left:1em">Sam Thompson</p>
+<p class="line" style="margin-left:1em">Greg Phillips</p>
+<p class="line" style="margin-left:1em">Ami Blaire</p>
+<p class="line" style="margin-left:1em">Misako Usui</p>
+<p class="line" style="margin-left:1em">Michael Tyau</p>
+<p class="line" style="margin-left:1em">Spouses/Significant Others and families of the development team</p>
+
+## EUROPE AND KOREA
+
+<p>Only the parts that aren't in the American credits. The testers are in "<a href="../../tables/credits/">credits.csv</a>".</p>
+
+<p class="line">Voice actors listed under "Music &amp; Sound FX (US)":</p>
+<p class="line" style="margin-left:1em">John Kassir</p>
+<p class="line" style="margin-left:1em">Susan Nourai</p>
+<p class="line" style="margin-left:1em">Jonnie Forster</p>
+<p class="line" style="margin-left:1em">Gary Barth</p>
+<p class="line" style="margin-left:1em">Linda Jo</p>
+<p class="line" style="margin-left:1em">Shelly Ashitomi</p>
+<p class="line" style="margin-left:1em">Mark Valledor</p>
+<p class="line" style="margin-left:1em">Kelly Yamamoto</p>
+<p class="line" style="margin-left:1em">Jessica Brunelle</p>
+<p class="line" style="margin-left:1em">Marcie Hendersom</p>
+<p class="line" style="margin-left:1em">Phil Salas</p>
+<p class="line" style="margin-left:1em">Chuck Lacson</p>
+<p class="line" style="margin-left:1em">JuJu</p>
+<p class="line" style="margin-left:1em">Bruce Cochrane</p>
+<p class="line" style="margin-left:1em">Nathan Brenholdt</p>
+<p class="line" style="margin-left:1em">Brian Matt</p>
+<p class="line" style="margin-left:1em">Lynda Vaitai</p>
+<p class="line" style="margin-left:1em">Bob Johnson</p>
+<p class="line" style="margin-left:1em">Charlotte Panther</p>
+<p class="line" style="margin-left:1em">JS Gilbert</p>
+<p class="line" style="margin-left:1em">Evan Forster</p>
+<p class="line" style="margin-left:1em">Taku Imasaki</p>
+<p class="line" style="margin-left:1em">Rick Kane</p>
+<p class="line" style="margin-left:1em">Grant Luke</p>
+<p class="line" style="margin-left:1em">Maggie Rojas</p>
+<p class="line" style="margin-left:1em">Maria Hernandez</p>
+<p class="line" style="margin-left:1em">Quinn Le</p>
+<p class="line" style="margin-left:1em">Greg deBeer</p>
+
+<p class="line">Sony Computer Entertainment Europe:</p>
+<p class="line" style="margin-left:1em">Producer: Alison Lau</p>
+<p class="line" style="margin-left:1em">Senior Product Manager: Jon Anning</p>
+<p class="line" style="margin-left:1em">European PR Manager: Rebecca Rice</p>
+<p class="line" style="margin-left:1em">European Release Manager: Louise Welch</p>
+<p class="line" style="margin-left:1em">New Release Administrator: Lisa Callow</p>
+<p class="line" style="margin-left:1em">Manual &amp; Packaging Design: Steve O'Neill</p>
+<p class="line" style="margin-left:1em">Junior Copywriter: Alex Pavey</p>
+<p class="line" style="margin-left:1em">Packaging Buyer: Chris Gorman</p>
+<p class="line" style="margin-left:1em">Internal QA Manager: Dave Parkinson</p>
+<p class="line" style="margin-left:1em">Internal QA Supervisor: Phil Green</p>
+<p class="line" style="margin-left:1em">Lead Testers: Ian McEvoy, Craig Hopper</p>
+<p class="line" style="margin-left:1em">TRC Supervisor: Paul French</p>
+<p class="line" style="margin-left:1em">Network TRC Tester: Dan Giles</p>
+<p class="line" style="margin-left:1em">Standard TRC Tester: John Hale</p>
+<p class="line" style="margin-left:1em">Localisation Supervisor: Nadine Martin</p>
+<p class="line" style="margin-left:1em">Localisation Lead Tester: Katharina Tropf</p>
+
+<p class="line">Music &amp; Sound FX (Europe):</p>
+<p class="line" style="margin-left:1em">Dialogue Production: Side UK Ltd</p>
+<p class="line" style="margin-left:1em">Voice Casting: Andy Emery</p>
+<p class="line" style="margin-left:1em">Voice Direction: Olivier Deslandes</p>
+<p class="line" style="margin-left:1em">Sound Engineer: Ant Hales</p>
+<p class="line" style="margin-left:1em">Actors: Sarah Hadland, Eric Myers, Lewis Mcleod, Maria Darling, Alex Kelly, Peter Dickson, Emma Tate Dialogue Translation: Intac UK</p>
+<p class="line" style="margin-left:1em">Special Thanks: Sean Kelly, Simon Roberts, Tim Darby, Hugh Spencer</p>

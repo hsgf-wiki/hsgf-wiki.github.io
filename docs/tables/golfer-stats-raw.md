@@ -1,4 +1,10 @@
+---
+hide: [toc]
+---
+
 # Golfer stats (raw)
+
+[Download as CSV](../downloads/golfer-stats-(raw).csv)
 
 | golfer | power | driver carry (230 x power) | control (lower = straighter) | impact | spin | curve | shot shape | rough | sand | rain | approach | power shots | power shots at full loyalty | four unknown values |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

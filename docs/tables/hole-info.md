@@ -1,4 +1,10 @@
+---
+hide: [toc]
+---
+
 # Hole info
+
+[Download as CSV](../downloads/hole-info.csv)
 
 | course | course name | hole | par | handicap (stroke index) | length regular tee (yards, straight line tee to pin) | length back tee (yards, straight line tee to pin) |
 | --- | --- | --- | --- | --- | --- | --- |

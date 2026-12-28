@@ -1,4 +1,10 @@
+---
+hide: [toc]
+---
+
 # Passwords
+
+[Download as CSV](../downloads/passwords.csv)
 
 | password | kind | what it does | condition | found on the 4 cheat sites checked | seed in the game |
 | --- | --- | --- | --- | --- | --- |

@@ -4,20 +4,49 @@ Usage: python3 tools/sync_archive.py "<archive folder>"
 
 Only files and codes listed here are published. An unlisted code stops the
 sync, so a private test code cannot reach the site by accident.
-Hand-written pages (index.md, credits.md) are never touched.
+credits.md is hand-written and never touched. In index.md, only the text between
+the "latest" markers changes.
 """
 import csv
 import re
 import sys
 from pathlib import Path
 
+import text_page
+from text_page import convert
+
 DOCS = Path(__file__).resolve().parent.parent / "docs"
 
+ABOUT = {
+    "shot system": "The swing meter, impact, spin, ball flight and putting",
+    "discoveries": "Secrets and mechanics found in the game's code",
+    "wind guide": "How windy each course gets, by season",
+    "unlock conditions": "How to get every golfer, course, costume and item",
+    "hsg rank": "Titles, XP and how to become HSG Man",
+    "passwords": "All 102 passwords and how they work",
+    "tournament prizes": "All 38 prizes by rank, and the Stage Trials",
+    "caddie dialogue trees": "Which caddie lines give the result away",
+    "save file format": "What's stored in a save, byte by byte",
+    "unused content": "Objects, models and audio the game never uses",
+    "version differences": "Japan, North America, Europe and Korea compared",
+    "beta differences": "Everything that changed after the public beta",
+    "early builds": "A May 2004 alpha and two later betas",
+    "timeline": "Release dates, disc dates and online play",
+    "records": "The best scores and rarest shots",
+    "critic reviews": "Scores and summaries of 59 reviews",
+    "videos": "Commercials, trailers and promo videos",
+    "legacy": "Guest characters, real golf links and sales",
+    "credits": "Who made the game, and the voice cast",
+    "box art": "Covers from every region and the magazine ad",
+    "mng4 national tournament passwords": "Made passwords for the Japanese version",
+}
 GUIDES = """shot system|discoveries|wind guide|unlock conditions|hsg rank|passwords
 tournament prizes|caddie dialogue trees|save file format|unused content
 version differences|beta differences|early builds""".replace("\n", "|").split("|")
 TABLES = """golfer names|caddie names|golfer stats|golfer stats (raw)|club and ball stats
-impact windows|hole info|shop prices|vs xp table|passwords""".replace("\n", "|").split("|")
+impact windows|hole info|shop prices|vs xp table|passwords
+mng4 national tournament passwords|beta number changes""".replace("\n", "|").split("|")
+HISTORY_TABLES = "score records|voice cast|box art|credits".split("|")
 HISTORY = "timeline|records|critic reviews|videos|legacy|credits|box art".split("|")
 CODES = {
     "SCUS-97401_D7F42600.pnach": ("USA version", [
@@ -36,7 +65,8 @@ VERSION = re.compile(r"^(\d+\.\d+)\s+([A-Z][a-z]{2} \d{1,2}, \d{4})\s+(\S.*)$")
 
 
 def read(path):
-    return path.read_text(encoding="utf-8-sig").replace("\r\n", "\n")
+    text = path.read_text(encoding="utf-8-sig").replace("\r\n", "\n")
+    return re.sub(r"\b([Tt])he\s+project\s+owner\b", lambda m: ("A" if m[1] == "T" else "a") + " project co-owner", text)
 
 
 def slug(name):
@@ -44,8 +74,36 @@ def slug(name):
 
 
 def title(name):
+    name = name.replace("mng4", "Minna no Golf 4")
     text = name[0].upper() + name[1:]
     return re.sub(r"\b(hsg|vs xp)\b", lambda m: m[0].upper(), text, flags=re.I)
+
+
+def item(name, prefix="", kind=""):
+    about = ABOUT.get(name) if not kind else None
+    return f"- [{title(name)}{kind}]({prefix}{slug(name)}.md)" + (f": {about}" if about else "")
+
+
+def add_text(pages, path, heading, text, **options):
+    root = "../" * path.count("/") + "../"
+    pages[path] = f"# {heading}\n\n" + convert(text, **options).replace(text_page.ROOT, root)
+
+
+def cell(value):
+    value = value.replace("|", "\\|").replace("\n", " ").replace("*", "\\*").replace("<", "&lt;")
+    return re.sub(r"https?://(?:www\.)?([^/\s]+)\S*", lambda m: f"[{m[1]}]({m[0]})", value)
+
+
+def add_table(pages, path, heading, source):
+    raw = source.read_text(encoding="utf-8-sig")
+    rows = [r for r in csv.reader(raw.splitlines()) if r]
+    width = max(map(len, rows))
+    rows = [[cell(c) for c in r] + [""] * (width - len(r)) for r in rows]
+    download = f"downloads/{source.name.replace(' ', '-')}"
+    pages[download] = raw
+    rows.insert(1, ["---"] * width)
+    pages[path] = (f"---\nhide: [toc]\n---\n\n# {heading}\n\n[Download as CSV](../{download})\n\n"
+                   + "\n".join("| " + " | ".join(r) + " |" for r in rows) + "\n")
 
 
 def fence(text):
@@ -76,10 +134,15 @@ def codes(path, approved):
     for line in read(path).splitlines():
         match = re.match(r"^\[(.+)\]\s*$", line)
         if match:
+            previous = sections.get(name, [])
             name = match[1]
             if name in sections:
                 raise SystemExit(f"duplicate code: {name}")
-            sections[name] = []
+            # Notes written just above a code belong to it, not to the code before.
+            notes = []
+            while previous and (not previous[-1].strip() or previous[-1].startswith("//")):
+                notes.insert(0, previous.pop())
+            sections[name] = [n for n in notes if n.strip()]
         elif name:
             sections[name].append(line)
     if set(sections) != set(approved):
@@ -98,34 +161,58 @@ def main():
     pages["changelog.md"] = "\n".join(out)
 
     out = ["# PCSX2 codes\n",
-           "Each code goes in a `.pnach` file with the name shown, in PCSX2's cheats folder.\n"]
+           "Download the cheat file for your game, or copy single codes below.\n",
+           "## How to use them\n",
+           "1. Put the file in PCSX2's `cheats` folder. Keep the file name.\n"
+           "2. If you already have a file with that name, don't replace it. Paste the codes you want at the end of it.\n"
+           "3. In PCSX2, right-click the game, then choose **Properties > Cheats** and tick the codes.\n"
+           "4. Restart the game. Don't load an old save state.\n"]
     for filename, (game, approved) in CODES.items():
-        out.append(f"## {game}\n\nFile: `{filename}`\n")
-        for name, lines in codes(archive / "13-info" / filename, approved).items():
+        source = archive / "13-info" / filename
+        found = codes(source, approved)
+        head = re.search(r"^gametitle=.*$", read(source), re.M)
+        pages[f"downloads/{filename}"] = "\n\n".join(
+            ([head[0]] if head else [])
+            + ["\n".join([f"[{n}]"] + [l for l in ls if l.strip()]) for n, ls in found.items()]) + "\n"
+        out.append(f"## {game}\n\n[Download {filename}](downloads/{filename}){{ .md-button .md-button--primary download }}\n")
+        for name, lines in found.items():
             about = [l.split("=", 1)[1] for l in lines if l.startswith("description=")]
             out.append(f"### {name.split(chr(92))[-1]}\n\n{' '.join(about)}\n")
             out.append(fence("\n".join([f"[{name}]"] + lines)))
     pages["codes.md"] = "\n".join(out)
 
-    for folder, source, names in (("guides", "13-info", GUIDES), ("history", "15-history", HISTORY)):
-        index = [f"# {folder.title()}\n"]
-        for name in names:
-            pages[f"{folder}/{slug(name)}.md"] = (
-                f"# {title(name)}\n\n" + fence(read(archive / source / f"{name}.txt")))
-            index.append(f"- [{title(name)}]({slug(name)}.md)")
-        pages[f"{folder}/index.md"] = "\n".join(index) + "\n"
+    links = {}
+    for folder, names, ext in (("guides", GUIDES, "txt"), ("history", HISTORY, "txt"), ("tables", TABLES + HISTORY_TABLES, "csv")):
+        links.update({f"{n}.{ext}": f"{folder}/{slug(n)}/" for n in names})
+    text_page.LINKS.update(links)
 
-    index = ["# Tables\n"]
-    for name in TABLES:
-        with open(archive / "13-info" / f"{name}.csv", encoding="utf-8-sig", newline="") as f:
-            rows = [r for r in csv.reader(f) if r]
-        width = max(map(len, rows))
-        rows = [[c.replace("|", "\\|").replace("\n", " ") for c in r] + [""] * (width - len(r)) for r in rows]
-        rows.insert(1, ["---"] * width)
-        pages[f"tables/{slug(name)}.md"] = f"# {title(name)}\n\n" + "\n".join(
-            "| " + " | ".join(r) + " |" for r in rows) + "\n"
-        index.append(f"- [{title(name)}]({slug(name)}.md)")
-    pages["tables/index.md"] = "\n".join(index) + "\n"
+    for folder, source, names in (("guides", "13-info", GUIDES), ("history", "15-history", HISTORY)):
+        for name in names:
+            add_text(pages, f"{folder}/{slug(name)}.md", title(name), read(archive / source / f"{name}.txt"),
+                     tables=name != "caddie dialogue trees")
+        pages[f"{folder}/index.md"] = f"# {folder.title()}\n\n" + "\n".join(map(item, names)) + "\n"
+
+    for name in TABLES + HISTORY_TABLES:
+        source = "15-history" if name in HISTORY_TABLES else "13-info"
+        add_table(pages, f"tables/{slug(name)}.md", title(name), archive / source / f"{name}.csv")
+    pages["tables/index.md"] = ("# Tables\n\nClick a column heading to sort. Type in the box above a table to search it.\n\n"
+                                + "\n".join(item(n) for n in TABLES + HISTORY_TABLES) + "\n")
+
+    mods = archive / "14-mods"
+    add_text(pages, "mods/index.md", "Mods", read(mods / "how to install mods.txt"))
+    add_text(pages, "mods/mng4-english-patch.md", "Minna no Golf 4 English patch",
+             read(mods / "Minna no Golf 4 English patch (beta)" / "README.txt"))
+    readme = read(archive / "README.txt").split("VERSION HISTORY\n", 1)[0]
+    # The wiki is more public than the archive, so leave the personal contact out.
+    readme = re.sub(r",? or DM me at \S+?#\d+", "", readme)
+    add_text(pages, "archive.md", "The archive", readme)
+
+    home = DOCS / "index.md"
+    text, count = re.subn(r"(<!-- latest -->).*?(<!-- /latest -->)",
+                          rf"\g<1>[Archive {entries[0][0]}, {entries[0][1]}](changelog.md)\g<2>", home.read_text(), flags=re.S)
+    if count != 1:
+        raise SystemExit("docs/index.md needs one <!-- latest --> marker pair")
+    pages["index.md"] = text
 
     for name, text in pages.items():
         path = DOCS / name

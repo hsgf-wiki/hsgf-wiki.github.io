@@ -1,4 +1,10 @@
+---
+hide: [toc]
+---
+
 # Impact windows
+
+[Download as CSV](../downloads/impact-windows.csv)
 
 | inner impact zone in frames, outer zone in brackets (standard club and ball). Perfect impact itself is always 1 frame. |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

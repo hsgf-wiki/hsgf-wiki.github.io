@@ -1,0 +1,10 @@
+gametitle=Hot Shots Golf Fore! (USA) (Alpha) (May 7, 2004)
+
+[Unlock All Menus]
+description=Lets Shop, Options and the Single-Play and Data entries be selected.
+patch=1,EE,E0050001,extended,00563208
+patch=1,EE,E0042402,extended,0056320A
+patch=1,EE,E0030006,extended,0056320C
+patch=1,EE,E0021462,extended,0056320E
+patch=1,EE,20563208,extended,1000003D
+patch=1,EE,2056320C,extended,24050001

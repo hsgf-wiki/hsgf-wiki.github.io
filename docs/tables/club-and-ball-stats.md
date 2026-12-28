@@ -1,4 +1,10 @@
+---
+hide: [toc]
+---
+
 # Club and ball stats
+
+[Download as CSV](../downloads/club-and-ball-stats.csv)
 
 | type | name | class | power | control (lower = straighter) | impact | spin | curve | special effect |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |

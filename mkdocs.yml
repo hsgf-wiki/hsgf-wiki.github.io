@@ -1,34 +1,45 @@
 site_name: Hot Shots Golf Fore! Wiki
+site_description: How Hot Shots Golf Fore! (PS2) works, with codes, tables, records and history.
 theme:
   name: material
   font: false
-  features: [navigation.tabs, navigation.indexes, navigation.top, content.code.copy]
+  logo: assets/logo.svg
+  favicon: assets/logo.svg
+  features: [navigation.tabs, navigation.tabs.sticky, navigation.indexes, navigation.sections, navigation.top, navigation.footer, toc.follow, search.suggest, search.highlight, content.code.copy]
   palette:
     - media: "(prefers-color-scheme: light)"
       scheme: default
-      primary: green
+      primary: custom
+      accent: custom
       toggle: {icon: material/weather-night, name: Dark mode}
     - media: "(prefers-color-scheme: dark)"
       scheme: slate
-      primary: green
+      primary: custom
+      accent: custom
       toggle: {icon: material/weather-sunny, name: Light mode}
+extra_css: [extra.css]
+extra_javascript: [assets/tables.js]
 nav:
   - Home: index.md
   - Guides:
       - guides/index.md
-      - Shot system: guides/shot-system.md
-      - Discoveries: guides/discoveries.md
-      - Wind guide: guides/wind-guide.md
-      - Unlock conditions: guides/unlock-conditions.md
-      - HSG rank: guides/hsg-rank.md
-      - Passwords: guides/passwords.md
-      - Tournament prizes: guides/tournament-prizes.md
-      - Caddie dialogue trees: guides/caddie-dialogue-trees.md
-      - Save file format: guides/save-file-format.md
-      - Unused content: guides/unused-content.md
-      - Version differences: guides/version-differences.md
-      - Beta differences: guides/beta-differences.md
-      - Early builds: guides/early-builds.md
+      - Playing:
+          - Shot system: guides/shot-system.md
+          - Wind guide: guides/wind-guide.md
+          - Caddie dialogue trees: guides/caddie-dialogue-trees.md
+      - Unlocking:
+          - Unlock conditions: guides/unlock-conditions.md
+          - HSG rank: guides/hsg-rank.md
+          - Passwords: guides/passwords.md
+          - Tournament prizes: guides/tournament-prizes.md
+      - Inside the game:
+          - Discoveries: guides/discoveries.md
+          - Save file format: guides/save-file-format.md
+          - Unused content: guides/unused-content.md
+      - Versions:
+          - Version differences: guides/version-differences.md
+          - Beta differences: guides/beta-differences.md
+          - Early builds: guides/early-builds.md
   - Tables:
       - tables/index.md
       - Golfer names: tables/golfer-names.md
@@ -41,7 +52,16 @@ nav:
       - Shop prices: tables/shop-prices.md
       - VS XP table: tables/vs-xp-table.md
       - Passwords: tables/passwords.md
+      - Minna no Golf 4 national tournament passwords: tables/mng4-national-tournament-passwords.md
+      - Beta number changes: tables/beta-number-changes.md
+      - Score records: tables/score-records.md
+      - Voice cast: tables/voice-cast.md
+      - Box art: tables/box-art.md
+      - Credits: tables/credits.md
   - Codes: codes.md
+  - Mods:
+      - mods/index.md
+      - Minna no Golf 4 English patch: mods/mng4-english-patch.md
   - History:
       - history/index.md
       - Timeline: history/timeline.md
@@ -51,8 +71,17 @@ nav:
       - Legacy: history/legacy.md
       - Credits: history/credits.md
       - Box art: history/box-art.md
-  - Changelog: changelog.md
-  - Wiki credits: credits.md
-markdown_extensions: [tables, pymdownx.superfences, pymdownx.highlight]
+  - Archive:
+      - Contents: archive.md
+      - Changelog: changelog.md
+      - Wiki credits: credits.md
+markdown_extensions:
+  - tables
+  - attr_list
+  - md_in_html
+  - pymdownx.superfences
+  - pymdownx.highlight
+  - toc: {permalink: true}
 validation:
   nav: {omitted_files: warn}
+  links: {anchors: warn}

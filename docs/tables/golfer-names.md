@@ -1,4 +1,10 @@
+---
+hide: [toc]
+---
+
 # Golfer names
+
+[Download as CSV](../downloads/golfer-names.csv)
 
 | golfer code | voice code | name |
 | --- | --- | --- |

@@ -1,0 +1,28 @@
+:root, [data-md-color-scheme="default"], [data-md-color-scheme="slate"] {
+  --md-primary-fg-color: #17683f; --md-primary-fg-color--light: #2b8a58; --md-primary-fg-color--dark: #0e4a2c;
+  --md-primary-bg-color: #fff; --md-primary-bg-color--light: #ffffffb3;
+}
+[data-md-color-scheme="default"] { --md-typeset-a-color: #11693b; --md-accent-fg-color: #b45309; }
+[data-md-color-scheme="slate"] { --md-hue: 155; --md-typeset-a-color: #7fd6a4; --md-accent-fg-color: #ffc857; }
+.md-grid { max-width: 68rem; }
+.md-typeset h1 { font-weight: 700; color: var(--md-default-fg-color); }
+.md-typeset h2 { font-weight: 700; font-size: 1.3em; }
+.md-typeset h3 { font-size: 1.05em; font-weight: 700; }
+.md-typeset p, .md-typeset li, .md-typeset td { overflow-wrap: anywhere; }
+.md-typeset p.line { margin: 0 0 .35em; }
+.md-typeset p.source-title { font-size: .85em; color: var(--md-default-fg-color--light); }
+.md-typeset pre.wrap { overflow-x: auto; padding: .8em 1em; background: var(--md-code-bg-color); font-size: .6rem; line-height: 1.5; }
+.md-typeset table:not([class]) td, .md-typeset table:not([class]) th { min-width: 0; padding: .5em .8em; }
+.md-typeset table:not([class]) td { overflow-wrap: break-word; }
+.md-typeset .sort { all: unset; cursor: pointer; font-weight: 700; }
+.md-typeset .sort:focus-visible { outline: 2px solid var(--md-accent-fg-color); outline-offset: 2px; }
+.md-typeset th[aria-sort="ascending"] .sort::after { content: " \25B2"; }
+.md-typeset th[aria-sort="descending"] .sort::after { content: " \25BC"; }
+.table-search { display: flex; flex-wrap: wrap; gap: .6rem; align-items: center; margin: 1em 0; font-size: .7rem; }
+.table-search input { font: inherit; color: inherit; background: var(--md-code-bg-color); border: 1px solid var(--md-default-fg-color--light); border-radius: .2rem; padding: .4rem .6rem; width: 14rem; max-width: 100%; }
+.md-typeset .hero { background: linear-gradient(#bfe6f7, #e9f7ee calc(100% - 4rem), #58ad5b calc(100% - 4rem), #2f8a49); color: #0d3b26; border-radius: .5rem; padding: 1.6rem 1.6rem 5.2rem; margin-bottom: 1.4rem; position: relative; }
+.md-typeset .hero h1 { color: #0d3b26; margin: 0 0 .5rem; }
+.md-typeset .hero p { margin: 0; max-width: 28rem; }
+.md-typeset .hero a { color: #0b5530; text-decoration: underline; }
+.md-typeset .hero img { position: absolute; right: 2rem; bottom: 1rem; width: 6rem; }
+@media (max-width: 40em) { .md-typeset .hero img { width: 4rem; right: 1rem; bottom: .6rem; } }

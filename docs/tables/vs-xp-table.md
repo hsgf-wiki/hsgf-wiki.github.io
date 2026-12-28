@@ -1,4 +1,10 @@
+---
+hide: [toc]
+---
+
 # VS XP table
+
+[Download as CSV](../downloads/vs-xp-table.csv)
 
 | opponent | mode | opponent level | winning margin | XP at HSG Sub-rank 1 | XP at HSG Sub-rank 2 | XP at HSG Sub-rank 3 | XP at HSG Sub-rank 4 | XP at HSG Sub-rank 5 | XP at HSG Rank 1 | XP at HSG Rank 2 | XP at HSG Rank 3 | XP at HSG Rank 4 | XP at HSG Rank 5 | XP at HSG Master | XP at HSG Shogun | XP at HSG King | XP at HSG Mighty | XP at HSG Almighty |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

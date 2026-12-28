@@ -1,4 +1,10 @@
+---
+hide: [toc]
+---
+
 # Golfer stats
+
+[Download as CSV](../downloads/golfer-stats.csv)
 
 | golfer code | name | power | carry (standard clubs) | control | impact | spin | good at | bad at |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
