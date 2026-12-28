@@ -31,7 +31,7 @@ cast() { # folder, prefix, sheet folder, first sheet, names
 finish() { # name: head and upper body
   local share=60
   case $1 in *mochi) share=100 ;; *chaos | *bronson | *emma | *purin | *regis | *doggie | *kayla | *yumippe | *butch | *clank) share=72 ;; esac
-  magick "$tmp/big/$1.png" \( "$tmp/alpha/$1.png" -filter Mitchell -resize 400% -level 25%,75% \) \
+  magick "$tmp/big/$1.png" \( "$tmp/alpha/$1.png" -filter Gaussian -resize 400% -blur 0x3 -level 40%,68% \) \
     -compose CopyOpacity -composite -trim +repage -gravity north -crop "100x$share%+0+0" +repage \
     -resize '460x400>' -quality 82 "$out/${1% *}/${1#* }.webp"
 }

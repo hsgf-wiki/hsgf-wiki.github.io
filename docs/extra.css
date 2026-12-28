@@ -22,13 +22,16 @@
 .table-search input { font: inherit; color: inherit; background: var(--md-code-bg-color); border: 1px solid var(--md-default-fg-color--light); border-radius: .2rem; padding: .4rem .6rem; width: 14rem; max-width: 100%; }
 .md-typeset .hero { background: linear-gradient(90deg, #06281aee, #06281a99 45%, #06281a00 75%), url(assets/img/courses/01.webp) center 60% / cover; color: #fff; border-radius: .6rem; padding: 2rem 1.8rem; margin-bottom: 1.4rem; position: relative; min-height: 13rem; overflow: hidden; }
 .md-typeset .hero h1 { color: #fff; margin: 0 0 .6rem; font-size: 1.9em; line-height: 1.15; max-width: 20rem; }
-.md-typeset .hero p { margin: 0 0 .6rem; max-width: min(17rem, 38%); }
+.md-typeset .hero p { margin: 0 0 .6rem; max-width: min(17rem, 33%); }
 .md-typeset .hero a { color: #ffe08a; text-decoration: underline; }
-.md-typeset .hero .cast { position: absolute; right: -1.6rem; bottom: 0; width: 60%; display: flex; align-items: flex-end; justify-content: flex-end; }
-.md-typeset .hero .cast img { display: block; height: 11.2rem; width: auto; max-width: none; margin-left: -3.2rem; filter: drop-shadow(0 .1rem .4rem #0009); transition: transform .2s; transform-origin: bottom; }
+.md-typeset .hero { container-type: inline-size; }
+.md-typeset .hero .cast { position: absolute; right: 0; bottom: 0; display: flex; align-items: flex-end; justify-content: flex-end; }
+.md-typeset .hero .cast img { display: block; height: min(16.2cqw, 11rem); width: auto; max-width: none; filter: drop-shadow(0 .1rem .3rem #0009); transition: transform .2s; transform-origin: bottom; }
+.md-typeset .hero .cast img + img { margin-left: -.7rem; }
 .md-typeset .hero .cast img:hover { transform: scale(1.06); }
-@media (max-width: 76em) { .md-typeset .hero .cast img { height: 8.4rem; margin-left: -2.3rem; } }
-@media (max-width: 60em) { .md-typeset .hero { padding: 1.4rem 1.2rem 6.4rem; background: linear-gradient(#06281ad9, #06281a80 60%, #06281a00), url(assets/img/courses/01.webp) center / cover; } .md-typeset .hero p { max-width: none; } .md-typeset .hero .cast { width: 100%; right: 0; justify-content: center; } .md-typeset .hero .cast img { height: 5.6rem; margin-left: -1.6rem; } .md-typeset .hero .cast img:first-child { margin-left: 0; } }
+@media (min-width: 60em) { .md-typeset .grid.cards { grid-template-columns: repeat(3, 1fr); } }
+@media (max-width: 60em) { .md-typeset .hero { padding: 1.4rem 1.2rem 7rem; background: linear-gradient(#06281ad9, #06281a80 60%, #06281a00), url(assets/img/courses/01.webp) center / cover; } .md-typeset .hero p { max-width: none; } .md-typeset .hero .cast { left: 0; justify-content: center; } .md-typeset .hero .cast img { height: min(33cqw, 7.5rem); } .md-typeset .hero .cast img + img { margin-left: 0; } }
+@media (max-width: 40em) { .md-typeset .hero .cast img:nth-child(2) { display: none; } }
 .md-typeset .cards:not(.grid) { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 14rem), 1fr)); gap: .8rem; }
 .md-typeset .cards.small { grid-template-columns: repeat(auto-fill, minmax(8.6rem, 1fr)); }
 .md-typeset .card { border: 1px solid var(--md-default-fg-color--lightest); border-radius: .4rem; overflow: hidden; }
