@@ -1,4 +1,5 @@
 site_name: Hot Shots Golf Fore! Wiki
+site_url: https://hsgf-wiki.github.io/
 site_description: How Hot Shots Golf Fore! (PS2) works, with codes, tables, records and history.
 theme:
   name: material
