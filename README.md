@@ -1,6 +1,6 @@
 # Hot Shots Golf Fore! Wiki
 
-By **nawid03** and **GreatSymphonia**. See [credits](docs/credits.md).
+By **Nawid** and **GreatSymphonia**. See [credits](docs/credits.md).
 
 ## Updating from a new archive version
 

@@ -42,6 +42,6 @@ Latest: <!-- latest -->[Archive 1.5, Dec 25, 2026](changelog.md)<!-- /latest -->
 
 </div>
 
-Made by nawid03 and GreatSymphonia. See the [wiki credits](credits.md).
+Made by Nawid and GreatSymphonia. See the [wiki credits](credits.md).
 
 This is a fan project, not affiliated with Sony or Clap Hanz. It doesn't include the game.
