@@ -17,9 +17,6 @@ done
 job magick "$walls/crs14.png" -alpha off -resize 640x480! -quality 78 "$out/courses/14.webp"
 job magick "$walls/crs15.png" -alpha off -resize 640x480! -quality 78 "$out/courses/15.webp"
 
-# The blank wooden sign from the main menu, behind the top tabs
-job magick "$archive/02-images/menu2/top_guide.png" -alpha off -quality 88 "$out/misc/menu-sign.webp"
-
 job magick "$archive/13-info/early builds/early allan.png" -resize 1100x -quality 82 "$out/misc/early-allan.webp"
 job magick "$archive/13-info/early builds/jak 2 outfit.png" -resize 1000x -quality 82 "$out/misc/jak-2-outfit.webp"
 job magick "$art/covers/USA Greatest Hits SCUS-97515 - front (small).jpg" -colorspace sRGB -resize x520 -quality 80 "$out/misc/cover-usa-greatest-hits.webp"
