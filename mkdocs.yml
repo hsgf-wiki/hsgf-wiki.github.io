@@ -6,7 +6,7 @@ theme:
   font: false
   logo: assets/icon.png
   favicon: assets/icon.png
-  features: [navigation.tabs, navigation.tabs.sticky, navigation.indexes, navigation.sections, navigation.top, navigation.footer, toc.follow, search.suggest, search.highlight, content.code.copy, content.tabs.link]
+  features: [navigation.tabs, navigation.tabs.sticky, navigation.indexes, navigation.sections, navigation.top, navigation.footer, toc.follow, toc.integrate, search.suggest, search.highlight, content.code.copy, content.tabs.link]
   palette:
     - media: "(prefers-color-scheme: light)"
       scheme: default
@@ -22,7 +22,7 @@ extra_css: [extra.css, retro.css]
 extra_javascript: [assets/tables.js]
 nav:
   - Home: index.md
-  - The game:
+  - The Game:
       - game/index.md
       - Golfers: game/golfers.md
       - Caddies: game/caddies.md
@@ -46,76 +46,77 @@ nav:
   - Guides:
       - guides/index.md
       - Playing:
-          - Shot system: guides/shot-system.md
-          - Wind guide: guides/wind-guide.md
-          - Caddie dialogue trees: guides/caddie-dialogue-trees.md
+          - Shot System: guides/shot-system.md
+          - Wind Guide: guides/wind-guide.md
+          - Caddie Dialogue Trees: guides/caddie-dialogue-trees.md
       - Unlocking:
-          - Unlock conditions: guides/unlock-conditions.md
-          - HSG rank: guides/hsg-rank.md
+          - Unlock Conditions: guides/unlock-conditions.md
+          - HSG Rank: guides/hsg-rank.md
           - Passwords: guides/passwords.md
-          - Tournament prizes: guides/tournament-prizes.md
-      - Inside the game:
+          - Tournament Prizes: guides/tournament-prizes.md
+      - Inside the Game:
           - Discoveries:
               - guides/discoveries/index.md
-              - "AFGSHA, the unlock-everything name": guides/discoveries/afgsha.md
-              - "Tournament prizes": guides/discoveries/prizes.md
-              - "Special rewards, Mochi and capsules": guides/discoveries/special-rewards.md
-              - "Shop, Stage Trials and course awards": guides/discoveries/shop-and-stage-trials.md
+              - "AFGSHA, the Unlock-Everything Name": guides/discoveries/afgsha.md
+              - "Tournament Prizes": guides/discoveries/prizes.md
+              - "Special Rewards, Mochi and Capsules": guides/discoveries/special-rewards.md
+              - "Shop, Stage Trials and Course Awards": guides/discoveries/shop-and-stage-trials.md
               - "Beginners and Everybody's Clubs": guides/discoveries/beginners-and-everybodys-clubs.md
-              - "The search for more passwords": guides/discoveries/password-search.md
-              - "Points and water bounces": guides/discoveries/points.md
-              - "Pin, flag, rising and homing shots": guides/discoveries/pin-flag-and-homing-shots.md
-              - "The near-hole voice line": guides/discoveries/near-hole-voice-line.md
-              - "Shot cameras": guides/discoveries/shot-cameras.md
-              - "Do caddies or costumes help?": guides/discoveries/caddies-and-costumes.md
-              - "AI shots, the grid, wind and impact": guides/discoveries/ai-shots-and-the-grid.md
-              - "The AI's score plan": guides/discoveries/ai-score-plan.md
-              - "Reset buttons and developer menu": guides/discoveries/developer-menu.md
-              - "Unused betting modes": guides/discoveries/betting-modes.md
-              - "European timing (PAL)": guides/discoveries/pal-timing.md
-              - "Japan's National Tournament mode": guides/discoveries/japanese-national-tournament.md
-              - Open questions: guides/discoveries/open-questions.md
-          - Save file format: guides/save-file-format.md
-          - Unused content: guides/unused-content.md
+              - "The Search for More Passwords": guides/discoveries/password-search.md
+              - "Points and Water Bounces": guides/discoveries/points.md
+              - "Pin, Flag, Rising and Homing Shots": guides/discoveries/pin-flag-and-homing-shots.md
+              - "The Near-Hole Voice Line": guides/discoveries/near-hole-voice-line.md
+              - "Shot Cameras": guides/discoveries/shot-cameras.md
+              - "Do Caddies or Costumes Help?": guides/discoveries/caddies-and-costumes.md
+              - "AI Shots, the Grid, Wind and Impact": guides/discoveries/ai-shots-and-the-grid.md
+              - "The AI's Score Plan": guides/discoveries/ai-score-plan.md
+              - "Reset Buttons and Developer Menu": guides/discoveries/developer-menu.md
+              - "Unused Betting Modes": guides/discoveries/betting-modes.md
+              - "European Timing (PAL)": guides/discoveries/pal-timing.md
+              - "Japan's National Tournament Mode": guides/discoveries/japanese-national-tournament.md
+              - Open Questions: guides/discoveries/open-questions.md
+          - Save File Format: guides/save-file-format.md
+          - Unused Content: guides/unused-content.md
       - Versions:
-          - Version differences: guides/version-differences.md
-          - Beta differences: guides/beta-differences.md
-          - Early builds: guides/early-builds.md
+          - Version Differences: guides/version-differences.md
+          - Beta Differences: guides/beta-differences.md
+          - Early Builds: guides/early-builds.md
   - Tables:
       - tables/index.md
-      - Golfer names: tables/golfer-names.md
-      - Caddie names: tables/caddie-names.md
-      - Golfer stats: tables/golfer-stats.md
-      - Golfer stats (raw): tables/golfer-stats-raw.md
-      - Club and ball stats: tables/club-and-ball-stats.md
-      - Impact windows: tables/impact-windows.md
-      - Hole info: tables/hole-info.md
-      - Shop prices: tables/shop-prices.md
-      - VS XP table: tables/vs-xp-table.md
+      - Golfer Names: tables/golfer-names.md
+      - Caddie Names: tables/caddie-names.md
+      - Golfer Stats: tables/golfer-stats.md
+      - Golfer Stats (Raw): tables/golfer-stats-raw.md
+      - Club and Ball Stats: tables/club-and-ball-stats.md
+      - Impact Windows: tables/impact-windows.md
+      - Hole Info: tables/hole-info.md
+      - Shop Prices: tables/shop-prices.md
+      - VS XP Table: tables/vs-xp-table.md
       - Passwords: tables/passwords.md
-      - Minna no Golf 4 national tournament passwords: tables/mng4-national-tournament-passwords.md
-      - Beta number changes: tables/beta-number-changes.md
-      - Score records: tables/score-records.md
-      - Voice cast: tables/voice-cast.md
-      - Box art: tables/box-art.md
+      - Minna no Golf 4 National Tournament Passwords: tables/mng4-national-tournament-passwords.md
+      - Beta Number Changes: tables/beta-number-changes.md
+      - Score Records: tables/score-records.md
+      - Voice Cast: tables/voice-cast.md
+      - Box Art: tables/box-art.md
       - Credits: tables/credits.md
   - Codes: codes.md
   - Mods:
       - mods/index.md
-      - Minna no Golf 4 English patch: mods/mng4-english-patch.md
+      - How to Install Mods: mods/how-to-install-mods.md
+      - Minna no Golf 4 English Patch: mods/mng4-english-patch.md
   - History:
       - history/index.md
       - Timeline: history/timeline.md
       - Records: history/records.md
-      - Critic reviews: history/critic-reviews.md
+      - Critic Reviews: history/critic-reviews.md
       - Videos: history/videos.md
       - Legacy: history/legacy.md
       - Credits: history/credits.md
-      - Box art: history/box-art.md
+      - Box Art: history/box-art.md
   - Archive:
       - Contents: archive.md
       - Changelog: changelog.md
-      - Wiki credits: credits.md
+      - Wiki Credits: credits.md
 markdown_extensions:
   - tables
   - attr_list

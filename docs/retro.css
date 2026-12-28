@@ -82,8 +82,6 @@ body { background: var(--back) repeating-linear-gradient(135deg, var(--stripe) 0
 @media (min-width: 60em) { .md-main__inner { width: calc(100% - 1.6rem); } }
 @media (max-width: 59.99em) { .md-main__inner { margin: 0; border-width: 0 0 1px; } }
 
-/* Codes page: the list of codes takes the place of the menu on the left */
-@media (min-width: 60em) { .md-main__inner:has(.toc-left) .md-sidebar--secondary { order: 0; } .md-main__inner:has(.toc-left) .md-sidebar--secondary .md-nav__title { font-size: 0; } .md-main__inner:has(.toc-left) .md-sidebar--secondary .md-nav__title::after { content: "Codes"; font-size: .7rem; } }
 
 /* Version tabs */
 .md-typeset .tabbed-labels { gap: 3px; box-shadow: none; border-bottom: 3px solid #17683f; padding-top: .3rem; }
@@ -139,3 +137,9 @@ body { background: var(--back) repeating-linear-gradient(135deg, var(--stripe) 0
 [data-md-color-scheme="slate"] .md-typeset .in-short { background: #3b2a17; color: #ffe9c4; border-color: #7a5a2b; }
 .md-typeset .mark { padding: 0 .4em; font-size: .92em; font-weight: 700; border-radius: .2rem; color: #fff; background: #2e8238; }
 .md-typeset .mark.code { background: #2f6bbb; } .md-typeset .mark.maybe { background: #f2b61e; color: #3d2a00; } .md-typeset .mark.open { background: #c43630; }
+
+/* The framed box reaches down to the footer, so a long menu stays inside it on short pages */
+@media (min-width: 76.25em) { .md-main { display: flex; flex-direction: column; } .md-main__inner { flex: 1 0 auto; height: auto; min-height: 31rem; overflow: clip; } .md-sidebar__inner { padding-bottom: 1.4rem; } }
+
+/* A page's headings, listed under it in the left menu */
+.md-sidebar--primary .md-nav--secondary { margin: .1rem 0 .4rem .25rem; border-left: 2px solid var(--frame); font-size: .94em; }

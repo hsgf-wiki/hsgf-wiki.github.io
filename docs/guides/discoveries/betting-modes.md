@@ -1,4 +1,4 @@
-# Unused betting modes
+# Unused Betting Modes
 
 
 <p class="in-short"><strong>In short:</strong> Five of the game's six bets still have scoring code, but nothing was found that lets a player turn them on. The display for the results is never created either.</p>

@@ -1,4 +1,4 @@
-# The near-hole voice line
+# The Near-Hole Voice Line
 
 
 <p class="in-short"><strong>In short:</strong> The golfer says their jy_..3 line when the ball will finish within 0.5 m (1.64 feet) of the middle of the hole. A player worked out "below around 1.63 feet" from playing, which closely fits the code's limit.</p>

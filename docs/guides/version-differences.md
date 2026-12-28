@@ -1,10 +1,10 @@
-# Version differences
+# Version Differences
 
 <p class="source-title">HOT SHOTS GOLF FORE! - WHAT CHANGED BETWEEN VERSIONS</p>
 
 <p>A comparison of seven discs: their file lists, text, samples of the files, and earlier work on the game's code. Most of it hasn't been checked in play. Release dates are in <a href="../../history/timeline/">timeline.txt</a>.</p>
 
-## THE SHORT VERSION
+## The Short Version
 
 <ul>
 <li>Japan came first, as Minna no Golf 4. It has no online play, but has a National Tournament that no other version has.
@@ -20,7 +20,7 @@
 <li>All the full versions have the same 15 courses (counting the two minigolf ones) and 24 golfer places.
 </li></ul>
 
-## AT A GLANCE
+## At a Glance
 
 <table>
 <tr><th></th><th>Japan</th><th>North America</th><th>Europe</th><th>Korea</th></tr>
@@ -37,7 +37,7 @@
 
 <p>The Japanese unlock-all name is written in full-width A and hiragana: A ru go n mi A. It was found in the code and hasn't been tried in play. See "<a href="../../guides/discoveries/">discoveries.txt</a>", section 1.</p>
 
-## GOLFERS
+## Golfers
 
 <table>
 <tr><td>Japan</td><td>Aya, Kazuma, Purin, Musashi, Sakura, Garuda, Bronson, Doggie, Marion, Falcon, Nina, Z, Suzuki, Hitomi, Sylvia, Leila, Cougar, Vader, Nanako, Gonzou, Shark, Gloria, Rin, Rose</td></tr>
@@ -55,7 +55,7 @@
 <li>The Japanese names here are the ones used in our English patch.
 </li></ul>
 
-## CADDIES
+## Caddies
 
 <table>
 <tr><td>Japan</td><td>Mari, Aimi, Yumippe, Sean, Ozzie, Sandy, Gantetsu, Butch, Obaa, Pipo Monkey</td></tr>
@@ -69,7 +69,7 @@
 <li>Three American caddies use the same model as a Japanese one: Greg (Sean), Simon (Ozzie) and Kaz (Gantetsu).
 </li></ul>
 
-## STATS
+## Stats
 
 <ul>
 <li>The first 12 golfer places (Phoebe to Z, or Aya to Z) have exactly the same stats in every version.
@@ -77,7 +77,7 @@
 <li>The other 12 are different. The American beta and demo also have different stats for seven of them.
 </li></ul>
 
-## COURSES
+## Courses
 
 <ul>
 <li>MINI GOLF 1 is different in Japan. Holes 5 and 8 are in each other's places, and the ground of every hole is a little different. North America, Europe and Korea share the newer version.
@@ -89,7 +89,7 @@
 <li>Only the files that differ in the beta were checked this way, so there may be more.
 </li></ul>
 
-## ENDING CREDITS
+## Ending Credits
 
 <ul>
 <li>North America and Japan each have their own credits. Europe and Korea share one set, in English.
@@ -99,7 +99,7 @@
 <li>The voice actors are different in North America, Europe and Japan. See "<a href="../../history/credits/">credits.txt</a>" in 15-history.
 </li></ul>
 
-## TIMING: EUROPE IS EASIER
+## Timing: Europe Is Easier
 
 <ul>
 <li>The European game runs at 50 frames a second instead of 60. The swing meter was adjusted to take about the same time, but the impact windows weren't.
@@ -109,7 +109,7 @@
 <li>The catch: power moves in bigger steps, 2.17% instead of 1.79% on a full meter.
 </li></ul>
 
-## MUSIC, VOICES AND MOVIES
+## Music, Voices and Movies
 
 <ul>
 <li>The course music is the same in every version.
@@ -121,7 +121,7 @@
 <li>Japan has two ending movies. The others have one.
 </li></ul>
 
-## THE TWO JAPANESE DISCS
+## The Two Japanese Discs
 
 <ul>
 <li>v1.04 (November 2003) and v2.00 (May 2004) match in every file we sampled. The program files differ, but what was changed isn't known.
@@ -129,7 +129,7 @@
 <li>v1.04 has two extra movies, PV01 (4:15) and PV02 (4:36). Both are promotional videos for Minna no Golf Online. They show its lobbies, chat and tournaments, and the equipment and fees needed to play.
 </li></ul>
 
-## THE AMERICAN BETA AND DEMO (JUNE 2004)
+## The American Beta and Demo (June 2004)
 
 <p>The beta was made on June 9 and the demo on June 17, about a month before the final disc. They match in almost every file. The big difference is that the beta has the online files and the movies.</p>
 
@@ -168,7 +168,7 @@
 
 <p>One line never got removed. The final game's text still includes "In current debug version, press Start to increase money". We don't know if it can ever appear.</p>
 
-## NOT KNOWN YET
+## Not Known Yet
 
 <ul>
 <li>What changed in the program of Japan's v2.00.

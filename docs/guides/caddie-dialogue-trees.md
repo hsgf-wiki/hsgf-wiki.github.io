@@ -1,8 +1,8 @@
-# Caddie dialogue trees
+# Caddie Dialogue Trees
 
 When you hit the ball, the game has already worked out where it will stop. The caddie then picks lines from one of three groups: in the hole, safe or trouble. So some lines tell you the result early.
 
-## How to read the tables
+## How to Read the Tables
 
 - Read from left to right. The **green** line is the one that settles it.
 - **In the hole** means it's going in. **Trouble** is out of bounds, water or anywhere else you can't play from. **Safe** is everything else.
@@ -94,17 +94,17 @@ When you hit the ball, the game has already worked out where it will stop. The c
 
 Mochi is a dog, and only barks, whines and growls. The recordings still come in the same three groups.
 
-## When each line plays
+## When Each Line Plays
 
 <table><tr><th>Moment</th><th>The developers' name</th><th>When</th></tr><tr><td>Right after the swing</td><td>ﾅｲｽｼｮｯﾄ！ (Nice shot!)</td><td>You hit it well (perfect or near-perfect impact), about 1 second in</td></tr><tr><td>In the air</td><td>いいですねー (Looking good)</td><td>The ball will stop within 16.4 ft (5 m) of the pin, and the shot covers at least 100 yards and 80% of the club&#x27;s distance. Even then it plays 70% of the time, about 2.5 seconds in</td></tr><tr><td>On the green</td><td>うまい (Nice one)</td><td>You reached the green with two shots left for par, close to the pin. Plays about half the time</td></tr><tr><td>Fore!</td><td>ﾌｧｰ！ (Fore!)</td><td>Likely when the ball heads for people</td></tr><tr><td>Oh!</td><td>あっ！ (Oh!)</td><td>Likely when something sudden happens, such as a bad bounce</td></tr><tr><td>Big surprise</td><td>おお〜 / うわ〜っ (Whoa!)</td><td>Hitting the flag, and likely spinning around the cup</td></tr><tr><td>Oh no!</td><td>ああっ！！ (Oh no!)</td><td>A mis-hit, and likely when it heads for trouble</td></tr><tr><td>Oh, good!</td><td>おおーっ！ (Ooh!, lightly pleased)</td><td>Likely when a bad-looking shot comes good</td></tr><tr><td>Go in!</td><td>よし、入っちゃえ〜！ (Go on, get in!)</td><td>A shot from off the green nears the hole</td></tr><tr><td>Keep going</td><td>そのまま〜 (Just like that)</td><td>A putt is rolling at the hole</td></tr><tr><td>As it drops</td><td>えー！ (Whaaat!)</td><td>A shot from off the green goes in for par or better</td></tr><tr><td>No way</td><td>うそ・・・ (No way...)</td><td>Likely when it looked in, but wasn&#x27;t</td></tr><tr><td>So close</td><td>惜しい〜 (So close)</td><td>Likely a near miss</td></tr><tr><td>Aww</td><td>あ〜あ (Aww)</td><td>A missed putt, or the ball stops in a bunker</td></tr><tr><td>Yikes!</td><td>きゃっ！ (Eek!)</td><td>The ball nearly hits the caddie</td></tr><tr><td>Nice approach</td><td>Nice approach</td><td>A short shot stops near the pin</td></tr><tr><td>Nice on</td><td>Nice on</td><td>You reached the green in good time for par</td></tr><tr><td>Nice out</td><td>Nice out</td><td>Out of a bunker and onto the green</td></tr><tr><td>Amazing</td><td>すご〜い！ (Amazing!)</td><td>A shot from over 60 yards stops within 6.6 ft (2 m) of the pin</td></tr><tr><td>Nice touch</td><td>Nice touch</td><td>A putt from over 33 ft (10 m) stops within 3.3 ft (1 m)</td></tr><tr><td>Out of bounds</td><td>OBです (It&#x27;s OB)</td><td>The shot went out of bounds</td></tr><tr><td>In the water</td><td>池で〜す (It&#x27;s in the pond)</td><td>The shot went in the water</td></tr><tr><td>Unplayable</td><td>Unplayable</td><td>You can&#x27;t play it from there</td></tr><tr><td>Safe</td><td>セーフです (It&#x27;s safe)</td><td>Likely when it nearly went out of bounds</td></tr><tr><td>Another ball</td><td>もう１球お願いします (Another ball, please)</td><td>Likely before a replacement ball</td></tr><tr><td>Hole-in-one</td><td>Hole in one!?</td><td>Hole-in-one</td></tr><tr><td>Wow, it's in</td><td>うわ、入っちゃった！ (Wow, it went in!)</td><td>Likely an albatross</td></tr><tr><td>Eagle</td><td>Nice eagle</td><td>Eagle</td></tr><tr><td>Birdie</td><td>Nice birdie</td><td>Birdie</td></tr><tr><td>Par</td><td>Nice par</td><td>Par</td></tr><tr><td>Holed out</td><td>Nice in</td><td>Bogey, or holing out in a putting game</td></tr><tr><td>Yes!</td><td>やった (Yes!)</td><td>Celebrating, likely an eagle or better</td></tr><tr><td>New record</td><td>記録更新です (It&#x27;s a new record)</td><td>You set a record</td></tr></table>
 
-## Recorded but never played
+## Recorded but Never Played
 
 Every caddie also has lines for a moment the developers called ダメですね (That's no good). Nothing we found in the final game's code plays them.
 
 <table><tr><th>Caddie</th><th>Lines</th></tr><tr><td>Amy</td><td>“You have poorly connected freckles”<br>“I bet your blood never clots”<br>“Nice shot!”</td></tr><tr><td>Bertha</td><td>“Tofu Freak!”<br>“You're too skinny!”</td></tr><tr><td>Kayla</td><td>“Yummy hamburger!”<br>“I golf better than you”<br>“I'm in a beauty pageant!”<br>“Good one, Captain!”<br>“All thanks to me!”</td></tr><tr><td>Greg</td><td>“You're weak”<br>“You lazy-eyed mongrel!”<br>“You couldn't raise a monkey!”</td></tr><tr><td>Simon</td><td>“I break wind in your general direction”<br>“You are uncouth”</td></tr><tr><td>Sophie</td><td>“I am so proud of you!”<br>“Eyes on the course”<br>“There's nothing you can't do”<br>“Stop staring and start playing!”</td></tr><tr><td>Kaz</td><td>“Let's thumb wrestle!”<br>“I feel sorry for your parents”</td></tr><tr><td>Clank</td><td>“You have ears like a Florana dung beaver”<br>“Organic life forms have no game”</td></tr><tr><td>Daxter</td><td>“Maybe someday you'll be a hero like me, maybe”<br>“Talk to the tail, buddy!”</td></tr></table>
 
-## How we know
+## How We Know
 
 - The moments, groups and conditions come from the North American game's code (GAME.BIN: voice table 0x6911F0, reactions 0x691590, group choice 0x5C9BE0).
 - The moment names are the developers' own, translated from Japanese.

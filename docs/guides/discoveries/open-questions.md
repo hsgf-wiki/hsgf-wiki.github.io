@@ -1,4 +1,4 @@
-# Open questions
+# Open Questions
 
 
 <ol>
@@ -38,7 +38,7 @@
 </li></ol>
 
 
-## How sure each finding is
+## How Sure Each Finding Is
 
 <p>Each finding is marked:</p>
 <table>

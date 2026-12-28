@@ -1,4 +1,4 @@
-# The archive
+# The Archive
 
 <p class="source-title">HOT SHOTS GOLF FORE! (PS2) - EXTRACTED ASSETS AND RESEARCH</p>
 
@@ -8,7 +8,7 @@
 
 <p>Not affiliated with Sony or Clap Hanz. The game and all of its assets belong to Sony Interactive Entertainment / Clap Hanz. This is shared for preservation and fan interest only. No game disc or playable game is included: the mods in 14-mods are patches for your own copy of the game.</p>
 
-## BEFORE YOU START
+## Before You Start
 
 <ul>
 <li>Download the whole folder and keep the structure as it is. The 3D course scenes link to models and textures in other folders (03-models, 02-images, 11-courses\_shared), so moving or renaming folders breaks them.
@@ -24,7 +24,7 @@
 <li>Spotted a mistake, or have a correction, request or question about anything in this archive? Post it in #hsgf-archive on the Hot Shots Golf Discord.
 </li></ul>
 
-## WHAT'S IN EACH FOLDER
+## What's in Each Folder
 
 <p><strong>01-audio-wav</strong> All audio as WAV files, named by what they are:</p>
 <table>
@@ -190,7 +190,7 @@
 <tr><td>xb-tools</td><td>The Python tools used to extract and convert everything.</td></tr>
 </table>
 
-## HOW TO OPEN THINGS
+## How to Open Things
 
 <p>Audio, images, GIFs and videos open with anything.</p>
 
@@ -210,7 +210,7 @@
 </li></ol>
 <p class="line" style="margin-left:1em">Windows 3D Viewer can open single models but not the course scenes.</p>
 
-## A FEW FINDINGS
+## A Few Findings
 
 <ul>
 <li>Caddie "tells": the game simulates the whole shot the moment you hit it, so some caddie lines reveal that the ball is going in before it lands. 13-info\<a href="../guides/caddie-dialogue-trees/">caddie dialogue trees.txt</a> lists them.

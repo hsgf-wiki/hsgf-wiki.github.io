@@ -2,7 +2,7 @@
 hide: [toc]
 ---
 
-# Club and ball stats
+# Club and Ball Stats
 
 [Download as CSV](../downloads/club-and-ball-stats.csv)
 

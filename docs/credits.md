@@ -1,4 +1,4 @@
-# Wiki credits
+# Wiki Credits
 
 **NawidNation** and **GreatSymphonia** are co-owners of the HSGF decompilation
 project.

@@ -1,4 +1,4 @@
-# Unused content
+# Unused Content
 
 <p class="source-title">UNUSED AND CUT CONTENT</p>
 
@@ -6,7 +6,7 @@
 
 <p>Romaji names are the developers' own. The translations in brackets are best guesses from the names.</p>
 
-## 1. CUT OBJECTS: IN THE CATALOGUE, NEVER PLACED, NOT ON THE DISC
+## 1. Cut Objects: In the Catalogue, Never Placed, Not on the Disc
 
 <p>The editor lists these objects, but no hole uses them and the disc has no model for them. They were most likely planned and then dropped before release.</p>
 
@@ -38,21 +38,21 @@
 
 <p>Some names carry a different course number from the course they are listed on (c12- on 9, c13- on 10, c15- on 13), which suggests the course numbering was reshuffled during development.</p>
 
-## 2. ON THE DISC BUT NEVER PLACED ON A HOLE
+## 2. On the Disc but Never Placed on a Hole
 
 <p>03-models\world\database\common has six models: direct, drop, kart [golf cart], obpile, target and undulation. No hole's placement data uses them. Some of them, such as the drop marker, the targets and the green undulation grid, are probably drawn by the game's code rather than placed, so they aren't necessarily unused.</p>
 
 <p class="line">Some creature models are alternate versions (the "a" to "f" suffixes). They never appear in placement data, so the game probably swaps them in at runtime:</p>
 <p class="line" style="margin-left:1em">b-07a white duck, b-08a mallard, b-10a black swan, m-45a to m-45f balloon (course 7)</p>
 
-## 3. TEST IMAGES
+## 3. Test Images
 
 <p>02-images\test has blow.png, check.png and locus.png. The game doesn't seem to show them; they look like debug or test graphics. "locus" probably means the ball's flight path.</p>
 
-## 4. UNUSED AUDIO
+## 4. Unused Audio
 
 <p>01-audio-wav\unused has 97 samples from the music banks that no music track plays. Their file names give the course, the season pair and a description of the sound and its pitch.</p>
 
-## 5. CAN'T BE CHECKED FROM DATA
+## 5. Can't Be Checked From Data
 
 <p>Unused menus, modes or text inside the program code would need the game decompiled, which it hasn't been. 12-game-text holds every readable string, including debug text.</p>

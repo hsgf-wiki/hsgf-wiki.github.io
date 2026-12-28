@@ -4,11 +4,11 @@
 
 <p>The best scores and shots we could find, checked on December 24, 2026. These are records people have posted, so somebody may have a better one that isn't online. Tool-assisted and cheated runs aren't listed.</p>
 
-## SPEEDRUNS
+## Speedruns
 
 <p>All of them are on speedrun.com: <a href="https://www.speedrun.com/hot_shots_golf_fore">https://www.speedrun.com/hot_shots_golf_fore</a></p>
 
-## BEST SCORES
+## Best Scores
 
 <p>From the Course Score Attack boards on speedrun.com. Every run is one full round in Tournament Mode, and the moderators have verified all of them. A score better than -20 needs a full video. The boards include players on Minna no Golf 4, the Japanese version, which has the same courses. When several players are listed, they are tied, earliest first.</p>
 
@@ -50,26 +50,26 @@
 <li>Next is -26, all from the front tees: NawidNation and Rasetsu on Aloha Beach, and NawidNation on Fujizakura and Kawana Hotel.
 </li></ul>
 
-## MINIGOLF
+## Minigolf
 
 <table>
 <tr><td>Mini Golf 1</td><td>282 points</td><td>NawidNation, May 29, 2020</td><td><a href="https://youtu.be/fHqKRLu8Z40">https://youtu.be/fHqKRLu8Z40</a></td></tr>
 <tr><td>Mini Golf 2</td><td>365 points</td><td>NawidNation, June 16, 2020</td><td><a href="https://youtu.be/shY4J42G-kQ">https://youtu.be/shY4J42G-kQ</a></td></tr>
 </table>
 
-## ADVANCED MODE
+## Advanced Mode
 
 <p class="line">-24, NawidNation, October 2019. There's no board for Advanced Mode, so this is only the best we found.</p>
 <p><a href="https://youtu.be/FYRKXNEicms">https://youtu.be/FYRKXNEicms</a></p>
 
-## LONGEST DRIVE
+## Longest Drive
 
 <p class="line">376 yards, NawidNation, October 2026. Jak, with an Infinity Ball and a 9 m tailwind, on a 422-yard par 4.</p>
 <p><a href="https://youtu.be/Bc6KaGIIoGs">https://youtu.be/Bc6KaGIIoGs</a></p>
 
 <p>Nobody seems to keep a list of these. The video asks if anyone has a longer one.</p>
 
-## LONGEST DOUBLE EAGLES
+## Longest Double Eagles
 
 <ul>
 <li>298 yards, NawidNation, October 27, 2026, Day Dream hole 2. It's the longest one we know of that isn't a hole-in-one on a par 4. It was a 1W shot, and the hole was worth 840 points. <a href="https://youtu.be/BmLAnck9G2s">https://youtu.be/BmLAnck9G2s</a>
@@ -80,7 +80,7 @@
 <a href="https://youtu.be/-s58YXUs45Y">https://youtu.be/-s58YXUs45Y</a>
 </li></ul>
 
-## RARE SHOTS
+## Rare Shots
 
 <ul>
 <li>TWO DOUBLE EAGLES IN ONE ROUND: Golf Gamer King, Western Valley, December 2026, in a -25 round that ties the front tee record. <a href="https://youtu.be/XG56laXqST4">https://youtu.be/XG56laXqST4</a>
@@ -102,7 +102,7 @@
 <tr><td>Day Dream 6</td><td>Wild Green 5, 8</td><td>Blue Lagoon 5, 10</td><td>Kawana Hotel 8, 10, 15</td></tr>
 </table>
 
-## STILL LOOKING FOR
+## Still Looking For
 
 <ul>
 <li>The longest putt and the longest chip-in.

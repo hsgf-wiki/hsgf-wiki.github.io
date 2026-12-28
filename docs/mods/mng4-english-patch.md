@@ -1,4 +1,4 @@
-# Minna no Golf 4 English patch
+# Minna no Golf 4 English Patch
 
 <table>
 <tr><td>MINNA NO GOLF 4 (v2.00) - ENGLISH PATCH</td><td>beta, archive 1.5</td></tr>
@@ -26,7 +26,7 @@
 <tr><td>SHA-1</td><td>9e5690f5ab628f57e146973834d7da372d2c9515</td></tr>
 </table>
 
-## HOW TO PATCH
+## How to Patch
 
 <p>With a program (Windows): open Delta Patcher or xdelta UI, choose your Japanese .iso as the original file and MnG4-English.xdelta as the patch, then apply it. Keep a copy of the original: some programs overwrite it.</p>
 
@@ -35,7 +35,7 @@
 
 <p>If the program reports a checksum error, your disc image is not the one above.</p>
 
-## GOOD TO KNOW
+## Good to Know
 
 <ul>
 <li>O confirms and X goes back, as in the Japanese game.
@@ -47,7 +47,7 @@
 <li>In a round, "1打目" (stroke), "残り" (distance left) and the wind panel are kept as they were on purpose.
 </li></ul>
 
-## NOT FULLY TESTED
+## Not Fully Tested
 
 <p>Please report anything odd, with a screenshot if you can.</p>
 <ul>

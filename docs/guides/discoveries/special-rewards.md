@@ -1,4 +1,4 @@
-# Special rewards, Mochi and capsules
+# Special Rewards, Mochi and Capsules
 
 
 <p class="in-short"><strong>In short:</strong> 25 rewards each have their own rule. You own them straight away.</p>

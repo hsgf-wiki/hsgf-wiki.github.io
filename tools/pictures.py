@@ -18,7 +18,7 @@ NOTE = '<p class="art">Art from the game, © 2004 Sony Computer Entertainment / 
 # Page -> [(heading the pictures go right under, [(file, alt text, caption)])]
 FIGURES = {
     "history/box-art.md": [
-        ("# Box art", [
+        ("# Box Art", [
             ("misc/cover-usa-greatest-hits.webp", "Greatest Hits cover with Mel stepping onto the green", "North America (Greatest Hits)"),
             ("misc/cover-japan.webp", "Japanese cover with Aya swinging a club", "Japan"),
             ("misc/cover-europe.webp", "European cover with a golfer in sunglasses mid-swing", "Europe")]),

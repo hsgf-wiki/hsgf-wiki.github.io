@@ -1,4 +1,4 @@
-# Points and water bounces
+# Points and Water Bounces
 
 
 <p class="in-short"><strong>In short:</strong> The longer the chip-in, the more points it's worth, up to 300 from 260 yards or more. It has to be for birdie or better. Each water bounce is worth more than the last, up to 80.</p>
@@ -10,7 +10,7 @@
 <li>This function skips an award if 12 are already listed. In VS Mode (0x51BC91 = 4), it skips CPU players' awards unless flag 8 or the byte at 0x51BCA0 is set.
 </li></ul>
 
-## Score, when the ball goes in
+## Score, When the Ball Goes In
 
 <table>
 <tr><td>Hole-in-one (any par)</td><td>400</td></tr>
@@ -40,7 +40,7 @@
 <tr><td>214 yards</td><td>253</td><td>593</td><td>593</td></tr>
 </table>
 
-## Tee and green shots
+## Tee and Green Shots
 
 <table>
 <tr><td>Fairway Hit</td><td>20</td><td>first shot on a par 4 or 5, not O.B., final surface 3-6</td></tr>
@@ -71,7 +71,7 @@
 <li>Homing Ball and Rising Ball don't need a hole-out. Spiral Shot is for other clubs, and Spiral Putt is for the putter.
 </li></ul>
 
-## Water bounce points
+## Water Bounce Points
 
 <p class="art">In the code: 0x60CD70</p>
 
@@ -91,7 +91,7 @@
 <tr><td>Sand trap (12-15)</td><td>-20</td><td></td></tr>
 </table>
 
-## How water bounces work
+## How Water Bounces Work
 
 <p class="art">In the code: 0x54D960</p>
 

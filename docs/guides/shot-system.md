@@ -1,4 +1,4 @@
-# Shot system
+# Shot System
 
 <p class="source-title">HOW THE SHOT SYSTEM WORKS - Hot Shots Golf Fore!</p>
 
@@ -11,7 +11,7 @@
 </table>
 <p>Some golfers differ between versions, so those results may not all apply here.</p>
 
-## THE SWING METER
+## The Swing Meter
 
 <ul>
 <li>Press once to start. The cursor waits a random 1 to 4 frames, then moves up the meter one step per frame. It always goes to the top. Press again on the way up to set the power. The cursor keeps going after that. (Simulated: the game's meter code, 0x647180, was run one frame at a time with a 9I. An earlier version of this file wrongly said the cursor stops or turns back when you set the power.)
@@ -29,7 +29,7 @@
 <li>Putting is different: the cursor moves half a step per frame, and putts have no impact press or impact zones. One press sets the power and hits the putt, and it can stop on half steps. If the cursor reaches the top first, the putt resets. (Simulated)
 </li></ul>
 
-### HOW LONG THE METER IS
+### How Long the Meter Is
 
 <p>The number of steps from the impact line (0%) to full power (100%) depends on the lie (GAME.BIN 0x649310, called from 0x55F864). Surface column 9 picks the length:</p>
 
@@ -50,12 +50,12 @@
 <li>The 56-step fairway meter is confirmed. In a recording, every step was the same size on screen, and the top was exactly 56 steps from the impact line. The 48 and 40-step meters come from the code. A player believes both are right, but they haven't been measured.
 </li></ul>
 
-## PERFECT IMPACT: 1 FRAME
+## Perfect Impact: 1 Frame
 
 <p class="line">Only a press on the exact frame the cursor reaches the impact line has zero impact error. The game stores the error as "Gap" = frames off / 7, so 1 frame off is 0.14, 2 frames 0.29 and so on. Exact timing is also required for the super spin button combinations (see below).</p>
 <p>The Everybody's Club always counts as exact: its impact is automatic.</p>
 
-## THE IMPACT ZONES
+## The Impact Zones
 
 <p class="line">Around the impact line the game also sets two zones that sort the hit:</p>
 <pre class="wrap">  Inner zone   1 to 5 frames wide. Clean contact, with only the small error above.
@@ -99,7 +99,7 @@
 <tr><td>Z, Jak, Ratchet</td><td>2 / 7 frames</td></tr>
 </table>
 
-## SPIN AND THE SUPER SPIN COMBINATIONS
+## Spin and the Super Spin Combinations
 
 <p>The game keeps a table of d-pad inputs (GAME.BIN 0x6BAC50). It checks the direction you press when setting the power and the direction you press at impact:</p>
 
@@ -131,7 +131,9 @@
 <p class="line">About the 2-frame check: the game keeps a counter for every button, updated once per frame. It reads 0 on the first frame the button is down, then 1, 2, 3 and so on while it stays held. "Fewer than 2" means the direction is on its first or second frame of being held when the impact is judged, a window of 2 frames (about 33 ms). This part is confirmed in the code.</p>
 <p>Tested in play: pressing the direction up to about 2 frames after the impact button still works, and any later it doesn't register at all. So the impact is judged a couple of frames after you press the button, and the 2-frame counter is measured from that moment. In practice, press the direction together with the impact button or just after it, not before.</p>
 
-### SAME-DIRECTION SHOTS (the "skull" shots)
+### Same-Direction Shots
+
+<p class="art">The "skull" shots</p>
 
 <p class="line">There are two ways to hit these. The first is pressing the same direction both times, which has its own check right after the combination table:</p>
 <pre class="wrap">  Down at power, Down at impact   flag 0x200: the ball flies sky-high
@@ -151,7 +153,7 @@
 <p class="line">The second way is a timing mistake: pressing exactly one frame outside the outer zone (GAME.BIN 0x583410). It only works if the outer zone is at least 3 frames wider than the inner one, and never with the putter. One frame early of the zone (left on the meter) gives the sky-high shot, and one frame late (right) gives the very low one. The code has a separate check for each side, and the Japanese tests [JP] confirm which is which. The meter marks both spots with a dark step, and [JP] found that the marks disappear when pink and red together are only 3 steps wide or less. The game treats this as an exact impact, but removes all spin. [JP] also says the button version (same direction twice) shows a music-note icon and has its own impact sound. A US screenshot fits the icon part: a sky-high skull shot made with Down on the d-pad shows a music note. Its SpinType was 202, which is sky-high (0x200) plus backspin (0x2). That fits the normal single note for an exact impact (see "Impact icons" below), so the note doesn't mean the shot had flag 0x80 or 0x100.</p>
 <p>The low shot is special: its launch angle starts at 2.5 degrees, its lift is more than twice as strong for the same lift value (0.08 instead of 0.0341), and that value fades more slowly. The sky-high shot adds 15 degrees to the launch angle, up to 60 (see "Launch" and "In the air" below).</p>
 
-### SWING-BUTTON PRESSURE AND THE MUSIC-NOTE SHOTS
+### Swing-Button Pressure and the Music-Note Shots
 
 <p class="line">The swing button is pressure-sensitive too. Around impact the game samples how hard it is pressed on 5 frames (0 to 255, stored as 0-1) and keeps the highest, lowest and average values. The highest is the value the game's debug output calls "Inpact".</p>
 <p class="line">Two special flags come from the average:</p>
@@ -159,7 +161,9 @@
   flag 0x100   average pressure between 46.5% and 53.5% (about 119-136 out of 255)</pre>
 <p>Both also need a perfect, exact-frame impact (the second one is also allowed with the putter). The pressure must also change: the second reading must be different from both the third and the fourth (0x6490CC-0x6490F0 and 0x64917C-0x6491A0). Another way past the exact-impact check (0x6490B4) isn't worked out. Flag 0x80 always gives the maximum lie percentage, and cuts the random control spread to a quarter. Flag 0x100 lets the ball circle the cup (see "Rolling and the cup" below). Its range is inside the range for 0x80, so on normal shots it comes with 0x80. No code was found that makes 0x100 straighter than 0x80 alone. A player says the G clef is the straightest, but that hasn't been compared in play.</p>
 
-### IMPACT ICONS (0x60C780)
+### Impact Icons
+
+<p class="art">0x60C780</p>
 
 <p class="line">The game stores a number for the icon, using the first rule that fits:</p>
 <table>
@@ -171,7 +175,7 @@
 </table>
 <p>The numbers are confirmed in the code. The code that draws the pictures wasn't fully traced, so the pictures come from a player's descriptions, recordings and screenshots. A putt only gets number 4. One more check can hide number 2. <a href="../../guides/discoveries/">discoveries.txt</a> says the Everybody's Club has different rules too. So a music note on its own doesn't prove flag 0x80. A single note still gets the normal exact-impact bonuses (half the control spread and a better lie roll). In a recorded shot, a single note had SpinType 0 and a 98% lie.</p>
 
-## ON-SCREEN SHOT INDICATORS
+## On-Screen Shot Indicators
 
 <ul>
 <li>The red and pink bar under the meter at the 0% end is very likely the impact zones drawn on screen: pink for the inner zone and red for the outer zone. It's drawn in whole meter steps, so you can count the frames. Its size should follow the formula above (<a href="../../tables/impact-windows/">impact windows.csv</a> only covers the standard club and ball).
@@ -196,7 +200,7 @@
 (Both confirmed in play. How the game works out either bar hasn't been traced.)
 </li></ul>
 
-### LIE PERCENTAGE
+### Lie Percentage
 
 <p>The percentage shown for the ball's lie (e.g. 98~100%) is rolled at random within that range when you hit (GAME.BIN 0x583630). Your power is then multiplied by it. The first rule that fits is used:</p>
 <ol>
@@ -211,7 +215,7 @@
 <p class="line">The roll itself is minimum + random x (maximum - minimum + 1), rounded down.</p>
 <p>Players also report that weather changes the range for drives: sunny or cloudy 98-100%, light rain 95-97%, heavy rain or snow 93-95%.</p>
 
-## THE BONUS CLUB: A REWARD FOR PERFECT IMPACT
+## The Bonus Club: A Reward for Perfect Impact
 
 <p>The game remembers one "bonus club" per player (GAME.BIN 0x55E05C-0x55E098; the name is ours, not the game's):</p>
 <ul>
@@ -228,7 +232,7 @@
 <p class="line">So a perfect impact should help your next non-putt shot, if you use the same club. It should last as long as you keep hitting perfect impacts with that club. A perfect impact with another club moves the bonus to that club.</p>
 <p>The code was read, but this hasn't been tested in play. The bonus is taken to be updated after each shot; exactly when that happens wasn't traced. Four other game-state checks must also pass, and a separate switch can clear the bonus when a player is set up. Those aren't decoded, so some modes may not use it, and it may not carry over between holes.</p>
 
-## BALL FLIGHT: HOW A SHOT IS SIMULATED
+## Ball Flight: How a Shot Is Simulated
 
 <p>The whole flight is worked out the moment you hit the ball: function 0x5834A0 in GAME.BIN. The game works in metres internally (10 yards = 9.144). The simulation's inputs are a random seed, the aim angle, power, the impact error ("gap"), the spin flags, the shot mode, the club and a flag. The random numbers come from the standard C library generator (multiplier 214013, increment 2531011).</p>
 
@@ -266,7 +270,9 @@ total power = golfer + club + ball, kept between 0.94 and 1.22
 <li>Bad timing costs power. Outside the inner zone you lose 2% x (frames off + 0.5). With the three approach clubs it's 4%, 6% and 10% instead of 2%.
 </li></ul>
 
-### LAUNCH (function 0x584160)
+### Launch
+
+<p class="art">Function 0x584160</p>
 
 <ul>
 <li>Each club has a launch angle and speed (GAME.BIN 0x6888D0). The disc only has them for key clubs: 1W 5.1 deg / 99.6, 3I 7.5 / 81, 6I 9.7 / 70.1, 9I 13.4 / 57.3, SW 20 / 45.5, and putter speed 7.89. The clubs in between are probably interpolated.
@@ -303,7 +309,9 @@ total power = golfer + club + ball, kept between 0.94 and 1.22
 <li>With the TRAJECTORY test setting on (0x6CD963), power of 90% or more is rounded up to 100%. It also skips the step that includes the lie percentage roll, the code for control spread and timing error, and wind during the first flight. So its shots won't match normal ones. This was read from the code and hasn't been tested in play. See section 7 of <a href="../../guides/discoveries/developer-menu/">discoveries.txt</a>.
 </li></ul>
 
-### DIRECTION: WHY SHOTS STRAY (launch function, 0x585818-0x585FF8)
+### Direction: Why Shots Stray
+
+<p class="art">Launch function, 0x585818-0x585FF8</p>
 
 <p>Two separate errors are added to your aim.</p>
 
@@ -359,7 +367,7 @@ then one of these:
 <tr><td>miss</td><td>a random angle of up to 45 degrees either way</td></tr>
 </table>
 
-### SPIN
+### Spin
 
 <ul>
 <li>Vertical spin starts at +60 for backspin (+50 with the 15-yard club) or -70 for topspin. It's scaled by the golfer, club and ball spin values and the club used, along with other steps not fully decoded.
@@ -407,7 +415,9 @@ then one of these:
 <li>[JP] also found that more spin from gear makes shots fly higher, even without using spin. The trajectory shown on the stats screen doesn't change. The spin stat step in "Launch" explains why a ball would launch higher. It hasn't been tested on this version.
 </li></ul>
 
-### IN THE AIR (function 0x54B370, one step per frame)
+### In the Air
+
+<p class="art">Function 0x54B370, one step per frame</p>
 
 <ul>
 <li>Gravity is 9.8 m/s2 (0.0027222 m per frame, every frame). Between bounces it's 1.3 times stronger (0.0035389).
@@ -434,7 +444,9 @@ then one of these:
 <p class="line" style="margin-left:1em">Running the game's code confirmed which push is which. Both</p>
 <p class="line" style="margin-left:1em">are multiplied by 1 + 0.06 x vertical spin, from x 0.4 with the most topspin to x 1.6 with the most backspin. This matches players' notes that spin changes how much the wind matters. Wind only pushes during the first flight. It's multiplied by the ball's height above its start / 20 m, from 0 to 1, so it's at full strength from 20 m up (0x54B900-0x54BA30).</p>
 
-### LOUISE AND RATCHET ON MT. SAKURA HOLE 1 (full shots, simulated)
+### Louise and Ratchet on Mt. Sakura Hole 1
+
+<p class="art">Full shots, simulated</p>
 
 <p>xb-tools\compare_hole1.py runs the game's own launch, flight, bounce, roll and stopping code, using xb-tools\ee_emu.py. Only the launch-power search loop is rewritten. The game's flat test ground is tilted to match the hole's height map. The results are in the next two tables.</p>
 <ul>
@@ -495,7 +507,9 @@ The height map has one point every 1.28 m, so it can miss small bumps. Results t
 <li>Before the spin steps, the two golfers' launch angles are close, and Louise's isn't higher. Her spin stat then raises hers by 12.5%, while Ratchet's 1.00 doesn't change his. So spin explains why she flies higher here (see the next section).
 </li></ul>
 
-### WITH THE CUP: MT. SAKURA HOLE 1 (simulated)
+### With the Cup: Mt. Sakura Hole 1
+
+<p class="art">Simulated</p>
 
 <p>xb-tools\cup_hole1.py adds the cup and flagstick, and runs the game's real-shot code ([main]). The ball is checked against them with the game's own collision test (0x238C00). The green near the pin is a flat, sloping plane with the cup cut out. The pole is always included in the hole 1 shots, but not the flag's cloth.</p>
 <ul>
@@ -562,7 +576,9 @@ the ones that go in are between 1.50 and 1.55 m right, and the line is 1.524 m r
 </li></ul>
 </li></ul>
 
-### THE TRAJECTORY SHOWN FOR EACH GOLFER (OFFMN.BIN 0x572630-0x5727D0)
+### The Trajectory Shown for Each Golfer
+
+<p class="art">OFFMN.BIN 0x572630-0x5727D0</p>
 
 <p class="line">This code adds the golfer, club and ball spin values to choose one of three trajectory pictures:</p>
 <table>
@@ -582,7 +598,7 @@ the ones that go in are between 1.50 and 1.55 m right, and the line is 1.524 m r
 <li>The club and ball are optional in this code. Without them, it uses the Standard club and ball, which add nothing. That could be why [JP] saw no change with gear, but which screens pass them wasn't traced.
 </li></ul>
 
-### BOUNCING AND ROLLING
+### Bouncing and Rolling
 
 <p>When the ball lands:</p>
 <ul>
@@ -601,7 +617,7 @@ the ones that go in are between 1.50 and 1.55 m right, and the line is 1.524 m r
 <li>Once the ball's speed into the ground is 0.011 m per frame or less, it starts rolling.
 </li></ul>
 
-## ROLLING AND THE CUP
+## Rolling and the Cup
 
 <p>All of this was read from the code. None of it has been tested in play. The game runs the simulation with a flag (0x6CD964) on or off. A set-up pass always has it on. The main pass has it off in 4 of the 5 places that start a simulation, and that's the one that appears to record the shot. Effects marked [main] only happen with the flag off, so they should affect real shots but not the set-up pass.</p>
 
@@ -678,7 +694,7 @@ The random number starts at 0. It's re-rolled on frames divisible by 60 (once a 
 <li>It only triggers if a direction check is above 0.86. That would be about 31 degrees if it compared directions only, but the code never removes the distance and speed from the numbers. From 25 cm away, the ball would have to roll at more than 3.4 m per frame (about 206 m/s). From closer, it would have to be even faster. So the assist can't trigger in normal play. It looks like a bug, but we can't tell if it was left that way on purpose.
 </li></ul>
 
-## PUTTING
+## Putting
 
 <ul>
 <li>Putts skip the control spread and timing error code completely (0x5854C8 jumps to 0x585FFC), so neither one moves a putt off line. Bad impact and the golfer's control don't change its direction there. In the code read so far, the random parts are downhill friction, the random braking off the green, and how long a circling ball stays on the rim. Other steps haven't been ruled out.
@@ -694,7 +710,9 @@ The random number starts at 0. It's re-rolled on frames divisible by 60 (once a 
 <li>In the main pass, a putt's launch angle also gets an angle worked out from another direction. This is probably the slope under the ball, so the putt follows the ground.
 </li></ul>
 
-### HOW THE GAME PICKS THE LAUNCH POWER (GAME.BIN 0x5838A4-0x583C58)
+### How the Game Picks the Launch Power
+
+<p class="art">GAME.BIN 0x5838A4-0x583C58</p>
 
 <ul>
 <li>Before the real shot, the game normally runs test shots with no wind (this is the set-up pass above):
@@ -712,7 +730,9 @@ The random number starts at 0. It's re-rolled on frames divisible by 60 (once a 
 The TRAJECTORY test setting (0x6CD963) skips this step and the test shots while a certain button is held (0x583880-0x583898).
 </li></ul>
 
-### SURFACES (GAME.BIN 0x687C30, 36 types, 12 values each, numbered from 0)
+### Surfaces
+
+<p class="art">GAME.BIN 0x687C30, 36 types, 12 values each, numbered from 0</p>
 
 <table>
 <tr><td>column 3</td><td>how much vertical spin the lie keeps (0x584C4C-0x584C7C)</td></tr>
@@ -724,7 +744,7 @@ The TRAJECTORY test setting (0x6CD963) skips this step and the test shots while 
 </table>
 <p>Surface 2 is the green, 8-11 use the golfer's rough rating and 12-15 use their sand rating. Column 1 isn't decoded.</p>
 
-## POWER
+## Power
 
 <p>Full Power (GAME.BIN 0x5838C0-0x583968)</p>
 <ul>
@@ -757,7 +777,7 @@ It's never shorter than a normal shot's target. Wind, slopes and spin can still 
 <p class="line">The game keeps a "power attribute" for every shot. It notes whether you stopped the cursor exactly at 100% (full power) or within 3 steps of the top. See "How long the meter is" for how steps become a power percentage. The final power and the impact error then go into the</p>
 <p>ball flight.</p>
 
-## GOLFER STATS ON THE DISC
+## Golfer Stats on the Disc
 
 <p class="line">SYSTEM.BIN holds a 32-byte record per golfer at address 0x363110. Every golfer's real values are in <a href="../../tables/golfer-stats-raw/">golfer stats (raw).csv</a>. Matched against the in-game grades and the character-select screen:</p>
 <table>
@@ -775,7 +795,7 @@ It's never shorter than a normal shot's target. Wind, slopes and spin can still 
 <p class="line">Clubs (address 0x363470, with B-class, A-class and Special versions) and balls (0x363770) have power, control, impact, spin and curve values that are added to the golfer's. They're all in</p>
 <p><a href="../../tables/club-and-ball-stats/">club and ball stats.csv</a>. For control, minus means straighter.</p>
 
-### HIDDEN STAT LEVELS
+### Hidden Stat Levels
 
 <p class="line">[JP] lists each stat as a hidden level. They turn out to be the disc's values in another form:</p>
 <table>
@@ -797,7 +817,7 @@ It's never shorter than a normal shot's target. Wind, slopes and spin can still 
 
 <p>Loyalty goes by how often you've used a character: 5 times for half and 10 for full, as players had counted. Half loyalty gives +2 power shots and -0.05 control. Full gives +4 and -0.10.</p>
 
-## READING THE CLUB DEBUG SCREEN
+## Reading the Club Debug Screen
 
 <p class="line">TCRF's "Enable Club Debug Info" code (006BAB01 00000001) shows these values. A player used it, and all five of their shot screenshots match the Power Atr and Zone Atr code (GAME.BIN 0x648588-0x648718). SpinType, Power Atr and Zone Atr are in hexadecimal. Each one is made of flags added together.</p>
 <table>
@@ -808,11 +828,11 @@ It's never shorter than a normal shot's target. Wind, slopes and spin can still 
 </table>
 <p>The code also has Power Atr flags 4 and 8 for a cursor past full power, but what they're for isn't known. Two things aren't explained: Inpact is 0 in two of the screenshots, and Power is sometimes about 0.00001 higher than Power Unit / 56. The 5W shows as "2I" (see "Club distances").</p>
 
-## NO-BACKSPIN RULE
+## No-Backspin Rule
 
 <p>One Stage Trial (World Star) doesn't allow backspin. After working out the shot's spin flags, the game checks for this rule (0x10). If the shot has the backspin flag (0x2), the game clears it, along with flags 0x20 and 0x40 (GAME.BIN 0x648978-0x6489A0). 0x20 is probably super spin. 0x40 isn't decoded. Computer-player code also checks the rule (0x588080). This hasn't been tested in play.</p>
 
-## NOT KNOWN YET
+## Not Known Yet
 
 <ul>
 <li>Which surface each number is, apart from the green and the rough and sand groups.

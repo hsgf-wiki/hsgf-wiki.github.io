@@ -2,7 +2,7 @@
 hide: [toc]
 ---
 
-# Hole info
+# Hole Info
 
 [Download as CSV](../downloads/hole-info.csv)
 

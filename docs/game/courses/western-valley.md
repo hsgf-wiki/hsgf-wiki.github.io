@@ -12,7 +12,7 @@ hide: [toc]
 
 Lengths are in yards, in a straight line from tee to pin. Handicap 1 is the hardest hole. The signs are the billboards standing on the hole.
 
-## Hole maps
+## Hole Maps
 
 Made from the game's ground data, with the green at the top. Light green is the fairway, tan is most likely sand and blue is water. The small squares are most likely the tees.
 

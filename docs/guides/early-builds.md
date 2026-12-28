@@ -1,4 +1,4 @@
-# Early builds
+# Early Builds
 
 <p class="source-title">HOT SHOTS GOLF FORE! - THREE EARLY BUILDS</p>
 
@@ -14,7 +14,7 @@
 
 <p>The Public Beta of June 9, 2004 sits between the first two. It has its own page, "<a href="../../guides/beta-differences/">beta differences.txt</a>".</p>
 
-## THE BEST ONES
+## The Best Ones
 
 <div class="pictures"><figure><img src="../../assets/img/misc/early-allan.webp" alt="Ten models of Allan: dark-haired alpha versions and the blond final one" loading="lazy"><figcaption>Allan in the alpha and the final game</figcaption></figure><figure><img src="../../assets/img/misc/jak-2-outfit.webp" alt="Three models of Jak, the middle one in his Jak II outfit" loading="lazy"><figcaption>Jak&#x27;s lost outfit</figcaption></figure></div>
 
@@ -34,7 +34,7 @@
 <li>AFGSHA'S OWN MESSAGES. The alpha and the European beta still have the developers' notes for the name that unlocks everything: "All items came out.", "Shop appears.", "Mirror appears.", "Back tee appears.", "It appeared altogether.", "RankupPoint-UP!"
 </li></ul>
 
-## THE ALPHA (MAY 7, 2004)
+## The Alpha (May 7, 2004)
 
 <p>Of the 5,555 files it shares with the final game, 2,089 are different. It has 886 files the final game doesn't have, and is missing 619.</p>
 
@@ -71,7 +71,7 @@
 <li>It has a 228 MB empty movie file (DUMY.PSS), LIKELY only there to fill the disc.
 </li></ul>
 
-## THE LATE BETA (JULY 5, 2004)
+## The Late Beta (July 5, 2004)
 
 <p>It has every file the final game has except one results banner. Only 269 of the 6,173 are different.</p>
 
@@ -95,7 +95,7 @@
 <li>The program can write speed and memory logs to the developers' computer.
 </li></ul>
 
-## THE EUROPEAN BETA (JUNE 16, 2005)
+## The European Beta (June 16, 2005)
 
 <p>The download page calls it SLUS-29126, but the disc says TCES-52582.</p>
 
@@ -113,15 +113,15 @@
 <li>Its own start picture says "Sony Computer Entertainment Europe Presents".
 </li></ul>
 
-## FULL LISTS
+## Full Lists
 
 <p>"early build file changes.csv" has every file, and "early build text changes.csv" has the changed text. The alpha's text is compared with the Public Beta's, because that's the next build.</p>
 
-## PICTURES
+## Pictures
 
 <p>The folder "early builds" has the old landmarks, the Wonderland signs, the first Allan, Jak's Jak II outfit and the online leftovers, most of them next to the final versions.</p>
 
-## FILES FROM THE BUILDS
+## Files From the Builds
 
 <table>
 <tr><td>02-alpha-images</td><td>200 pictures that differ from the final game</td></tr>
@@ -131,7 +131,7 @@
 <tr><td>12-beta-game-text</td><td>all readable text from the same three betas</td></tr>
 </table>
 
-## OPENING THE ALPHA'S LOCKED MENUS
+## Opening the Alpha's Locked Menus
 
 <p>Shop and Options are on the alpha's main menu, but pressing X on them does nothing. The entries under Single-Play and Data are locked too, according to the cheat's own notes. "SCUS-97401_235155D7.pnach" in this folder opens them all. It came with the alpha on the Internet Archive. We tested it in PCSX2: Shop, Options, Status, Items, Replay, Tournament, Training, VS Mode and Mini Game all open. We didn't play rounds with it.</p>
 <ol>
@@ -142,7 +142,7 @@
 <li value="3">Turn on "Enable Cheats" and tick "Unlock All Menus".
 </li></ol>
 
-## WHERE THE BUILDS ARE
+## Where the Builds Are
 
 <p>The discs aren't in this archive, because they are full game discs. The Internet Archive has them:</p>
 

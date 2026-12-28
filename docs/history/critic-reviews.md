@@ -1,16 +1,16 @@
-# Critic reviews
+# Critic Reviews
 
 <p class="source-title">HOT SHOTS GOLF FORE! - CRITIC REVIEWS</p>
 
 <p>Summaries are in our own words. Most are based on the short quotes in the Metacritic and MobyGames lists, not the full reviews.</p>
 
-## IN SHORT
+## In Short
 
 <p>Metacritic: 80 out of 100, from 46 critics (32 positive, 14 mixed, none negative). Famitsu (Japan): 36 out of 40, with a 9 from each of its four reviewers. Critics liked how easy it is to learn, how deep it gets and how much there is to unlock. The usual complaints: it's too close to Hot Shots Golf 3, and the online mode is basic.</p>
 
 <p>Scores are out of 100, as listed by Metacritic or MobyGames. The outlet's own score is in brackets when we know it. (EU) means the review is of Everybody's Golf, (JP) Minna no Golf 4.</p>
 
-## ALL REVIEWS
+## All Reviews
 
 <table>
 <tr><td>94</td><td>Gamezilla!<br>Addictive, with a solid core and a long list of unlockables.<br><a href="https://web.archive.org/web/20041011150636/http://www.gamezilla.com/review.aspx?review=8909">https://web.archive.org/web/20041011150636/http://www.gamezilla.com/review.aspx?review=8909</a></td></tr>
@@ -74,7 +74,7 @@
 <tr><td>--</td><td>Gameswelt (EU), 2005-09-12<br>Good for beginners and groups, but a little too simple and technically dated (no score visible).<br><a href="https://www.gameswelt.de/everybodys-golf/test/everybodys-golf-766">https://www.gameswelt.de/everybodys-golf/test/everybodys-golf-766</a></td></tr>
 </table>
 
-## SOURCES FOR THE SCORES
+## Sources for the Scores
 
 <p class="line"><a href="https://web.archive.org/web/20130518192556/http://www.metacritic.com/game/playstation-2/hot-shots-golf-fore!/critic-reviews">https://web.archive.org/web/20130518192556/http://www.metacritic.com/game/playstation-2/hot-shots-golf-fore!/critic-reviews</a></p>
 <p class="line"><a href="https://web.archive.org/web/20130919115012/http://www.mobygames.com/game/ps2/hot-shots-golf-fore/mobyrank">https://web.archive.org/web/20130919115012/http://www.mobygames.com/game/ps2/hot-shots-golf-fore/mobyrank</a></p>

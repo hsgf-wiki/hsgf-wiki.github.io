@@ -1,10 +1,10 @@
-# Wind guide
+# Wind Guide
 
 <p class="source-title">HOT SHOTS GOLF FORE! - WIND GUIDE</p>
 
 <p>How windy each course gets, from the North American game's code. The odds come from running the game's own wind formula hundreds of thousands of times. It was also checked against real rounds in save states. Wind is in meters per second, the number shown in the game.</p>
 
-## THE SHORT VERSION
+## The Short Version
 
 <ul>
 <li>Mt. Sakura is the calmest course. United Forest and Day Dream are the windiest.
@@ -18,7 +18,7 @@
 <li>The wind for all 18 holes is picked when the round starts.
 </li></ul>
 
-## WIND RANGE BY COURSE AND SEASON
+## Wind Range by Course and Season
 
 <p>The number in brackets is the average.</p>
 
@@ -39,7 +39,7 @@
 <tr><td>Samurai</td><td>0-7 (3.4)</td><td>0-7 (3.4)</td><td>0-7 (3.4)</td><td>0-7 (3.7)</td></tr>
 </table>
 
-## HOW OFTEN EACH WIND COMES UP (%)
+## How Often Each Wind Comes Up (%)
 
 <p>Spring, summer and fall:</p>
 
@@ -53,7 +53,7 @@
 
 <p>The dash under 1 for 0-8 courses is real: outside winter, they never get a wind of exactly 1. In winter, any wind under 7 has a 1 in 4 chance of going up by 1.</p>
 
-## HOLES WHERE THE WIND LEANS ONE WAY
+## Holes Where the Wind Leans One Way
 
 <p>On most holes, the wind can blow in any direction. On 32 holes, the game only picks from half of the directions. "Headwind" and "tailwind" here mean compared with a straight line from the tee to the pin, so they can differ from your tee shot on a hole that bends.</p>
 
@@ -88,7 +88,7 @@
 
 <p>The other courses have no holes like this. A wind can still be mostly sideways on any of these holes.</p>
 
-## BREEZE AND WINDY
+## Breeze and Windy
 
 <p>The wind can also be set weaker (Breeze) or stronger (Windy). A player confirmed both names. These ranges come from the code and haven't been tested in play.</p>
 
@@ -102,7 +102,7 @@
 
 <p>In winter, Breeze can reach 7 on every course.</p>
 
-## WHAT WIND DOES TO THE BALL
+## What Wind Does to the Ball
 
 <ul>
 <li>A crosswind pushes the ball about twice as hard as a headwind or tailwind of the same number.
@@ -113,6 +113,6 @@
 </li></ul>
 <p>More about this is in "<a href="../../guides/shot-system/">shot system.txt</a>" and "<a href="../../guides/discoveries/">discoveries.txt</a>".</p>
 
-## NOT CHECKED
+## Not Checked
 
 <p>Online play, tournaments that might set their own wind, minigolf, and the European, Japanese and Korean versions.</p>

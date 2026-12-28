@@ -1,4 +1,4 @@
-# Pin, flag, rising and homing shots
+# Pin, Flag, Rising and Homing Shots
 
 
 <p class="in-short"><strong>In short:</strong> A rising ball needs super or ultra topspin, and a homing ball needs backspin of +7 or more. Regular backspin can reach +7 too. Homing isn't guaranteed. It aims with a random error, can bounce off the pole, and can reach the hole too fast for the cup to catch it. The slower it arrives, the better its chances.</p>
@@ -25,7 +25,7 @@
 <li>The pin can't be hit when you play from the green, except in mode 7, <b class="mark maybe">Likely</b> minigolf (0x55F77C-0x55F7A8).
 </li></ul>
 
-## Hit the pin: +30
+## Hit the Pin: +30
 
 <p class="art">In the code: 0x60CD28</p>
 
@@ -35,7 +35,7 @@
 <li>So the ball can't touch the green first. In the code, bouncing on fairway or rough before hitting the pin still counts. Types 15 and 16 are also the green surface, but the bonus only checks type 4. Where 15 and 16 are used is <b class="mark open">Open</b>.
 </li></ul>
 
-## Rising ball: +20
+## Rising Ball: +20
 
 <p class="art">In the code: 0x54A90C, 0x54F010, 0x550C94</p>
 
@@ -56,7 +56,7 @@
 <li>Stronger topspin (a lower number) makes it rise faster and straighter.
 </li></ul>
 
-## Hit the flag: +50
+## Hit the Flag: +50
 
 <p class="art">In the code: 0x54E078</p>
 
@@ -66,7 +66,7 @@
 <li>The +50 also needs a hole-out for birdie or better. It can be added to Hit the Pin and Rising Ball. Together, they're worth 100 points.
 </li></ul>
 
-## Pin -&gt; rising -&gt; flag: when the flag's angle works
+## Pin -&gt; Rising -&gt; Flag: When the Flag's Angle Works
 
 <ul>
 <li>A rising ball usually climbs the side of the pole it came from. If the flag is on that side, the ball can hit the flag's bottom edge. That happened in every test within 40 degrees of the flag's direction, starting about 1.72 m up. It missed at 50. The real limit is somewhere between.
@@ -82,7 +82,7 @@
 <li>One simulated shot, frame by frame: it hit the pole 0.80 m up (frame 255), then the flag 1.73 m up (frame 286).
 </li></ul>
 
-## Homing ball: +20
+## Homing Ball: +20
 
 <p class="art">In the code: 0x54A8F0, 0x54F2B0, 0x550694-0x550C74</p>
 
@@ -104,7 +104,7 @@
 <li>"Homing Ball" counts pole hits (but not flag hits) by a ball that can home. It needs at least 2 for +20.
 </li></ul>
 
-## Why a homing ball gets rejected
+## Why a Homing Ball Gets Rejected
 
 <ol>
 <li value="1">SPEED. Stronger backspin isn't always better. With no friction, homing after a pole hit would reach 3.1 m/s at +7 and 5.4 m/s at +10. The simulator's fastest were 2.8 and 5.1 m/s. In a simulated putt through the middle, the cup caught a ball at 2.07 m/s but not at 2.63. Near the edge, it has to be slower (see <a href="../../../guides/shot-system/">shot system.txt</a>).
@@ -135,7 +135,7 @@
 <li>Starting the ball's homing without a pole hit made it go back the way it came, and only one test group went in: +7 from 0.1 m (4 of 4). Each test group had 4 balls.
 </li></ul>
 
-## Homing with regular backspin
+## Homing With Regular Backspin
 
 <p>SIMULATED with the game's launch code (0x584160)</p>
 <ul>

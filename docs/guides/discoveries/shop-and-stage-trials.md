@@ -1,7 +1,7 @@
-# Shop, Stage Trials and course awards
+# Shop, Stage Trials and Course Awards
 
 
-## Starting courses and characters
+## Starting Courses and Characters
 
 <p>Courses: <b class="mark sure">Confirmed in code and in play</b>. The rest: seen in play.</p>
 <ul>
@@ -12,7 +12,7 @@
 <li>Kawana: 10 rounds that count, on any course (see section <a href="../../../guides/discoveries/special-rewards/">3</a>). <b class="mark sure">Tested in play</b> (the user's report, 2026-12-02).
 </li></ul>
 
-## How the shop works
+## How the Shop Works
 
 <p><b class="mark sure">Confirmed in code</b>, except where marked</p>
 <ul>
@@ -25,7 +25,7 @@
 <li>The shot physics session matched every row by its kind and item number, and fixed three more names: id 14 is the Straight Ball, 15 the Sidespin Ball and 28 Mini-golf 2. A second check for this file found that all 84 priced rows match the fixed CSV. Samurai isn't sold. Ids 74, 97 and 98 have no priced row.
 </li></ul>
 
-## Normal shop stock
+## Normal Shop Stock
 
 <p><b class="mark sure">Confirmed in code</b>, except where marked. <b class="mark sure">Tested in play</b> (the user's report, 2026-12-02). The Rookie stock and the four items checked at Student rank were also confirmed in recorded tests.</p>
 <p class="line">"Stage 3" means stage 3 or higher, using the same stage byte (0x51BE9C) as the prizes. The stages are the ranks. The numbers are from the code, and a player confirmed the names of 1-9:</p>
@@ -72,7 +72,7 @@
 <li>OFFMN.BIN 0x5A8700 builds the shop list with these rules. xb-tools\shop_stock.py reads them from the disc.
 </li></ul>
 
-## Stage Trials give you courses
+## Stage Trials Give You Courses
 
 <p><b class="mark sure">Confirmed in code</b>, except where marked. Trial 1 is also <b class="mark sure">Confirmed in play</b> (2026-11-29): passing it gave Aloha Beach and Student rank. The other trials were <b class="mark sure">Tested in play</b> (the user's report, 2026-12-02).</p>
 <p>The first eight trials each give you a course for free, unless you already own it. Each pass also moves you up one rank. "Limit" is the highest score that passes, <b class="mark maybe">Likely</b> against par.</p>
@@ -115,7 +115,7 @@
 <li>Results: state 12 goes to state 13 if there's a course to give, or to 14 if not (0x664728), unless the value at 0x6D1C48 sends it to 17 instead. State 13 sets the course to owned (0x6647F0).
 </li></ul>
 
-## Course awards
+## Course Awards
 
 <p><b class="mark sure">Confirmed in code</b>, except where marked. The mirrored course rule (10 holes) is also <b class="mark sure">Confirmed in play</b> (2026-11-29). Samurai's numbers and the other awards were <b class="mark sure">Tested in play</b> (the user's report, 2026-12-02).</p>
 <p class="line">After a game, 0x67DD10 checks for these on a course you own (Samurai's lower number is in brackets):</p>

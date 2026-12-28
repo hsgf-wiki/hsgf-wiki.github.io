@@ -1,9 +1,9 @@
-# Japan's National Tournament mode
+# Japan's National Tournament Mode
 
 
 <p>Minna no Golf 4 (Japan, v1.04 SCPS-15059 and v2.00; both match Redump). <b class="mark sure">Confirmed in code</b> unless marked. <b class="mark maybe">Untested</b> in play. Addresses are in the Japanese v1.04 files (MENU.BIN and GAME.BIN load at 0x485E00, SYSTEM.BIN at 0x18B500).</p>
 
-## The "empty" menu slot
+## The "Empty" Menu Slot
 
 <ul>
 <li>Where the North American game has online play, the Japanese game has 全国大会 (National Tournament). Its help text says you enter a password issued on the Internet to join ("Aim to be #1 in Japan!").
@@ -17,7 +17,7 @@
 <li>No original password was found online, and no website address was found on the disc.
 </li></ul>
 
-## How a password works
+## How a Password Works
 
 <p class="art">In the code: check 0x4A7D70, decoder 0x4A7EC0, bit swap 0x4A9220</p>
 

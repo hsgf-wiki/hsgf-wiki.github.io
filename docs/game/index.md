@@ -1,4 +1,4 @@
-# The game
+# The Game
 
 It's one game with three names and two casts.
 
@@ -8,7 +8,7 @@ It's one game with three names and two casts.
 <a class="card" href="caddies/"><img src="../assets/img/courses/09.webp" alt="" loading="lazy"><img src="../assets/img/caddies/us-daxter.webp" alt="" loading="lazy" class="who"><strong>Caddies</strong></a>
 </div>
 
-## Every version
+## Every Version
 
 | Version | Name | Released | Golfers | Caddies | Courses | Online |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -19,7 +19,7 @@ It's one game with three names and two casts.
 
 [Version differences](../guides/version-differences.md) covers stats, courses, timing and music. The dates are from the [timeline](../history/timeline.md).
 
-## Early builds
+## Early Builds
 
 | Build | Made | Golfers | Caddies | Courses |
 | --- | --- | --- | --- | --- |

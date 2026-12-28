@@ -2,7 +2,7 @@
 hide: [toc]
 ---
 
-# Voice cast
+# Voice Cast
 
 [Download as CSV](../downloads/voice-cast.csv)
 

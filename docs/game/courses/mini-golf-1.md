@@ -12,7 +12,7 @@ hide: [toc]
 
 Handicap 1 is the hardest hole.
 
-## Hole maps
+## Hole Maps
 
 Made from the game's ground data, with the green at the top. Light green is the fairway, tan is most likely sand and blue is water. The small squares are most likely the tees.
 

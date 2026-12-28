@@ -1,4 +1,4 @@
-# Beta differences
+# Beta Differences
 
 <p class="source-title">HOT SHOTS GOLF FORE! - EVERY DIFFERENCE IN THE BETA</p>
 
@@ -6,7 +6,7 @@
 
 <p>Out of 1,619 shared files, 240 are different. The beta has 7 files the final game doesn't, and leaves out 4,552 files that the final game has, mostly the missing golfers, caddies and courses.</p>
 
-## THE BEST ONES
+## The Best Ones
 
 <ul>
 <li>The Day Dream picture shows the STATUE OF LIBERTY holding her torch. The final game has a statue in a cap holding a golf club. The Japanese disc has the Liberty picture too.
@@ -22,7 +22,7 @@
 <li>Seven golfers have different stats, and the computer players' skill still comes from the Japanese game.
 </li></ul>
 
-## WHERE THE DIFFERENCES COME FROM
+## Where the Differences Come From
 
 <p>We also checked the beta's files against the demo and the Japanese (v1.04 and v2.00), European and Korean discs. The beta is partway between the Japanese game and the final American one.</p>
 
@@ -42,7 +42,7 @@
 
 <p>"beta file changes.csv" shows which versions have each file.</p>
 
-## WHAT'S MISSING
+## What's Missing
 
 <ul>
 <li>18 golfers. Only Phoebe, Sam, Regis, Mel, Tiffany and T-Bone are on the disc.
@@ -60,7 +60,7 @@
 <li>The special pictures and models for some results screens.
 </li></ul>
 
-## ON THE BETA BUT NOT IN THE FINAL GAME
+## On the Beta but Not in the Final Game
 
 <ul>
 <li>ED02.PSS, the second Japanese ending.
@@ -76,7 +76,7 @@
 <li>Its own disc number, SCUS-97427. The final game is SCUS-97401.
 </li></ul>
 
-## GOLFER STATS
+## Golfer Stats
 
 <p>Power is the distance number (230 yards x power with a standard driver). Lower control is straighter. The other golfers are the same, and so are all the clubs and balls. The demo has the beta's numbers.</p>
 
@@ -91,7 +91,7 @@
 <tr><td>Jak</td><td>power 1.16 -&gt; 1.17, curve 0.60 -&gt; 0.70, power shots 14 -&gt; 12, no longer bad at approach shots</td></tr>
 </table>
 
-## VS MODE LEVELS
+## VS Mode Levels
 
 <p>These decide how much XP a win gives. The beta's numbers match the Japanese game's, where some of these places belong to other golfers. That's why Tiffany, a starter, is level 4 and Ratchet is only level 2.</p>
 
@@ -104,7 +104,7 @@
   Toni          8    11        4     8       Ratchet       2     7        9    12
   T-Bone        8    13        8    11       Jak           8    12        9    13</pre>
 
-## COMPUTER PLAYER SKILL
+## Computer Player Skill
 
 <p>A higher number is a better player. These also match the Japanese game's.</p>
 
@@ -124,11 +124,11 @@
 <li>Each computer player has one course that changes their score by 2 strokes. The beta uses a different list.
 </li></ul>
 
-## NOT CHANGED
+## Not Changed
 
 <p>Shop prices and items, club and ball stats, pars and hole handicaps, wind strength and direction, impact timing, the swing meter, course difficulty levels and the music.</p>
 
-## COURSES
+## Courses
 
 <ul>
 <li>Mini Golf 1: holes 5 and 8 are swapped, and the ground of every other hole is a little different. The final game adds ball washers and benches to some holes, and takes a light away from hole 2 and a rock and stone lantern from hole 6.
@@ -144,7 +144,7 @@
 <li>Fujizakura and Samurai are the same as in the final game.
 </li></ul>
 
-## GOLFERS AND CADDIES
+## Golfers and Caddies
 
 <ul>
 <li>Bertha's model file is about twice as big in the beta. Her pictures are the same, so she LIKELY looks the same. Five of her animations changed.
@@ -156,7 +156,7 @@
 <li>Some voice files were changed or re-cut: Phoebe, Regis, Mel, Tiffany, T-Bone, Amy, Bertha, Kayla, Greg and three crowd files. For Sam and many others, only the voice settings changed. We haven't listened to them.
 </li></ul>
 
-## EFFECTS
+## Effects
 
 <ul>
 <li>The special effect when the ball goes in the cup is pink in the beta, and red and yellow in the final game.
@@ -166,7 +166,7 @@
 <li>"Clap", "Oh..." and "Oh my..." were redrawn.
 </li></ul>
 
-## WORDS IN PICTURES
+## Words in Pictures
 
 <table>
 <tr><th>Beta</th><th>Final game</th></tr>
@@ -212,7 +212,7 @@
 <li>Many labels were redrawn in a slightly different size or font, including most of Training Mode and "Super Shot!", "Good Shot!" and the other shot messages.
 </li></ul>
 
-## LOADING TIPS
+## Loading Tips
 
 <p>35 tips were changed. Besides the new names above and small grammar fixes:</p>
 <ul>
@@ -231,7 +231,7 @@
 <li>"Falling Point Grid" became "Landing Grid", and "Falling Point Curser" became "Landing Point Cursor".
 </li></ul>
 
-## EVERY CHANGE IN THE MENU TEXT
+## Every Change in the Menu Text
 
 <p>B = beta, F = final game. A slash marks the end of one line of text on the disc. A missing B or F means that the other version doesn't have the line.</p>
 
@@ -451,7 +451,7 @@
 
 <p>F: You can now use %s as your character. / You can now use %s in special outfit.</p>
 
-## TEXT IN THE OTHER PROGRAM FILES
+## Text in the Other Program Files
 
 <p class="line">B: Your status has been submit to the rankings.</p>
 <p>F: Your status has been submitted to the rankings database.</p>
@@ -474,7 +474,7 @@
 <p class="line">B: You can play against the ...</p>
 <p>F: You can now play against ...</p>
 
-### B: KYOUKO
+### B: Kyouko
 
 <table>
 <tr><td>F: Erika</td><td>(a leftover shop name, replaced in the shop by the Pinch-hit Coupon)</td></tr>
@@ -482,7 +482,7 @@
 
 <p>Only in the final game: "Left the game.", "Skill %d" and "Game Over!"</p>
 
-## NOT KNOWN
+## Not Known
 
 <ul>
 <li>The program files are different, and only the numbers and text above were compared. There may be other changes in how the game plays.

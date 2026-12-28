@@ -2,7 +2,7 @@
 hide: [toc]
 ---
 
-# Caddie names
+# Caddie Names
 
 [Download as CSV](../downloads/caddie-names.csv)
 

@@ -1,4 +1,4 @@
-# Do caddies or costumes help?
+# Do Caddies or Costumes Help?
 
 
 <p class="in-short"><strong>In short:</strong> No effect was found. Nothing found in the code lets a caddie (including Clank) or a costume help or hurt your shots, or change the wind, weather or lie. Only the GOLFER'S loyalty helps.</p>

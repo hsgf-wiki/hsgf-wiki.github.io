@@ -35,7 +35,7 @@ How the 2004 PlayStation 2 golf game works, with codes, records and history. It'
 
     Search and sort [golfer stats](tables/golfer-stats.md), [holes](tables/hole-info.md), [prices](tables/shop-prices.md) and [passwords](tables/passwords.md).
 
--   **[PCSX2 codes](codes.md)**
+-   **[PCSX2 Codes](codes.md)**
 
     Download the cheat file or copy one code, such as the [loading freeze fix](codes.md#gallery-freeze-fix).
 
@@ -47,7 +47,7 @@ How the 2004 PlayStation 2 golf game works, with codes, records and history. It'
 
     See the [best scores](history/records.md), a [timeline](history/timeline.md), [reviews](history/critic-reviews.md) and the [voice cast](history/credits.md).
 
--   **[The archive](archive.md)**
+-   **[The Archive](archive.md)**
 
     What's in the fan archive of music, models and courses, and [what each version added](changelog.md).
 

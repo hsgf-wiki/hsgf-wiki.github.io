@@ -6,6 +6,8 @@ phrase that must still be in the archive's text, so an answer can't outlive the 
 import html
 import re
 
+from titles import title_case
+
 HOME = "guides/discoveries"
 # Section number -> (page name, title, group)
 TOPICS = {
@@ -125,7 +127,7 @@ def pages(source, page):
             home.append("<table class=\"answers\"><tr><th>Question</th><th>Answer</th><th>How sure</th></tr>" + "".join(
                 f'<tr><td><a href="{TOPICS[n][0]}/">{html.escape(q, quote=False)}</a></td><td>{a}</td>'
                 f'<td><b class="mark {"sure" if s == PLAY else "code"}">{s}</b></td></tr>' for n, q, a, s in rows) + "</table>\n")
-        home.append("**Pages:** " + " · ".join(f"[{t}]({n}.md)" for n, t, g in TOPICS.values() if g == group) + "\n")
+        home.append("**Pages:** " + " · ".join(f"[{title_case(t)}]({n}.md)" for n, t, g in TOPICS.values() if g == group) + "\n")
     home.append("## Still unknown\n\nThe [open questions](open-questions.md) page lists what's done and what nobody has worked out yet.\n")
     out[f"{HOME}/index.md"] = "\n".join(home)
 

@@ -2,7 +2,7 @@
 hide: [toc]
 ---
 
-# Golfer stats (raw)
+# Golfer Stats (Raw)
 
 [Download as CSV](../downloads/golfer-stats-(raw).csv)
 

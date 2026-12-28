@@ -1,8 +1,8 @@
-# Unlock conditions
+# Unlock Conditions
 
 <p class="source-title">UNLOCK CONDITIONS - Hot Shots Golf Fore!</p>
 
-## QUICK ANSWER
+## Quick Answer
 
 <table>
 <tr><th>Golfers</th><th>beat them in VS Mode (Normal)</th></tr>
@@ -16,7 +16,7 @@
 
 <p>This comes from the game's help text (quoted exactly), the shop price table, the code and players. A project co-owner reports that these unlock rules all work in the game (2026-12-02). <a href="../../guides/discoveries/">discoveries.txt</a> has the full stock list, prizes, special rewards and a secret unlock-everything name.</p>
 
-## GOLFERS AND COSTUMES (VS Mode)
+## Golfers and Costumes (VS Mode)
 
 <ul>
 <li>Beat a golfer in VS Mode (Normal) to unlock them.
@@ -34,7 +34,7 @@
 <p class="line" style="margin-left:1em">"Defeated in Normal &amp; Hard mode."</p>
 <p class="line" style="margin-left:1em">"Character icons will change as the VS Mode progresses."</p>
 
-## THE SHOP
+## The Shop
 
 <p class="line" style="margin-left:1em">"This Item is not yet in stock. It will become available as the game progresses." "Current points. (Use to make purchases in shops.)"</p>
 
@@ -49,7 +49,9 @@
 <tr><td>Costumes:</td><td>Ratchet's and Jak's slots (no known costumes)</td></tr>
 </table>
 
-## WHEN SHOP ITEMS COME INTO STOCK (read from the code, tested in play)
+## When Shop Items Come Into Stock
+
+<p class="art">Read from the code, tested in play</p>
 
 <p>Tested in play (the user's report, 2026-12-02). The Rookie shop's stock, and four items after reaching Student, were also confirmed in recorded tests.</p>
 <ul>
@@ -70,7 +72,9 @@ Blue Lagoon &gt; Bagpipe Classic &gt; Wild Green &gt; United Forest &gt; Day Dre
 
 <p>Section 4 of <a href="../../guides/discoveries/shop-and-stage-trials/">discoveries.txt</a> has each item's rule. xb-tools\shop_stock.py reads them from the disc.</p>
 
-## STAGE TRIALS GIVE YOU COURSES (read from the code; names and rules from a player)
+## Stage Trials Give You Courses
+
+<p class="art">Read from the code; names and rules from a player</p>
 
 <ul>
 <li>A Stage Trial opens when your stage progress reaches 100. It's for your current stage + 1.
@@ -129,7 +133,9 @@ Blue Lagoon &gt; Bagpipe Classic &gt; Wild Green &gt; United Forest &gt; Day Dre
 <li>The Stage Trial course list doesn't include Kawana.
 </li></ul>
 
-## COURSES THAT AREN'T IN THE SHOP (read from the code, partly tested)
+## Courses That Aren't in the Shop
+
+<p class="art">Read from the code, partly tested</p>
 
 <p>YOU START WITH Mt. Sakura, Northern Fox, Fujizakura and Samurai. These and Mini Golf 1 were tested in play. A new game gives these courses the same state as the starting clubs (SYSTEM.BIN 0x2E4D60-0x2E4D9C for the first three).</p>
 
@@ -144,12 +150,12 @@ Blue Lagoon &gt; Bagpipe Classic &gt; Wild Green &gt; United Forest &gt; Day Dre
 <li>LIKELY this is the "Total number of Tournament/VS/Mini-golf games played" record. It fits, but wasn't traced.
 </li></ul>
 
-## LOYALTY
+## Loyalty
 
 <p class="line">Using a golfer or caddie often raises their loyalty (the heart next to their name on the select screen).</p>
 <p class="line" style="margin-left:1em">"Frequent use of a character or caddie will strengthen your bond with them. Many changes will follow." "The love to &lt;name&gt; becomes deep."</p>
 
-## TOURNAMENT RANKS AND HSG TITLES
+## Tournament Ranks and HSG Titles
 
 <p class="line">The TOURNAMENT RANKS stored on the disc, in order:</p>
 <p class="line" style="margin-left:1em">Rookie, Student, National Amateur, World Amateur, Pro, Seeded Pro, National Champion, Major, World Star, King</p>
@@ -157,11 +163,11 @@ Blue Lagoon &gt; Bagpipe Classic &gt; Wild Green &gt; United Forest &gt; Day Dre
 <p class="line">The HSG TITLES are a separate rank that you can earn offline (earlier versions called them online titles). <a href="../../guides/hsg-rank/">hsg rank.txt</a> explains how to earn each one, including HSG Man:</p>
 <p class="line" style="margin-left:1em">HSG Sub-rank 1-5, HSG Rank 1-5, HSG Master, HSG Shogun, HSG King, HSG Mighty, HSG Almighty, HSG Man</p>
 
-## ODDITIES
+## Oddities
 
 <p>The master item list has a name, "Erika", that matches no golfer, caddie or item. Why isn't known. It isn't a shop item: an earlier <a href="../../tables/shop-prices/">shop prices.csv</a> gave the Pinch-hit Coupon's slot this name by mistake.</p>
 
-## NOT DECODED YET
+## Not Decoded Yet
 
 <ul>
 <li>What game type 7 is.

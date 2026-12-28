@@ -5,7 +5,7 @@
 <p class="line">These are links to other people's uploads, so some may disappear. When the same ad</p>
 <p>was uploaded more than once, all the copies we found are listed together.</p>
 
-## NORTH AMERICA
+## North America
 
 <p class="line">Hot Shots Golf Fore! - TV ad, 2004 (30 s)</p>
 <p class="line" style="margin-left:1em">A golf commentator in a dark, cluttered room talks viewers through a tournament on his TV (The Blaire Classic). At least two cuts: one ends with PlayStation 2 Online and a PlayStation 2 price of $149. Note: _Yq9GkelpPI is the cut without the price.</p>
@@ -40,7 +40,7 @@
 <p class="line" style="margin-left:1em">Note: From the Official U.S. PlayStation Magazine issue 84 demo disc, says the uploader.</p>
 <p class="line" style="margin-left:1em"><a href="https://www.youtube.com/watch?v=6XLzBqpsAmM">https://www.youtube.com/watch?v=6XLzBqpsAmM</a></p>
 
-## JAPAN
+## Japan
 
 <p class="line">Minna no Golf 4 - TV ad, 2003-11 (15 s)</p>
 <p class="line" style="margin-left:1em">A golfer at a driving range, seen from behind a ball printed with the game's features; on sale November 27. Note: One upload is titled Everybody's Golf 4, but the ad is Japanese.</p>
@@ -85,14 +85,14 @@
 <p class="line" style="margin-left:1em">Note: Contents from the uploader's list; not watched.</p>
 <p class="line" style="margin-left:1em"><a href="https://www.youtube.com/watch?v=_ISktMthrvI">https://www.youtube.com/watch?v=_ISktMthrvI</a></p>
 
-## EUROPE
+## Europe
 
 <p class="line">Everybody's Golf - trailer, 2005 (57 s)</p>
 <p class="line" style="margin-left:1em">Gameplay trailer with the European logo.</p>
 <p class="line" style="margin-left:1em">Note: Uploaded in 2009; original date not known.</p>
 <p class="line" style="margin-left:1em"><a href="https://www.youtube.com/watch?v=YJ6ld56ly-o">https://www.youtube.com/watch?v=YJ6ld56ly-o</a></p>
 
-## REAL GOLF EVENTS
+## Real Golf Events
 
 <p class="line">Sony Open in Hawaii, Jan 14, 2004: PGA Tour players in the pro-am tried the game early, in a "longest-drive competition". The winner got $5,000 for their favorite charity from Sony, and ESPN was due to show highlights that weekend. We haven't found the winner's name, the list of players or any video. We also found no sign of a wider deal between the game and the PGA Tour.</p>
 <p class="line" style="margin-left:1em"><a href="https://worthplaying.com/article/2004/1/16/news/14705-hot-shots-golf-fore-ps2-coming-to-north-america">https://worthplaying.com/article/2004/1/16/news/14705-hot-shots-golf-fore-ps2-coming-to-north-america</a></p>
@@ -100,7 +100,7 @@
 <p class="line">Fujisankei Ladies Classic, Sep 2003: two special Minna no Golf Online ads ran during the TV broadcast, according to the person who uploaded them. The tournament was held at Fujizakura C.C., a real course that is also in Minna no Golf 4 and Hot Shots Golf Fore!.</p>
 <p class="line" style="margin-left:1em"><a href="https://www.youtube.com/watch?v=_Zrpm9VapqU">https://www.youtube.com/watch?v=_Zrpm9VapqU</a></p>
 
-## STILL MISSING
+## Still Missing
 
 <p class="line">Korean and Australian ads, European TV ads, and any footage of the Sony Open contest.</p>
 <p>If you have a recording, please post it in #hsgf-archive.</p>

@@ -2,7 +2,7 @@
 hide: [toc]
 ---
 
-# Minna no Golf 4 national tournament passwords
+# Minna no Golf 4 National Tournament Passwords
 
 [Download as CSV](../downloads/mng4-national-tournament-passwords.csv)
 

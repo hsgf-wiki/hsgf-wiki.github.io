@@ -1,10 +1,10 @@
-# The AI's score plan
+# The AI's Score Plan
 
 
 <p class="in-short"><strong>In short:</strong> CPU players plan a score for the round, and the AI's mistakes depend on that plan. This helps explain sudden chip-ins. Hard Z's base plan is the lowest, at 19 under par. In emulator tests from one spot, the AI always found a chip-in within 10 tries with mistakes off. The real shot needs the same random state to repeat it reliably.</p>
 <p class="line">Plan and mistake code <b class="mark sure">Confirmed in code</b> (GAME.BIN, unless marked), except where marked. The test results come from an EMULATOR running the game's code. The unedited game's plan and mistakes are <b class="mark maybe">Untested</b> in play. A player has tried a cheat based on this section (see the end of TESTS OF THE REAL AI SEARCH).</p>
 
-## The score plan
+## The Score Plan
 
 <p class="art">In the code: 0x587F10 calls 0x548160</p>
 
@@ -65,7 +65,7 @@
 <li>Putts have separate rules that aren't fully worked out (<b class="mark open">Open</b>).
 </li></ul>
 
-## Catching up
+## Catching Up
 
 <p class="art">In the code: 0x5878C0-0x587C08</p>
 
@@ -75,7 +75,7 @@
 <li>It normally looks at the next 4 holes first. If it's behind, it can look further ahead.
 </li></ul>
 
-## Tests of the real AI search
+## Tests of the Real AI Search
 
 <p>EMULATOR</p>
 <ul>
@@ -105,7 +105,7 @@
 <li>An experimental Tournament cheat skips mistakes, usually allows 20 tries, and sets the same random state before the search and the real shot. All 6 emulator tests of it went in. The test supplied the timing, spin and perfect-impact flags. A player then used the cheat in two Tournament rounds and scored -36 in both: left-handed Z on Mt. Sakura and Louise on Aloha. The cheat isn't included in this folder.
 </li></ul>
 
-## The best possible score
+## The Best Possible Score
 
 <p>DISTANCE ESTIMATE, NOT A LIMIT OR PREDICTION</p>
 <ul>

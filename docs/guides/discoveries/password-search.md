@@ -1,4 +1,4 @@
-# The search for more passwords
+# The Search for More Passwords
 
 
 <p class="in-short"><strong>In short:</strong> No more passwords were found.</p>

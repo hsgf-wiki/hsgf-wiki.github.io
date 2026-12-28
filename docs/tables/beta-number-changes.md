@@ -2,7 +2,7 @@
 hide: [toc]
 ---
 
-# Beta number changes
+# Beta Number Changes
 
 [Download as CSV](../downloads/beta-number-changes.csv)
 

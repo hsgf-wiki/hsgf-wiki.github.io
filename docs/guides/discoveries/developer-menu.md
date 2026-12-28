@@ -1,4 +1,4 @@
-# Reset buttons and developer menu
+# Reset Buttons and Developer Menu
 
 
 <p class="in-short"><strong>In short:</strong> No button combination that unlocks anything was found. There's a reset combination, and a full developer menu that a cheat code can open.</p>
@@ -19,7 +19,7 @@
 <li>The button names use Sony's usual order, which fits the in-round code: 11 acts as Start and 12-15 as the D-pad. Whether this reset is in the manual or on other sites wasn't checked.
 </li></ul>
 
-## The developer menu
+## The Developer Menu
 
 <p><b class="mark sure">Confirmed in code</b>, except where marked</p>
 <p>On 2026-11-29, a player opened this in-round menu using the TCRF code below. Their screenshots show the main, sound and character pages. "In play" below means what those screenshots show. The other effects come from the code, and are <b class="mark maybe">Untested</b> in play.</p>
@@ -122,7 +122,7 @@
 <p class="line" style="margin-left:1em">In play: the main page is drawn over the normal Practice settings. Its wind direction of -61 is the same as the normal menu's 299 degrees (-61 + 360). PC was Mike, CC was Greg and KC was Phoebe.</p>
 <p class="line" style="margin-left:1em">CC MOTION names: stand_p0 (listed twice), wait_p0, surprise_p0, l_avoid_p0, r_avoid_p0, glad_p0, hang_p0, run_p0, slip_p0, tumble_p0, squat_p0, shout_p0, clap_p0, glad_p0_2, walk_p0, stop_p0, hand_p0, stand_p1, extract_p1, l_avoid_p1, r_avoid_p1, wiper_p1, wh_p1 and search_p0</p>
 
-## TRAJECTORY: a test mode
+## Trajectory: A Test Mode
 
 <p><b class="mark sure">Confirmed in code</b>, except where marked. <b class="mark maybe">Untested</b> in play.</p>
 <p>When TRAJECTORY is ON (0x6CD963), the shot code:</p>
@@ -181,7 +181,7 @@
 <li><b class="mark maybe">Likely</b> it's always off, so the developer pages need a cheat code. No direct write was found in any program file, and no stored pointer to it in GAME, SYSTEM or the main program. It's past the end of GAME.BIN's data, so it has no stored value. A write through a calculated address can't be ruled out.
 </li></ul>
 
-## Club debug info
+## Club Debug Info
 
 <p><b class="mark sure">Confirmed in code and in play</b>, except where marked</p>
 <p>TCRF's "Enable Club Debug Info" code is 006BAB01 00000001. On 2026-11-29, a player used it and took five screenshots. It prints the values below (0x649744-0x649868). GAME.BIN reads this byte at 0x649410 and stores 0 there. No direct write to it was found in GAME or SYSTEM.</p>
@@ -240,7 +240,7 @@
 </li></ul>
 <p>The debug shot modes (0x6BACE0) are NORMAL, POWER, FULLPOWER, APPROACH, APPROACHS and APPROACHU. What APPROACHS and APPROACHU mean is <b class="mark open">Open</b>.</p>
 
-## Developer setup
+## Developer Setup
 
 <p><b class="mark sure">Confirmed in code</b>, except where marked</p>
 <ul>
@@ -251,7 +251,7 @@
 <li>Just before that file name are text labels, <b class="mark maybe">Likely</b> for the settings it reads: playmode, player_num, pc1-pc4 character and color, caddie character and color, hole_end_no, course_no, hole_no, season_no, file_no, grid_dis_disp, editor_cursor_area and editor_cursor_speed (0x6BD790-0x6BD8E0). The last two suggest an editor, but no working editor was found.
 </li></ul>
 
-## Other leftovers
+## Other Leftovers
 
 <p><b class="mark sure">Confirmed in code</b>, except where marked</p>
 <ul>
@@ -266,7 +266,7 @@
 <li>The list may not be complete. The search can miss features with no text, text in the game's own character codes, and code that builds addresses in other ways.
 </li></ul>
 
-## The button combination search
+## The Button Combination Search
 
 <ul>
 <li>RULED OUT: 0x568F30 and 0x63D27C in GAME.BIN look like combinations, but only continue if none of those buttons is held. 0x619BA4 just reads the D-pad. The table at 0x6BAC50 is the super spin combinations in <a href="../../../guides/shot-system/">shot system.txt</a>. The OFFMN.BIN tables that looked like sequences (0x5BCE08, 0x5BCF22, 0x5BCFF2) are <b class="mark maybe">Likely</b> screen layout numbers. MENU.BIN 0x54A3E8 uses ordinary left, right and confirm controls.

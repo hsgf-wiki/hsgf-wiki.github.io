@@ -1,4 +1,4 @@
-# Shot cameras
+# Shot Cameras
 
 
 <p class="in-short"><strong>In short:</strong> The game works out the whole shot when you hit it, and some camera choices check where the ball will finish. The useful tells come after you skip a shot. In a normal shot, the miss camera (camera 5) comes at the very end.</p>
@@ -31,7 +31,7 @@
 <li>No other way to choose camera 5 for a shot was found. It isn't in the first-view lists, and no camera 20 part switches to it. The search covered the calls to the camera request function (0x63C990) and the tables they use. It didn't cover every possible direct change to the camera.
 </li></ul>
 
-## Not proof
+## Not Proof
 
 <table>
 <tr><th>Camera</th><th>When it's used</th></tr>
@@ -45,7 +45,7 @@
 <tr><td>16</td><td>used when the hole-out celebration starts, so it isn't an early tell</td></tr>
 </table>
 
-## The first view
+## The First View
 
 <p class="art">In the code: 0x63BEE0</p>
 

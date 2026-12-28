@@ -1,23 +1,19 @@
----
-hide: [navigation]
----
-
-# PCSX2 codes { .toc-left }
+# PCSX2 Codes
 
 Download the cheat file for your game, or copy single codes below.
 
-## How to use them
+## How to Use Them
 
 1. Put the file in PCSX2's `cheats` folder. Keep the file name.
 2. If you already have a file with that name, don't replace it. Paste the codes you want at the end of it.
 3. In PCSX2, right-click the game, then choose **Properties > Cheats** and tick the codes.
 4. Restart the game. Don't load an old save state.
 
-## USA version
+## USA Version
 
 [Download SCUS-97401_D7F42600.pnach](downloads/SCUS-97401_D7F42600.pnach){ .md-button .md-button--primary download }
 
-### Sam and Hubert near-hole lines
+### Sam and Hubert Near-Hole Lines
 
 Lets Sam and Hubert say their unused near-hole line, with Hubert's about 1.5 times as loud.
 
@@ -59,7 +55,7 @@ patch=1,EE,2057EBF8,extended,AC659984
 patch=1,EE,2057EBFC,extended,AC669988
 ~~~~
 
-### Hardware renderer dark bar fix
+### Hardware Renderer Dark Bar Fix
 
 Fixes the dark shot meter, Course Select name bars and Confirmation screen caddie bar in hardware renderers.
 
@@ -190,7 +186,7 @@ patch=1,EE,20263CE4,extended,08030020
 patch=1,EE,20263C90,extended,08030000
 ~~~~
 
-### Give me some sugar - caddies only
+### Give Me Some Sugar - Caddies Only
 
 Untested in play. Every caddie line during a round becomes "Give me some sugar!" Golfers keep their own lines.
 
@@ -215,7 +211,7 @@ patch=1,EE,205CE590,extended,24080001
 patch=1,EE,205DCE38,extended,24070003
 ~~~~
 
-### Wind up to 255
+### Wind Up to 255
 
 Scales the normal wind so a 9 becomes up to 255. Turn on before the round. Not with another cheat that sets the wind.
 
@@ -255,7 +251,7 @@ patch=1,EE,20548AFC,extended,90650001
 patch=1,EE,2029B8F0,extended,90420000
 ~~~~
 
-### Chip-in bonus over 300 points
+### Chip-In Bonus Over 300 Points
 
 A long chip-in for birdie or better earns 40 + its yards, with no 300 limit. Works with any other cheat.
 
@@ -270,7 +266,7 @@ patch=1,EE,E0018C26,extended,0060E466
 patch=1,EE,206B16E0,extended,000F423F
 ~~~~
 
-### Minigolf points - no 50 or 5 limit
+### Minigolf Points - No 50 or 5 Limit
 
 For players. Your minigolf putts earn their full distance: no 50-point limit on the first putt and no 5-point limit on the second.
 
@@ -295,7 +291,7 @@ patch=1,EE,E001900A,extended,00565A28
 patch=1,EE,20565A28,extended,00000000
 ~~~~
 
-### Gallery freeze fix
+### Gallery Freeze Fix
 
 Stops rounds freezing on Now Loading with the gallery on.
 
@@ -350,7 +346,7 @@ patch=1,EE,205439AC,extended,10000032
 patch=1,EE,205439B0,extended,00000000
 ~~~~
 
-### Copy victory poses in replays
+### Copy Victory Poses in Replays
 
 Hole out, press Square for the replay, then hold a stick all the way as the ball drops to copy another golfer's victory pose. Needs a golfer with loyalty 5 or more. Not in rounds the computer plays.
 
@@ -1257,7 +1253,7 @@ patch=1,EE,2057DA24,extended,0C030800
 patch=1,EE,2057DA28,extended,00000000
 ~~~~
 
-## May 2004 alpha
+## May 2004 Alpha
 
 [Download SCUS-97401_235155D7.pnach](downloads/SCUS-97401_235155D7.pnach){ .md-button .md-button--primary download }
 

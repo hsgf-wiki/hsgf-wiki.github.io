@@ -4,7 +4,7 @@
 
 <p>Items marked (unconfirmed) come from Wikipedia or fan sites only.</p>
 
-## GUEST STARS AND TIE-INS
+## Guest Stars and Tie-Ins
 
 <ul>
 <li>Hot Shots Golf Fore!: Ratchet and Jak are unlockable golfers, with Clank and Daxter as caddies, in the North American and European versions.<br>
@@ -24,7 +24,7 @@ Note: Wikipedia only.<br>
 <a href="https://dengekionline.com/data/news/2004/1/15/e06b5f41a5008fb8c1919254207cd2b4.html">https://dengekionline.com/data/news/2004/1/15/e06b5f41a5008fb8c1919254207cd2b4.html</a>
 </li></ul>
 
-## REAL GOLF
+## Real Golf
 
 <ul>
 <li>Hot Shots Golf Fore!: Kawana hole 17 has a sign for the 31st Fujisankei Classic with a 6,000,000 yen hole-in-one prize. The real 31st tournament was played at Kawana on May 8-11, 2003, and hole 17 was the real prize hole.<br>
@@ -36,7 +36,7 @@ Note: Sign read from the USA disc. The real 2003 prize amount was not confirmed.
 <a href="https://worthplaying.com/article/2004/1/16/news/14705-hot-shots-golf-fore-ps2-coming-to-north-america">https://worthplaying.com/article/2004/1/16/news/14705-hot-shots-golf-fore-ps2-coming-to-north-america</a>
 </li></ul>
 
-## SALES AND RECOGNITION
+## Sales and Recognition
 
 <ul>
 <li>Minna no Golf 4: More than one million sold by January 2004.<br>
@@ -52,7 +52,7 @@ Note: Object ID 108.5962.<br>
 <a href="https://artsandculture.google.com/asset/video-game-sony-playstation-2-hot-shots-golf-fore-sony-computer-entertainment-america/tQHaWOOfwm58pw?hl=en">https://artsandculture.google.com/asset/video-game-sony-playstation-2-hot-shots-golf-fore-sony-computer-entertainment-america/tQHaWOOfwm58pw?hl=en</a>
 </li></ul>
 
-## THE SERIES SINCE THEN
+## The Series Since Then
 
 <ul>
 <li>Series: More than 14 million sold by March 2017. (unconfirmed)<br>
@@ -76,7 +76,7 @@ Note: Counted from the character table on Japanese Wikipedia.<br>
 <a href="https://ja.wikipedia.org/wiki/%E3%81%BF%E3%82%93%E3%81%AA%E3%81%AEGOLF">https://ja.wikipedia.org/wiki/%E3%81%BF%E3%82%93%E3%81%AA%E3%81%AEGOLF</a>
 </li></ul>
 
-## COMMUNITY
+## Community
 
 <ul>
 <li>Hot Shots Golf Fore!: Active leaderboards on speedrun.com; the oldest verified run is dated 2013-12-13. Best All Courses time on 2026-12-24: 1:29:26 by NawidNation.<br>
@@ -84,6 +84,6 @@ Note: Changes over time.<br>
 <a href="https://www.speedrun.com/hot_shots_golf_fore">https://www.speedrun.com/hot_shots_golf_fore</a>
 </li></ul>
 
-## LOOKED FOR, NOT FOUND
+## Looked for, Not Found
 
 <p>A film, TV show or song that mentions the game, a celebrity or athlete who says they play it, and any award or nomination for this game. If you know of one, please post it in #hsgf-archive.</p>

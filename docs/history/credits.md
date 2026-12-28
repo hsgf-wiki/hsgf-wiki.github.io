@@ -7,7 +7,7 @@
 <p class="line">The credits don't say who played who. The roles come from Behind The Voice Actors, a fan site. We checked them against the credits: every credited actor has a role, and every role below went to a credited actor.</p>
 <p class="line" style="margin-left:1em"><a href="https://www.behindthevoiceactors.com/video-games/Hot-Shots-Golf-Fore/">https://www.behindthevoiceactors.com/video-games/Hot-Shots-Golf-Fore/</a></p>
 
-## GOOD TO KNOW
+## Good to Know
 
 <ul>
 <li>Masashi Muramori is credited as producer, game designer, course design supervisor and executive producer.
@@ -25,7 +25,7 @@
 <li>All versions say some photos came from Palladium Associates and Sleeping Bear Press, and that a 3D model library by De Espona was used.
 </li></ul>
 
-## HOW THE VERSIONS DIFFER
+## How the Versions Differ
 
 <ul>
 <li>NORTH AMERICA has its own credits, with scenes from the American game. They add Sony's American staff.
@@ -43,7 +43,7 @@
 <li>THE AMERICAN BETA still has both Japanese endings, so none of the American staff are credited in it. The demo has no ending movie.
 </li></ul>
 
-## VOICE CAST: NORTH AMERICA
+## Voice Cast: North America
 
 <p class="line">Golfers</p>
 <table>
@@ -69,7 +69,7 @@
 <tr><td>Simon</td><td>Anthony Crivello</td><td>Daxter</td><td>Max Casella</td></tr>
 </table>
 
-## VOICE CAST: JAPAN
+## Voice Cast: Japan
 
 <p class="line">The character names are the ones used in our English patch.</p>
 <p class="line">Golfers</p>
@@ -96,7 +96,7 @@
 <tr><td>Ozzie</td><td>Jurota Kosugi</td><td>Pipo Monkey</td><td>none found</td></tr>
 </table>
 
-## VOICE CAST: EUROPE (ENGLISH)
+## Voice Cast: Europe (English)
 
 <p class="line">Korea uses Europe's voice files. We couldn't find the other European roles. The site puts some matching characters on one page, so Aimi, Yumi and Arthur are LIKELY.</p>
 <p class="line">Golfers</p>
@@ -116,11 +116,11 @@
 <tr><td>Yumi</td><td>Maria Darling</td><td></td><td></td></tr>
 </table>
 
-## NORTH AMERICAN CREDITS
+## North American Credits
 
 <p>In the order they appear.</p>
 
-## CLAP HANZ
+## Clap Hanz
 
 <p class="line">Producer &amp; Game Design: Masashi Muramori</p>
 <p class="line">Product Management: Takashi Muramori</p>
@@ -155,12 +155,12 @@
 <p class="line">Course Design Supervisor: Masashi Muramori</p>
 <p>Special Thanks: Yasunori Araki, Yuji Anzo, Ken'ichi Ohkawa, Yasuhiro Shibuya</p>
 
-## MUSIC &amp; SOUND EFFECTS
+## Music &amp; Sound Effects
 
 <p class="line">Music: Shingo Okumura</p>
 <p>Sound Effects: Shingo Okumura, Taichi Soejima, Musashi Nakajima, Akiko Muto (Soundbox)</p>
 
-## SONY COMPUTER ENTERTAINMENT JAPAN
+## Sony Computer Entertainment Japan
 
 <p class="line">Producer: Daisaku Ikejiri</p>
 <p class="line">Assistant Producer: Katsumoto Tatsukawa</p>
@@ -186,7 +186,7 @@
 <p class="line" style="margin-left:1em">KOKUDO CORPORATION</p>
 <p class="line" style="margin-left:1em">FUJI KANKO KAIHATSU Co., Ltd.</p>
 
-## SCEA SANTA MONICA STUDIOS
+## SCEA Santa Monica Studios
 
 <p class="line">Producer: Taku Imasaki</p>
 <p class="line">Assistant Producer: Maya Rogers</p>
@@ -200,13 +200,13 @@
 <p class="line" style="margin-left:1em">SemoLogic, Inc.</p>
 <p>Translation &amp; Localization: Y's LLC, Kazumi Imasaki</p>
 
-## SCEA AUDIO PRODUCTION GROUP
+## SCEA Audio Production Group
 
 <p class="line">Sound Design Manager: David Murrant</p>
 <p class="line">Dialog Coordinator: Greg deBeer</p>
 <p>Dialog Editor: Ellen Lurie, Erik Buensuceso</p>
 
-## VOICE PRODUCTION
+## Voice Production
 
 <p class="line">Casting and Voice Production:</p>
 <p class="line" style="margin-left:1em">Dawn Hershey, C.S.A. (Blindlight)</p>
@@ -233,13 +233,13 @@
 <p class="line">Script Writing: Blindlight</p>
 <p>Cinematics: SemoLogic, Inc.</p>
 
-## SCEA ONLINE TECHNOLOGY GROUP
+## SCEA Online Technology Group
 
 <p class="line">Director: Glen Van Datta</p>
 <p class="line">Program Manager: Erika Kato</p>
 <p>SCE-RT Engineers: Trang Ho, Baylor Triplett</p>
 
-## SCEA 1ST PARTY QUALITY ASSURANCE
+## SCEA 1st Party Quality Assurance
 
 <p class="line">Director: Michael Blackledge</p>
 <p class="line">Senior Manager: Ritchard Markelz</p>
@@ -266,7 +266,7 @@
 <p class="line" style="margin-left:1em">Olivia Totten</p>
 <p class="line" style="margin-left:1em">Aaron Ard</p>
 
-## SCEA INFORMATION TECHNOLOGY
+## SCEA Information Technology
 
 <p class="line" style="margin-left:1em">Charles Connoy, Information Technology Director</p>
 <p class="line" style="margin-left:1em">Ken Kribs, Online Games Manager</p>
@@ -280,12 +280,12 @@
 <p class="line" style="margin-left:1em">Chris Dudley, Network Engineer</p>
 <p class="line" style="margin-left:1em">Derrell Jenkins, Network Engineering Manager</p>
 
-## SCEA MARKETING
+## SCEA Marketing
 
 <p class="line">Senior Manager, Product Marketing: Susan Nourai</p>
 <p>Product Manager: Mark Valledor</p>
 
-## SPECIAL THANKS
+## Special Thanks
 
 <p class="line" style="margin-left:1em">Richard Watts (Origin Studios)</p>
 <p class="line" style="margin-left:1em">Matt Case (Blindlight)</p>
@@ -309,7 +309,7 @@
 <p class="line" style="margin-left:1em">Michael Tyau</p>
 <p class="line" style="margin-left:1em">Spouses/Significant Others and families of the development team</p>
 
-## EUROPE AND KOREA
+## Europe and Korea
 
 <p>Only the parts that aren't in the American credits. The testers are in "<a href="../../tables/credits/">credits.csv</a>".</p>
 

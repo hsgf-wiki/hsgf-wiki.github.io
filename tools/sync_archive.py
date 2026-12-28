@@ -17,6 +17,7 @@ import discoveries
 import pictures
 import text_page
 from text_page import convert
+from titles import headings, title_case
 
 DOCS = Path(__file__).resolve().parent.parent / "docs"
 
@@ -84,8 +85,7 @@ def slug(name):
 
 def title(name):
     name = name.replace("mng4", "Minna no Golf 4")
-    text = name[0].upper() + name[1:]
-    return re.sub(r"\b(hsg|vs xp)\b", lambda m: m[0].upper(), text, flags=re.I)
+    return title_case(name)
 
 
 def item(name, prefix="", kind=""):
@@ -179,7 +179,7 @@ def main():
         out.append(f"## {number} ({date})\n\n{' '.join(text)}\n")
     pages["changelog.md"] = "\n".join(out)
 
-    out = ["---\nhide: [navigation]\n---\n\n# PCSX2 codes { .toc-left }\n",
+    out = ["# PCSX2 codes\n",
            "Download the cheat file for your game, or copy single codes below.\n",
            "## How to use them\n",
            "1. Put the file in PCSX2's `cheats` folder. Keep the file name.\n"
@@ -228,7 +228,10 @@ def main():
     pages.update(discoveries.pages(read(info / "discoveries.txt"), pages.pop("guides/discoveries.md")))
 
     mods = archive / "14-mods"
-    add_text(pages, "mods/index.md", "Mods", read(mods / "how to install mods.txt"))
+    add_text(pages, "mods/how-to-install-mods.md", "How to install mods", read(mods / "how to install mods.txt"))
+    pages["mods/index.md"] = ("# Mods\n\n"
+        "- [How to Install Mods](how-to-install-mods.md): The Sly Cooper mod and the Jak and Ratchet costumes\n"
+        "- [Minna no Golf 4 English Patch](mng4-english-patch.md): The Japanese version in English\n")
     add_text(pages, "mods/mng4-english-patch.md", "Minna no Golf 4 English patch",
              read(mods / "Minna no Golf 4 English patch (beta)" / "README.txt"))
     readme = read(archive / "README.txt").split("VERSION HISTORY\n", 1)[0]
@@ -245,7 +248,7 @@ def main():
 
     for name, text in pages.items():
         if name.endswith(".md"):
-            text = discoveries.fix_links(text)
+            text = headings(discoveries.fix_links(text))
         path = DOCS / name
         path.parent.mkdir(parents=True, exist_ok=True)
         path.write_text(text, encoding="utf-8")

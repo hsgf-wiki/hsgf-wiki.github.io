@@ -1,4 +1,4 @@
-# Tournament prizes
+# Tournament Prizes
 
 
 <p class="in-short"><strong>In short:</strong> Finishing 1st in a Tournament gives you a prize draw, with something from your rank or below. It uses 38 prizes (GAME.BIN 0x6BBD40), each with a lowest stage (0-9, Rookie to King; see section <a href="../../../guides/discoveries/shop-and-stage-trials/">4</a>).</p>

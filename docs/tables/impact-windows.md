@@ -2,7 +2,7 @@
 hide: [toc]
 ---
 
-# Impact windows
+# Impact Windows
 
 [Download as CSV](../downloads/impact-windows.csv)
 

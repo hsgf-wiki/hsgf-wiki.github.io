@@ -1,9 +1,9 @@
-# AI shots, the grid, wind and impact
+# AI Shots, the Grid, Wind and Impact
 
 
 <p class="in-short"><strong>In short:</strong> The AI runs the game's shot simulation several times, then plays a shot that went in if it finds one. The aiming grid's lines are half a step, then one and a half steps, from the ball-to-pin line. That fits the 1 to 3 pattern in a player's wind estimate (0.5 m and 1.5 m). Full shots run through the game's own code give about 0.52 m and 1.57 m for one super backspin shot, from wind alone. Slope is separate.</p>
 
-## The AI's shot search
+## The AI's Shot Search
 
 <p><b class="mark sure">Confirmed in code</b> (GAME.BIN 0x5882E0), except where marked</p>
 <ul>
@@ -26,7 +26,7 @@
 <li><b class="mark maybe">Likely</b> the main reason for the perfect shots: if the real shot starts with the same random state and inputs, it should give the same result. Before a hole (game state 0), the state changes every frame (0x560054-0x560074). While setting up a shot (game state 1), no change on every frame was found, but some ground checks there can change it (0x561A28). Not every step between the AI's search and its shot was traced. The impact flags can also differ: the search uses 8 for an exact hit, while a normal exact hit shows 9. It may also miss because no try went in. EMULATOR tests support this: with perfect-impact flags (9), all 24 shots went in with the search's random state, but only 5 did with another (section <a href="../../../guides/discoveries/ai-score-plan/">12</a>).
 </li></ul>
 
-## Can players do the same?
+## Can Players Do the Same?
 
 <ul>
 <li><b class="mark maybe">Likely</b> not in normal play. The random state isn't shown, and players can't set power as exactly. A code that shows the result of a test shot might be possible, but none has been made.
@@ -48,7 +48,7 @@
 </table>
 <p class="line" style="margin-left:1em">The cup's radius is 0.07 m. These numbers only cover the random spread, before bounce, roll and slope.</p>
 
-## The aiming grid
+## The Aiming Grid
 
 <p><b class="mark sure">Confirmed in code</b> (GAME.BIN 0x56C430-0x56DCE0), except where marked. In play, a screenshot shows the pin halfway between two lines (30+ yards). The distances in metres haven't been measured.</p>
 <ul>
@@ -72,7 +72,7 @@
 <li>The green uses separate grids, so these numbers aren't for putting.
 </li></ul>
 
-## How much wind each line is worth
+## How Much Wind Each Line Is Worth
 
 <p><b class="mark maybe">Likely</b>: from running the game's shot code. The wind has been tested in play on one no-spin shot, but not with backspin.</p>
 <ul>
@@ -135,7 +135,7 @@ Examples for Louise's super backspin shot above, using K = 1:
 <li>Wind strength builds up with height, reaching full strength 20 m above the start (0x54B970). So shots that fly lower drift less, even with the same spin.
 </li></ul>
 
-## Chip-in chances
+## Chip-In Chances
 
 <p>SIMULATED, with the cup and flagstick. <b class="mark maybe">Untested</b> in play, and backspin hasn't been checked in play at all.</p>
 <ul>
@@ -187,7 +187,7 @@ about 6 percentage points. That only covers random variation, not mistakes in th
 <li>In every retest, at least 60% of the shots that went in touched the flagstick. That doesn't mean they'd all miss without it. The surface codes of the real flagstick and cup wall aren't known, and the flag's cloth isn't included.
 </li></ul>
 
-## Tested in play: one recorded shot (2026-11-29)
+## Tested in Play: One Recorded Shot (2026-11-29)
 
 <ul>
 <li>Mt. Sakura hole 1, Cup 1: Louise with Big Air and Infinity (Special club assumed), SW, full power (56), exact impact, SpinType 0, 98% lie, 92 yards from the pin and 2.1 yards uphill. The wind was 2 m at 82 degrees on the Practice menu, blowing mostly right. The debug text in the replay shows the same shot values.
@@ -214,7 +214,7 @@ about 6 percentage points. That only covers random variation, not mistakes in th
 <li>This shot showed a single music note, with SpinType 0 and a 98% lie. That fits the icon rules below: an exact impact with a 96-100% lie rolls 98-100%.
 </li></ul>
 
-## Impact icons and button pressure
+## Impact Icons and Button Pressure
 
 <p><b class="mark sure">Confirmed in code</b>, except where marked. The icon names and what players notice come from a player (2026-11-29).</p>
 <ul>

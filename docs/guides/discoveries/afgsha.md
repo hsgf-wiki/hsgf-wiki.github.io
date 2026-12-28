@@ -1,4 +1,4 @@
-# AFGSHA, the unlock-everything name
+# AFGSHA, the Unlock-Everything Name
 
 
 <p class="in-short"><strong>In short:</strong> Enter AFGSHA as your player name and the game unlocks everything.</p>

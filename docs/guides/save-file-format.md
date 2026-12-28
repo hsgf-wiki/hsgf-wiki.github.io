@@ -1,8 +1,8 @@
-# Save file format
+# Save File Format
 
 <p class="source-title">SAVE FILE FORMAT - Hot Shots Golf Fore! (North American version)</p>
 
-## QUICK ANSWER
+## Quick Answer
 
 <p>This shows where your progress is stored on the memory card. The most useful values are your HSG title (byte 73), XP (bytes 74-75) and tournament rank (byte 76).</p>
 
@@ -10,7 +10,7 @@
 
 <p>This comes from the code that builds each save (MENU.BIN 0x550DA0), compared with six real saves, which were only read. "LIKELY" means it's partly a guess. Some parts haven't been worked out.</p>
 
-## THE FILES
+## The Files
 
 <ul>
 <li>The save folder is BASCUS-97401.
@@ -20,7 +20,7 @@
 <li>The other files include the memory card icons.
 </li></ul>
 
-## WHERE THINGS ARE
+## Where Things Are
 
 <p>Byte numbers count from 0. "16-bit" and "32-bit" numbers are stored with the lowest byte first.</p>
 
@@ -54,7 +54,7 @@
 
 <p>The 11 Tournament counters (SYSTEM.BIN 0x2E43F0) were checked in all six saves. The first 10 always added up to the last one.</p>
 
-## STATES
+## States
 
 <p class="line">Items, courses and caddies use these numbers:</p>
 <table>
@@ -72,7 +72,7 @@
 <li>Item 58 (the Pinch-hit Coupon, which you buy and use up).
 </li></ul>
 
-## GOLFERS
+## Golfers
 
 <p class="line">Each golfer has one byte, with a number in each half:</p>
 <table>
@@ -86,7 +86,7 @@
 <li>In the save with the most Hard wins (22), Ratchet's and Jak's high halves are still 0. It isn't known if you can beat them on Hard.
 </li></ul>
 
-## LOYALTY: CLANK AND DAXTER START WITH 10 USES
+## Loyalty: Clank and Daxter Start With 10 Uses
 
 <p class="line">A new game sets CLANK'S AND DAXTER'S USE COUNTS TO 10 (SYSTEM.BIN 0x2E12E4-0x2E12FC).</p>
 <p class="line" style="margin-left:19em">CONFIRMED IN CODE AND IN A REAL SAVE</p>
@@ -107,7 +107,7 @@
 <li>In saves that own Clank and Daxter, theirs stay at 1, even with 33 to 121 uses. What that 1 does, and whether the menu shows them at full loyalty, isn't known.
 </li></ul>
 
-## RECORDS
+## Records
 
 <p>From byte 504, there are 14 blocks of 4,520 bytes:</p>
 <ul>
@@ -135,7 +135,7 @@
 <li>To get your course experience, count the holes where the Normal or Advanced record is below 0. Count each set of tees separately. <a href="../../guides/hsg-rank/">hsg rank.txt</a> explains what it's used for.
 </li></ul>
 
-## NOT WORKED OUT YET
+## Not Worked Out Yet
 
 <ul>
 <li>Most of the numbers in each record. They probably include drives, putts and perfect impacts.

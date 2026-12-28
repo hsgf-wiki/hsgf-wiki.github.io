@@ -1,8 +1,8 @@
-# Tournament prizes
+# Tournament Prizes
 
 <p class="source-title">TOURNAMENT PRIZES - Hot Shots Golf Fore! (North American version)</p>
 
-## QUICK ANSWER
+## Quick Answer
 
 <ul>
 <li>Finish 1ST IN A TOURNAMENT to get a prize draw.
@@ -18,7 +18,7 @@
 <li>All of this was read from the code. A project co-owner reports that these rules work in the game (2026-12-02).
 </li></ul>
 
-## ALL 38 PRIZES
+## All 38 Prizes
 
 <table>
 <tr><td>0 Rookie</td><td>Big Air Club (B-class), Turbo Spin Club (B-class), Straight Ball, Wallpaper Set 1</td></tr>
@@ -35,7 +35,7 @@
 
 <p>The prize list says Lin's costume at National Amateur, but the code gives Tiffany's instead. Why isn't known.</p>
 
-## FINISH IN THE TOP 10 TO OPEN STAGE TRIALS
+## Finish in the Top 10 to Open Stage Trials
 
 <p>Each top 10 Tournament finish adds progress, until you reach King. At 100, you can take your next Stage Trial. Passing it takes 100 off. The game's name for this progress isn't known. This is how much each finish adds at each rank:</p>
 
@@ -49,7 +49,7 @@
 <tr><td>6-10th</td><td>16</td><td>13</td><td>11</td><td>9</td><td>8</td><td>7</td><td>6</td><td>6</td><td>5</td></tr>
 </table>
 
-## TWO SPECIAL REWARDS
+## Two Special Rewards
 
 <p>These come from meeting a goal, not from the prize draw. Both can also come into stock in the shop: Mini-golf 2 at Major and Replay Cam C at World Star.</p>
 <ul>
@@ -58,7 +58,9 @@
 <li>REPLAY CAM C: chip in for par or better this round, and have a saved chip-in (par or better) on at least 4 other courses. They can be from different rounds. Any hole-out without the putter should count. This round can't be in VS Mode or mini-golf. Which modes save the chip-ins from other courses wasn't fully traced.
 </li></ul>
 
-## IN THE CODE (GAME.BIN, unless marked)
+## In the Code
+
+<p class="art">GAME.BIN, unless marked</p>
 
 <ul>
 <li>Draw: 0x67B8B0 sets the value at 0x6D1C40 to 0 for 1st place in mode 2 (Tournament). 0x662190 then calls 0x67CB50, which builds the prize list. Prizes are at 0x6BBD40.

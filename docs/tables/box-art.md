@@ -2,7 +2,7 @@
 hide: [toc]
 ---
 
-# Box art
+# Box Art
 
 [Download as CSV](../downloads/box-art.csv)
 

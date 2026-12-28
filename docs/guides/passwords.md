@@ -2,7 +2,7 @@
 
 <p class="source-title">PASSWORDS - Hot Shots Golf Fore! (North American version)</p>
 
-## QUICK ANSWER
+## Quick Answer
 
 <ul>
 <li>Enter these under Options &gt; Password. All 102 passwords are listed at the end, and in <a href="../../tables/passwords/">passwords.csv</a>.
@@ -23,7 +23,7 @@
 <li>Loyalty passwords check something about the character first, probably that you've unlocked them.
 </li></ul>
 
-## THE LOYALTY PASSWORDS
+## The Loyalty Passwords
 
 <p>There's one for each of the 24 golfers, and one for each caddie except Clank and Daxter. The game's message is "The love to &lt;name&gt; becomes deep."</p>
 <ul>
@@ -48,7 +48,7 @@
 <li>They're in hiragana and are different from the codes here. For example, the one for Aya (Phoebe's likely counterpart) is "fu-ra-wa-mo-se-shi".
 </li></ul>
 
-## HOW THIS WAS CHECKED
+## How This Was Checked
 
 <p class="line">GameRevolution's list has 70 codes. The formula below gives 67 of them exactly. The other three look like typing mistakes on that page:</p>
 <table>
@@ -62,7 +62,9 @@
 <li>GameRevolution calls two costumes "Suzuki" and "Nanako". In the game's own item list, they're Mel's and Lin's.
 </li></ul>
 
-## WHERE THE PASSWORDS COME FROM (technical)
+## Where the Passwords Come From
+
+<p class="art">Technical</p>
 
 <p>The passwords aren't stored as text. OFFMN.BIN (a program file) has a seed number, reward type and reward value for each one. When you enter a password, the game builds all the correct ones and compares them with yours.</p>
 
@@ -81,13 +83,13 @@
 <li>Other versions (Japan, Europe, Korea) may have different passwords. Their discs haven't been checked.
 </li></ul>
 
-## ALL 102 PASSWORDS
+## All 102 Passwords
 
 <ul>
 <li>= not on any of the four cheat sites checked
 </li></ul>
 
-### SPECIAL - 3
+### Special - 3
 
 <table>
 <tr><td>REZTWS</td><td>all characters can be challenged</td></tr>
@@ -95,7 +97,7 @@
 <tr><td>MKJEFQ</td><td>price-reduction sale in the shop</td></tr>
 </table>
 
-### CLUBS (put in the shop) - 14
+### Clubs (Put in the Shop) - 14
 
 <table>
 <tr><td>DLJMFZ</td><td>Big Air Club</td></tr>
@@ -114,7 +116,7 @@
 <tr><td>MCSRUK</td><td>100t Hammer Club - Special class (you need the A-class club first)</td></tr>
 </table>
 
-### BALLS (put in the shop) - 6
+### Balls (Put in the Shop) - 6
 
 <table>
 <tr><td>YFQJJI</td><td>Beginners Ball</td></tr>
@@ -125,7 +127,7 @@
 <tr><td>JAYQRK</td><td>Sidespin Ball</td></tr>
 </table>
 
-### COURSES (put in the shop) - 8
+### Courses (Put in the Shop) - 8
 
 <table>
 <tr><td>XSREHD</td><td>Aloha Beach Resort</td></tr>
@@ -138,7 +140,7 @@
 <tr><td>WVRJQS</td><td>Blue Lagoon C.C.</td></tr>
 </table>
 
-### CADDIES (put in the shop) - 7
+### Caddies (Put in the Shop) - 7
 
 <table>
 <tr><td>MZIMEL</td><td>Kayla</td></tr>
@@ -150,7 +152,7 @@
 <tr><td>WSIKIN</td><td>Daxter</td></tr>
 </table>
 
-### COSTUMES, CAPSULES AND EXTRAS (put in the shop) - 32
+### Costumes, Capsules and Extras (Put in the Shop) - 32
 
 <table>
 <tr><td>RVMIRU</td><td>Mini-golf 2</td></tr>
@@ -187,7 +189,7 @@
 <tr><td>AVIQXS</td><td>Menu Character Renee</td></tr>
 </table>
 
-### LOYALTY (raises it to full) - 32
+### Loyalty (Raises It to Full) - 32
 
 <table>
 <tr><td>YEHGCK *</td><td>Phoebe</td></tr>

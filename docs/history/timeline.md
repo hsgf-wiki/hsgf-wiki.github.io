@@ -52,17 +52,17 @@
 <tr><td>Jun 30</td><td>Europe</td><td>Online play closes (the date Sony Europe announced)</td></tr>
 </table>
 
-### NOT KNOWN
+### Not Known
 
 <p class="line" style="margin-left:1em">When online play ended in North America.</p>
 
-## ABOUT THE JUNE 30, 2008 DATE
+## About the June 30, 2008 Date
 
 <p>Many sites say the North American servers closed on June 30, 2008. We couldn't confirm it. The notice from April 2008 came from Sony Europe. Sony America told Shacknews at the time that it had "made no announcements about shutting down the servers". The American servers may have closed the same day, but we found no proof.</p>
 
 <p>Did you play online in North America around 2008? If you have a dated screenshot, a forum post or a clear memory of when it stopped working, please post it in #hsgf-archive.</p>
 
-## SOURCES
+## Sources
 
 <p class="line"><a href="https://dengekionline.com/data/news/2003/1/22/4e0041016bb758e1ba0d01e4c5a26485.html">https://dengekionline.com/data/news/2003/1/22/4e0041016bb758e1ba0d01e4c5a26485.html</a></p>
 <p class="line"><a href="https://gamedrive.jp/news/1669181041">https://gamedrive.jp/news/1669181041</a></p>

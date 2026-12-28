@@ -1,8 +1,8 @@
-# HSG rank
+# HSG Rank
 
 <p class="source-title">HOW HSG RANKS WORK - Hot Shots Golf Fore! (North American version)</p>
 
-## QUICK ANSWER: HOW TO BECOME HSG MAN
+## Quick Answer: How to Become HSG Man
 
 <p>You need all of these:</p>
 <ol>
@@ -27,7 +27,7 @@
 
 <p>The 13 courses: Mt. Sakura, Aloha Beach, Western Valley, Bagpipe Classic, United Forest, Northern Fox, Day Dream, Wild Green, Silk Road, Blue Lagoon, Fujizakura, Kawana and Samurai. Mini-golf doesn't count.</p>
 
-## ABOUT THIS FILE
+## About This File
 
 <ul>
 <li>The 16 HSG titles are separate from the tournament ranks (Rookie to King).
@@ -39,7 +39,7 @@
 <li>Anything players haven't reported is untested, unless it says otherwise. "LIKELY" means it's partly a guess.
 </li></ul>
 
-## WHAT PLAYERS FOUND FIRST
+## What Players Found First
 
 <p class="line">NAWIDNATION earned HSG Man and made a video guide (28 November 2024):</p>
 <p class="line" style="margin-left:2em"><a href="https://www.youtube.com/watch?v=LmiWkQTlY5g">https://www.youtube.com/watch?v=LmiWkQTlY5g</a></p>
@@ -78,7 +78,7 @@
 </li></ul>
 </li></ul>
 
-## CHECKED AGAINST REAL SAVES (29 November 2026)
+## Checked Against Real Saves (29 November 2026)
 
 <p>NawidNation's saves were only read, not changed. Holes were counted the way the game does it (SYSTEM.BIN 0x2E4290). <a href="../../guides/save-file-format/">save file format.txt</a> shows where each value is stored.</p>
 
@@ -112,7 +112,7 @@
 <li>All five of these HSG Man and HSG Almighty saves have all 24 golfers, so they can't show if that's needed. The HSG Man code doesn't check it.
 </li></ul>
 
-## THE TITLES
+## The Titles
 
 <p>You need this many rank points for each title:</p>
 
@@ -146,7 +146,7 @@
 <li>Memory: title 0x51BE99 (0-15), XP 0x51BE9A (16-bit, 0-300), tournament rank 0x51BE9C (0-9).
 </li></ul>
 
-## WHICH GAMES COUNT
+## Which Games Count
 
 <pre class="wrap">                       Rank points               Course experience
   Tournament           yes, from your score      yes
@@ -167,7 +167,7 @@
 <li>Quitting partway through hasn't been traced, so finish the round.
 </li></ul>
 
-## XP FROM TOURNAMENTS AND STAGE TRIALS
+## XP From Tournaments and Stage Trials
 
 <table>
 <tr><td>XP = title number + course number - your score against par</td><td>(kept between 0 and 20)</td></tr>
@@ -227,7 +227,7 @@
 
 <p>The numbers are in GAME.BIN at 0x6BBC20 (titles) and SYSTEM.BIN at 0x363870 (front tees, then back tees, then the Advanced Mode bonus, 15 values each).</p>
 
-## "YOUR ROUND QUALITY WAS ... LEVEL."
+## "Your Round Quality Was ... Level."
 
 <p>This message rates ONE ROUND. It isn't your rank. Up to HSG Mighty, it tells you if you earned XP:</p>
 
@@ -243,7 +243,7 @@
 <li>The rating (GAME.BIN 0x67C5E0) and XP formulas agreed on all 17,934 combinations of title, course number and score that were checked.
 </li></ul>
 
-## XP FROM VS MODE
+## XP From VS Mode
 
 <p class="line">If you win:</p>
 <table>
@@ -281,7 +281,7 @@
 <li>Ratchet and Jak have Hard levels on the disc, but the most complete save hasn't beaten either on Hard. Whether you can play them on Hard isn't known.
 </li></ul>
 
-### TESTED IN PLAY (2026-11-29): VS WINS GIVE XP
+### Tested in Play (2026-11-29): VS Wins Give XP
 
 <ul>
 <li>NawidNation had 19 XP at Sub-rank 1 and beat Emma by 4UP. The save then had 23 XP (4 more) and Sub-rank 2. XP was read from the save before and after.
@@ -304,7 +304,7 @@
 <li>One extra check (bit 0 of 0x51BCE8, LIKELY whether player 1 is computer-controlled) can stop a VS game from counting.
 </li></ul>
 
-## COURSE EXPERIENCE (STARS)
+## Course Experience (Stars)
 
 <p>This is the number of holes where your saved best score is UNDER PAR. It's counted separately for the front and back tees (SYSTEM.BIN 0x2E4290).</p>
 <ul>
@@ -323,7 +323,7 @@
 
 <p>"Course Experience Up" appears after a hole if you were under par and neither of those two records was already under par (GAME.BIN 0x625044). These are the same two records the HSG Man check uses. The message code doesn't check the game type itself. If it appears in a mode that doesn't save scores, that wouldn't mean the hole was saved. Where the game allows the message wasn't traced.</p>
 
-## SAVING: PLAY ONE MORE GAME AFTER YOUR LAST HOLE
+## Saving: Play One More Game After Your Last Hole
 
 <ol>
 <li value="1">The results screen checks for a new title (GAME.BIN 0x669AC8).
@@ -335,11 +335,13 @@
 
 <p>Play another Tournament, Stage Trial or VS game that counts. Even 0 XP or a lost VS game should work.</p>
 
-## TESTS YOU CAN TRY
+## Tests You Can Try
 
 <p>Please post your results in #hsgf-archive. Back up your memory card first.</p>
 
-### THE ONE-MORE-GAME TEST (nobody has tried it for this archive yet)
+### The One-More-Game Test
+
+<p class="art">Nobody has tried it for this archive yet</p>
 
 <p class="line" style="margin-left:1em">You need an HSG Almighty save with 300 XP, King and all 450 holes.</p>
 <ol>
@@ -351,15 +353,17 @@
 </li></ol>
 <p class="line" style="margin-left:1em">By the code, you should become HSG Man, EVEN IF YOU LOSE. A loss is the stronger test, because it should give 0 XP. This tests if one more game is enough, not why it's needed.</p>
 
-### THE SAVING ORDER TEST
+### The Saving Order Test
 
 <p class="line" style="margin-left:1em">Get to HSG Almighty with 300 XP, King and one hole left. Finish that hole in a Tournament or Stage Trial. See if you become HSG Man after that round or after the next game that counts.</p>
 
-### THE TOURNAMENT XP TEST (if you aren't HSG Man)
+### The Tournament XP Test
+
+<p class="art">If you aren't HSG Man</p>
 
 <p class="line" style="margin-left:1em">Write down your title, course, tees, mode and score, and your XP before and after a Tournament. Compare the change with the formula.</p>
 
-### HOW TO READ YOUR XP
+### How to Read Your XP
 
 <ul>
 <li>From a memory card: open save1 to save5 in BASCUS-97401. Byte 73 is your title (0-15), bytes 74-75 are your XP (low byte first) and byte 76 is your tournament rank (0-9). Bytes count from 0 (MENU.BIN 0x550DA0). In both saves checked after normal play, the title matched the XP: 52 XP was Sub-rank 3 and 23 XP was Sub-rank 2. ONLY READ THE SAVE. Don't edit it, because it has a check value.
@@ -369,7 +373,7 @@
 <li>Values changed with cheats, or from someone else's save, don't test how you earned the title. You can still use someone else's save for the one-more-game test, but say so when you post your result.
 </li></ul>
 
-## CAN YOU CHANGE THE NAME OF A RANK?
+## Can You Change the Name of a Rank?
 
 <p>Not by editing the save. It only stores a title number from 0 to 15, not the name.</p>
 <ul>
@@ -378,7 +382,7 @@
 <li>Some results messages use typed names from SYSTEM.BIN (pointers at 0x32BD50). Changing those won't change the Status screen. For HSG Man, the only offline use found is the promotion message, because round quality stops at HSG Almighty.
 </li></ul>
 
-## NOT KNOWN YET
+## Not Known Yet
 
 <ul>
 <li>What game type 7 is, and how online games affect your rank.

@@ -2,7 +2,7 @@
 hide: [toc]
 ---
 
-# Score records
+# Score Records
 
 [Download as CSV](../downloads/score-records.csv)
 

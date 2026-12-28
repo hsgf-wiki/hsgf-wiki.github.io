@@ -1,4 +1,4 @@
-# European timing (PAL)
+# European Timing (PAL)
 
 
 <p>Compared with Everybody's Golf (Europe, SCES-52582; matches Redump). <b class="mark sure">Confirmed in code</b>, <b class="mark maybe">Untested</b> in play. The European GAME.BIN loads at 0x549900 instead of 0x53CD80, so its addresses are different. Addresses below are North American unless marked EU.</p>
@@ -9,7 +9,7 @@
 <li>Every call that sets the video mode passes PAL (3) in the European version and NTSC (2) in the North American one (SYSTEM.BIN and MOVIE.BIN). No 60 Hz option was found in the code or the menu text.
 </li></ul>
 
-## The swing meter is 20% slower in real time
+## The Swing Meter Is 20% Slower in Real Time
 
 <ul>
 <li>The meter moves the same amount per frame in both versions: +1 step going up, -1 going down, and +0.5 for club kind 13 (0x648DAC, 0x648E50, 0x648E2C; EU 0x657594, 0x657638, 0x657614).
@@ -19,7 +19,7 @@
 <li>So the timing isn't read faster than the frame rate. The windows are counted in frames, and PAL frames are longer. This fits players' feeling that the PAL version is easier. <b class="mark maybe">Likely</b>: one meter update per frame (it fits the physics change below).
 </li></ul>
 
-## The physics were adjusted to match
+## The Physics Were Adjusted to Match
 
 <ul>
 <li>The ball moves the same distance per second in both versions. The time step is 1/60 s in the North American version and 1/50 s in the European one (x1.2, near 0x54AB04). Gravity-type values in flight (0x54B624, 0x54B638, 0x54B7C4) and in bounces (0x54D2FC) are x1.44, which is 1.2 x 1.2.
@@ -29,7 +29,7 @@
 <li><b class="mark open">Open</b>: air drag (0x5514F0) wasn't found in the European code, so it isn't checked.
 </li></ul>
 
-## Other differences in the meter code
+## Other Differences in the Meter Code
 
 <ul>
 <li>Two button checks are swapped (bits 0x20 and 0x40, and button numbers 5 and 6). <b class="mark maybe">Likely</b> X and O. Unverified.

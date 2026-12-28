@@ -2,7 +2,7 @@
 hide: [toc]
 ---
 
-# Shop prices
+# Shop Prices
 
 [Download as CSV](../downloads/shop-prices.csv)
 

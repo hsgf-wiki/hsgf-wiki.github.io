@@ -2,7 +2,7 @@
 hide: [toc]
 ---
 
-# VS XP table
+# VS XP Table
 
 [Download as CSV](../downloads/vs-xp-table.csv)
 
