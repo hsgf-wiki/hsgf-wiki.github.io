@@ -68,7 +68,7 @@ body { background: var(--back) repeating-linear-gradient(135deg, var(--stripe) 0
 
 /* Panels and pictures */
 .md-typeset .hero { border-radius: .3rem; border: 1px solid #0e4a2c; box-shadow: inset 0 0 0 2px #ffffff59; }
-.md-typeset .hero h1 { margin-bottom: .6rem; padding: 0; font: 700 1.9em/1.15 var(--head); color: #fff; background: none; border: 0; text-shadow: 2px 2px #06281a; }
+.md-typeset .hero h1 { max-width: none; margin-bottom: .6rem; padding: 0; font: 2.1em/1.2 Signpost, var(--head); color: #fff; background: none; border: 0; text-shadow: -2px -1px #3b3b3b, -2px 0px #3b3b3b, -2px 1px #3b3b3b, -1px -2px #3b3b3b, -1px -1px #3b3b3b, -1px 0px #3b3b3b, -1px 1px #3b3b3b, -1px 2px #3b3b3b, 0px -2px #3b3b3b, 0px -1px #3b3b3b, 0px 1px #3b3b3b, 0px 2px #3b3b3b, 1px -2px #3b3b3b, 1px -1px #3b3b3b, 1px 0px #3b3b3b, 1px 1px #3b3b3b, 1px 2px #3b3b3b, 2px -1px #3b3b3b, 2px 0px #3b3b3b, 2px 1px #3b3b3b, 0 4px 1px #111, 1px 4px 1px #111, -1px 4px 1px #111; }
 .md-typeset .hero .new { display: inline-block; margin-right: .3rem; padding: 0 .3rem; font: 700 .6rem/1.5 var(--head); color: #3d2a00; background: var(--gold); border: 1px solid #7a5200; box-shadow: inset 1px 1px #fff; }
 .md-typeset .card, .md-typeset .grid.cards > ul > li { border: 1px solid var(--frame); border-radius: .2rem; background: var(--page); box-shadow: 2px 2px #0000001f; }
 .md-typeset .grid.cards > ul { gap: .7rem; }
