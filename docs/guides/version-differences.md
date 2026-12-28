@@ -41,12 +41,8 @@
 
 <table>
 <tr><td>Japan</td><td>Aya, Kazuma, Purin, Musashi, Sakura, Garuda, Bronson, Doggie, Marion, Falcon, Nina, Z, Suzuki, Hitomi, Sylvia, Leila, Cougar, Vader, Nanako, Gonzou, Shark, Gloria, Rin, Rose</td></tr>
-</table>
-<p class="line">North America Phoebe, Mike, Emma, Sam, Misaki, Brad, Chaos, Regis, Maya, Falcon, Renee, Z, Mel, Allan,</p>
-<table>
-<tr><td></td><td>Tiffany, Kamala, Toni, T-Bone, Lin, Louise, Zeus, Hubert, Ratchet, Jak</td></tr>
-<tr><td>Europe and</td><td>Aya, Kazuma, Prin, Musashi, Sakura, Garuda, Chaos, Doggy, Marion, Falcon, Nina, Z, Suzuki,</td></tr>
-<tr><td>Korea</td><td>Jak, Ratchet, Layla, Cougar, Vader, Billie, Gonzo, Shark, Gloria, Lin, Rose</td></tr>
+<tr><td>North America</td><td>Phoebe, Mike, Emma, Sam, Misaki, Brad, Chaos, Regis, Maya, Falcon, Renee, Z, Mel, Allan, Tiffany, Kamala, Toni, T-Bone, Lin, Louise, Zeus, Hubert, Ratchet, Jak</td></tr>
+<tr><td>Europe and Korea</td><td>Aya, Kazuma, Prin, Musashi, Sakura, Garuda, Chaos, Doggy, Marion, Falcon, Nina, Z, Suzuki, Jak, Ratchet, Layla, Cougar, Vader, Billie, Gonzo, Shark, Gloria, Lin, Rose</td></tr>
 </table>
 
 <ul>
@@ -64,9 +60,8 @@
 <table>
 <tr><td>Japan</td><td>Mari, Aimi, Yumippe, Sean, Ozzie, Sandy, Gantetsu, Butch, Obaa, Pipo Monkey</td></tr>
 <tr><td>North America</td><td>Amy, Bertha, Kayla, Greg, Simon, Sophie, Kaz, Mochi, Clank, Daxter</td></tr>
-<tr><td>Europe and</td><td>Mari, Aimi, Yumi, Sean, Simon, Sandy, Arthur, Daxter, Clank, Pipo Monkey</td></tr>
+<tr><td>Europe and Korea</td><td>Mari, Aimi, Yumi, Sean, Simon, Sandy, Arthur, Daxter, Clank, Pipo Monkey</td></tr>
 </table>
-<p>Korea</p>
 
 <ul>
 <li>Europe took out Butch the dog and Obaa to make room for Daxter and Clank.

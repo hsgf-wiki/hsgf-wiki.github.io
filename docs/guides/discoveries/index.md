@@ -1,0 +1,35 @@
+---
+hide: [toc]
+---
+
+# Discoveries
+
+Secrets and hidden rules found by reading the North American game's program files. Find your question, then open its page for the details.
+
+## Secrets and unlocks
+
+<table class="answers"><tr><th>Question</th><th>Answer</th><th>How sure</th></tr><tr><td><a href="afgsha/">How do I unlock everything?</a></td><td>Enter <strong>AFGSHA</strong> as your player name. Use a spare memory card, because there may be no way to undo it.</td><td><b class="mark sure">Tested in play</b></td></tr><tr><td><a href="special-rewards/">How do I get Mochi?</a></td><td>Chip in for birdie or better twice in one round.</td><td><b class="mark sure">Tested in play</b></td></tr><tr><td><a href="special-rewards/">How do I get the capsules?</a></td><td>Beat a set score on certain courses, such as 7 under on Blue Lagoon.</td><td><b class="mark sure">Tested in play</b></td></tr><tr><td><a href="special-rewards/">How do I get Kawana?</a></td><td>Play 10 rounds on any course. Training and multiplayer don't count.</td><td><b class="mark sure">Tested in play</b></td></tr><tr><td><a href="special-rewards/">How do I get Mini Golf 2?</a></td><td>Score 120 or more in one minigolf round.</td><td><b class="mark sure">Tested in play</b></td></tr><tr><td><a href="shop-and-stage-trials/">How do I get the other courses?</a></td><td>Pass Stage Trials. The first eight each give you a course.</td><td><b class="mark code">Read from the code</b></td></tr><tr><td><a href="shop-and-stage-trials/">How do I get mirrored courses and back tees?</a></td><td>Get 10 holes under par for the mirrored course, then 15 for the back tees. Samurai needs 5 and 9.</td><td><b class="mark sure">Tested in play</b></td></tr><tr><td><a href="prizes/">What does winning a Tournament give me?</a></td><td>A draw for one of 38 prizes, from your rank or below. You only get things you don't own.</td><td><b class="mark sure">Tested in play</b></td></tr><tr><td><a href="password-search/">Are there more hidden passwords?</a></td><td>None were found besides the 102 known ones.</td><td><b class="mark code">Read from the code</b></td></tr></table>
+
+**Pages:** [AFGSHA, the unlock-everything name](afgsha.md) · [Tournament prizes](prizes.md) · [Special rewards, Mochi and capsules](special-rewards.md) · [Shop, Stage Trials and course awards](shop-and-stage-trials.md) · [Beginners and Everybody's Clubs](beginners-and-everybodys-clubs.md) · [The search for more passwords](password-search.md)
+
+## Playing better
+
+<table class="answers"><tr><th>Question</th><th>Answer</th><th>How sure</th></tr><tr><td><a href="points/">How many points is a chip-in worth?</a></td><td>Up to 300, from 260 yards or more. It has to be for birdie or better.</td><td><b class="mark code">Read from the code</b></td></tr><tr><td><a href="points/">What are water bounces worth?</a></td><td>20, 40, 60, 80 and 80 points for up to five bounces.</td><td><b class="mark code">Read from the code</b></td></tr><tr><td><a href="pin-flag-and-homing-shots/">How do I hit a rising ball?</a></td><td>Hit the pole with super or ultra topspin and an exact impact.</td><td><b class="mark code">Read from the code</b></td></tr><tr><td><a href="pin-flag-and-homing-shots/">How do I hit a homing ball?</a></td><td>Hit the pole with backspin of +7 or more. It can still miss.</td><td><b class="mark code">Read from the code</b></td></tr><tr><td><a href="pin-flag-and-homing-shots/">Which way does the flag point?</a></td><td>The way the wind is blowing.</td><td><b class="mark code">Read from the code</b></td></tr><tr><td><a href="near-hole-voice-line/">Which voice line means it's in, or very close?</a></td><td>Each golfer has one, listed on that page. The ball will stop within 1.64 feet of the middle of the hole.</td><td><b class="mark sure">Tested in play</b></td></tr><tr><td><a href="shot-cameras/">Can the camera give the result away?</a></td><td>Yes, after you skip a shot. Some camera angles are only used for a miss.</td><td><b class="mark code">Read from the code</b></td></tr><tr><td><a href="caddies-and-costumes/">Do caddies or costumes help?</a></td><td>No effect was found. Only golfer loyalty helps: full loyalty gives better control and 4 more power shots.</td><td><b class="mark sure">Tested in play</b></td></tr><tr><td><a href="ai-shots-and-the-grid/">How far apart are the aiming grid's lines?</a></td><td>The first line is half a step from the ball-to-pin line, and the next is one and a half.</td><td><b class="mark code">Read from the code</b></td></tr><tr><td><a href="ai-shots-and-the-grid/">How do CPU players hole so many shots?</a></td><td>They try the shot in secret several times, then play one that went in if they find it.</td><td><b class="mark code">Read from the code</b></td></tr><tr><td><a href="ai-score-plan/">What score do CPU players aim for?</a></td><td>It depends on the golfer. Hard Z has the lowest plan, at 19 under.</td><td><b class="mark code">Read from the code</b></td></tr></table>
+
+**Pages:** [Points and water bounces](points.md) · [Pin, flag, rising and homing shots](pin-flag-and-homing-shots.md) · [The near-hole voice line](near-hole-voice-line.md) · [Shot cameras](shot-cameras.md) · [Do caddies or costumes help?](caddies-and-costumes.md) · [AI shots, the grid, wind and impact](ai-shots-and-the-grid.md) · [The AI's score plan](ai-score-plan.md)
+
+## Hidden in the game
+
+<table class="answers"><tr><th>Question</th><th>Answer</th><th>How sure</th></tr><tr><td><a href="developer-menu/">Is there a reset button combination?</a></td><td>L1 + L2 + R1 + R2 + Select + Start. Save first.</td><td><b class="mark sure">Tested in play</b></td></tr><tr><td><a href="developer-menu/">Is there a developer menu?</a></td><td>Yes. A cheat code opens it, with sound, character and shot tests.</td><td><b class="mark sure">Tested in play</b></td></tr><tr><td><a href="betting-modes/">What are the unused betting modes?</a></td><td>Five bets still have scoring code, but nothing was found that lets you turn them on.</td><td><b class="mark code">Read from the code</b></td></tr></table>
+
+**Pages:** [Reset buttons and developer menu](developer-menu.md) · [Unused betting modes](betting-modes.md)
+
+## Other versions
+
+<table class="answers"><tr><th>Question</th><th>Answer</th><th>How sure</th></tr><tr><td><a href="pal-timing/">Is the European version easier?</a></td><td>Its swing meter is 20% slower, so you have more time to hit the impact zone.</td><td><b class="mark code">Read from the code</b></td></tr><tr><td><a href="japanese-national-tournament/">What is the empty menu slot in Japan's version?</a></td><td>A National Tournament mode opened with passwords. It works offline, and we can make new passwords.</td><td><b class="mark sure">Tested in play</b></td></tr></table>
+
+**Pages:** [European timing (PAL)](pal-timing.md) · [Japan's National Tournament mode](japanese-national-tournament.md)
+
+## Still unknown
+
+The [open questions](open-questions.md) page lists what's done and what nobody has worked out yet.

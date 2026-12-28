@@ -1,6 +1,6 @@
 # Hot Shots Golf Fore! Wiki
 
-By **Nawid** and **GreatSymphonia**. See [credits](docs/credits.md).
+By **NawidOnline** and **GreatSymphonia**. See [credits](docs/credits.md).
 
 ## Updating from a new archive version
 
@@ -19,6 +19,29 @@ It stops without writing anything if:
 - a cheat file has a code that isn't on its approved list,
 - a word from a guide would be lost or added, or
 - the README's version line and newest history entry disagree.
+
+## Pictures and caddie lines
+
+The small pictures in `docs/assets/img` come from the archive. To remake them:
+
+    nix shell nixpkgs#imagemagick -c tools/make_pictures.sh "<archive folder>"
+
+    nix shell nixpkgs#imagemagick -c tools/make_maps.sh "<archive folder>"
+
+`tools/make_cast.sh` makes the golfer and caddie close-ups. It says how to run it.
+`docs/assets/icon.png` is the Mel icon from the Windows version.
+
+`tools/pictures.py` says which page each one goes on.
+`tools/discoveries.py` splits discoveries.txt into pages and holds the quick answers.
+A phrase from the archive backs each answer; if it's gone, the sync stops.
+
+The caddie lines are in `data/caddie-lines.json`. Correct a line there, then
+run the sync again. The old "caddie dialogue trees" text file isn't used.
+
+## Records the archive doesn't have yet
+
+Add them to `EXTRA_RECORDS` in `tools/sync_archive.py`. Each one is skipped once
+its video is in the archive's records.txt.
 
 ## Preview
 

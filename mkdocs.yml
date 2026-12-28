@@ -3,9 +3,9 @@ site_description: How Hot Shots Golf Fore! (PS2) works, with codes, tables, reco
 theme:
   name: material
   font: false
-  logo: assets/logo.svg
-  favicon: assets/logo.svg
-  features: [navigation.tabs, navigation.tabs.sticky, navigation.indexes, navigation.sections, navigation.top, navigation.footer, toc.follow, search.suggest, search.highlight, content.code.copy]
+  logo: assets/icon.png
+  favicon: assets/icon.png
+  features: [navigation.tabs, navigation.tabs.sticky, navigation.indexes, navigation.sections, navigation.top, navigation.footer, toc.follow, search.suggest, search.highlight, content.code.copy, content.tabs.link]
   palette:
     - media: "(prefers-color-scheme: light)"
       scheme: default
@@ -17,10 +17,31 @@ theme:
       primary: custom
       accent: custom
       toggle: {icon: material/weather-sunny, name: Light mode}
-extra_css: [extra.css]
+extra_css: [extra.css, retro.css]
 extra_javascript: [assets/tables.js]
 nav:
   - Home: index.md
+  - The game:
+      - game/index.md
+      - Golfers: game/golfers.md
+      - Caddies: game/caddies.md
+      - Courses:
+          - game/courses/index.md
+          - Mt. Sakura: game/courses/mt-sakura.md
+          - Aloha Beach Resort: game/courses/aloha-beach-resort.md
+          - Western Valley: game/courses/western-valley.md
+          - Bagpipe Classic: game/courses/bagpipe-classic.md
+          - United Forest: game/courses/united-forest.md
+          - Northern Fox: game/courses/northern-fox.md
+          - Day Dream: game/courses/day-dream.md
+          - Wild Green: game/courses/wild-green.md
+          - Silk Road Classic: game/courses/silk-road-classic.md
+          - Blue Lagoon: game/courses/blue-lagoon.md
+          - Fujizakura: game/courses/fujizakura.md
+          - Kawana Hotel: game/courses/kawana-hotel.md
+          - Samurai Golf Club: game/courses/samurai-golf-club.md
+          - Mini Golf 1: game/courses/mini-golf-1.md
+          - Mini Golf 2: game/courses/mini-golf-2.md
   - Guides:
       - guides/index.md
       - Playing:
@@ -33,7 +54,26 @@ nav:
           - Passwords: guides/passwords.md
           - Tournament prizes: guides/tournament-prizes.md
       - Inside the game:
-          - Discoveries: guides/discoveries.md
+          - Discoveries:
+              - guides/discoveries/index.md
+              - "AFGSHA, the unlock-everything name": guides/discoveries/afgsha.md
+              - "Tournament prizes": guides/discoveries/prizes.md
+              - "Special rewards, Mochi and capsules": guides/discoveries/special-rewards.md
+              - "Shop, Stage Trials and course awards": guides/discoveries/shop-and-stage-trials.md
+              - "Beginners and Everybody's Clubs": guides/discoveries/beginners-and-everybodys-clubs.md
+              - "The search for more passwords": guides/discoveries/password-search.md
+              - "Points and water bounces": guides/discoveries/points.md
+              - "Pin, flag, rising and homing shots": guides/discoveries/pin-flag-and-homing-shots.md
+              - "The near-hole voice line": guides/discoveries/near-hole-voice-line.md
+              - "Shot cameras": guides/discoveries/shot-cameras.md
+              - "Do caddies or costumes help?": guides/discoveries/caddies-and-costumes.md
+              - "AI shots, the grid, wind and impact": guides/discoveries/ai-shots-and-the-grid.md
+              - "The AI's score plan": guides/discoveries/ai-score-plan.md
+              - "Reset buttons and developer menu": guides/discoveries/developer-menu.md
+              - "Unused betting modes": guides/discoveries/betting-modes.md
+              - "European timing (PAL)": guides/discoveries/pal-timing.md
+              - "Japan's National Tournament mode": guides/discoveries/japanese-national-tournament.md
+              - Open questions: guides/discoveries/open-questions.md
           - Save file format: guides/save-file-format.md
           - Unused content: guides/unused-content.md
       - Versions:
@@ -80,8 +120,9 @@ markdown_extensions:
   - attr_list
   - md_in_html
   - pymdownx.superfences
+  - pymdownx.tabbed: {alternate_style: true}
   - pymdownx.highlight
   - toc: {permalink: true}
 validation:
-  nav: {omitted_files: warn}
+  nav: {omitted_files: info}
   links: {anchors: warn}

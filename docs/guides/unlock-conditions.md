@@ -68,7 +68,7 @@ Blue Lagoon &gt; Bagpipe Classic &gt; Wild Green &gt; United Forest &gt; Day Dre
 <li>PASSWORDS can also put many items in stock (see <a href="../../guides/passwords/">passwords.txt</a>).
 </li></ul>
 
-<p>Section 4 of <a href="../../guides/discoveries/">discoveries.txt</a> has each item's rule. xb-tools\shop_stock.py reads them from the disc.</p>
+<p>Section 4 of <a href="../../guides/discoveries/shop-and-stage-trials/">discoveries.txt</a> has each item's rule. xb-tools\shop_stock.py reads them from the disc.</p>
 
 ## STAGE TRIALS GIVE YOU COURSES (read from the code; names and rules from a player)
 

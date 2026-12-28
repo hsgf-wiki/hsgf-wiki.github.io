@@ -1,0 +1,84 @@
+course,course name,hole,par,model,x,y,z,yaw (radians)
+1,Mt. Sakura C.C,1,4,board,-11.4,3.7,-26.2,0.34
+1,Mt. Sakura C.C,2,3,hio,-0.4,5.2,-182.4,0.00
+1,Mt. Sakura C.C,7,3,hio,1.6,12.8,-177.1,0.00
+1,Mt. Sakura C.C,13,3,hio,-6.9,1.0,-9.4,0.00
+1,Mt. Sakura C.C,16,3,hio,8.2,3.2,-11.1,0.00
+1,Mt. Sakura C.C,18,4,board,22.8,15.0,-283.9,-1.27
+2,Aloha Beach Resort G.C,1,4,board,22.6,7.4,-42.0,-0.45
+2,Aloha Beach Resort G.C,2,3,hio,8.1,3.3,-13.1,0.00
+2,Aloha Beach Resort G.C,9,3,hio,50.8,21.0,-168.9,0.00
+2,Aloha Beach Resort G.C,13,3,hio,8.6,5.2,-36.8,-0.42
+2,Aloha Beach Resort G.C,17,3,hio,-7.2,23.6,-148.0,0.00
+2,Aloha Beach Resort G.C,18,4,board,-50.9,13.4,-290.7,1.50
+3,Western Valley C.C,1,4,board,10.1,7.1,-51.8,-0.38
+3,Western Valley C.C,2,3,hio,-28.4,14.8,-178.3,-0.08
+3,Western Valley C.C,7,3,hio,-2.6,1.0,-20.0,0.00
+3,Western Valley C.C,13,3,hio,-41.8,19.4,-152.1,0.22
+3,Western Valley C.C,16,3,hio,-16.4,23.2,-191.4,0.00
+3,Western Valley C.C,18,5,board,211.4,2.2,-437.7,-0.96
+4,Bagpipe Classic,1,4,board,21.1,6.9,-61.4,-0.51
+4,Bagpipe Classic,4,3,hio,8.0,1.3,-8.5,0.00
+4,Bagpipe Classic,7,3,hio,-2.7,11.0,-221.9,0.00
+4,Bagpipe Classic,13,3,hio,8.2,2.2,-9.3,0.00
+4,Bagpipe Classic,15,3,hio,8.1,2.6,-15.3,0.00
+4,Bagpipe Classic,18,4,board,-71.3,4.7,-382.6,0.28
+5,United Forest G.C,1,4,board,12.0,0.9,-31.8,-0.51
+5,United Forest G.C,4,3,hio,4.9,1.7,-11.5,0.00
+5,United Forest G.C,6,3,hio,9.2,1.6,-16.1,0.00
+5,United Forest G.C,12,3,hio,-9.1,3.1,-21.9,0.00
+5,United Forest G.C,16,3,hio,-39.7,21.0,-187.4,0.80
+5,United Forest G.C,18,5,board,9.0,19.8,-517.3,-0.12
+6,Northern Fox C.C,1,4,board,5.7,4.9,-44.4,0.25
+6,Northern Fox C.C,4,3,hio,-6.4,1.8,-12.2,-0.04
+6,Northern Fox C.C,6,3,hio,13.1,1.8,-20.5,0.00
+6,Northern Fox C.C,11,3,hio,-12.8,10.5,-98.5,0.00
+6,Northern Fox C.C,15,3,hio,8.9,-0.0,-34.2,0.00
+6,Northern Fox C.C,18,5,board,-114.3,15.0,-461.0,0.05
+7,Day Dream G.C,1,4,board,-20.1,5.0,-28.6,0.47
+7,Day Dream G.C,3,3,hio,13.4,1.8,-39.4,-0.69
+7,Day Dream G.C,7,3,hio,-0.5,15.7,-113.7,0.00
+7,Day Dream G.C,11,3,hio,14.3,8.8,-154.6,-0.79
+7,Day Dream G.C,16,3,hio,-40.2,8.8,-232.6,0.00
+7,Day Dream G.C,18,5,board,-5.4,5.2,-451.0,0.05
+8,Wild Green C.C,1,4,board,13.4,4.2,-38.6,-0.52
+8,Wild Green C.C,2,3,hio,12.4,1.4,-4.1,-0.88
+8,Wild Green C.C,5,4,hio,13.1,1.5,-4.5,-1.09
+8,Wild Green C.C,6,3,hio,3.3,2.0,-30.9,-0.44
+8,Wild Green C.C,8,4,hio,8.2,1.0,-8.9,-0.87
+8,Wild Green C.C,12,3,hio,55.9,16.9,-129.0,-0.34
+8,Wild Green C.C,17,3,hio,14.4,1.8,-41.3,-0.32
+8,Wild Green C.C,18,5,board,92.5,-2.1,-480.1,-1.16
+9,Silk Road Classic,1,4,board,8.0,9.1,-91.8,-0.43
+9,Silk Road Classic,2,3,hio,20.6,10.5,-169.5,-0.74
+9,Silk Road Classic,9,3,hio,36.8,16.6,-175.4,0.00
+9,Silk Road Classic,12,3,hio,-4.3,-13.1,-159.5,0.00
+9,Silk Road Classic,17,3,hio,9.5,21.0,-233.3,-0.20
+9,Silk Road Classic,18,4,board,-6.4,18.0,-367.3,-0.52
+10,Blue Lagoon C.C,1,4,board,10.8,5.1,-304.5,-0.34
+10,Blue Lagoon C.C,2,3,hio,4.5,11.1,-75.2,0.14
+10,Blue Lagoon C.C,9,3,hio,41.0,-5.4,-212.1,-0.10
+10,Blue Lagoon C.C,13,3,hio,35.4,18.6,-225.8,0.10
+10,Blue Lagoon C.C,17,3,hio,-33.9,12.3,-159.1,0.26
+10,Blue Lagoon C.C,18,5,board,-14.4,24.3,-489.2,0.00
+11,Fujizakura C.C,2,3,hio,28.5,13.8,-184.3,-0.26
+11,Fujizakura C.C,4,3,hio,18.0,2.7,-81.4,-0.42
+11,Fujizakura C.C,7,3,hio,-26.2,-0.6,-70.2,0.52
+11,Fujizakura C.C,13,3,hio,30.4,-4.0,-128.6,-0.52
+11,Fujizakura C.C,16,3,hio,-22.1,11.4,-198.8,0.01
+12,Kawana Hotel G.C,6,3,hio,-63.7,19.2,-174.3,0.62
+12,Kawana Hotel G.C,9,3,hio,-15.7,-1.9,-159.5,0.00
+12,Kawana Hotel G.C,11,3,hio,-20.5,-0.2,-72.0,0.45
+12,Kawana Hotel G.C,17,3,board,0.7,-0.2,22.7,-2.39
+12,Kawana Hotel G.C,17,3,hio,-5.5,1.1,-94.6,-0.17
+13,Samurai Golf Club,1,3,hio,-15.9,10.0,-74.8,0.00
+13,Samurai Golf Club,1,3,board,13.8,10.1,-101.5,-0.69
+13,Samurai Golf Club,2,3,hio,-9.2,7.6,-105.1,0.19
+13,Samurai Golf Club,3,3,hio,7.0,-8.0,-182.0,-0.10
+13,Samurai Golf Club,4,3,hio,-17.0,10.0,-103.8,0.38
+13,Samurai Golf Club,5,3,hio,-17.4,-9.4,-75.7,0.09
+13,Samurai Golf Club,6,3,hio,-9.2,8.3,-42.1,0.24
+13,Samurai Golf Club,7,3,hio,3.1,7.5,-77.1,0.00
+13,Samurai Golf Club,8,3,hio,-6.7,1.7,-38.9,0.18
+13,Samurai Golf Club,9,3,hio,6.6,15.2,-71.6,0.00
+13,Samurai Golf Club,9,3,board,-16.3,16.8,-112.5,1.63

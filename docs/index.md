@@ -8,10 +8,21 @@ hide: [navigation, toc]
 
 How the 2004 PlayStation 2 golf game works, with codes, records and history. It's *Minna no Golf 4* in Japan and *Everybody's Golf* in Europe.
 
-Latest: <!-- latest -->[Archive 1.5, Dec 25, 2026](changelog.md)<!-- /latest -->
+<span class="new">NEW</span> <!-- latest -->[Archive 1.5, Dec 25, 2026](changelog.md)<!-- /latest -->
 
-![](assets/logo.svg)
+<div class="cast">
+<img src="assets/img/golfers/us-phoebe.webp" alt="Phoebe">
+<img src="assets/img/caddies/us-kayla.webp" alt="Kayla">
+<img src="assets/img/golfers/jp-aya.webp" alt="Aya">
+<img src="assets/img/golfers/us-ratchet.webp" alt="Ratchet">
+</div>
 
+</div>
+
+<div class="cards tiles">
+<a class="card" href="game/courses/"><img src="assets/img/courses/02.webp" alt=""><strong>Courses</strong></a>
+<a class="card" href="game/golfers/"><img src="assets/img/courses/08.webp" alt=""><img class="who" src="assets/img/golfers/us-mel.webp" alt=""><strong>Golfers</strong></a>
+<a class="card" href="game/caddies/"><img src="assets/img/courses/09.webp" alt=""><img class="who" src="assets/img/caddies/us-daxter.webp" alt=""><strong>Caddies</strong></a>
 </div>
 
 <div class="grid cards" markdown>
@@ -42,6 +53,6 @@ Latest: <!-- latest -->[Archive 1.5, Dec 25, 2026](changelog.md)<!-- /latest -->
 
 </div>
 
-Made by Nawid and GreatSymphonia. See the [wiki credits](credits.md).
+Made by NawidOnline and GreatSymphonia. See the [wiki credits](credits.md).
 
 This is a fan project, not affiliated with Sony or Clap Hanz. It doesn't include the game.

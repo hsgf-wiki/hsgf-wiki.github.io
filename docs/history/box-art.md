@@ -1,5 +1,7 @@
 # Box art
 
+<div class="pictures"><figure><img src="../../assets/img/misc/cover-usa-greatest-hits.webp" alt="Greatest Hits cover with Mel stepping onto the green" loading="lazy"><figcaption>North America (Greatest Hits)</figcaption></figure><figure><img src="../../assets/img/misc/cover-japan.webp" alt="Japanese cover with Aya swinging a club" loading="lazy"><figcaption>Japan</figcaption></figure><figure><img src="../../assets/img/misc/cover-europe.webp" alt="European cover with a golfer in sunglasses mid-swing" loading="lazy"><figcaption>Europe</figcaption></figure></div>
+
 <p class="source-title">HOT SHOTS GOLF FORE! - BOX ART AND PRINT ADS</p>
 
 <p>The covers from each region and the one magazine ad we found, checked on December 24, 2026. The links go to the best scans we could find. "<a href="../../tables/box-art/">box art.csv</a>" has them all in a table, with serial numbers and barcodes. The pictures themselves are in the "box art and ads" folder.</p>
@@ -98,6 +100,8 @@ Full scan: <a href="https://archive.org/details/hot-shots-golf-fore-ps2-hiressca
 </li></ul>
 
 ## OFFICIAL ART
+
+<div class="pictures"><figure><img src="../../assets/img/misc/wallpaper-aimi.webp" alt="Wallpaper of Aimi raking a bunker" loading="lazy"><figcaption>Aimi, a caddie in Japan and Europe</figcaption></figure><figure><img src="../../assets/img/misc/wallpaper-gantetsu.webp" alt="Wallpaper of Gantetsu running" loading="lazy"><figcaption>Gantetsu (Kaz)</figcaption></figure><figure><img src="../../assets/img/misc/wallpaper-yumippe.webp" alt="Wallpaper of Yumippe carrying a golf bag" loading="lazy"><figcaption>Yumippe (Kayla)</figcaption></figure></div>
 
 <ul>
 <li>SONY'S EUROPEAN PRESS DISC (2005) has clean box fronts for Europe, Germany and Australia, the logo, art of five golfers, screenshots and press releases in five languages.<br>

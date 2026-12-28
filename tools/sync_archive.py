@@ -12,6 +12,9 @@ import re
 import sys
 from pathlib import Path
 
+import dialogue
+import discoveries
+import pictures
 import text_page
 from text_page import convert
 
@@ -25,7 +28,7 @@ ABOUT = {
     "hsg rank": "Titles, XP and how to become HSG Man",
     "passwords": "All 102 passwords and how they work",
     "tournament prizes": "All 38 prizes by rank, and the Stage Trials",
-    "caddie dialogue trees": "Which caddie lines give the result away",
+    "caddie dialogue trees": "What each caddie says after a shot, and which lines give the result away",
     "save file format": "What's stored in a save, byte by byte",
     "unused content": "Objects, models and audio the game never uses",
     "version differences": "Japan, North America, Europe and Korea compared",
@@ -61,6 +64,12 @@ CODES = {
     ]),
     "SCUS-97401_235155D7.pnach": ("May 2004 alpha", ["Unlock All Menus"]),
 }
+# Records found since the last archive: (heading in records.txt, video, HTML text). They go first in the list under it.
+EXTRA_RECORDS = [
+    ("LONGEST DOUBLE EAGLES", "https://youtu.be/BmLAnck9G2s",
+     "298 yards, NawidOnline, October 27, 2026, Day Dream hole 2. It's the longest one we know of that isn't a hole-in-one on a par 4. "
+     "It was a 1W shot, and the hole was worth 840 points."),
+]
 VERSION = re.compile(r"^(\d+\.\d+)\s+([A-Z][a-z]{2} \d{1,2}, \d{4})\s+(\S.*)$")
 
 
@@ -104,6 +113,16 @@ def add_table(pages, path, heading, source):
     rows.insert(1, ["---"] * width)
     pages[path] = (f"---\nhide: [toc]\n---\n\n# {heading}\n\n[Download as CSV](../{download})\n\n"
                    + "\n".join("| " + " | ".join(r) + " |" for r in rows) + "\n")
+
+
+def add_records(page):
+    for heading, video, text in EXTRA_RECORDS:
+        if video in page:
+            continue
+        page, count = re.subn(rf"(## {re.escape(heading)}\n\n<ul>\n)", lambda m: f'{m[1]}<li>{text} <a href="{video}">{video}</a>\n</li>\n', page)
+        if count != 1:
+            raise SystemExit(f"records.txt: no list under {heading}")
+    return page
 
 
 def fence(text):
@@ -160,7 +179,7 @@ def main():
         out.append(f"## {number} ({date})\n\n{' '.join(text)}\n")
     pages["changelog.md"] = "\n".join(out)
 
-    out = ["# PCSX2 codes\n",
+    out = ["---\nhide: [navigation]\n---\n\n# PCSX2 codes { .toc-left }\n",
            "Download the cheat file for your game, or copy single codes below.\n",
            "## How to use them\n",
            "1. Put the file in PCSX2's `cheats` folder. Keep the file name.\n"
@@ -188,15 +207,25 @@ def main():
 
     for folder, source, names in (("guides", "13-info", GUIDES), ("history", "15-history", HISTORY)):
         for name in names:
-            add_text(pages, f"{folder}/{slug(name)}.md", title(name), read(archive / source / f"{name}.txt"),
-                     tables=name != "caddie dialogue trees")
-        pages[f"{folder}/index.md"] = f"# {folder.title()}\n\n" + "\n".join(map(item, names)) + "\n"
+            if name != "caddie dialogue trees":  # rebuilt as tables by dialogue.py
+                add_text(pages, f"{folder}/{slug(name)}.md", title(name), read(archive / source / f"{name}.txt"))
+        pages[f"{folder}/index.md"] = f"# {folder.title()}\n\n" + "\n".join(map(item, names)).replace("(discoveries.md)", "(discoveries/index.md)") + "\n"
 
     for name in TABLES + HISTORY_TABLES:
         source = "15-history" if name in HISTORY_TABLES else "13-info"
         add_table(pages, f"tables/{slug(name)}.md", title(name), archive / source / f"{name}.csv")
     pages["tables/index.md"] = ("# Tables\n\nClick a column heading to sort. Type in the box above a table to search it.\n\n"
                                 + "\n".join(item(n) for n in TABLES + HISTORY_TABLES) + "\n")
+
+    info = archive / "13-info"
+    pages["guides/caddie-dialogue-trees.md"], pages["downloads/caddie-lines.csv"] = dialogue.page()
+    pages.update(pictures.courses(info / "hole info.csv", read(info / "wind guide.txt")))
+    pages["game/golfers.md"] = pictures.golfers(info / "golfer stats.csv")
+    pages["game/caddies.md"] = pictures.caddies(info / "caddie names.csv", read(info / "discoveries.txt"))
+    pages["game/index.md"] = pictures.index()
+    pages["history/records.md"] = add_records(pages["history/records.md"])
+    pictures.add_figures(pages)
+    pages.update(discoveries.pages(read(info / "discoveries.txt"), pages.pop("guides/discoveries.md")))
 
     mods = archive / "14-mods"
     add_text(pages, "mods/index.md", "Mods", read(mods / "how to install mods.txt"))
@@ -215,6 +244,8 @@ def main():
     pages["index.md"] = text
 
     for name, text in pages.items():
+        if name.endswith(".md"):
+            text = discoveries.fix_links(text)
         path = DOCS / name
         path.parent.mkdir(parents=True, exist_ok=True)
         path.write_text(text, encoding="utf-8")

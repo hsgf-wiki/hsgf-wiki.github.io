@@ -16,6 +16,8 @@
 
 ## THE BEST ONES
 
+<div class="pictures"><figure><img src="../../assets/img/misc/early-allan.webp" alt="Ten models of Allan: dark-haired alpha versions and the blond final one" loading="lazy"><figcaption>Allan in the alpha and the final game</figcaption></figure><figure><img src="../../assets/img/misc/jak-2-outfit.webp" alt="Three models of Jak, the middle one in his Jak II outfit" loading="lazy"><figcaption>Jak&#x27;s lost outfit</figcaption></figure></div>
+
 <ul>
 <li>ALLAN WAS A DIFFERENT PERSON. In the alpha he has dark hair, tinted glasses and an open shirt in four colors, and his second outfit is a baseball uniform. The menus already call him Allan, but the shop item is still "Jonnie's costume", so he was LIKELY named Jonnie first. The July beta has the final Allan. His shop line in the final game, "He loves to play company baseball.", is LIKELY left from the first one.
 </li>

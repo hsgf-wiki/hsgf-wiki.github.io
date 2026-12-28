@@ -318,7 +318,7 @@
 </li>
 <li>Mirrored rounds use the same records. LIKELY each hole number counts the same, mirrored or not. This hasn't been tested.
 </li>
-<li>You need to unlock the back tees on all 13 courses. Course awards unlock back tees, mirrored courses and Advanced Mode. They also use holes under par, but need fewer (see section 4 of <a href="../../guides/discoveries/">discoveries.txt</a>).
+<li>You need to unlock the back tees on all 13 courses. Course awards unlock back tees, mirrored courses and Advanced Mode. They also use holes under par, but need fewer (see section 4 of <a href="../../guides/discoveries/shop-and-stage-trials/">discoveries.txt</a>).
 </li></ul>
 
 <p>"Course Experience Up" appears after a hole if you were under par and neither of those two records was already under par (GAME.BIN 0x625044). These are the same two records the HSG Man check uses. The message code doesn't check the game type itself. If it appears in a mode that doesn't save scores, that wouldn't mean the hole was saved. Where the game allows the message wasn't traced.</p>

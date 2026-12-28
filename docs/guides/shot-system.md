@@ -300,7 +300,7 @@ total power = golfer + club + ball, kept between 0.94 and 1.22
 </li>
 <li>Sky-high skull shots add 15 degrees after the spin steps, up to a maximum of 60 (0x58528C-0x5852F4).
 </li>
-<li>With the TRAJECTORY test setting on (0x6CD963), power of 90% or more is rounded up to 100%. It also skips the step that includes the lie percentage roll, the code for control spread and timing error, and wind during the first flight. So its shots won't match normal ones. This was read from the code and hasn't been tested in play. See section 7 of <a href="../../guides/discoveries/">discoveries.txt</a>.
+<li>With the TRAJECTORY test setting on (0x6CD963), power of 90% or more is rounded up to 100%. It also skips the step that includes the lie percentage roll, the code for control spread and timing error, and wind during the first flight. So its shots won't match normal ones. This was read from the code and hasn't been tested in play. See section 7 of <a href="../../guides/discoveries/developer-menu/">discoveries.txt</a>.
 </li></ul>
 
 ### DIRECTION: WHY SHOTS STRAY (launch function, 0x585818-0x585FF8)
@@ -529,7 +529,7 @@ The height map has one point every 1.28 m, so it can miss small bumps. Results t
 
 <p>Chip-in aims (simulated, not tested in play)</p>
 <ul>
-<li>For Louise's aims and chances, see "CHIP-IN CHANCES" in section 9 of <a href="../../guides/discoveries/">discoveries.txt</a>. They include the cup, flagstick, random spread and lie roll. They replace the earlier chances here, which only used a 100% lie.
+<li>For Louise's aims and chances, see "CHIP-IN CHANCES" in section 9 of <a href="../../guides/discoveries/ai-shots-and-the-grid/">discoveries.txt</a>. They include the cup, flagstick, random spread and lie roll. They replace the earlier chances here, which only used a 100% lie.
 </li>
 <li>All 11 of those aims were retested with separate test code and new random shots: 280 for a single note and 280 for flag 0x80 (double note or G clef), from 118 to 119 yards. Of the 22 chances, 20 agreed within 2 standard errors. Both tests use the same simulation, so this can't find mistakes in the simulation itself.
 </li>
@@ -804,7 +804,7 @@ It's never shorter than a normal shot's target. Wind, slopes and spin can still 
 <tr><td>Power Atr</td><td>1 = power graded, 2 = exactly full power, 10 = within 3 steps of full (so on a 56-step meter, 56 steps shows 13, 55 shows 11 and 52 shows 1)</td></tr>
 <tr><td>Zone Atr</td><td>1 = inner zone, 2 = outer zone, 4 = outside both zones, 8 = exact impact (so an exact impact in the inner zone shows 9)</td></tr>
 <tr><td>Gap</td><td>Gap Unit / 7. Gap Unit is the frames off, and a negative number is early.</td></tr>
-<tr><td>SpinType</td><td>see section 7 of <a href="../../guides/discoveries/">discoveries.txt</a> for every flag</td></tr>
+<tr><td>SpinType</td><td>see section 7 of <a href="../../guides/discoveries/developer-menu/">discoveries.txt</a> for every flag</td></tr>
 </table>
 <p>The code also has Power Atr flags 4 and 8 for a cursor past full power, but what they're for isn't known. Two things aren't explained: Inpact is 0 in two of the screenshots, and Power is sometimes about 0.00001 higher than Power Unit / 56. The 5W shows as "2I" (see "Club distances").</p>
 

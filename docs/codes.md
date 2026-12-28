@@ -1,4 +1,8 @@
-# PCSX2 codes
+---
+hide: [navigation]
+---
+
+# PCSX2 codes { .toc-left }
 
 Download the cheat file for your game, or copy single codes below.
 

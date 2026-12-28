@@ -72,6 +72,8 @@ def table(lines):
             before = rows[-1][filled[0]]
             join = " " if wrapped(last, line, max(map(len, lines)) - 5) else "\n"
             rows[-1][filled[0]] = (before + join + cells[filled[0]]).strip()
+        elif rows and rows[-1][0].endswith(" and"):  # a row label that wraps
+            rows[-1] = [f"{a} {b}".strip() for a, b in zip(rows[-1], cells)]
         else:
             rows.append(cells)
         last = line
@@ -133,6 +135,9 @@ def chunk_html(lines, width, tables):
         if not (0 <= n < len(lines)) or not GAP.search(lines[n]):
             return False
         near = [lines[k] for k in (n - 1, n + 1) if 0 <= k < len(lines)]
+        starts = columns([lines[n]])
+        if any(len(starts) == 2 and indent(l) == starts[1] for l in near):  # the second column wraps
+            return True
         return bool(WIDE_GAP.search(lines[n]) or any(GAP.search(l) for l in near))
 
     while i < len(lines):
@@ -157,7 +162,8 @@ def chunk_html(lines, width, tables):
             block = [line]
             i += 1
             while i < len(lines) and not BULLET.match(lines[i]) and (
-                    gap(i) or indent(lines[i]) >= (first[1] - 2 if len(first) > 1 else 99)):
+                    gap(i) or indent(lines[i]) >= (first[1] - 2 if len(first) > 1 else 99)
+                    or re.match(r"\S.* and  ", lines[i - 1])):
                 block.append(lines[i])
                 i += 1
             out.append(block_html(block))
