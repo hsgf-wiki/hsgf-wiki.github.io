@@ -126,6 +126,11 @@ from shapely.affinity import rotate
 def add(ch, *parts): G[ch] = unary_union([G[ch], *parts])
 add("a", box(218, 1, 330, 130)); add("b", box(H, 0, 237, W)); add("d", box(237, 0, 403, W)); add("p", box(H, X - W, 237, X)); add("q", box(237, X - W, 403, X)); add("g", box(232, X - 126, 464, X))
 add("h", box(H, X - W, 230, X)); add("n", box(H, X - W, 230, X)); add("m", box(H, X - W, 192, X)); add("r", box(H, X - W, 262, X)); add("u", box(230, 0, 390, W))
+def notch(sx, px, y, dip):  # the gap between a stem and the curve that leaves it
+    px = max(sx - 115, min(sx + 115, px)); q = sx - px
+    return Polygon(curve((px, y), ((px + q * .5, y), (sx - q * .22, y + dip * .4), (sx, y + dip))) + [(sx, y - dip), (px, y - dip)])
+for c, sx, px in (("a", 317, 218), ("b", W, 237), ("d", 332, 237), ("u", 319, 230)): G[c] = G[c].difference(notch(sx, px, 0, 55))
+for c, sx, px in (("h", W, 230), ("n", W, 230), ("m", W, 192), ("r", W, 262), ("p", W, 237), ("q", 332, 237), ("g", 336, 232)): G[c] = G[c].difference(notch(sx, px, X, -55))
 def oval(cx, cy, rx, ry): return Polygon(arc(cx, cy, rx, ry, 0, 360))
 g("e", pen(arc(240, X / 2, 169, M - X / 2, 0, 318)), box(100, 194, 480, 292).intersection(oval(240, X / 2, 240, X / 2)))
 g("G", pen(arc(327, CAP / 2, 256, T - CAP / 2, 47, 356)), box(335, 254, 660, 382).intersection(oval(327, CAP / 2, 327, CAP / 2)))
