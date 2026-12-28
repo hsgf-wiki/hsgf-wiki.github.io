@@ -1,0 +1,58 @@
+site_name: Hot Shots Golf Fore! Wiki
+theme:
+  name: material
+  font: false
+  features: [navigation.tabs, navigation.indexes, navigation.top, content.code.copy]
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: green
+      toggle: {icon: material/weather-night, name: Dark mode}
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: green
+      toggle: {icon: material/weather-sunny, name: Light mode}
+nav:
+  - Home: index.md
+  - Guides:
+      - guides/index.md
+      - Shot system: guides/shot-system.md
+      - Discoveries: guides/discoveries.md
+      - Wind guide: guides/wind-guide.md
+      - Unlock conditions: guides/unlock-conditions.md
+      - HSG rank: guides/hsg-rank.md
+      - Passwords: guides/passwords.md
+      - Tournament prizes: guides/tournament-prizes.md
+      - Caddie dialogue trees: guides/caddie-dialogue-trees.md
+      - Save file format: guides/save-file-format.md
+      - Unused content: guides/unused-content.md
+      - Version differences: guides/version-differences.md
+      - Beta differences: guides/beta-differences.md
+      - Early builds: guides/early-builds.md
+  - Tables:
+      - tables/index.md
+      - Golfer names: tables/golfer-names.md
+      - Caddie names: tables/caddie-names.md
+      - Golfer stats: tables/golfer-stats.md
+      - Golfer stats (raw): tables/golfer-stats-raw.md
+      - Club and ball stats: tables/club-and-ball-stats.md
+      - Impact windows: tables/impact-windows.md
+      - Hole info: tables/hole-info.md
+      - Shop prices: tables/shop-prices.md
+      - VS XP table: tables/vs-xp-table.md
+      - Passwords: tables/passwords.md
+  - Codes: codes.md
+  - History:
+      - history/index.md
+      - Timeline: history/timeline.md
+      - Records: history/records.md
+      - Critic reviews: history/critic-reviews.md
+      - Videos: history/videos.md
+      - Legacy: history/legacy.md
+      - Credits: history/credits.md
+      - Box art: history/box-art.md
+  - Changelog: changelog.md
+  - Wiki credits: credits.md
+markdown_extensions: [tables, pymdownx.superfences, pymdownx.highlight]
+validation:
+  nav: {omitted_files: warn}

@@ -1,0 +1,117 @@
+# Videos
+
+~~~~text
+HOT SHOTS GOLF FORE! - COMMERCIALS, TRAILERS AND PROMO VIDEOS
+=============================================================
+These are links to other people's uploads, so some may disappear. When the same ad
+was uploaded more than once, all the copies we found are listed together.
+
+NORTH AMERICA
+-------------
+Hot Shots Golf Fore! - TV ad, 2004 (30 s)
+  A golf commentator in a dark, cluttered room talks viewers through a tournament on his TV (The Blaire Classic). At least two cuts: one ends with PlayStation 2 Online and a PlayStation 2 price of $149.
+  Note: _Yq9GkelpPI is the cut without the price.
+  https://www.youtube.com/watch?v=dDljSaCx8L8
+  https://www.youtube.com/watch?v=_Yq9GkelpPI
+  https://www.youtube.com/watch?v=2pnWjEz8aWM
+  https://www.youtube.com/watch?v=p7aOcMlThLU
+  https://www.youtube.com/watch?v=CptUt6jKbPs
+
+Hot Shots Golf Fore! - TV ad, 2004 (30 s)
+  Game footage with an online tournament scoreboard; Golf for the People logo and the $149 price.
+  https://www.youtube.com/watch?v=HGPALLPxkWA
+  https://www.youtube.com/watch?v=hfQ3w_lcOwg
+  https://www.youtube.com/watch?v=Obbkcj4B49M
+
+Hot Shots Golf Fore! - TV ad, 2004 (30 s)
+  Different game footage with an eagle and a hole in one; Golf for the People logo.
+  Note: The uploader calls it Online Tournaments.
+  https://www.youtube.com/watch?v=mRu_yMa1knA
+
+Hot Shots Golf Fore! - collection, 2004 (83 s)
+  Commentator ad and online gameplay ad in one video.
+  https://www.youtube.com/watch?v=n2ddfA8cux8
+
+Hot Shots Golf Fore! - trailer, 2004 (36 s)
+  Gameplay clip with E3 Access graphics.
+  Note: E3 2004 date is from the uploader's title.
+  https://www.youtube.com/watch?v=0jMqm5RGa6M
+
+Hot Shots Golf Fore! - feature, 2004 (5 min 29 s)
+  Behind the scenes: localization and voice actors.
+  Note: From the Official U.S. PlayStation Magazine issue 84 demo disc, says the uploader.
+  https://www.youtube.com/watch?v=6XLzBqpsAmM
+
+JAPAN
+-----
+Minna no Golf 4 - TV ad, 2003-11 (15 s)
+  A golfer at a driving range, seen from behind a ball printed with the game's features; on sale November 27.
+  Note: One upload is titled Everybody's Golf 4, but the ad is Japanese.
+  https://www.youtube.com/watch?v=rnd4973pVuo
+  https://www.youtube.com/watch?v=x5yLcQjc3o4
+
+Minna no Golf 4 - TV ad, 2003-11 (15 s)
+  Four friends laugh in a golf cart while a list of record-breaking features scrolls past.
+  Note: Shows the November 27 release date.
+  https://www.youtube.com/watch?v=ROeX7sAXqx4
+  https://www.youtube.com/watch?v=6t_i0gws6FA
+  https://www.youtube.com/watch?v=mMyCvU-fSTg
+
+Minna no Golf 4 - TV ad, 2003 (15 s)
+  The same friends walk and fall about on the course; the game is now on sale.
+  Note: Song: nobodyknows+, Susumi Dass, says the uploader; taken from the PlayPlay 2 Vol. 10 disc.
+  https://www.youtube.com/watch?v=nc6o2ET3BG4
+
+Minna no Golf 4 - TV ad, 2003 (45 s upload)
+  Longer version with the same friends.
+  Note: Watermarked copy; the length of the original ad is not known.
+  https://www.youtube.com/watch?v=Wzj1lIqSITw
+
+Minna no Golf Online - TV ad, 2003-06 (15 s)
+  A caddie on a wide, quiet course; on sale June 12.
+  https://www.youtube.com/watch?v=gQShcGN3bjA
+
+Minna no Golf Online - TV ad, 2003 (60 s upload)
+  More than one spot: a family at home, a telephone help line for getting started, and older men around a table.
+  https://www.youtube.com/watch?v=_kns1SeUebY
+
+Minna no Golf Online - TV ad, 2003-09-06 (2 x 60 s)
+  Two ads hosted by a game character, shown during the Fujisankei Ladies Classic broadcast.
+  Note: Air date and one-day-only claim are the uploader's.
+  https://www.youtube.com/watch?v=_Zrpm9VapqU
+
+Minna no Golf Online - promo video, 2003-06 (5 min 50 s)
+  How online play works, from sign-up to connecting.
+  Note: From a Sony DVD promoting PlayStation BB, June 2003, says the uploader.
+  https://www.youtube.com/watch?v=gQPM5dWX6dE
+
+Series - collection, 1997-2020 (37 min 42 s)
+  Ads for the whole series, including Minna no Golf Online and Minna no Golf 4.
+  Note: Contents from the uploader's list; not watched.
+  https://www.youtube.com/watch?v=_ISktMthrvI
+
+EUROPE
+------
+Everybody's Golf - trailer, 2005 (57 s)
+  Gameplay trailer with the European logo.
+  Note: Uploaded in 2009; original date not known.
+  https://www.youtube.com/watch?v=YJ6ld56ly-o
+
+REAL GOLF EVENTS
+----------------
+Sony Open in Hawaii, Jan 14, 2004: PGA Tour players in the pro-am tried the game early, in a
+"longest-drive competition". The winner got $5,000 for their favorite charity from Sony, and ESPN was due
+to show highlights that weekend. We haven't found the winner's name, the list of players or any video.
+We also found no sign of a wider deal between the game and the PGA Tour.
+  https://worthplaying.com/article/2004/1/16/news/14705-hot-shots-golf-fore-ps2-coming-to-north-america
+
+Fujisankei Ladies Classic, Sep 2003: two special Minna no Golf Online ads ran during the TV broadcast,
+according to the person who uploaded them. The tournament was held at Fujizakura C.C., a real course that
+is also in Minna no Golf 4 and Hot Shots Golf Fore!.
+  https://www.youtube.com/watch?v=_Zrpm9VapqU
+
+STILL MISSING
+-------------
+Korean and Australian ads, European TV ads, and any footage of the Sony Open contest.
+If you have a recording, please post it in #hsgf-archive.
+~~~~

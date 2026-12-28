@@ -1,0 +1,15 @@
+# Guides
+
+- [Shot system](shot-system.md)
+- [Discoveries](discoveries.md)
+- [Wind guide](wind-guide.md)
+- [Unlock conditions](unlock-conditions.md)
+- [HSG rank](hsg-rank.md)
+- [Passwords](passwords.md)
+- [Tournament prizes](tournament-prizes.md)
+- [Caddie dialogue trees](caddie-dialogue-trees.md)
+- [Save file format](save-file-format.md)
+- [Unused content](unused-content.md)
+- [Version differences](version-differences.md)
+- [Beta differences](beta-differences.md)
+- [Early builds](early-builds.md)
