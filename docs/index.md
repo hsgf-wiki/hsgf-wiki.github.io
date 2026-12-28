@@ -53,6 +53,6 @@ How the 2004 PlayStation 2 golf game works, with codes, records and history. It'
 
 </div>
 
-Made by NawidOnline and GreatSymphonia. See the [wiki credits](credits.md).
+Made by NawidNation and GreatSymphonia. See the [wiki credits](credits.md).
 
 This is a fan project, not affiliated with Sony or Clap Hanz. It doesn't include the game.

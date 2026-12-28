@@ -67,7 +67,7 @@ CODES = {
 # Records found since the last archive: (heading in records.txt, video, HTML text). They go first in the list under it.
 EXTRA_RECORDS = [
     ("LONGEST DOUBLE EAGLES", "https://youtu.be/BmLAnck9G2s",
-     "298 yards, NawidOnline, October 27, 2026, Day Dream hole 2. It's the longest one we know of that isn't a hole-in-one on a par 4. "
+     "298 yards, NawidNation, October 27, 2026, Day Dream hole 2. It's the longest one we know of that isn't a hole-in-one on a par 4. "
      "It was a 1W shot, and the hole was worth 840 points."),
 ]
 VERSION = re.compile(r"^(\d+\.\d+)\s+([A-Z][a-z]{2} \d{1,2}, \d{4})\s+(\S.*)$")

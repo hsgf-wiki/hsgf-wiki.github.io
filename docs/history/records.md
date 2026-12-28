@@ -72,7 +72,7 @@
 ## LONGEST DOUBLE EAGLES
 
 <ul>
-<li>298 yards, NawidOnline, October 27, 2026, Day Dream hole 2. It's the longest one we know of that isn't a hole-in-one on a par 4. It was a 1W shot, and the hole was worth 840 points. <a href="https://youtu.be/BmLAnck9G2s">https://youtu.be/BmLAnck9G2s</a>
+<li>298 yards, NawidNation, October 27, 2026, Day Dream hole 2. It's the longest one we know of that isn't a hole-in-one on a par 4. It was a 1W shot, and the hole was worth 840 points. <a href="https://youtu.be/BmLAnck9G2s">https://youtu.be/BmLAnck9G2s</a>
 </li>
 <li>265 yards, Team Latinite, December 2016, Fujizakura hole 15. It was their longest of that year, not necessarily ever. <a href="https://youtu.be/_bQAIaCXmLA">https://youtu.be/_bQAIaCXmLA</a>
 </li>

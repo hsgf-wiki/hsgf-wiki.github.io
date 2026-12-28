@@ -1,9 +1,9 @@
 # Wiki credits
 
-**NawidOnline** and **GreatSymphonia** are co-owners of the HSGF decompilation
+**NawidNation** and **GreatSymphonia** are co-owners of the HSGF decompilation
 project.
 
-NawidOnline also made the fan archive and its extraction tools.
+NawidNation also made the fan archive and its extraction tools.
 
 Guides name other contributors where their work is used. For the people who
 made the game, see the [game credits](history/credits.md).
