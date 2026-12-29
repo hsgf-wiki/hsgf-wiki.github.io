@@ -155,3 +155,29 @@ body { background: var(--back) repeating-linear-gradient(135deg, var(--stripe) 0
 .md-header__title .md-header__topic:first-child, .md-header__title--active .md-header__topic:first-child { opacity: 1; transform: none; pointer-events: auto; z-index: 0; }
 .md-header__title .md-header__topic + .md-header__topic { display: none; }
 @media (max-width: 30em) { .md-header__title { margin: 0; font-size: min(.86rem, calc(10vw - 21.4px)); } }
+
+/* Phones: tables that slide sideways, and buttons big enough to tap (see assets/tables.js) */
+@media (max-width: 45em) {
+  .md-typeset table:not([class]) :is(td, th) { padding: .45em .6em; }
+  .md-typeset table td[data-width="short"] { white-space: nowrap; }
+  .md-typeset table th[data-width="title"] { min-width: 7.5rem; }
+  .md-typeset table td[data-width="long"] { min-width: 9rem; }
+  .md-typeset details table td[data-width="long"] { min-width: 6.5rem; }
+  .md-typeset table td[data-width="first"] { min-width: 6.2rem; }
+  .md-typeset table[data-slides="pinned"]:not([class]) { overflow: visible; }
+  .md-typeset table[data-slides="pinned"] tr > :first-child { position: sticky; left: 0; z-index: 1; border-right: 1px solid var(--frame); }
+  .md-typeset table[data-slides="pinned"] tr > td:first-child { background: var(--page); }
+  .md-typeset table[data-slides="pinned"] tbody tr:nth-child(even) > td:first-child { background: var(--soft); }
+  .md-typeset__scrollwrap:has(table[data-slides])::before { content: "Swipe the table sideways to see the rest \2192"; position: sticky; left: .8rem; display: block; width: max-content; margin: 0 .8rem; font-size: .62rem; color: var(--md-default-fg-color--light); }
+  .md-typeset table.holes:has(th:nth-child(6)), .md-typeset table.holes:has(th:nth-child(6)) tbody { display: block; }
+  .md-typeset table.holes:has(th:nth-child(6)) tr { display: grid; grid-template-columns: repeat(5, 1fr); border-top: 1px solid var(--frame); }
+  .md-typeset table.holes:has(th:nth-child(6)) :is(td, th) { border-top: 0; padding: .4em .5em; }
+  .md-typeset table.holes:has(th:nth-child(6)) :is(td, th):nth-child(6) { grid-column: 1 / -1; padding-top: 0; }
+  .md-typeset table.holes:has(th:nth-child(6)) :is(th, td:empty):nth-child(6) { display: none; }
+}
+@media (pointer: coarse) {
+  .md-typeset .tabbed-labels > label > a { padding-block: .6rem !important; }
+  .md-typeset .sort { padding: .5rem .3rem; margin: -.3rem; }
+  .md-typeset .md-clipboard, .md-typeset .md-code__button { min-width: 2rem; min-height: 2rem; }
+  .table-search input { font-size: 16px; }
+}

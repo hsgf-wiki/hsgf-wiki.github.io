@@ -4,7 +4,7 @@ site_description: How Hot Shots Golf Fore! (PS2) works, with codes, tables, reco
 theme:
   name: material
   font: false
-  logo: assets/icon.png
+  logo: assets/icon.webp
   favicon: assets/icon.png
   features: [navigation.tabs, navigation.tabs.sticky, navigation.indexes, navigation.sections, navigation.top, navigation.footer, toc.follow, toc.integrate, search.suggest, search.highlight, content.code.copy, content.tabs.link]
   palette:

@@ -76,6 +76,6 @@ S Rank to E Rank.
 
 Rookie to King. Its numbers are traced from the game.
 
-<div class="face"><img src="../../assets/img/typefaces/trophy-serif-game.webp" width="203" height="81" alt="In the game: Rookie"><img src="../../assets/img/typefaces/trophy-serif.webp" width="423" height="164" alt="The Trophy Serif typeface: a sample line, the alphabet and the numbers"></div>
+<div class="face"><img src="../../assets/img/typefaces/trophy-serif-game.webp" width="203" height="81" alt="In the game: Rookie"><img src="../../assets/img/typefaces/trophy-serif.webp" width="422" height="164" alt="The Trophy Serif typeface: a sample line, the alphabet and the numbers"></div>
 
 <p class="art">Original lettering © 2004 Sony Computer Entertainment / Clap Hanz.</p>

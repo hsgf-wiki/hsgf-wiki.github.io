@@ -51,3 +51,29 @@ document$.subscribe(() => {
     show();
   });
 });
+
+// Phones: keep short columns on one line, and pin the first column of tables that scroll sideways.
+document$.subscribe(() => {
+  const phone = matchMedia("(max-width: 45em)");
+  const fit = () => document.querySelectorAll(".md-typeset__scrollwrap table:not(.facts, .holes, .answers)").forEach((table) => {
+    const box = table.closest(".md-typeset__scrollwrap");
+    if (!table.dataset.sized && table.rows.length && box.clientWidth) {
+      table.dataset.sized = "1";
+      const columns = table.rows[0].cells.length;
+      if (columns > 3 && !table.querySelector("[colspan], [rowspan]")) for (let i = 0; i < columns; i++) {
+        const cells = [...table.rows].map((row) => row.cells[i]).filter(Boolean);
+        if (cells[0].textContent.trim().length > 24) cells[0].dataset.width = "title";
+        const longest = Math.max(...cells.slice(1).map((cell) => cell.textContent.trim().length), 0);
+        cells.slice(1).forEach((cell) => { cell.dataset.width = i === 0 && longest > 8 ? "first" : longest > 20 ? "long" : "short"; });
+      }
+    }
+    delete table.dataset.slides;
+    if (!phone.matches || box.scrollWidth <= box.clientWidth + 2) return;
+    table.dataset.slides = "";
+    const first = table.rows[0].cells[0];
+    if (first.offsetWidth < box.clientWidth * 0.45 && !table.querySelector("[rowspan]")) table.dataset.slides = "pinned";
+  });
+  fit();
+  phone.onchange = fit;
+  document.querySelectorAll(".md-typeset details, .md-typeset .tabbed-set").forEach((part) => ["toggle", "change"].forEach((name) => part.addEventListener(name, () => requestAnimationFrame(fit))));
+});
