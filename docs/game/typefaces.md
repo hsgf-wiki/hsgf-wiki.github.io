@@ -46,7 +46,7 @@ EAGLE, BIRDIE and NICE PUTT! Capitals only.
 
 Long Putt, Remaining and Total.
 
-<div class="face"><img src="../../assets/img/typefaces/round-captions-game.webp" width="242" height="63" alt="In the game: Long Putt"><img src="../../assets/img/typefaces/round-captions.webp" width="477" height="163" alt="The Round Captions typeface: a sample line, the alphabet and the numbers"></div>
+<div class="face"><img src="../../assets/img/typefaces/round-captions-game.webp" width="242" height="63" alt="In the game: Long Putt"><img src="../../assets/img/typefaces/round-captions.webp" width="481" height="163" alt="The Round Captions typeface: a sample line, the alphabet and the numbers"></div>
 
 ### Shot Calls
 
@@ -80,7 +80,9 @@ Rookie to King. Its numbers are traced from the game.
 
 ## With the In-Game Outline
 
-Eight of the typefaces also have an outlined copy, because the game draws them with a dark outline. The outline keeps the game's color and thickness, and the letter can be any color. Signpost and Rank Badge also keep the game's lighting: light along the top, dark on the right and almost black underneath, running around each whole word.
+Eight of the typefaces also have an outlined copy, because the game draws them with a dark outline. The outline keeps the game's color and thickness, and the letters have the game's shading. The shading goes on top of the text color, so each font still works in other colors. Score Calls, Stone Blocks and Rank Badge look best in the game's own colors, because their shading has color in it too.
+
+In Signpost and Rank Badge the outline is lit as well: light along the top, dark on the right and almost black underneath, running around each whole word.
 
 It needs a program that supports color fonts. Other programs show a hollow outline instead. The lighting also uses contextual alternates, which web browsers turn on by themselves and Word leaves off.
 
