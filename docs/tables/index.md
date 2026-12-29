@@ -24,7 +24,7 @@
 ## Records and People
 
 <div class="cards picks">
-<a class="card button pick" href="../history/records/#best-scores"><img src="../assets/img/shots/hole-in-one.webp" alt="" loading="lazy" class="photo"><strong>Score Records</strong><span>The best known scores</span></a>
+<a class="card button pick" href="../history/leaderboards/"><img src="../assets/img/shots/hole-in-one.webp" alt="" loading="lazy" class="photo"><strong>Leaderboards</strong><span>The top players on every course</span></a>
 <a class="card button pick" href="../history/credits/#voice-cast"><img src="../assets/img/items/hsg-cd-voice.webp" alt="" loading="lazy" class="cut"><strong>Voice Cast</strong><span>Who voices who</span></a>
 <a class="card button pick" href="../history/credits/#full-staff-list"><img src="../assets/img/shots/credits-sakura.webp" alt="" loading="lazy" class="photo"><strong>Staff</strong><span>Everyone who made the game</span></a>
 <a class="card button pick" href="../history/box-art/#serials-and-barcodes"><img src="../assets/img/misc/cover-usa-greatest-hits.webp" alt="" loading="lazy" class="cut"><strong>Serials and Barcodes</strong><span>Every edition of the game</span></a>

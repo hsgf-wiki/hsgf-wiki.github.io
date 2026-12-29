@@ -56,7 +56,7 @@ SECTIONS = {
             ("../guides/passwords/#all-102-passwords", "Passwords", "All 102, with what they give you", "misc/key"),
             ("mng4-national-tournament-passwords/", "Minna no Golf 4 National Tournament Passwords", "Made passwords for the Japanese version", "golfers/jp-aya")]),
         ("Records and People", [
-            ("../history/records/#best-scores", "Score Records", "The best known scores", "shots/hole-in-one"),
+            ("../history/leaderboards/", "Leaderboards", "The top players on every course", "shots/hole-in-one"),
             ("../history/credits/#voice-cast", "Voice Cast", "Who voices who", "items/hsg-cd-voice"),
             ("../history/credits/#full-staff-list", "Staff", "Everyone who made the game", "shots/credits-sakura"),
             ("../history/box-art/#serials-and-barcodes", "Serials and Barcodes", "Every edition of the game", "misc/cover-usa-greatest-hits")])]),
@@ -82,6 +82,7 @@ SECTIONS = {
             ("making-of/", "Making Of", "How the voices and the American version were made", "golfers/us-t-bone"),
             ("what-players-said/", "What Players Said", "Forum posts about the beta, online play and Japan's tournaments", "shots/online-meter"),
             ("records/", "Records", "The best scores and rarest shots", "shots/hole-in-one"),
+            ("leaderboards/", "Leaderboards", "The top players on every course", "golfers/us-hubert"),
             ("national-tournaments/", "National Tournaments", "All 135 official and unofficial ones, with their rules", "golfers/jp-aya"),
             ("critic-reviews/", "Critic Reviews", "Scores and summaries of 59 reviews", "golfers/us-emma"),
             ("videos/", "Videos", "Commercials, trailers and promo videos", "items/extra-video"),

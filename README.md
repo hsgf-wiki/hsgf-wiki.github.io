@@ -32,6 +32,8 @@ The small pictures in `docs/assets/img` come from the archive. To remake them:
 `docs/assets/icon.png` is the Mel icon from the Windows version.
 
 `tools/pictures.py` says which page each one goes on.
+`tools/leaderboard.py --fetch` rebuilds the Leaderboards page with the newest speedrun.com scores.
+Scores from anywhere else go in `data/leaderboard.csv`, one per line.
 `tools/discoveries.py` splits discoveries.txt into pages and holds the quick answers.
 A phrase from the archive backs each answer; if it's gone, the sync stops.
 

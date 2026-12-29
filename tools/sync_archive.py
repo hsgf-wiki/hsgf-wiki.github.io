@@ -15,6 +15,7 @@ from pathlib import Path
 import dialogue
 import discoveries
 import gallery
+import leaderboard
 import merge
 import pictures
 import sections
@@ -50,10 +51,11 @@ ABOUT = {
 GUIDES = """shot system|discoveries|wind guide|unlock conditions|hsg rank|passwords
 tournament prizes|caddie dialogue trees|save file format|unused content
 version differences|beta differences|early builds""".replace("\n", "|").split("|")
-# Hand-written pages (guides/getting-started.md, history/making-of.md, history/what-players-said.md, history/national-tournaments.md, and game/items.md from tools/items.py) aren't in the archive.
+# Hand-written pages (guides/getting-started.md, history/making-of.md, history/what-players-said.md, history/leaderboards.md from tools/leaderboard.py, history/national-tournaments.md, and game/items.md from tools/items.py) aren't in the archive.
 FIRST = {"guides": "- [Getting Started](getting-started.md): The controls, your first swing and every game mode\n",
          "history": "- [Making Of](making-of.md): How the voices and the American version were made\n"
                     "- [What Players Said](what-players-said.md): Forum posts about the beta, online play and Japan's tournaments\n"
+                    "- [Leaderboards](leaderboards.md): The top players on every course\n"
                     "- [National Tournaments](national-tournaments.md): All 135 official and unofficial ones, with their rules\n"}
 TABLES = """golfer names|caddie names|golfer stats|golfer stats (raw)|club and ball stats
 impact windows|hole info|shop prices|vs xp table|passwords
@@ -130,11 +132,15 @@ def add_records(page):
         page, count = re.subn(rf"(## {re.escape(heading)}\n\n<ul>\n)", lambda m: f'{m[1]}<li>{text} <a href="{video}">{video}</a>\n</li>\n', page)
         if count != 1:
             raise SystemExit(f"records.txt: no list under {heading}")
-    # The scores from other sites are laid out by hand in data/other-scores.md: change both when one changes.
-    other = (Path(__file__).parents[1] / "data/other-scores.md").read_text(encoding="utf-8")
-    page, count = re.subn(r"(?is)## Scores that aren\S{1,6}t on speedrun\.com\n.*?(?=## Minigolf\n)", lambda m: other, page)
-    if count != 1:
-        raise SystemExit("records.txt: can't find the scores that aren't on speedrun.com")
+    # The scores are laid out by hand: change records.txt and these files together.
+    data = Path(__file__).parents[1] / "data"
+    rows = leaderboard.load()
+    scores = (data / "other-scores.md").read_text(encoding="utf-8").replace("{{SUMMARY}}", leaderboard.summary(rows)).replace("{{TOTAL}}", leaderboard.video_total(rows, "NawidNation"))
+    advanced = (data / "advanced-records.md").read_text(encoding="utf-8")
+    for start, end, text in (("Best Scores", "Minigolf", scores), ("Advanced Mode", "Longest Drive", advanced)):
+        page, count = re.subn(rf"(?is)## {start}\n.*?(?=## {end}\n)", lambda m: text, page)
+        if count != 1:
+            raise SystemExit(f"records.txt: can't find {start}")
     return page
 
 

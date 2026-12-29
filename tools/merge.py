@@ -101,9 +101,6 @@ def apply(pages):
     pages["guides/passwords.md"] = old[0] + data("passwords", "A **for sale** password puts the item in the shop, and you still have to buy it. "
         "A **full loyalty** password raises that golfer or caddie to full loyalty.")
 
-    page = once(pages["history/records.md"], r'(?<=\n)<table>\n<tr><th>Course</th>.*?</table>\n\n<p>Links to every run[^\n]*</p>\n',
-                data("score records", heading=False), "the best scores")
-    pages["history/records.md"] = once(page, "When several players are listed, they are tied, earliest first", "Players with the same score are tied, earliest first", "the ties sentence")
     pages["history/box-art.md"] = once(pages["history/box-art.md"], r"(?=## NOT FOUND\n)", data("box art") + "\n", "Not Found")
 
     page = pages["history/credits.md"]
