@@ -50,8 +50,9 @@ ABOUT = {
 GUIDES = """shot system|discoveries|wind guide|unlock conditions|hsg rank|passwords
 tournament prizes|caddie dialogue trees|save file format|unused content
 version differences|beta differences|early builds""".replace("\n", "|").split("|")
-# Hand-written pages (guides/getting-started.md, and game/items.md from tools/items.py) aren't in the archive.
-FIRST = {"guides": "- [Getting Started](getting-started.md): The controls, your first swing and every game mode\n"}
+# Hand-written pages (guides/getting-started.md, history/making-of.md, and game/items.md from tools/items.py) aren't in the archive.
+FIRST = {"guides": "- [Getting Started](getting-started.md): The controls, your first swing and every game mode\n",
+         "history": "- [Making Of](making-of.md): How the voices and the American version were made\n"}
 TABLES = """golfer names|caddie names|golfer stats|golfer stats (raw)|club and ball stats
 impact windows|hole info|shop prices|vs xp table|passwords
 mng4 national tournament passwords|beta number changes""".replace("\n", "|").split("|")

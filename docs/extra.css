@@ -25,13 +25,13 @@
 .md-typeset .hero p { margin: 0 0 .6rem; max-width: min(17rem, 33%); }
 .md-typeset .hero a { color: #ffe08a; text-decoration: underline; }
 .md-typeset .hero { container-type: inline-size; }
-.md-typeset .hero .cast { position: absolute; right: 0; bottom: 0; display: flex; align-items: flex-end; justify-content: flex-end; }
-.md-typeset .hero .cast img { display: block; height: min(16.2cqw, 11rem); width: auto; max-width: none; filter: drop-shadow(0 .1rem .3rem #0009); transition: transform .2s; transform-origin: bottom; }
-.md-typeset .hero .cast img + img { margin-left: -.7rem; }
+.md-typeset .hero .cast { --tall: calc(min(16.2cqw, 11rem) * var(--size, 1)); position: absolute; right: 0; bottom: 0; display: flex; align-items: flex-end; justify-content: flex-end; }
+.md-typeset .hero .cast img { display: block; height: var(--tall); width: auto; max-width: none; filter: drop-shadow(0 .1rem .3rem #0009); transition: transform .2s; transform-origin: bottom; }
+.md-typeset .hero .cast img + img { margin-left: calc(var(--gap, -.08) * var(--tall)); }
 .md-typeset .hero .cast img:hover { transform: scale(1.06); }
 @media (min-width: 60em) { .md-typeset .grid.cards { grid-template-columns: repeat(3, 1fr); } }
-@media (max-width: 60em) { .md-typeset .hero { padding: 1.4rem 1.2rem 7rem; background: linear-gradient(#06281ad9, #06281a80 60%, #06281a00), url(assets/img/courses/01.webp) center / cover; } .md-typeset .hero p { max-width: none; } .md-typeset .hero .cast { left: 0; justify-content: center; } .md-typeset .hero .cast img { height: min(33cqw, 7.5rem); } .md-typeset .hero .cast img + img { margin-left: 0; } }
-@media (max-width: 40em) { .md-typeset .hero .cast img:nth-child(2) { display: none; } }
+@media (max-width: 60em) { .md-typeset .hero { padding: 1.4rem 1.2rem 7rem; background: linear-gradient(#06281ad9, #06281a80 60%, #06281a00), url(assets/img/courses/01.webp) center / cover; } .md-typeset .hero p { max-width: none; } .md-typeset .hero .cast { --tall: calc(min(33cqw, 7.5rem) * var(--size, 1)); left: 0; justify-content: center; } }
+@media (max-width: 40em) { .md-typeset .hero .cast { --tall: calc(min(33cqw, 7.5rem) * var(--size-phone, 1)); } .md-typeset .hero .cast img:nth-child(2) { display: none; } .md-typeset .hero .cast img + img { margin-left: calc(var(--gap-phone, 0) * var(--tall)); } }
 .md-typeset .cards:not(.grid) { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 14rem), 1fr)); gap: .8rem; }
 .md-typeset .cards.small { grid-template-columns: repeat(auto-fill, minmax(8.6rem, 1fr)); }
 .md-typeset .card { border: 1px solid var(--md-default-fg-color--lightest); border-radius: .4rem; overflow: hidden; }
@@ -88,15 +88,19 @@
 .md-tabs__item::after, .md-sidebar--primary a.md-nav__link::after { position: absolute; width: var(--w); height: calc(var(--w) * 1.192); background: url(assets/img/misc/glove.webp) center / 100% 100% no-repeat; pointer-events: none; transform-origin: 89% 59%; }
 @media (hover: hover) {
   .md-tabs__item { position: relative; } .md-tabs .md-tabs__list { padding-left: 2.1rem; }
-  .md-tabs__item:is(:hover, :has(:focus-visible))::after { --w: 3.1rem; content: ""; z-index: 3; left: calc(.35rem - var(--w) * .89); top: calc(42% - var(--w) * .703); transform: rotate(28deg); }
+  html:not(.glove-away) .md-tabs__item:is(:hover, :has(:focus-visible))::after, .md-tabs__item.picked::after { --w: 3.1rem; content: ""; z-index: 3; left: calc(.35rem - var(--w) * .89); top: calc(42% - var(--w) * .703); transform: rotate(28deg); }
 }
 @media (min-width: 76.25em) and (hover: hover) {
   .md-sidebar--primary a.md-nav__link { position: relative; transition: padding-left .12s, margin-right .12s; } .md-sidebar--primary a.md-nav__link:is(:hover, :focus-visible) { padding-left: .75rem; margin-right: -.75rem; }
   /* Room for the glove on the left, and for the longest links to move over without a new line. */
   .md-sidebar--primary .md-sidebar__scrollwrap { margin-inline: -.5rem; } .md-sidebar--primary .md-nav__list { overflow: visible !important; } .md-sidebar--primary .md-sidebar__inner { width: 10.7rem; margin-left: .7rem; padding: 0; }
-  .md-sidebar--primary a.md-nav__link:is(:hover, :focus-visible)::after { --w: 2.35rem; content: ""; z-index: 3; left: calc(.62rem - var(--w) * .89); top: calc(.45em - var(--w) * .703); transform: rotate(-7deg); }
+  html:not(.glove-away) .md-sidebar--primary a.md-nav__link:is(:hover, :focus-visible)::after, .md-sidebar--primary a.md-nav__link.picked::after { --w: 2.35rem; content: ""; z-index: 3; left: calc(.62rem - var(--w) * .89); top: calc(.45em - var(--w) * .703); transform: rotate(-7deg); }
 }
-@media (prefers-reduced-motion: reduce) { .md-tabs__item::after, .md-sidebar--primary a.md-nav__link::after { background-image: url(assets/img/misc/glove-still.webp); } .md-sidebar--primary a.md-nav__link { transition: none; } }
+/* The thumbs-up after a click (assets/glove.js): nine frames in 0.59 seconds, as in the game, then a quick fade. */
+html .md-tabs .md-tabs__item.picked::after, html .md-sidebar--primary a.md-nav__link.picked::after { background: url(assets/img/misc/glove-ok.webp) 0 0 / 900% 100% no-repeat; animation: thumbs-up .59s steps(9, jump-none) var(--from, 0ms) both, glove-out .2s ease-in calc(.59s + var(--from, 0ms)) forwards; }
+@keyframes thumbs-up { from { background-position: 0 0; } to { background-position: 100% 0; } }
+@keyframes glove-out { to { opacity: 0; visibility: hidden; } }
+@media (prefers-reduced-motion: reduce) { html .md-tabs .md-tabs__item.picked::after, html .md-sidebar--primary a.md-nav__link.picked::after { content: none; } .md-tabs__item::after, .md-sidebar--primary a.md-nav__link::after { background-image: url(assets/img/misc/glove-still.webp); } .md-sidebar--primary a.md-nav__link { transition: none; } }
 .md-typeset .pictures.even { display: grid; grid-template-columns: repeat(2, 1fr); } .md-typeset .pictures.even figure { max-width: none; } .md-typeset .pictures.even img { width: 100%; height: auto; max-height: none; aspect-ratio: 4 / 3; object-fit: cover; }
 .md-typeset .pictures img[src*="shots/icon-"] { height: 5rem; }
 @media (max-width: 40em) { .md-typeset .pictures img:not([src*="shots/icon-"]) { height: auto; max-height: 14rem; } }

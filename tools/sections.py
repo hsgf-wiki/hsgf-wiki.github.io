@@ -79,6 +79,7 @@ SECTIONS = {
     "history/index.md": ("09", "golfers/us-zeus", "Where the game came from, and what people have done with it since.", [
         ("", [
             ("timeline/", "Timeline", "Release dates, disc dates and online play", "misc/cover-japan"),
+            ("making-of/", "Making Of", "How the voices and the American version were made", "golfers/us-t-bone"),
             ("records/", "Records", "The best scores and rarest shots", "shots/hole-in-one"),
             ("critic-reviews/", "Critic Reviews", "Scores and summaries of 59 reviews", "golfers/us-emma"),
             ("videos/", "Videos", "Commercials, trailers and promo videos", "items/extra-video"),

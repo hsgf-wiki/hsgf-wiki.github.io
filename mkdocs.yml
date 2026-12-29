@@ -19,7 +19,7 @@ theme:
       accent: custom
       toggle: {icon: material/weather-sunny, name: Light mode}
 extra_css: [extra.css, retro.css]
-extra_javascript: [assets/tables.js, assets/gallery.js]
+extra_javascript: [assets/tables.js, assets/gallery.js, assets/glove.js]
 nav:
   - Home: index.md
   - The Game:
@@ -102,6 +102,7 @@ nav:
   - History:
       - history/index.md
       - Timeline: history/timeline.md
+      - Making Of: history/making-of.md
       - Records: history/records.md
       - Critic Reviews: history/critic-reviews.md
       - Videos: history/videos.md
