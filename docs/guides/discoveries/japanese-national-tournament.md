@@ -14,7 +14,7 @@
 </li>
 <li>On the disc: 132 tournament names (0x500A10 list), mostly seasonal (New Year Open, Valentine Ladies, Halloween Cup, Christmas Open...). Screens in MENU2\NTINFO.XB: tournament period, course, enter, interim results, "with prizes!!", "now open!", an "unofficial tournament" stamp, and every rule label.
 </li>
-<li>No original password was found online, and no website address was found on the disc.
+<li>No original password was found online, but the keyboard screen names Sony's site, mingol.net.
 </li></ul>
 
 ## How a Password Works
@@ -37,7 +37,7 @@
 <table>
 <tr><th>Setting</th><th>Values</th></tr>
 <tr><td>Tournament name</td><td>0-127 of the 132 names</td></tr>
-<tr><td>Edition (第N回)</td><td>1-512. 1-256 official; 257-512 <b class="mark maybe">Likely</b> show the "unofficial" stamp (0x4D5034)</td></tr>
+<tr><td>Edition (第N回)</td><td>1-512. 1-256 official; 257-512 show the "unofficial" stamp (0x4D5034)</td></tr>
 <tr><td>Course</td><td>0-11, the 12 18-hole courses</td></tr>
 <tr><td>Golfer limit</td><td>0-23 one golfer, 30 men only, 31 women only, 29 none</td></tr>
 <tr><td>+2 strokes</td><td>rough, sand, trees: rule flags 0x1, 0x2, 0x4, the same as the Stage Trials</td></tr>
