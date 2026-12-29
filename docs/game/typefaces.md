@@ -78,4 +78,12 @@ Rookie to King. Its numbers are traced from the game.
 
 <div class="face"><img src="../../assets/img/typefaces/trophy-serif-game.webp" width="203" height="81" alt="In the game: Rookie"><img src="../../assets/img/typefaces/trophy-serif.webp" width="449" height="164" alt="The Trophy Serif typeface: a sample line, the alphabet and the numbers"></div>
 
+## With the In-Game Outline
+
+Eight of the typefaces also have an outlined copy, because the game draws them with a dark outline. The outline keeps the game's color and thickness, and the letter can be any color. It needs a program that supports color fonts. Other programs show a hollow outline instead.
+
+Pixel Text and Label Text have no outline in the game, and Help Text only has a faint glow.
+
+<img src="../../assets/img/typefaces/outlined.webp" width="1125" height="970" loading="lazy" alt="Eight rows, each with the game's own lettering next to the outlined typeface: Main Menu, Birdie, Long Putt, Bare Ground, Bong!, 456, S Rank and World Star">
+
 <p class="art">Original lettering © 2004 Sony Computer Entertainment / Clap Hanz.</p>
