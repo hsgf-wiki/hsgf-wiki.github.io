@@ -17,16 +17,6 @@ NOTE = '<p class="art">Art from the game, © 2004 Sony Computer Entertainment / 
 
 # Page -> [(heading the pictures go right under, [(file, alt text, caption)])]
 FIGURES = {
-    "history/box-art.md": [
-        ("# Box Art", [
-            ("misc/cover-usa-greatest-hits.webp", "Greatest Hits cover with Mel stepping onto the green", "North America (Greatest Hits)"),
-            ("misc/cover-japan.webp", "Japanese cover with Aya swinging a club", "Japan"),
-            ("misc/cover-europe.webp", "European cover with a golfer in sunglasses mid-swing", "Europe")]),
-        ("## OFFICIAL ART", [
-            ("misc/wallpaper-aimi.webp", "Wallpaper of Aimi raking a bunker", "Aimi, a caddie in Japan and Europe"),
-            ("misc/wallpaper-gantetsu.webp", "Wallpaper of Gantetsu running", "Gantetsu (Kaz)"),
-            ("misc/wallpaper-yumippe.webp", "Wallpaper of Yumippe carrying a golf bag", "Yumippe (Kayla)")]),
-    ],
     "guides/shot-system.md": [
         ("## THE SWING METER", [
             ("shots/meter.webp", "The swing meter at the bottom of the screen, with the club on the left and the ball on the right",

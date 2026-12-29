@@ -19,7 +19,7 @@ theme:
       accent: custom
       toggle: {icon: material/weather-sunny, name: Light mode}
 extra_css: [extra.css, retro.css]
-extra_javascript: [assets/tables.js]
+extra_javascript: [assets/tables.js, assets/gallery.js]
 nav:
   - Home: index.md
   - The Game:

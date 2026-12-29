@@ -14,6 +14,7 @@ from pathlib import Path
 
 import dialogue
 import discoveries
+import gallery
 import pictures
 import sections
 import text_page
@@ -237,6 +238,7 @@ def main():
     pages["game/index.md"] = pictures.index()
     pages["history/records.md"] = add_records(pages["history/records.md"])
     pictures.add_figures(pages)
+    gallery.apply(pages)
     pages.update(discoveries.pages(read(info / "discoveries.txt"), pages.pop("guides/discoveries.md")))
 
     mods = archive / "14-mods"

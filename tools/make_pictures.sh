@@ -21,9 +21,4 @@ job magick "$archive/13-info/early builds/early allan.png" -resize 1100x -qualit
 job magick "$archive/13-info/early builds/jak 2 outfit.png" -resize 1000x -quality 82 "$out/misc/jak-2-outfit.webp"
 job magick "$art/covers/USA Greatest Hits SCUS-97515 - front (small).jpg" -colorspace sRGB -resize x520 -quality 80 "$out/misc/cover-usa-greatest-hits.webp"
 job magick "$art/covers/Japan SCPS-15059 - front.jpg" -colorspace sRGB -resize x520 -quality 80 "$out/misc/cover-japan.webp"
-job magick "$art/covers/Europe SCES-52582 - UK front.jpg" -colorspace sRGB -resize x520 -quality 80 "$out/misc/cover-europe.webp"
-for name in aimi gantetsu yumippe; do
-  file=$(ls "$art/official art/wallpapers/4_$name-a_"*.jpg | tail -1)
-  job magick "$file" -colorspace sRGB -resize 480x -quality 78 "$out/misc/wallpaper-$name.webp"
-done
 wait
