@@ -1,6 +1,6 @@
 # Making Of
 
-How the game was made and brought to America, told by the people who worked on it. The sources are a report from the Japanese launch event, two pages of a recording diary, a video feature from an American magazine and Sony's announcement.
+How the game was made and brought to America, told by the people who worked on it. The sources are a report from the Japanese launch event, the studio's recording diary, a video feature from an American magazine and Sony's announcement.
 
 ## In Short
 
@@ -71,27 +71,53 @@ Imasaki points to online play as the feature fans had been waiting for: they cou
 
 ## Recording the Japanese Voices
 
-Clap Hanz kept a diary of the Japanese recordings on its website. It covered six days at a studio in Ginza, Tokyo. We've read **day 1 and day 5**. We translated them from Japanese.
+Clap Hanz kept a diary of the Japanese recordings on its website: six days at a studio in Ginza, Tokyo, with 24 actors. We translated it from Japanese.
+
+### Day by Day
+
+- **Day 1, August 30, 2003:** the lines took a little over half an hour to record, much faster than planned. Checking them all took longer. The night before, the person writing the diary was still busy with the script and got home after midnight.
+- **Day 2, September 1:** the rest of the scripts were finished on Sunday, just in time for the last train home. A photo shows the pile next to a drink bottle for scale. All three actors played golfers, and the victory poses took a long time.
+- **Day 3, September 3:** one session ran so long that the next actor arrived during the checks. Then a thunderstorm hit Tokyo, stopped some trains, and stopped the recording for a while too.
+- **Day 4, September 4:** the schedule was so tight that there was no time to eat.
+- **Day 5, September 5:** another full day, but the team had found its rhythm.
+- **Day 6, September 6:** only two actors. The team got there at nine and found the studio dark and locked. With time to spare, **the staff recorded shouts for the crowd themselves**.
+
+### What the Diary Says About Each Actor
 
 <div class="data" markdown>
 
-| Day | Actor | Role | What the diary says |
+| Day | Actor | Role | From the diary |
 | --- | --- | --- | --- |
-| Aug 30, 2003 | Miki Narahashi | Sandy | The first actor in, so the team was very nervous. |
-| Aug 30, 2003 | Akemi Kanda | Mari | The caddie you start with. The team wanted her to be popular and was happy that it worked. |
-| Aug 30, 2003 | Kazuya Nakai | Musashi | Also voices the foreign men in the crowd. Asked to sound like a fake foreigner, Nakai struck the perfect pose for it too. |
-| Aug 30, 2003 | Tomomichi Nishimura | Suzuki, Sean | "The face of the series". Nearly every Suzuki line was done in one take. They had imagined a deeper voice for Sean, but one that's too deep might not have survived being turned into game data. |
-| Aug 30, 2003 | Konami Yoshida | Yumippe | The first young girl caddie in the series, and a blunt one. Yoshida usually plays high-pitched roles, so even fans may not recognize the voice. |
-| Sep 5, 2003 | Kenji Utsumi | Z, Vader | Friendly, and full of ideas. Had played real golf for about 30 years, apparently with a single-digit handicap. |
-| Sep 5, 2003 | Kikuko Inoue | Gloria | Voiced Gloria in the third game too, and remembered the character after seeing a little of the animation. |
-| Sep 5, 2003 | Mariko Suzuki | Sakura | Actors watch the victory poses while they record. That morning the team noticed Sakura's was missing, and had it sent over from the office in a hurry. |
-| Sep 5, 2003 | Makiko Omoto | Kazuma, Aimi | Aimi is meant to be a grown-up caddie, so Omoto was asked not to make her sound cute. |
+| 1 | Miki Narahashi | Sandy | The first actor in, so the team was very nervous. |
+| 1 | Akemi Kanda | Mari | The caddie you start with. The team wanted her to be popular and was happy that it worked. |
+| 1 | Kazuya Nakai | Musashi | Also voices the foreign men in the crowd. Asked to sound like a fake foreigner, Nakai struck the perfect pose for it too. |
+| 1 | Tomomichi Nishimura | Suzuki, Sean | "The face of the series". Nearly every Suzuki line was done in one take. They had imagined a deeper voice for Sean, but one that's too deep might not have survived being turned into game data. |
+| 1 | Konami Yoshida | Yumippe | The first young girl caddie in the series, and a blunt one. Yoshida usually plays high-pitched roles, so even fans may not recognize the voice. |
+| 2 | Naoki Tatsuta | Doggie | A perfect match, says the diary. Doggie's victory animations are short, so the lines were hard to time. |
+| 2 | Mugihito | Gonzou | Gentlemanly in person, nothing like Gonzou. Born in Tokyo, Mugihito speaks the old Tokyo dialect like a native and even corrected the script's intonation. Also voices people in the crowd. |
+| 2 | Hiromi Nishida | Sylvia | Sylvia had changed since the second game, and the team wasn't sure how she should sound until they heard Nishida's sample. One long laugh had to end just as she lands, and took several tries. Also voices middle-aged women in the crowd. |
+| 3 | Aya Hisakawa | Hitomi | Hitomi was fairly ladylike as a caddie in the third game, then showed her true, lively self once she became a golfer in *Minna no Golf Online*. |
+| 3 | Hozumi Goda | Falcon | Also works as a sound director, and kept suggesting ways to play the part. |
+| 3 | Yuko Nagashima | Rin | About two years after the third game, a short chat was enough to find Rin's voice again. Came in with a matching bun hairstyle. |
+| 3 | Masako Katsuki | Nina | Plays golf too, and arrived with a deep tan. |
+| 3 | Mari Yoshikura | Aya | A 20-year-old newcomer in a first big role, who had played the third game a lot and was thrilled to be in this one. Signed the script with a newly practiced first autograph. |
+| 4 | Kurumi Mamiya | Purin | Famous as Hamtaro. Had a part-time job as a real golf caddie in high school. |
+| 4 | Shuichi Ikeda | Cougar | Famous as Char in *Gundam*. Asked for a slightly younger, cooler voice this time. Had played golf three days in a row and was very tanned. |
+| 4 | Seizo Kato | Gantetsu | Stopped halfway to ask, "Am I too angry?" The answer: "No, it's perfect!" |
+| 4 | Ai Orikasa | Rose | Had been out playing night golf the evening before, and was in a great mood. |
+| 4 | Mariko Koda | Nanako | Kept offering other ways to say the lines, which the team loved. |
+| 5 | Kenji Utsumi | Z, Vader | Friendly, and full of ideas. Had played real golf for about 30 years, apparently with a single-digit handicap. |
+| 5 | Kikuko Inoue | Gloria | Voiced Gloria in the third game too, and remembered the character after seeing a little of the animation. |
+| 5 | Mariko Suzuki | Sakura | Actors watch the victory poses while they record. That morning the team noticed Sakura's was missing, and had it sent over from the office in a hurry. |
+| 5 | Makiko Omoto | Kazuma, Aimi | Aimi is meant to be a grown-up caddie, so Omoto was asked not to make her sound cute. |
+| 6 | Jurota Kosugi | Shark, Ozzie | The team worried that such a deep voice wouldn't suit easygoing Ozzie, but it fit better than expected. They had pictured the actor Shunji Fujimura, and the two had worked on a TV show together. |
+| 6 | Yumi Toma | Leila | The third time as Leila. Watched a short clip of the earlier games and was finished in no time. |
 
 </div>
 
-The first day's recording took a little over half an hour, much faster than planned. Checking every line took longer. The night before, the person writing the diary was still busy with the script and got home after midnight.
+The diary leaves out a few characters, such as Garuda, Bronson, Marion and Obaa. [The full voice cast](credits.md#voice-cast) has them.
 
-**Sources:** Clap Hanz's website, saved by the Wayback Machine: [front page](https://web.archive.org/web/20050205202354/http://www.claphanz.co.jp/products/mingol4/mingol4.htm), [day 1](https://web.archive.org/web/20050405004341/http://www.claphanz.co.jp/products/mingol4/voice/voicerec01.htm), [day 5](https://web.archive.org/web/20050404064424/http://www.claphanz.co.jp/products/mingol4/voice/voicerec05.htm).
+**Sources:** Clap Hanz's website, saved by the Wayback Machine: [front page](https://web.archive.org/web/20050205202354/http://www.claphanz.co.jp/products/mingol4/mingol4.htm), [day 1](https://web.archive.org/web/20050405004341/http://www.claphanz.co.jp/products/mingol4/voice/voicerec01.htm), [day 2](https://web.archive.org/web/20041213115528/http://www.claphanz.co.jp/products/mingol4/voice/voicerec02.htm), [day 3](https://web.archive.org/web/20050404211753/http://www.claphanz.co.jp/products/mingol4/voice/voicerec03.htm), [day 4](https://web.archive.org/web/20050404091903/http://www.claphanz.co.jp/products/mingol4/voice/voicerec04.htm), [day 5](https://web.archive.org/web/20050404064424/http://www.claphanz.co.jp/products/mingol4/voice/voicerec05.htm), [day 6](https://web.archive.org/web/20050404033538/http://www.claphanz.co.jp/products/mingol4/voice/voicerec06.htm).
 
 ## Release Day in America
 
@@ -114,7 +140,6 @@ For reviews from 2004 and 2005, see [Critic Reviews](critic-reviews.md).
 
 ## Still Missing
 
-- **Days 2, 3, 4 and 6** of the recording diary. We haven't found a saved copy yet.
 - A longer interview with Clap Hanz about this game, probably in a Japanese magazine from 2003, or a TV review from 2004.
 - Exactly when work on the game began. "Nearly two years" points to late 2001 or early 2002. A [fan wiki](https://everybodys-hotshots.fandom.com/wiki/Hot_Shots_Golf_Fore!) says around September or October 2002, without a source.
 
