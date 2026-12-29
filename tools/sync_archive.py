@@ -128,6 +128,14 @@ def add_records(page):
         page, count = re.subn(rf"(## {re.escape(heading)}\n\n<ul>\n)", lambda m: f'{m[1]}<li>{text} <a href="{video}">{video}</a>\n</li>\n', page)
         if count != 1:
             raise SystemExit(f"records.txt: no list under {heading}")
+    # Scores from other sites (data/other-scores.md) go after the speedrun.com ones.
+    other = (Path(__file__).parents[1] / "data/other-scores.md").read_text(encoding="utf-8")
+    for old, new in (("THE LOWEST ROUND: ", lambda m: "THE LOWEST ROUND ON VIDEO: "),
+                     ("so this is only the best we found\\.", lambda m: "so this is only the best we found on video. Ni-ni's -25 on Silk Road in 2006 was also in Advanced Mode."),
+                     ("(?i)## Minigolf\n", lambda m: other + m[0])):
+        page, count = re.subn(old, new, page)
+        if count != 1:
+            raise SystemExit(f"records.txt: can't find {old!r}")
     return page
 
 
