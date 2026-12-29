@@ -43,7 +43,7 @@
 .md-typeset .tiles .card:is(:hover, :focus-visible) > img:first-child { transform: scale(1.05); }
 .md-typeset .tiles .who { position: absolute; right: 1rem; bottom: 0; height: 97%; width: auto; aspect-ratio: auto; filter: drop-shadow(0 .1rem .2rem #0008); }
 .md-typeset .tiles strong { position: absolute; left: 0; bottom: 0; right: 0; padding: 1.4rem .8rem .5rem; background: linear-gradient(#06281a00, #06281acc); font-size: .95rem; }
-.md-typeset .person img { aspect-ratio: auto; height: 9.5rem; object-fit: contain; object-position: bottom; padding: .5rem .4rem 0; background: linear-gradient(#cfe9f7, #dff2df 75%, #8fc98a); }
+.md-typeset .person img { aspect-ratio: auto; height: 8.2rem; object-fit: contain; object-position: bottom; padding: .35rem 0 0; background: linear-gradient(#cfe9f7, #dff2df 75%, #8fc98a); }
 .md-typeset .person p { font-size: .65rem; margin: .4rem .6rem; }
 .md-typeset .person strong { font-size: .8rem; }
 .md-typeset .person p.art { font-style: italic; }
@@ -72,3 +72,31 @@
 @media (max-width: 60em) { .md-typeset .face { grid-template-columns: 1fr; } }
 .md-typeset .card.item { padding-top: .6rem; } .md-typeset .card.item img { aspect-ratio: auto; width: auto; height: 6rem; margin: auto; object-fit: contain; }
 .md-typeset .pictures.one { display: block; } .md-typeset .pictures.one figure { max-width: 34rem; margin: 0; } .md-typeset .pictures.one img { width: 100%; height: auto; }
+.md-typeset .person img.wide { object-fit: cover; }
+.md-typeset .card.animal img { height: 5.5rem; max-width: 92%; } .md-typeset .card.animal p { font-size: .65rem; } .md-typeset .card.animal strong { font-size: .74rem; }
+.md-typeset img.mini { height: 2rem; width: auto; vertical-align: middle; }
+/* Section pages: banner and picture cards */
+.md-typeset .banner { position: relative; display: flex; align-items: center; min-height: 8.5rem; margin: 0 0 1.2rem; padding: 0 11rem 0 1.2rem; overflow: hidden; color: #fff; border: 1px solid #0e4a2c; box-shadow: inset 0 0 0 2px #ffffff59, 2px 2px #0000001f; background: linear-gradient(90deg, #06281ae6, #06281a99 55%, #06281a1a), var(--course) center 60% / cover; }
+.md-typeset .banner p { margin: 0; max-width: 26rem; font: 700 1.05rem/1.45 var(--head); text-shadow: 1px 1px 2px #000; }
+.md-typeset .banner img { position: absolute; right: 1rem; bottom: 0; height: 94%; width: auto; filter: drop-shadow(0 .1rem .3rem #0009); }
+.md-typeset .cards.picks { grid-template-columns: repeat(auto-fill, minmax(10rem, 1fr)); margin: .8rem 0 1.4rem; }
+.md-typeset .pick img { aspect-ratio: 16 / 10; } .md-typeset .pick img.cut { object-fit: contain; box-sizing: border-box; padding: .4rem .4rem 0; background: linear-gradient(#cfe9f7, #dff2df 75%, #8fc98a); }
+.md-typeset .pick img { transition: transform .25s; } .md-typeset a.pick:is(:hover, :focus-visible) img { transform: scale(1.04); } .md-typeset .pick :is(strong, span) { position: relative; } .md-typeset .pick span { background: var(--page); flex: 1; }
+@media (max-width: 40em) { .md-typeset .banner { min-height: 6.5rem; padding: .6rem 7.4rem .6rem .8rem; } .md-typeset .banner p { font-size: .8rem; } .md-typeset .banner img { right: .2rem; max-width: 7.2rem; object-fit: contain; object-position: bottom; } .md-typeset .cards.picks { grid-template-columns: repeat(2, 1fr); } }
+/* The game's glove cursor: points at the card or menu link under the mouse, and gives a thumbs up on click */
+@media (hover: hover) {
+  .md-typeset a.card.button, .md-typeset .tiles a.card { position: relative; overflow: visible; }
+  .md-typeset .pick img, .md-typeset .tiles .card > img:first-child { transform: none !important; }
+  .md-typeset a.card.button::before, .md-typeset .tiles a.card::before { content: ""; position: absolute; z-index: 3; left: -1.5rem; top: calc(50% - .65rem); width: 2.7rem; height: 1.3rem; background: url(assets/img/misc/glove-point.webp) center / contain no-repeat; opacity: 0; transform: translateX(-.5rem); transition: opacity .12s, transform .12s; pointer-events: none; }
+  .md-typeset a.card.button:is(:hover, :focus-visible)::before, .md-typeset .tiles a.card:is(:hover, :focus-visible)::before { opacity: 1; transform: none; }
+  .md-typeset a.card.button:active::before, .md-typeset .tiles a.card:active::before { background-image: url(assets/img/misc/glove-ok.webp); height: 2.1rem; top: calc(50% - 1.2rem); }
+}
+@media (min-width: 76.25em) and (hover: hover) {
+  .md-sidebar--primary a.md-nav__link { position: relative; transition: padding-left .12s; } .md-sidebar--primary a.md-nav__link:is(:hover, :focus-visible) { padding-left: 1.5rem; }
+  .md-sidebar--primary a.md-nav__link:is(:hover, :focus-visible)::after { content: ""; position: absolute; left: 0; top: .72em; width: 1.25rem; height: .62rem; margin-top: -.31rem; background: url(assets/img/misc/glove-point.webp) center / contain no-repeat; pointer-events: none; }
+}
+@media (prefers-reduced-motion: reduce) { .md-typeset a.card::before { transition: none !important; } }
+.md-typeset .pictures img[src*="shots/icon-"] { height: 5rem; }
+@media (max-width: 40em) { .md-typeset .pictures img:not([src*="shots/icon-"]) { height: auto; max-height: 14rem; } }
+.md-typeset .pick img.sign { object-fit: contain; background: #2f4a72; }
+.md-typeset .pictures img { margin: 0; } .md-typeset .pictures img:is([src$="meter.webp"], [src$="impact-zone.svg"]) { width: 100%; height: auto; }

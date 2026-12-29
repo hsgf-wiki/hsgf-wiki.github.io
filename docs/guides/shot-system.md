@@ -13,6 +13,8 @@
 
 ## The Swing Meter
 
+<div class="pictures"><figure><img src="../../assets/img/shots/meter.webp" alt="The swing meter at the bottom of the screen, with the club on the left and the ball on the right" loading="lazy"><figcaption>The meter, with the impact zones in pink and red under 0%</figcaption></figure></div>
+
 <ul>
 <li>Press once to start. The cursor waits a random 1 to 4 frames, then moves up the meter one step per frame. It always goes to the top. Press again on the way up to set the power. The cursor keeps going after that. (Simulated: the game's meter code, 0x647180, was run one frame at a time with a 9I. An earlier version of this file wrongly said the cursor stops or turns back when you set the power.)
 </li>
@@ -165,6 +167,8 @@
 
 <p class="art">0x60C780</p>
 
+<div class="pictures"><figure><img src="../../assets/img/shots/icon-clef.webp" alt="A treble clef in a speech bubble" loading="lazy"><figcaption>G clef</figcaption></figure><figure><img src="../../assets/img/shots/icon-note.webp" alt="One note in a speech bubble" loading="lazy"><figcaption>Single note</figcaption></figure><figure><img src="../../assets/img/shots/icon-double-note.webp" alt="Two joined notes in a speech bubble" loading="lazy"><figcaption>Double note</figcaption></figure><figure><img src="../../assets/img/shots/icon-skull.webp" alt="A skull in a spiky bubble" loading="lazy"><figcaption>Skull</figcaption></figure><figure><img src="../../assets/img/shots/clef-swing.webp" alt="A golfer hits the ball with a treble clef over their head" loading="lazy"><figcaption>A G clef shot in the opening movie</figcaption></figure></div>
+
 <p class="line">The game stores a number for the icon, using the first rule that fits:</p>
 <table>
 <tr><td>4</td><td>flag 0x100</td><td>probably the G clef</td></tr>
@@ -176,6 +180,8 @@
 <p>The numbers are confirmed in the code. The code that draws the pictures wasn't fully traced, so the pictures come from a player's descriptions, recordings and screenshots. A putt only gets number 4. One more check can hide number 2. <a href="../../guides/discoveries/">discoveries.txt</a> says the Everybody's Club has different rules too. So a music note on its own doesn't prove flag 0x80. A single note still gets the normal exact-impact bonuses (half the control spread and a better lie roll). In a recorded shot, a single note had SpinType 0 and a 98% lie.</p>
 
 ## On-Screen Shot Indicators
+
+<div class="pictures"><figure><img src="../../assets/img/shots/impact-zone.svg" alt="Nine boxes in a row: skull, three outer, exact, inner, two outer, skull" loading="lazy"><figcaption>The 2-frame inner and 7-frame outer zone described below, one box per frame</figcaption></figure></div>
 
 <ul>
 <li>The red and pink bar under the meter at the 0% end is very likely the impact zones drawn on screen: pink for the inner zone and red for the outer zone. It's drawn in whole meter steps, so you can count the frames. Its size should follow the formula above (<a href="../../tables/impact-windows/">impact windows.csv</a> only covers the standard club and ball).
@@ -201,6 +207,8 @@
 </li></ul>
 
 ### Lie Percentage
+
+<div class="pictures"><figure><img src="../../assets/img/shots/lie.webp" alt="The ball icon with 97 to 100 percent under it" loading="lazy"><figcaption>Under the ball: the range. Yellow bar: spread. Blue bar: height.</figcaption></figure></div>
 
 <p>The percentage shown for the ball's lie (e.g. 98~100%) is rolled at random within that range when you hit (GAME.BIN 0x583630). Your power is then multiplied by it. The first rule that fits is used:</p>
 <ol>
@@ -695,6 +703,8 @@ The random number starts at 0. It's re-rolled on frames divisible by 60 (once a 
 </li></ul>
 
 ## Putting
+
+<div class="pictures"><figure><img src="../../assets/img/shots/putting-grid.webp" alt="Jak putting on a green with a grid on it" loading="lazy"><figcaption>A 4.6 ft putt. The putting meter is purple.</figcaption></figure></div>
 
 <ul>
 <li>Putts skip the control spread and timing error code completely (0x5854C8 jumps to 0x585FFC), so neither one moves a putt off line. Bad impact and the golfer's control don't change its direction there. In the code read so far, the random parts are downhill friction, the random braking off the green, and how long a circling ball stays on the rim. Other steps haven't been ruled out.

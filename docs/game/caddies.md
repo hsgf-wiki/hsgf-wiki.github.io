@@ -10,13 +10,13 @@ Every version has 10 caddies. Nothing found in the North American game's code le
 
     The beta and demo only have Amy, Bertha, Kayla and Greg.
 
-    <div class="cards small"><div class="card person"><img src="../../assets/img/caddies/us-amy.webp" alt="Amy" loading="lazy"><p><strong>Amy</strong></p><p>Yours from the start<br><a href="../../guides/caddie-dialogue-trees/#amy">What Amy says</a></p></div>
-    <div class="card person"><img src="../../assets/img/caddies/us-bertha.webp" alt="Bertha" loading="lazy"><p><strong>Bertha</strong></p><p>Yours from the start<br><a href="../../guides/caddie-dialogue-trees/#bertha">What Bertha says</a></p></div>
-    <div class="card person"><img src="../../assets/img/caddies/us-kayla.webp" alt="Kayla" loading="lazy"><p><strong>Kayla</strong></p><p>In the shop from stage 6<br><a href="../../guides/caddie-dialogue-trees/#kayla">What Kayla says</a></p></div>
-    <div class="card person"><img src="../../assets/img/caddies/us-greg.webp" alt="Greg" loading="lazy"><p><strong>Greg</strong></p><p>Yours from the start<br><a href="../../guides/caddie-dialogue-trees/#greg">What Greg says</a></p></div>
+    <div class="cards small"><div class="card person"><img src="../../assets/img/caddies/us-amy.webp" alt="Amy" loading="lazy" class="wide" style="object-position: 25% 0"><p><strong>Amy</strong></p><p>Yours from the start<br><a href="../../guides/caddie-dialogue-trees/#amy">What Amy says</a></p></div>
+    <div class="card person"><img src="../../assets/img/caddies/us-bertha.webp" alt="Bertha" loading="lazy" class="wide" style="object-position: 50% 0"><p><strong>Bertha</strong></p><p>Yours from the start<br><a href="../../guides/caddie-dialogue-trees/#bertha">What Bertha says</a></p></div>
+    <div class="card person"><img src="../../assets/img/caddies/us-kayla.webp" alt="Kayla" loading="lazy" class="wide" style="object-position: 65% 0"><p><strong>Kayla</strong></p><p>In the shop from stage 6<br><a href="../../guides/caddie-dialogue-trees/#kayla">What Kayla says</a></p></div>
+    <div class="card person"><img src="../../assets/img/caddies/us-greg.webp" alt="Greg" loading="lazy" class="wide" style="object-position: 40% 0"><p><strong>Greg</strong></p><p>Yours from the start<br><a href="../../guides/caddie-dialogue-trees/#greg">What Greg says</a></p></div>
     <div class="card person"><img src="../../assets/img/caddies/us-simon.webp" alt="Simon" loading="lazy"><p><strong>Simon</strong></p><p>In the shop from stage 5<br><a href="../../guides/caddie-dialogue-trees/#simon">What Simon says</a></p></div>
     <div class="card person"><img src="../../assets/img/caddies/us-sophie.webp" alt="Sophie" loading="lazy"><p><strong>Sophie</strong></p><p>In the shop from stage 4<br><a href="../../guides/caddie-dialogue-trees/#sophie">What Sophie says</a></p></div>
-    <div class="card person"><img src="../../assets/img/caddies/us-kaz.webp" alt="Kaz" loading="lazy"><p><strong>Kaz</strong></p><p>In the shop from stage 9<br><a href="../../guides/caddie-dialogue-trees/#kaz">What Kaz says</a></p></div>
+    <div class="card person"><img src="../../assets/img/caddies/us-kaz.webp" alt="Kaz" loading="lazy" class="wide" style="object-position: 50% 0"><p><strong>Kaz</strong></p><p>In the shop from stage 9<br><a href="../../guides/caddie-dialogue-trees/#kaz">What Kaz says</a></p></div>
     <div class="card person"><img src="../../assets/img/caddies/us-mochi.webp" alt="Mochi" loading="lazy"><p><strong>Mochi</strong></p><p>In the shop from stage 7<br>Mochi only barks and whines</p></div>
     <div class="card person"><img src="../../assets/img/caddies/us-clank.webp" alt="Clank" loading="lazy"><p><strong>Clank</strong></p><p>In the shop from stage 6<br><a href="../../guides/caddie-dialogue-trees/#clank">What Clank says</a></p></div>
     <div class="card person"><img src="../../assets/img/caddies/us-daxter.webp" alt="Daxter" loading="lazy"><p><strong>Daxter</strong></p><p>In the shop from stage 9<br><a href="../../guides/caddie-dialogue-trees/#daxter">What Daxter says</a></p></div></div>
@@ -25,28 +25,28 @@ Every version has 10 caddies. Nothing found in the North American game's code le
 
     *Minna no Golf 4*. The names are the ones in our [English patch](../mods/mng4-english-patch.md).
 
-    <div class="cards small"><div class="card person"><img src="../../assets/img/caddies/jp-mari.webp" alt="Mari" loading="lazy"><p><strong>Mari</strong></p></div>
-    <div class="card person"><img src="../../assets/img/caddies/jp-aimi.webp" alt="Aimi" loading="lazy"><p><strong>Aimi</strong></p></div>
-    <div class="card person"><img src="../../assets/img/caddies/jp-yumippe.webp" alt="Yumippe" loading="lazy"><p><strong>Yumippe</strong></p><p>Yumi in Europe</p></div>
-    <div class="card person"><img src="../../assets/img/caddies/jp-sean.webp" alt="Sean" loading="lazy"><p><strong>Sean</strong></p><p>Greg in North America</p></div>
+    <div class="cards small"><div class="card person"><img src="../../assets/img/caddies/jp-mari.webp" alt="Mari" loading="lazy" class="wide" style="object-position: 60% 0"><p><strong>Mari</strong></p></div>
+    <div class="card person"><img src="../../assets/img/caddies/jp-aimi.webp" alt="Aimi" loading="lazy" class="wide" style="object-position: 25% 0"><p><strong>Aimi</strong></p></div>
+    <div class="card person"><img src="../../assets/img/caddies/jp-yumippe.webp" alt="Yumippe" loading="lazy" class="wide" style="object-position: 40% 0"><p><strong>Yumippe</strong></p><p>Yumi in Europe</p></div>
+    <div class="card person"><img src="../../assets/img/caddies/jp-sean.webp" alt="Sean" loading="lazy" class="wide" style="object-position: 40% 0"><p><strong>Sean</strong></p><p>Greg in North America</p></div>
     <div class="card person"><img src="../../assets/img/caddies/jp-ozzie.webp" alt="Ozzie" loading="lazy"><p><strong>Ozzie</strong></p><p>Simon everywhere else</p></div>
     <div class="card person"><img src="../../assets/img/caddies/jp-sandy.webp" alt="Sandy" loading="lazy"><p><strong>Sandy</strong></p></div>
-    <div class="card person"><img src="../../assets/img/caddies/jp-gantetsu.webp" alt="Gantetsu" loading="lazy"><p><strong>Gantetsu</strong></p><p>Kaz in North America, Arthur in Europe</p></div>
+    <div class="card person"><img src="../../assets/img/caddies/jp-gantetsu.webp" alt="Gantetsu" loading="lazy" class="wide" style="object-position: 50% 0"><p><strong>Gantetsu</strong></p><p>Kaz in North America, Arthur in Europe</p></div>
     <div class="card person"><img src="../../assets/img/caddies/jp-butch.webp" alt="Butch" loading="lazy"><p><strong>Butch</strong></p><p>Only in Japan</p></div>
-    <div class="card person"><img src="../../assets/img/caddies/jp-obaa.webp" alt="Obaa" loading="lazy"><p><strong>Obaa</strong></p><p>Only in Japan</p></div>
+    <div class="card person"><img src="../../assets/img/caddies/jp-obaa.webp" alt="Obaa" loading="lazy" class="wide" style="object-position: 50% 0"><p><strong>Obaa</strong></p><p>Only in Japan</p></div>
     <div class="card person"><img src="../../assets/img/caddies/jp-pipo-monkey.webp" alt="Pipo Monkey" loading="lazy"><p><strong>Pipo Monkey</strong></p><p>From Ape Escape</p></div></div>
 
 === "Europe and Korea"
 
     *Everybody's Golf*, and *Everybody's Golf 4* in Korea. Daxter and Clank took the places of Butch and Obaa.
 
-    <div class="cards small"><div class="card person"><img src="../../assets/img/caddies/jp-mari.webp" alt="Mari" loading="lazy"><p><strong>Mari</strong></p></div>
-    <div class="card person"><img src="../../assets/img/caddies/jp-aimi.webp" alt="Aimi" loading="lazy"><p><strong>Aimi</strong></p></div>
-    <div class="card person"><img src="../../assets/img/caddies/jp-yumippe.webp" alt="Yumi" loading="lazy"><p><strong>Yumi</strong></p><p>Yumippe in Japan</p></div>
-    <div class="card person"><img src="../../assets/img/caddies/jp-sean.webp" alt="Sean" loading="lazy"><p><strong>Sean</strong></p></div>
+    <div class="cards small"><div class="card person"><img src="../../assets/img/caddies/jp-mari.webp" alt="Mari" loading="lazy" class="wide" style="object-position: 60% 0"><p><strong>Mari</strong></p></div>
+    <div class="card person"><img src="../../assets/img/caddies/jp-aimi.webp" alt="Aimi" loading="lazy" class="wide" style="object-position: 25% 0"><p><strong>Aimi</strong></p></div>
+    <div class="card person"><img src="../../assets/img/caddies/jp-yumippe.webp" alt="Yumi" loading="lazy" class="wide" style="object-position: 40% 0"><p><strong>Yumi</strong></p><p>Yumippe in Japan</p></div>
+    <div class="card person"><img src="../../assets/img/caddies/jp-sean.webp" alt="Sean" loading="lazy" class="wide" style="object-position: 40% 0"><p><strong>Sean</strong></p></div>
     <div class="card person"><img src="../../assets/img/caddies/jp-ozzie.webp" alt="Simon" loading="lazy"><p><strong>Simon</strong></p><p>Ozzie in Japan</p></div>
     <div class="card person"><img src="../../assets/img/caddies/jp-sandy.webp" alt="Sandy" loading="lazy"><p><strong>Sandy</strong></p></div>
-    <div class="card person"><img src="../../assets/img/caddies/jp-gantetsu.webp" alt="Arthur" loading="lazy"><p><strong>Arthur</strong></p><p>Gantetsu in Japan</p></div>
+    <div class="card person"><img src="../../assets/img/caddies/jp-gantetsu.webp" alt="Arthur" loading="lazy" class="wide" style="object-position: 50% 0"><p><strong>Arthur</strong></p><p>Gantetsu in Japan</p></div>
     <div class="card person"><img src="../../assets/img/caddies/eu-daxter.webp" alt="Daxter" loading="lazy"><p><strong>Daxter</strong></p></div>
     <div class="card person"><img src="../../assets/img/caddies/eu-clank.webp" alt="Clank" loading="lazy"><p><strong>Clank</strong></p></div>
     <div class="card person"><img src="../../assets/img/caddies/jp-pipo-monkey.webp" alt="Pipo Monkey" loading="lazy"><p><strong>Pipo Monkey</strong></p></div></div>

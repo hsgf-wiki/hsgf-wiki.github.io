@@ -27,6 +27,23 @@ FIGURES = {
             ("misc/wallpaper-gantetsu.webp", "Wallpaper of Gantetsu running", "Gantetsu (Kaz)"),
             ("misc/wallpaper-yumippe.webp", "Wallpaper of Yumippe carrying a golf bag", "Yumippe (Kayla)")]),
     ],
+    "guides/shot-system.md": [
+        ("## THE SWING METER", [
+            ("shots/meter.webp", "The swing meter at the bottom of the screen, with the club on the left and the ball on the right",
+             "The meter, with the impact zones in pink and red under 0%")]),
+        ("### IMPACT ICONS (0x60C780)", [
+            ("shots/icon-clef.webp", "A treble clef in a speech bubble", "G clef"), ("shots/icon-note.webp", "One note in a speech bubble", "Single note"),
+            ("shots/icon-double-note.webp", "Two joined notes in a speech bubble", "Double note"),
+            ("shots/icon-skull.webp", "A skull in a spiky bubble", "Skull"),
+            ("shots/clef-swing.webp", "A golfer hits the ball with a treble clef over their head", "A G clef shot in the opening movie")]),
+        ("## ON-SCREEN SHOT INDICATORS", [
+            ("shots/impact-zone.svg", "Nine boxes in a row: skull, three outer, exact, inner, two outer, skull",
+             "The 2-frame inner and 7-frame outer zone described below, one box per frame")]),
+        ("### LIE PERCENTAGE", [
+            ("shots/lie.webp", "The ball icon with 97 to 100 percent under it", "Under the ball: the range. Yellow bar: spread. Blue bar: height.")]),
+        ("## PUTTING", [
+            ("shots/putting-grid.webp", "Jak putting on a green with a grid on it", "A 4.6 ft putt. The putting meter is purple.")]),
+    ],
     "guides/early-builds.md": [
         ("## THE BEST ONES", [
             ("misc/early-allan.webp", "Ten models of Allan: dark-haired alpha versions and the blond final one", "Allan in the alpha and the final game"),
@@ -53,6 +70,17 @@ def add_figures(pages):
             figures = "".join(f'<figure>{img("../../", f, alt)}<figcaption>{html.escape(cap)}</figcaption></figure>'
                               for f, alt, cap in pictures)
             pages[page] = pages[page].replace(f"{heading}\n", f'{heading}\n\n<div class="pictures">{figures}</div>\n', 1)
+
+
+# Wide pictures fill the card's height, so there's no empty space above the head. The number is where the head is, 0 (left) to 100.
+WIDE = {"jp-aimi": 25, "us-amy": 25, "jp-yumippe": 40, "us-kayla": 65, "us-bertha": 50, "us-kaz": 50, "jp-gantetsu": 50, "jp-mari": 60, "jp-obaa": 50,
+        "jp-sean": 40, "us-greg": 40, "eu-ratchet": 68, "us-ratchet": 68, "jp-bronson": 48, "us-chaos": 48, "jp-doggie": 55, "jp-leila": 0,
+        "jp-nanako": 60, "jp-purin": 50, "jp-rose": 60, "jp-vader": 45, "jp-z": 48, "us-z": 48, "us-brad": 72, "us-hubert": 0, "us-lin": 50, "us-mel": 50}
+
+
+def face(file, name):
+    x = WIDE.get(file.split("/")[1].removesuffix(".webp"))
+    return img("../../", file, name, "" if x is None else f' class="wide" style="object-position: {x}% 0"')
 
 
 def tabs(parts):
@@ -227,7 +255,7 @@ def golfers(source):
             who = SAME.get(name) if version == "jp" else f"{old[name]} in Japan" if version == "eu" and name in old else None
             stats = " ".join(f"<span>{label} <b>{r[key]}</b></span>" for key, label in
                              (("power", "Power"), ("control", "Control"), ("impact", "Impact"), ("spin", "Spin")))
-            out.append(f'<div class="card person">{img("../../", file, name)}<p><strong>{html.escape(name)}</strong></p>'
+            out.append(f'<div class="card person">{face(file, name)}<p><strong>{html.escape(name)}</strong></p>'
                        f'<p class="stats">{stats}</p><p>{r["carry (standard clubs)"]} yards{extra}</p>'
                        + (f'<p class="art">{who}</p>' if who else "") + "</div>")
         return '<div class="cards small">' + "\n".join(out) + "</div>\n"
@@ -257,7 +285,7 @@ def caddies(source, stages_text):
         raise SystemExit("caddie shop stages no longer match discoveries.txt")
 
     def card(file, name, text):
-        return (f'<div class="card person">{img("../../", file, name)}<p><strong>{name}</strong></p>'
+        return (f'<div class="card person">{face(file, name)}<p><strong>{name}</strong></p>'
                 + (f"<p>{text}</p>" if text else "") + "</div>")
 
     us = []
@@ -282,16 +310,6 @@ def caddies(source, stages_text):
 
 def index():
     return f"""# The game
-
-It's one game with three names and two casts.
-
-<div class="cards tiles">
-<a class="card" href="courses/">{img("../", "courses/02.webp", "")}<strong>Courses</strong></a>
-<a class="card" href="golfers/">{img("../", "courses/08.webp", "")}{img("../", "golfers/us-mel.webp", "", ' class="who"')}<strong>Golfers</strong></a>
-<a class="card" href="caddies/">{img("../", "courses/09.webp", "")}{img("../", "caddies/us-daxter.webp", "", ' class="who"')}<strong>Caddies</strong></a>
-</div>
-
-[Items](items.md) has every club, ball and capsule. [Music](music.md) explains how the songs are made and what the soundfonts have in them. [Typefaces](typefaces.md) shows eleven fonts based on the game's lettering.
 
 ## Every version
 

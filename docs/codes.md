@@ -1,5 +1,21 @@
 # PCSX2 Codes
 
+<!-- cards -->
+<div class="banner" style="--course: url(../assets/img/courses/07.webp)"><p>Cheat codes and fixes for the PCSX2 emulator.</p><img src="../assets/img/golfers/us-louise.webp" alt="" loading="lazy"></div>
+
+<div class="cards picks">
+<a class="card button pick" href="#gallery-freeze-fix"><img src="../assets/img/shots/nice-shot.webp" alt="" loading="lazy" class="photo"><strong>Gallery Freeze Fix</strong><span>Stops rounds freezing on Now Loading</span></a>
+<a class="card button pick" href="#hardware-renderer-dark-bar-fix"><img src="../assets/img/shots/meter.webp" alt="" loading="lazy" class="photo"><strong>Dark Bar Fix</strong><span>Fixes the dark shot meter</span></a>
+<a class="card button pick" href="#wind-up-to-255"><img src="../assets/img/items/capsule-balloon.webp" alt="" loading="lazy" class="cut"><strong>Wind Up to 255</strong><span>A 9 can become as much as 255</span></a>
+<a class="card button pick" href="#chip-in-bonus-over-300-points"><img src="../assets/img/shots/opening-europe.webp" alt="" loading="lazy" class="photo"><strong>Chip-In Bonus</strong><span>Goes past 300 points</span></a>
+<a class="card button pick" href="#minigolf-points-no-50-or-5-limit"><img src="../assets/img/courses/14.webp" alt="" loading="lazy" class="photo"><strong>Minigolf Points</strong><span>No 50 or -5 limit</span></a>
+<a class="card button pick" href="#copy-victory-poses-in-replays"><img src="../assets/img/items/extra-pose-cam.webp" alt="" loading="lazy" class="cut"><strong>Copy Victory Poses</strong><span>Japan&#x27;s replay trick</span></a>
+<a class="card button pick" href="#sam-and-hubert-near-hole-lines"><img src="../assets/img/golfers/us-sam.webp" alt="" loading="lazy" class="cut"><strong>Sam and Hubert Lines</strong><span>Brings back an unused voice line</span></a>
+<a class="card button pick" href="#give-me-some-sugar-caddies-only"><img src="../assets/img/caddies/us-amy.webp" alt="" loading="lazy" class="cut"><strong>Give Me Some Sugar</strong><span>Every caddie says the same thing</span></a>
+<a class="card button pick" href="#unlock-all-menus"><img src="../assets/img/misc/wonderland.webp" alt="" loading="lazy" class="photo"><strong>Unlock All Menus</strong><span>For the May 2004 alpha</span></a>
+</div>
+<!-- /cards -->
+
 Download the cheat file for your game, or copy single codes below.
 
 ## How to Use Them

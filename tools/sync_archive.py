@@ -15,6 +15,7 @@ from pathlib import Path
 import dialogue
 import discoveries
 import pictures
+import sections
 import text_page
 from text_page import convert
 from titles import headings, title_case
@@ -257,6 +258,7 @@ def main():
         raise SystemExit("docs/index.md needs one <!-- latest --> marker pair")
     pages["index.md"] = text
 
+    sections.apply(pages)
     for name, text in pages.items():
         if name.endswith(".md"):
             text = headings(discoveries.fix_links(text))

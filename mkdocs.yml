@@ -27,6 +27,9 @@ nav:
       - Golfers: game/golfers.md
       - Caddies: game/caddies.md
       - Items: game/items.md
+      - Course Animals: game/animals.md
+      - Online Play: game/online.md
+      - Cutscenes: game/cutscenes.md
       - Music: game/music.md
       - Typefaces: game/typefaces.md
       - Courses:

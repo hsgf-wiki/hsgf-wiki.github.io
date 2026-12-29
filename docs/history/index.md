@@ -1,9 +1,16 @@
 # History
 
-- [Timeline](timeline.md): Release dates, disc dates and online play
-- [Records](records.md): The best scores and rarest shots
-- [Critic Reviews](critic-reviews.md): Scores and summaries of 59 reviews
-- [Videos](videos.md): Commercials, trailers and promo videos
-- [Legacy](legacy.md): Guest characters, real golf links and sales
-- [Credits](credits.md): Who made the game, and the voice cast
-- [Box Art](box-art.md): Covers from every region and the magazine ad
+<!-- cards -->
+<div class="banner" style="--course: url(../assets/img/courses/09.webp)"><p>Where the game came from, and what people have done with it since.</p><img src="../assets/img/golfers/us-zeus.webp" alt="" loading="lazy"></div>
+
+<div class="cards picks">
+<a class="card button pick" href="timeline/"><img src="../assets/img/misc/cover-japan.webp" alt="" loading="lazy" class="cut"><strong>Timeline</strong><span>Release dates, disc dates and online play</span></a>
+<a class="card button pick" href="records/"><img src="../assets/img/shots/hole-in-one.webp" alt="" loading="lazy" class="photo"><strong>Records</strong><span>The best scores and rarest shots</span></a>
+<a class="card button pick" href="critic-reviews/"><img src="../assets/img/golfers/us-emma.webp" alt="" loading="lazy" class="cut"><strong>Critic Reviews</strong><span>Scores and summaries of 59 reviews</span></a>
+<a class="card button pick" href="videos/"><img src="../assets/img/items/extra-video.webp" alt="" loading="lazy" class="cut"><strong>Videos</strong><span>Commercials, trailers and promo videos</span></a>
+<a class="card button pick" href="legacy/"><img src="../assets/img/caddies/us-clank.webp" alt="" loading="lazy" class="cut"><strong>Legacy</strong><span>Guest characters, real golf links and sales</span></a>
+<a class="card button pick" href="credits/"><img src="../assets/img/shots/credits-daydream.webp" alt="" loading="lazy" class="photo"><strong>Credits</strong><span>Who made the game, and the voice cast</span></a>
+<a class="card button pick" href="box-art/"><img src="../assets/img/misc/cover-usa-greatest-hits.webp" alt="" loading="lazy" class="cut"><strong>Box Art</strong><span>Covers from every region and the magazine ad</span></a>
+</div>
+<!-- /cards -->
+

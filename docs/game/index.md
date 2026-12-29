@@ -1,14 +1,27 @@
 # The Game
 
-It's one game with three names and two casts.
+<!-- cards -->
+<div class="banner" style="--course: url(../assets/img/courses/06.webp)"><p>One game with three names and two casts.</p><img src="../assets/img/golfers/us-phoebe.webp" alt="" loading="lazy"></div>
 
-<div class="cards tiles">
-<a class="card" href="courses/"><img src="../assets/img/courses/02.webp" alt="" loading="lazy"><strong>Courses</strong></a>
-<a class="card" href="golfers/"><img src="../assets/img/courses/08.webp" alt="" loading="lazy"><img src="../assets/img/golfers/us-mel.webp" alt="" loading="lazy" class="who"><strong>Golfers</strong></a>
-<a class="card" href="caddies/"><img src="../assets/img/courses/09.webp" alt="" loading="lazy"><img src="../assets/img/caddies/us-daxter.webp" alt="" loading="lazy" class="who"><strong>Caddies</strong></a>
+## Who and Where
+
+<div class="cards picks">
+<a class="card button pick" href="golfers/"><img src="../assets/img/golfers/us-mel.webp" alt="" loading="lazy" class="cut"><strong>Golfers</strong><span>All 24, with stats, in every version</span></a>
+<a class="card button pick" href="caddies/"><img src="../assets/img/caddies/us-daxter.webp" alt="" loading="lazy" class="cut"><strong>Caddies</strong><span>All 10, and how to get them</span></a>
+<a class="card button pick" href="courses/"><img src="../assets/img/courses/02.webp" alt="" loading="lazy" class="photo"><strong>Courses</strong><span>Every hole of all 15 courses</span></a>
+<a class="card button pick" href="animals/"><img src="../assets/img/animals/ba-23.webp" alt="" loading="lazy" class="cut"><strong>Course Animals</strong><span>Pandas, UFOs and where to find them</span></a>
 </div>
 
-[Items](items.md) has every club, ball and capsule. [Music](music.md) explains how the songs are made and what the soundfonts have in them. [Typefaces](typefaces.md) shows eleven fonts based on the game's lettering.
+## What's in It
+
+<div class="cards picks">
+<a class="card button pick" href="items/"><img src="../assets/img/items/club-100t-hammer.webp" alt="" loading="lazy" class="cut"><strong>Items</strong><span>Every club, ball and capsule</span></a>
+<a class="card button pick" href="music/"><img src="../assets/img/items/hsg-cd-music.webp" alt="" loading="lazy" class="cut"><strong>Music</strong><span>How the songs are made</span></a>
+<a class="card button pick" href="typefaces/"><img src="../assets/img/typefaces/score-calls-game.webp" alt="" loading="lazy" class="sign"><strong>Typefaces</strong><span>Eleven fonts based on the game&#x27;s lettering</span></a>
+<a class="card button pick" href="online/"><img src="../assets/img/shots/mngo-lobby.webp" alt="" loading="lazy" class="photo"><strong>Online Play</strong><span>Cups, rooms and heckling</span></a>
+<a class="card button pick" href="cutscenes/"><img src="../assets/img/shots/hole-in-one.webp" alt="" loading="lazy" class="photo"><strong>Cutscenes</strong><span>The movies, and how each region&#x27;s is different</span></a>
+</div>
+<!-- /cards -->
 
 ## Every Version
 

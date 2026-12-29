@@ -1,5 +1,17 @@
 # The Archive
 
+<!-- cards -->
+<div class="banner" style="--course: url(../assets/img/courses/01.webp)"><p>Music, voices, models, courses and research, all pulled out of the game by fans.</p><img src="../assets/img/caddies/us-simon.webp" alt="" loading="lazy"></div>
+
+<div class="cards picks">
+<a class="card button pick" href="../changelog/"><img src="../assets/img/items/hsg-rules.webp" alt="" loading="lazy" class="cut"><strong>Changelog</strong><span>What each version of the archive added</span></a>
+<a class="card button pick" href="../game/music/"><img src="../assets/img/items/hsg-cd-music.webp" alt="" loading="lazy" class="cut"><strong>Music</strong><span>What the soundfonts have in them</span></a>
+<a class="card button pick" href="../game/typefaces/"><img src="../assets/img/typefaces/score-calls-game.webp" alt="" loading="lazy" class="sign"><strong>Typefaces</strong><span>See all the fonts</span></a>
+<a class="card button pick" href="../game/cutscenes/"><img src="../assets/img/shots/clap-hanz.webp" alt="" loading="lazy" class="photo"><strong>Cutscenes</strong><span>The movies in folder 07</span></a>
+<a class="card button pick" href="../credits/"><img src="../assets/img/golfers/us-allan.webp" alt="" loading="lazy" class="cut"><strong>Wiki Credits</strong><span>Who made the wiki</span></a>
+</div>
+<!-- /cards -->
+
 <p class="source-title">HOT SHOTS GOLF FORE! (PS2) - EXTRACTED ASSETS AND RESEARCH</p>
 
 <p>Version 1.5 - Dec 25, 2026</p>
