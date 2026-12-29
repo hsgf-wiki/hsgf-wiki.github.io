@@ -65,6 +65,12 @@ CODES = {
     ]),
     "SCUS-97401_235155D7.pnach": ("May 2004 alpha", ["Unlock All Menus"]),
 }
+# Short introductions shown above a table.
+TABLE_NOTES = {
+    "passwords": "Enter these under **Options > Password**. A **for sale** password puts the item in the shop, and you still have to buy it. "
+                 "A **full loyalty** password raises that golfer or caddie to full loyalty. "
+                 "See [Passwords](../guides/passwords.md) for which ones have been tested.",
+}
 # Records found since the last archive: (heading in records.txt, video, HTML text). They go first in the list under it.
 EXTRA_RECORDS = [
     ("LONGEST DOUBLE EAGLES", "https://youtu.be/BmLAnck9G2s",
@@ -112,6 +118,7 @@ def add_table(pages, path, heading, source):
     pages[download] = raw
     rows.insert(1, ["---"] * width)
     pages[path] = (f"---\nhide: [toc]\n---\n\n# {heading}\n\n[Download as CSV](../{download})\n\n"
+                   + (TABLE_NOTES[source.stem] + "\n\n" if source.stem in TABLE_NOTES else "")
                    + "\n".join("| " + " | ".join(r) + " |" for r in rows) + "\n")
 
 

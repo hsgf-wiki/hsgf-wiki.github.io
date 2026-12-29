@@ -80,10 +80,12 @@ Rookie to King. Its numbers are traced from the game.
 
 ## With the In-Game Outline
 
-Eight of the typefaces also have an outlined copy, because the game draws them with a dark outline. The outline keeps the game's color and thickness, and the letter can be any color. It needs a program that supports color fonts. Other programs show a hollow outline instead.
+Eight of the typefaces also have an outlined copy, because the game draws them with a dark outline. The outline keeps the game's color and thickness, and the letter can be any color. Signpost and Rank Badge also keep the game's lighting: light along the top, dark on the right and almost black underneath, running around each whole word.
+
+It needs a program that supports color fonts. Other programs show a hollow outline instead. The lighting also uses contextual alternates, which web browsers turn on by themselves and Word leaves off.
 
 Pixel Text and Label Text have no outline in the game, and Help Text only has a faint glow.
 
-<img src="../../assets/img/typefaces/outlined.webp" width="1125" height="970" loading="lazy" alt="Eight rows, each with the game's own lettering next to the outlined typeface: Main Menu, Birdie, Long Putt, Bare Ground, Bong!, 456, S Rank and World Star">
+<img src="../../assets/img/typefaces/outlined.webp" width="1113" height="988" loading="lazy" alt="Eight rows, each with the game's own lettering next to the outlined typeface: Main Menu, Birdie, Long Putt, Bare Ground, Bong!, 456, S Rank and World Star">
 
 <p class="art">Original lettering © 2004 Sony Computer Entertainment / Clap Hanz.</p>

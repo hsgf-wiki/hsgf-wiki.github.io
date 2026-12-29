@@ -6,107 +6,109 @@ hide: [toc]
 
 [Download as CSV](../downloads/passwords.csv)
 
-| password | kind | what it does | condition | found on the 4 cheat sites checked | seed in the game |
+Enter these under **Options > Password**. A **for sale** password puts the item in the shop, and you still have to buy it. A **full loyalty** password raises that golfer or caddie to full loyalty. See [Passwords](../guides/passwords.md) for which ones have been tested.
+
+| password | kind | what you get | condition | found on the 4 cheat sites checked | seed in the game |
 | --- | --- | --- | --- | --- | --- |
-| RVMIRU | shop item | puts this in the shop: Mini-golf 2 |  | yes | 0x7D1E |
-| GJBCHY | shop item | puts this in the shop: Phoebe's costume |  | yes | 0x12FE |
-| YKCFEZ | shop item | puts this in the shop: Mike's costume |  | yes | 0x0CD6 |
-| ARFLCR | shop item | puts this in the shop: Mel's costume |  | yes | 0x086F |
-| BBLSKQ | shop item | puts this in the shop: Lin's costume |  | yes | 0x3B1D |
-| WXAFSJ | shop item | puts this in the shop: Capsule 01 |  | yes | 0x113D |
-| OEINLK | shop item | puts this in the shop: Capsule 02 |  | yes | 0x1E88 |
-| WFKVTG | shop item | puts this in the shop: Capsule 03 |  | yes | 0x5895 |
-| FCAVDO | shop item | puts this in the shop: Capsule 04 |  | yes | 0x3A78 |
-| YYPOKK | shop item | puts this in the shop: Capsule 05 |  | yes | 0x684B |
-| GDQDOF | shop item | puts this in the shop: Capsule 06 |  | yes | 0x0718 |
-| HHXKPV | shop item | puts this in the shop: Capsule 07 |  | yes | 0x6ABA |
-| UOKXPS | shop item | puts this in the shop: Capsule 08 |  | yes | 0x449D |
-| LMIRYD | shop item | puts this in the shop: Capsule 09 |  | yes | 0x4F7C |
-| MJLJEQ | shop item | puts this in the shop: Capsule 10 |  | yes | 0x0425 |
-| MHNCQI | shop item | puts this in the shop: Capsule 11 |  | yes | 0x24FA |
-| RODDHQ | shop item | puts this in the shop: Wallpaper Set 2 |  | yes | 0x6B14 |
-| PAJXLI | shop item | puts this in the shop: HSG CD/Music |  | yes | 0x6FC9 |
-| UITUGF | shop item | puts this in the shop: HSG CD/Voice |  | yes | 0x0DC1 |
-| FKDHDS | shop item | puts this in the shop: HSG Rules |  | yes | 0x564A |
-| DIXWFE | shop item | puts this in the shop: Hecklets |  | yes | 0x64C7 |
-| KVQVKQ | shop item | puts this in the shop: Voice Changer |  | no | 0x6A09 |
-| MQTIMV | shop item | puts this in the shop: Landing Grid |  | yes | 0x645F |
-| DPYHIU | shop item | puts this in the shop: Extra Video |  | yes | 0x01D2 |
-| PVJEMF | shop item | puts this in the shop: Replay Cam A |  | yes | 0x2F8C |
-| EKENCR | shop item | puts this in the shop: Replay Cam B |  | yes | 0x4670 |
-| ZUHHAC | shop item | puts this in the shop: Replay Cam C |  | yes | 0x50FE |
-| UEROOK | shop item | puts this in the shop: Extra Pose Cam |  | yes | 0x198F |
-| RJIFQS | shop item | puts this in the shop: Extra Swing Cam |  | yes | 0x61F5 |
-| LWVLCB | shop item | puts this in the shop: Menu Character Phoebe |  | yes | 0x2946 |
-| ZKJSIO | shop item | puts this in the shop: Menu Character Brad |  | yes | 0x2395 |
-| AVIQXS | shop item | puts this in the shop: Menu Character Renee |  | yes | 0x2427 |
-| DLJMFZ | shop club | puts this in the shop: Big Air Club |  | yes | 0x595B |
-| TOSXUJ | shop club | puts this in the shop: Big Air Club - A-class | you need the basic club first | yes | 0x68EA |
-| JIDTQI | shop club | puts this in the shop: Big Air Club - Special class | you need the A-class club first | yes | 0x3BC0 |
-| DGHFRP | shop club | puts this in the shop: Pin Hole Club |  | yes | 0x0A0E |
-| TTIMHT | shop club | puts this in the shop: Pin Hole Club - A-class | you need the basic club first | yes | 0x3027 |
-| RBXVEL | shop club | puts this in the shop: Pin Hole Club - Special class | you need the A-class club first | yes | 0x6108 |
-| NIWKWP | shop club | puts this in the shop: Turbo Spin Club - A-class | you need the basic club first | yes | 0x27AA |
-| DTIZAB | shop club | puts this in the shop: Turbo Spin Club - Special class | you need the A-class club first | yes | 0x05D9 |
-| RZTQGV | shop club | puts this in the shop: Infinity Club |  | yes | 0x2863 |
-| WTGFOR | shop club | puts this in the shop: Infinity Club - A-class | you need the basic club first | yes | 0x1F19 |
-| EIPCUL | shop club | puts this in the shop: Infinity Club - Special class | you need the A-class club first | yes | 0x253C |
-| NFSNHR | shop club | puts this in the shop: 100t Hammer Club |  | yes | 0x4295 |
-| BVLHSI | shop club | puts this in the shop: 100t Hammer Club - A-class | you need the basic club first | yes | 0x6B1B |
-| MCSRUK | shop club | puts this in the shop: 100t Hammer Club - Special class | you need the A-class club first | yes | 0x0075 |
-| YFQJJI | shop ball | puts this in the shop: Beginners Ball |  | yes | 0x73E0 |
-| CRCGKR | shop ball | puts this in the shop: Big Air Ball |  | yes | 0x767F |
-| VZLSGP | shop ball | puts this in the shop: Pin Hole Ball |  | yes | 0x441A |
-| XNETOK | shop ball | puts this in the shop: Turbo Spin Ball |  | yes | 0x1187 |
-| DJXBRG | shop ball | puts this in the shop: Infinity Ball |  | yes | 0x7D1A |
-| JAYQRK | shop ball | puts this in the shop: Sidespin Ball |  | yes | 0x1866 |
-| XSREHD | shop course | puts this in the shop: Aloha Beach Resort |  | yes | 0x378F |
-| LIBTFL | shop course | puts this in the shop: Western Valley C.C. |  | yes | 0x126D |
-| CRCNHZ | shop course | puts this in the shop: Bagpipe Classic |  | yes | 0x5933 |
-| UIWHLZ | shop course | puts this in the shop: United Forest G.C. |  | yes | 0x24C3 |
-| OQUTNA | shop course | puts this in the shop: Day Dream G.C. |  | yes | 0x07B9 |
-| YZLOXE | shop course | puts this in the shop: Wild Green C.C. |  | yes | 0x0695 |
-| ZKOGJM | shop course | puts this in the shop: Silk Road Classic |  | yes | 0x23F0 |
-| WVRJQS | shop course | puts this in the shop: Blue Lagoon C.C. |  | yes | 0x3E8E |
-| MZIMEL | shop caddie | puts this in the shop: Kayla |  | yes | 0x1315 |
-| WRHZNB | shop caddie | puts this in the shop: Simon |  | yes | 0x078F |
-| UTWIVQ | shop caddie | puts this in the shop: Sophie |  | yes | 0x01C6 |
-| LNNZJV | shop caddie | puts this in the shop: Kaz |  | yes | 0x18DD |
-| MYPWPA | shop caddie | puts this in the shop: Mochi |  | yes | 0x5718 |
-| XCQGWJ | shop caddie | puts this in the shop: Clank |  | yes | 0x0A45 |
-| WSIKIN | shop caddie | puts this in the shop: Daxter |  | yes | 0x0FB7 |
-| YEHGCK | loyalty | raises loyalty: Phoebe | a check on this character must pass (probably: unlocked) | no | 0x36E8 |
-| NCHULW | loyalty | raises loyalty: Mike | a check on this character must pass (probably: unlocked) | no | 0x0027 |
-| PPSPIS | loyalty | raises loyalty: Emma | a check on this character must pass (probably: unlocked) | no | 0x69A4 |
-| ZCTKEW | loyalty | raises loyalty: Sam | a check on this character must pass (probably: unlocked) | no | 0x5A6F |
-| CFDDQN | loyalty | raises loyalty: Misaki | a check on this character must pass (probably: unlocked) | no | 0x545C |
-| UGQXHF | loyalty | raises loyalty: Brad | a check on this character must pass (probably: unlocked) | no | 0x16DB |
-| LPQPOC | loyalty | raises loyalty: Chaos | a check on this character must pass (probably: unlocked) | no | 0x678A |
-| GJUTRG | loyalty | raises loyalty: Regis | a check on this character must pass (probably: unlocked) | no | 0x589E |
-| QXOKOL | loyalty | raises loyalty: Maya | a check on this character must pass (probably: unlocked) | no | 0x21E3 |
-| HGIPAI | loyalty | raises loyalty: Falcon | a check on this character must pass (probably: unlocked) | no | 0x6675 |
-| YPREZU | loyalty | raises loyalty: Renee | a check on this character must pass (probably: unlocked) | no | 0x6FF1 |
-| YXLCFA | loyalty | raises loyalty: Z | a check on this character must pass (probably: unlocked) | no | 0x2497 |
-| ZROMSI | loyalty | raises loyalty: Mel | a check on this character must pass (probably: unlocked) | no | 0x41F2 |
-| RNKLCE | loyalty | raises loyalty: Allan | a check on this character must pass (probably: unlocked) | no | 0x789D |
-| ROMUZB | loyalty | raises loyalty: Tiffany | a check on this character must pass (probably: unlocked) | no | 0x2A5B |
-| VYJOKX | loyalty | raises loyalty: Kamala | a check on this character must pass (probably: unlocked) | no | 0x7128 |
-| QFFREF | loyalty | raises loyalty: Toni | a check on this character must pass (probably: unlocked) | no | 0x5097 |
-| HIJMBU | loyalty | raises loyalty: T-Bone | a check on this character must pass (probably: unlocked) | no | 0x38D1 |
-| QLESOF | loyalty | raises loyalty: Lin | a check on this character must pass (probably: unlocked) | no | 0x1AB8 |
-| QNRCVS | loyalty | raises loyalty: Louise | a check on this character must pass (probably: unlocked) | no | 0x77F3 |
-| ZEDFSN | loyalty | raises loyalty: Zeus | a check on this character must pass (probably: unlocked) | no | 0x1F5D |
-| BGVBES | loyalty | raises loyalty: Hubert | a check on this character must pass (probably: unlocked) | no | 0x53FC |
-| YMDYPI | loyalty | raises loyalty: Ratchet | a check on this character must pass (probably: unlocked) | no | 0x3CFE |
-| TVBODN | loyalty | raises loyalty: Jak | a check on this character must pass (probably: unlocked) | no | 0x170C |
-| HSNZKP | loyalty | raises loyalty: Amy | a check on this character must pass (probably: unlocked) | no | 0x31D3 |
-| FXINDP | loyalty | raises loyalty: Bertha | a check on this character must pass (probably: unlocked) | no | 0x4261 |
-| IQKMUE | loyalty | raises loyalty: Kayla | a check on this character must pass (probably: unlocked) | no | 0x2580 |
-| LTAIWL | loyalty | raises loyalty: Greg | a check on this character must pass (probably: unlocked) | no | 0x75BA |
-| OTNAYP | loyalty | raises loyalty: Simon | a check on this character must pass (probably: unlocked) | no | 0x0AF5 |
-| WFSMJQ | loyalty | raises loyalty: Sophie | a check on this character must pass (probably: unlocked) | no | 0x5E6C |
-| QSPFFT | loyalty | raises loyalty: Kaz | a check on this character must pass (probably: unlocked) | no | 0x2934 |
-| BRIIZN | loyalty | raises loyalty: Mochi | a check on this character must pass (probably: unlocked) | no | 0x4DAB |
-| REZTWS | VS Mode | all characters can be challenged |  | yes | 0x06E9 |
-| XKWGFZ | tournament | lowers the tournament stage |  | yes | 0x7A9D |
-| MKJEFQ | shop sale | price-reduction sale in the shop |  | yes | 0x7CE0 |
+| RVMIRU | for sale: course | Mini-golf 2, the advanced mini-golf course |  | yes | 0x7D1E |
+| GJBCHY | for sale: costume | Phoebe's Hawaiian print outfit |  | yes | 0x12FE |
+| YKCFEZ | for sale: costume | Mike's snowboarding outfit |  | yes | 0x0CD6 |
+| ARFLCR | for sale: costume | Mel's costume |  | yes | 0x086F |
+| BBLSKQ | for sale: costume | Lin's Chinese outfit |  | yes | 0x3B1D |
+| WXAFSJ | for sale: capsule | Capsule 01: a wild bird with red wings, seen at Blue Lagoon |  | yes | 0x113D |
+| OEINLK | for sale: capsule | Capsule 02: grass that moves like an animal, seen at Western Valley |  | yes | 0x1E88 |
+| WFKVTG | for sale: capsule | Capsule 03: the world's largest freshwater fish, seen at Wild Green |  | yes | 0x5895 |
+| FCAVDO | for sale: capsule | Capsule 04: a pirate ship that shows up in bad weather |  | yes | 0x3A78 |
+| YYPOKK | for sale: capsule | Capsule 05: a panda, seen at Silk Road |  | yes | 0x684B |
+| GDQDOF | for sale: capsule | Capsule 06: a funny animal with a huge body and a big mouth |  | yes | 0x0718 |
+| HHXKPV | for sale: capsule | Capsule 07: a super-human riding a cloud, seen at Silk Road |  | yes | 0x6ABA |
+| UOKXPS | for sale: capsule | Capsule 08: a supersonic delta-winged airplane, seen at United Forest |  | yes | 0x449D |
+| LMIRYD | for sale: capsule | Capsule 09: a tropical flying toy, seen at Aloha Beach |  | yes | 0x4F7C |
+| MJLJEQ | for sale: capsule | Capsule 10: a space train on rails of light, seen at Day Dream |  | yes | 0x0425 |
+| MHNCQI | for sale: capsule | Capsule 11: a cluster of balloons |  | yes | 0x24FA |
+| RODDHQ | for sale: extra | Wallpaper Set 2: wallpapers 16 to 28 |  | yes | 0x6B14 |
+| PAJXLI | for sale: extra | HSG CD/Music: listen to the music in Options |  | yes | 0x6FC9 |
+| UITUGF | for sale: extra | HSG CD/Voice: listen to the character voices |  | yes | 0x0DC1 |
+| FKDHDS | for sale: extra | HSG Rules: special Multi-Play rules, such as "Sand Trap +2" |  | yes | 0x564A |
+| DIXWFE | for sale: extra | Hecklets: jeer with L2 or R2 |  | yes | 0x64C7 |
+| KVQVKQ | for sale: extra | Voice Changer: bend the pitch of your jeers with an analog stick |  | no | 0x6A09 |
+| MQTIMV | for sale: extra | Landing Grid: a grid around the spot you aim at |  | yes | 0x645F |
+| DPYHIU | for sale: extra | Extra Video: room to save more super shots |  | yes | 0x01D2 |
+| PVJEMF | for sale: extra | Replay Cam A: one more camera angle for replays |  | yes | 0x2F8C |
+| EKENCR | for sale: extra | Replay Cam B: another replay angle |  | yes | 0x4670 |
+| ZUHHAC | for sale: extra | Replay Cam C: another replay angle |  | yes | 0x50FE |
+| UEROOK | for sale: extra | Extra Pose Cam: one more angle for victory poses |  | yes | 0x198F |
+| RJIFQS | for sale: extra | Extra Swing Cam: one more angle while setting up a shot |  | yes | 0x61F5 |
+| LWVLCB | for sale: extra | Menu Character Phoebe: puts Phoebe in the menus |  | yes | 0x2946 |
+| ZKJSIO | for sale: extra | Menu Character Brad: puts Brad in the menus |  | yes | 0x2395 |
+| AVIQXS | for sale: extra | Menu Character Renee: puts Renee in the menus |  | yes | 0x2427 |
+| DLJMFZ | for sale: club | Big Air Club: more distance |  | yes | 0x595B |
+| TOSXUJ | for sale: club | Big Air Club, A-class: even longer | you need the basic club first | yes | 0x68EA |
+| JIDTQI | for sale: club | Big Air Club, Special class: the longest of the three | you need the A-class club first | yes | 0x3BC0 |
+| DGHFRP | for sale: club | Pin Hole Club: straighter shots |  | yes | 0x0A0E |
+| TTIMHT | for sale: club | Pin Hole Club, A-class: even straighter | you need the basic club first | yes | 0x3027 |
+| RBXVEL | for sale: club | Pin Hole Club, Special class: the straightest of the three | you need the A-class club first | yes | 0x6108 |
+| NIWKWP | for sale: club | Turbo Spin Club, A-class: even more spin | you need the basic club first | yes | 0x27AA |
+| DTIZAB | for sale: club | Turbo Spin Club, Special class: the most spin of the three | you need the A-class club first | yes | 0x05D9 |
+| RZTQGV | for sale: club | Infinity Club: more distance, accuracy and spin |  | yes | 0x2863 |
+| WTGFOR | for sale: club | Infinity Club, A-class: a little more of everything | you need the basic club first | yes | 0x1F19 |
+| EIPCUL | for sale: club | Infinity Club, Special class: the best all-rounder | you need the A-class club first | yes | 0x253C |
+| NFSNHR | for sale: club | 100t Hammer Club: big distance, but less accuracy and spin |  | yes | 0x4295 |
+| BVLHSI | for sale: club | 100t Hammer Club, A-class: even longer | you need the basic club first | yes | 0x6B1B |
+| MCSRUK | for sale: club | 100t Hammer Club, Special class: the longest club in the game | you need the A-class club first | yes | 0x0075 |
+| YFQJJI | for sale: ball | Beginners Ball: easier impact, slightly less distance |  | yes | 0x73E0 |
+| CRCGKR | for sale: ball | Big Air Ball: more distance, less accuracy |  | yes | 0x767F |
+| VZLSGP | for sale: ball | Pin Hole Ball: straighter shots, less sidespin |  | yes | 0x441A |
+| XNETOK | for sale: ball | Turbo Spin Ball: more spin, less accuracy |  | yes | 0x1187 |
+| DJXBRG | for sale: ball | Infinity Ball: more distance, accuracy and spin, less sidespin |  | yes | 0x7D1A |
+| JAYQRK | for sale: ball | Sidespin Ball: more sidespin, less accuracy |  | yes | 0x1866 |
+| XSREHD | for sale: course | Aloha Beach Resort |  | yes | 0x378F |
+| LIBTFL | for sale: course | Western Valley C.C. |  | yes | 0x126D |
+| CRCNHZ | for sale: course | Bagpipe Classic |  | yes | 0x5933 |
+| UIWHLZ | for sale: course | United Forest G.C. |  | yes | 0x24C3 |
+| OQUTNA | for sale: course | Day Dream G.C. |  | yes | 0x07B9 |
+| YZLOXE | for sale: course | Wild Green C.C. |  | yes | 0x0695 |
+| ZKOGJM | for sale: course | Silk Road Classic |  | yes | 0x23F0 |
+| WVRJQS | for sale: course | Blue Lagoon C.C. |  | yes | 0x3E8E |
+| MZIMEL | for sale: caddie | Kayla |  | yes | 0x1315 |
+| WRHZNB | for sale: caddie | Simon |  | yes | 0x078F |
+| UTWIVQ | for sale: caddie | Sophie |  | yes | 0x01C6 |
+| LNNZJV | for sale: caddie | Kaz |  | yes | 0x18DD |
+| MYPWPA | for sale: caddie | Mochi |  | yes | 0x5718 |
+| XCQGWJ | for sale: caddie | Clank |  | yes | 0x0A45 |
+| WSIKIN | for sale: caddie | Daxter |  | yes | 0x0FB7 |
+| YEHGCK | full loyalty | Phoebe | a check on this character must pass (probably: unlocked) | no | 0x36E8 |
+| NCHULW | full loyalty | Mike | a check on this character must pass (probably: unlocked) | no | 0x0027 |
+| PPSPIS | full loyalty | Emma | a check on this character must pass (probably: unlocked) | no | 0x69A4 |
+| ZCTKEW | full loyalty | Sam | a check on this character must pass (probably: unlocked) | no | 0x5A6F |
+| CFDDQN | full loyalty | Misaki | a check on this character must pass (probably: unlocked) | no | 0x545C |
+| UGQXHF | full loyalty | Brad | a check on this character must pass (probably: unlocked) | no | 0x16DB |
+| LPQPOC | full loyalty | Chaos | a check on this character must pass (probably: unlocked) | no | 0x678A |
+| GJUTRG | full loyalty | Regis | a check on this character must pass (probably: unlocked) | no | 0x589E |
+| QXOKOL | full loyalty | Maya | a check on this character must pass (probably: unlocked) | no | 0x21E3 |
+| HGIPAI | full loyalty | Falcon | a check on this character must pass (probably: unlocked) | no | 0x6675 |
+| YPREZU | full loyalty | Renee | a check on this character must pass (probably: unlocked) | no | 0x6FF1 |
+| YXLCFA | full loyalty | Z | a check on this character must pass (probably: unlocked) | no | 0x2497 |
+| ZROMSI | full loyalty | Mel | a check on this character must pass (probably: unlocked) | no | 0x41F2 |
+| RNKLCE | full loyalty | Allan | a check on this character must pass (probably: unlocked) | no | 0x789D |
+| ROMUZB | full loyalty | Tiffany | a check on this character must pass (probably: unlocked) | no | 0x2A5B |
+| VYJOKX | full loyalty | Kamala | a check on this character must pass (probably: unlocked) | no | 0x7128 |
+| QFFREF | full loyalty | Toni | a check on this character must pass (probably: unlocked) | no | 0x5097 |
+| HIJMBU | full loyalty | T-Bone | a check on this character must pass (probably: unlocked) | no | 0x38D1 |
+| QLESOF | full loyalty | Lin | a check on this character must pass (probably: unlocked) | no | 0x1AB8 |
+| QNRCVS | full loyalty | Louise | a check on this character must pass (probably: unlocked) | no | 0x77F3 |
+| ZEDFSN | full loyalty | Zeus | a check on this character must pass (probably: unlocked) | no | 0x1F5D |
+| BGVBES | full loyalty | Hubert | a check on this character must pass (probably: unlocked) | no | 0x53FC |
+| YMDYPI | full loyalty | Ratchet | a check on this character must pass (probably: unlocked) | no | 0x3CFE |
+| TVBODN | full loyalty | Jak | a check on this character must pass (probably: unlocked) | no | 0x170C |
+| HSNZKP | full loyalty | Amy | a check on this character must pass (probably: unlocked) | no | 0x31D3 |
+| FXINDP | full loyalty | Bertha | a check on this character must pass (probably: unlocked) | no | 0x4261 |
+| IQKMUE | full loyalty | Kayla | a check on this character must pass (probably: unlocked) | no | 0x2580 |
+| LTAIWL | full loyalty | Greg | a check on this character must pass (probably: unlocked) | no | 0x75BA |
+| OTNAYP | full loyalty | Simon | a check on this character must pass (probably: unlocked) | no | 0x0AF5 |
+| WFSMJQ | full loyalty | Sophie | a check on this character must pass (probably: unlocked) | no | 0x5E6C |
+| QSPFFT | full loyalty | Kaz | a check on this character must pass (probably: unlocked) | no | 0x2934 |
+| BRIIZN | full loyalty | Mochi | a check on this character must pass (probably: unlocked) | no | 0x4DAB |
+| REZTWS | VS Mode | you can challenge every character |  | yes | 0x06E9 |
+| XKWGFZ | tournament | moves you down to a lower tournament stage |  | yes | 0x7A9D |
+| MKJEFQ | shop | a sale with lower prices |  | yes | 0x7CE0 |
