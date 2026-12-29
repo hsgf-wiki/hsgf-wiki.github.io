@@ -109,7 +109,7 @@ def apply(pages):
     page = pages["history/credits.md"]
     start, end = page.index("## VOICE CAST: NORTH AMERICA\n"), page.index("## NORTH AMERICAN CREDITS\n")
     people = re.findall(r"<td>([^<]+)</td><td>([^<]+)</td>", page[start:end])
-    missing = [p for p in people if p[1] != "none found" and f"| {p[0]} | {p[1]} |" not in table["voice cast"]]
+    missing = [p for p in people if p[1] != "none found" and f"| {p[0].removesuffix(' *')} | {p[1]} |" not in table["voice cast"]]
     silent = ", ".join(p[0] for p in people if p[1] == "none found")
     if missing or silent != "Mochi, Butch, Pipo Monkey" or page[end:].count("\n## EUROPE AND KOREA\n") != 1:
         raise SystemExit(f"merge: the voice cast changed: {missing} {silent}")
