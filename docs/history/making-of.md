@@ -133,7 +133,7 @@ Sony announced the American release on August 17, 2004. It promised 34 golfers a
 
 ### Professional Reviews
 
-- **[GameSpot](https://www.gamespot.com/reviews/hot-shots-golf-fore-review/1900-6105735/)**, August 2004 (4 min 17 s): the video is on the same page as Ryan Davis's written review, which gives the game 7.3 out of 10. It's also in [GameFAQs' list of videos](https://gamefaqs.gamespot.com/ps2/919159-hot-shots-golf-fore/videos). We haven't watched it yet, so there's no summary of the video here.
+- **[GameSpot](https://www.gamespot.com/reviews/hot-shots-golf-fore-review/1900-6105735/)**, August 2004 (4 min 17 s): the video is on the same page as Ryan Davis's written review, which gives the game 7.3 out of 10. It's also in [GameFAQs' list of videos](https://gamefaqs.gamespot.com/ps2/919159-hot-shots-golf-fore/videos). The video got stuck on loading when we tried it in December 2026, so there's no summary of it here. If you have a copy, please post it in #hsgf-archive.
 
 It's the only one we found from a professional outlet. IGN's videos of the game on YouTube are short gameplay clips.
 
