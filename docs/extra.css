@@ -91,7 +91,7 @@
   html:not(.glove-away) .md-tabs__item:is(:hover, :has(:focus-visible))::after, .md-tabs__item.picked::after { --w: 3.1rem; content: ""; z-index: 3; left: calc(.35rem - var(--w) * .89); top: calc(42% - var(--w) * .703); transform: rotate(28deg); }
 }
 @media (min-width: 76.25em) and (hover: hover) {
-  .md-sidebar--primary a.md-nav__link { position: relative; transition: padding-left .12s, margin-right .12s; } .md-sidebar--primary a.md-nav__link:is(:hover, :focus-visible) { padding-left: .75rem; margin-right: -.75rem; }
+  .md-sidebar--primary a.md-nav__link { position: relative; transition: padding-left .12s, margin-right .12s; } .md-sidebar--primary a.md-nav__link:is(:hover, :focus-visible, .picked) { padding-left: .75rem; margin-right: -.75rem; }
   /* Room for the glove on the left, and for the longest links to move over without a new line. */
   .md-sidebar--primary .md-sidebar__scrollwrap { margin-inline: -.5rem; } .md-sidebar--primary .md-nav__list { overflow: visible !important; } .md-sidebar--primary .md-sidebar__inner { width: 10.7rem; margin-left: .7rem; padding: 0; }
   html:not(.glove-away) .md-sidebar--primary a.md-nav__link:is(:hover, :focus-visible)::after, .md-sidebar--primary a.md-nav__link.picked::after { --w: 2.35rem; content: ""; z-index: 3; left: calc(.62rem - var(--w) * .89); top: calc(.45em - var(--w) * .703); transform: rotate(-7deg); }
@@ -100,6 +100,9 @@
 html .md-tabs .md-tabs__item.picked::after, html .md-sidebar--primary a.md-nav__link.picked::after { background: url(assets/img/misc/glove-thumb.webp) 0 0 / 3100% 100% no-repeat; animation: thumbs-up .5s steps(31, jump-none) var(--from, 0ms) both, glove-out .2s ease-in calc(.85s + var(--from, 0ms)) forwards; }
 /* On a signpost the glove is tilted down, so it straightens as the thumb comes up. */
 html .md-tabs .md-tabs__item.picked::after { animation: thumbs-up .5s steps(31, jump-none) var(--from, 0ms) both, straighten .5s var(--from, 0ms) both, glove-out .2s ease-in calc(.85s + var(--from, 0ms)) forwards; }
+/* In the side menu it starts from the pointing glove's angle, turning at the cuff. */
+html .md-sidebar--primary a.md-nav__link.picked::after { animation: thumbs-up .5s steps(31, jump-none) var(--from, 0ms) both, lift .5s var(--from, 0ms) both, glove-out .2s ease-in calc(.85s + var(--from, 0ms)) forwards; }
+@keyframes lift { 0% { transform: rotate(-7deg) translate(-3.8%, 15.3%) rotate(17deg); animation-timing-function: ease-in-out; } 35%, 100% { transform: rotate(-7deg) translate(0, 0) rotate(0deg); } }
 @keyframes straighten { 0%, 25% { transform: rotate(28deg); animation-timing-function: ease-in-out; } 60%, 100% { transform: rotate(0deg); } }
 @keyframes thumbs-up { from { background-position: 0 0; } to { background-position: 100% 0; } }
 @keyframes glove-out { to { opacity: 0; visibility: hidden; } }

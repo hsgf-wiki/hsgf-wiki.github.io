@@ -16,7 +16,7 @@ SIZE = (146, 174)
 
 
 OK_SCALE = 0.65        # the thumbs-up is drawn closer up: this makes its cuff as big as the pointing glove's
-OK_MOVE = (28, 73)     # and this puts the first frame's cuff in the same place
+OK_MOVE = (48, 73)     # and this puts the first frame's cuff in the same place
 
 
 def cut(grey):
