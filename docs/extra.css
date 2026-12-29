@@ -98,6 +98,9 @@
 }
 /* The thumbs-up after a click (assets/glove.js): half a second at 60 frames a second, as in the game. Then the thumb stays up a moment and fades. */
 html .md-tabs .md-tabs__item.picked::after, html .md-sidebar--primary a.md-nav__link.picked::after { background: url(assets/img/misc/glove-thumb.webp) 0 0 / 3100% 100% no-repeat; animation: thumbs-up .5s steps(31, jump-none) var(--from, 0ms) both, glove-out .2s ease-in calc(.85s + var(--from, 0ms)) forwards; }
+/* On a signpost the glove is tilted down, so it straightens as the thumb comes up. */
+html .md-tabs .md-tabs__item.picked::after { animation: thumbs-up .5s steps(31, jump-none) var(--from, 0ms) both, straighten .5s var(--from, 0ms) both, glove-out .2s ease-in calc(.85s + var(--from, 0ms)) forwards; }
+@keyframes straighten { 0%, 25% { transform: rotate(28deg); animation-timing-function: ease-in-out; } 60%, 100% { transform: rotate(0deg); } }
 @keyframes thumbs-up { from { background-position: 0 0; } to { background-position: 100% 0; } }
 @keyframes glove-out { to { opacity: 0; visibility: hidden; } }
 @media (prefers-reduced-motion: reduce) { html .md-tabs .md-tabs__item.picked::after, html .md-sidebar--primary a.md-nav__link.picked::after { content: none; } .md-tabs__item::after, .md-sidebar--primary a.md-nav__link::after { background-image: url(assets/img/misc/glove-still.webp); } .md-sidebar--primary a.md-nav__link { transition: none; } }
