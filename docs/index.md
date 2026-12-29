@@ -10,12 +10,10 @@ How the 2004 PlayStation 2 golf game works, with codes, records and history. It'
 
 <span class="new">NEW</span> <!-- latest -->[Archive 1.5, Dec 25, 2026](changelog.md)<!-- /latest -->
 
-<div class="cast">
-<img src="assets/img/golfers/us-phoebe.webp" alt="Phoebe">
-<img src="assets/img/caddies/us-kayla.webp" alt="Kayla">
-<img src="assets/img/golfers/jp-aya.webp" alt="Aya">
-<img src="assets/img/golfers/us-ratchet.webp" alt="Ratchet">
-</div>
+<div class="cast"></div>
+<script src="assets/cast.js"></script>
+<script>cast(document.querySelector(".hero .cast"));</script>
+<noscript><div class="cast"><img src="assets/img/golfers/us-phoebe.webp" alt="Phoebe"><img src="assets/img/caddies/us-kayla.webp" alt="Kayla"><img src="assets/img/golfers/jp-aya.webp" alt="Aya"><img src="assets/img/golfers/us-ratchet.webp" alt="Ratchet"></div></noscript>
 
 </div>
 
@@ -33,7 +31,7 @@ How the 2004 PlayStation 2 golf game works, with codes, records and history. It'
 
 -   **[Tables](tables/index.md)**
 
-    Search and sort [golfer stats](tables/golfer-stats.md), [holes](tables/hole-info.md), [prices](tables/shop-prices.md) and [passwords](tables/passwords.md).
+    Search and sort [golfer stats](game/golfers.md#exact-numbers), [holes](tables/hole-info.md), [prices](game/items.md#all-shop-prices) and [passwords](guides/passwords.md#all-102-passwords).
 
 -   **[PCSX2 Codes](codes.md)**
 

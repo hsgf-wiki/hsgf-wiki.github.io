@@ -20,7 +20,7 @@
 </li>
 <li>If the byte at 0x51BAB0 is 1, prices are 80%. This is the shop sale: the MKJEFQ password sets it (OFFMN.BIN 0x58F4FC), and the shop reads it (0x5A8830). <b class="mark sure">Tested in play</b> (the user's report, 2026-12-02). A player says Stacey's voice gets lower during the sale. During a sale, two shop calls use different numbers (0x5A5420, 0x5A7668), <b class="mark maybe">Likely</b> different voice clips. The sound data wasn't checked.
 </li>
-<li>The Pinch-hit Coupon is in stock from the start (SYSTEM.BIN 0x2E4D14). In the shop table (OFFMN.BIN 0x5BC1B0), row 138 is shop id 99, item 58 (the coupon), and costs 1,000 points. <a href="../../../tables/shop-prices/">shop prices.csv</a> called this slot "Erika" by mistake, so Erika isn't a shop item.
+<li>The Pinch-hit Coupon is in stock from the start (SYSTEM.BIN 0x2E4D14). In the shop table (OFFMN.BIN 0x5BC1B0), row 138 is shop id 99, item 58 (the coupon), and costs 1,000 points. <a href="../../../game/items/#all-shop-prices">shop prices.csv</a> called this slot "Erika" by mistake, so Erika isn't a shop item.
 </li>
 <li>The shot physics session matched every row by its kind and item number, and fixed three more names: id 14 is the Straight Ball, 15 the Sidespin Ball and 28 Mini-golf 2. A second check for this file found that all 84 priced rows match the fixed CSV. Samurai isn't sold. Ids 74, 97 and 98 have no priced row.
 </li></ul>
@@ -63,7 +63,7 @@
 </table>
 
 <ul>
-<li>Some items can also come from the prize draw or special rewards (sections <a href="../../../guides/discoveries/prizes/">2</a> and <a href="../../../guides/discoveries/special-rewards/">3</a>) or a password.
+<li>Some items can also come from the prize draw or special rewards (sections <a href="../../../guides/tournament-prizes/">2</a> and <a href="../../../guides/discoveries/special-rewards/">3</a>) or a password.
 </li>
 <li>In play (2026-11-29): as a Rookie, the shop had the Turbo Spin Club (B-class), Straight Ball, Wallpaper Set 1, Hot Tip 1 and Pinch-hit Coupon. After trial 1, it had the Big Air Club (B-class), Beginners Ball, HSG Rules and Menu Character Phoebe.
 </li>

@@ -52,3 +52,26 @@ Every version has 10 caddies. Nothing found in the North American game's code le
     <div class="card person"><img src="../../assets/img/caddies/jp-pipo-monkey.webp" alt="Pipo Monkey" loading="lazy"><p><strong>Pipo Monkey</strong></p></div></div>
 
 <p class="art">Pictures from the Items menu, enlarged with an AI upscaler. © 2004 Sony Computer Entertainment / Clap Hanz.</p>
+
+## File Codes
+
+The names used in the North American game's files.
+
+[Download as CSV](../downloads/caddie-names.csv)
+
+<div class="data" markdown>
+
+| caddie code | voice code | name |
+| --- | --- | --- |
+| ca00 | amy | Amy |
+| ca01 | ber | Bertha |
+| ca02 | kay | Kayla |
+| ca03 | gre | Greg |
+| ca04 | sim | Simon |
+| ca05 | sop | Sophie |
+| ca06 | kaz | Kaz |
+| ca07 | pon | Mochi |
+| ca08 | cla | Clank |
+| ca09 | dax | Daxter |
+
+</div>

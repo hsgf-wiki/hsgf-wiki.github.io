@@ -789,7 +789,7 @@ It's never shorter than a normal shot's target. Wind, slopes and spin can still 
 
 ## Golfer Stats on the Disc
 
-<p class="line">SYSTEM.BIN holds a 32-byte record per golfer at address 0x363110. Every golfer's real values are in <a href="../../tables/golfer-stats-raw/">golfer stats (raw).csv</a>. Matched against the in-game grades and the character-select screen:</p>
+<p class="line">SYSTEM.BIN holds a 32-byte record per golfer at address 0x363110. Every golfer's real values are in <a href="../../game/golfers/#exact-numbers">golfer stats (raw).csv</a>. Matched against the in-game grades and the character-select screen:</p>
 <table>
 <tr><td>Power</td><td>a multiplier. Driver distance with the standard club and ball is exactly 230 yards x power: Emma 0.98 = 225y, Jak 1.17 = 269y. This matches all 24 golfers. Other clubs get 80% of the effect (see "Club distances").</td></tr>
 <tr><td>Control</td><td>a spread multiplier, lower = straighter. Rank A = 0.6, B = 0.7-0.9, C = 0.95-1.15, D = 1.3. This is what the yellow spread bar shows.</td></tr>
@@ -803,7 +803,7 @@ It's never shorter than a normal shot's target. Wind, slopes and spin can still 
 <p class="line" style="margin-left:1em">Four small values (0-2) at the end. Their purpose isn't known, and the launch code doesn't read them. GAME.BIN reads three of them near computer-player code (0x5880A0, 0x588120 and 0x588970). An earlier version of this file guessed they were trajectory, but Louise and Ratchet have the same four values.</p>
 
 <p class="line">Clubs (address 0x363470, with B-class, A-class and Special versions) and balls (0x363770) have power, control, impact, spin and curve values that are added to the golfer's. They're all in</p>
-<p><a href="../../tables/club-and-ball-stats/">club and ball stats.csv</a>. For control, minus means straighter.</p>
+<p><a href="../../game/items/#club-and-ball-numbers">club and ball stats.csv</a>. For control, minus means straighter.</p>
 
 ### Hidden Stat Levels
 
@@ -816,7 +816,7 @@ It's never shorter than a normal shot's target. Wind, slopes and spin can still 
 <tr><td>Curve</td><td>level = (value - 0.50) / 0.10</td><td></td></tr>
 </table>
 <ul>
-<li>With these, 17 of the 24 golfers here match a golfer on [JP] exactly in all five stats. The other 7 don't: Allan, T-Bone, Louise, Zeus, Hubert, Ratchet and Jak. Rosters and some stats differ between versions, so use <a href="../../tables/golfer-stats-raw/">golfer stats (raw).csv</a> for this version, not the site's golfer table.
+<li>With these, 17 of the 24 golfers here match a golfer on [JP] exactly in all five stats. The other 7 don't: Allan, T-Bone, Louise, Zeus, Hubert, Ratchet and Jak. Rosters and some stats differ between versions, so use <a href="../../game/golfers/#exact-numbers">golfer stats (raw).csv</a> for this version, not the site's golfer table.
 </li>
 <li>The site's gear changes match the Special clubs and the balls here. Its -3 impact for the 100t Hammer would be -0.075, but the disc says -0.07. The Beginners ball's +3 is +0.07 in the same way.
 </li>

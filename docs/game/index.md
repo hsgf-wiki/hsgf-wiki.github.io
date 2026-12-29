@@ -9,7 +9,8 @@
 <a class="card button pick" href="golfers/"><img src="../assets/img/golfers/us-mel.webp" alt="" loading="lazy" class="cut"><strong>Golfers</strong><span>All 24, with stats, in every version</span></a>
 <a class="card button pick" href="caddies/"><img src="../assets/img/caddies/us-daxter.webp" alt="" loading="lazy" class="cut"><strong>Caddies</strong><span>All 10, and how to get them</span></a>
 <a class="card button pick" href="courses/"><img src="../assets/img/courses/02.webp" alt="" loading="lazy" class="photo"><strong>Courses</strong><span>Every hole of all 15 courses</span></a>
-<a class="card button pick" href="animals/"><img src="../assets/img/animals/ba-23.webp" alt="" loading="lazy" class="cut"><strong>Course Animals</strong><span>Pandas, UFOs and where to find them</span></a>
+<a class="card button pick" href="creatures/"><img src="../assets/img/animals/ba-23.webp" alt="" loading="lazy" class="cut"><strong>Creatures</strong><span>Pandas, UFOs and where to find them</span></a>
+<a class="card button pick" href="spectators/"><img src="../assets/img/shots/gallery.webp" alt="" loading="lazy" class="photo"><strong>Spectators</strong><span>All 93 people in the crowd</span></a>
 </div>
 
 ## What's in It

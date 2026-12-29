@@ -8,7 +8,7 @@ Every version has 24 golfers. The yards are their carry with standard clubs.
 
 === "North America"
 
-    The [stats table](../tables/golfer-stats.md) can be sorted, and [unlock conditions](../guides/unlock-conditions.md) says how to get them. The beta and demo only have Phoebe, Sam, Regis, Mel, Tiffany and T-Bone. [Some stats changed](../guides/beta-differences.md#golfer-stats) after them.
+    The [exact numbers](#exact-numbers) are below, and [unlock conditions](../guides/unlock-conditions.md) says how to get them. The beta and demo only have Phoebe, Sam, Regis, Mel, Tiffany and T-Bone. [Some stats changed](../guides/beta-differences.md#golfer-stats) after them.
 
     <div class="cards small"><div class="card person"><img src="../../assets/img/golfers/us-phoebe.webp" alt="Phoebe" loading="lazy"><p><strong>Phoebe</strong></p><p class="stats"><span>Power <b>D</b></span> <span>Control <b>B</b></span> <span>Impact <b>A</b></span> <span>Spin <b>C</b></span></p><p>232 yards</p></div>
     <div class="card person"><img src="../../assets/img/golfers/us-mike.webp" alt="Mike" loading="lazy"><p><strong>Mike</strong></p><p class="stats"><span>Power <b>D</b></span> <span>Control <b>B</b></span> <span>Impact <b>B</b></span> <span>Spin <b>D</b></span></p><p>235 yards<br>Good at: Rough</p></div>
@@ -94,3 +94,40 @@ Every version has 24 golfers. The yards are their carry with standard clubs.
     <div class="card person"><img src="../../assets/img/golfers/jp-rose.webp" alt="Rose" loading="lazy" class="wide" style="object-position: 60% 0"><p><strong>Rose</strong></p><p class="stats"><span>Power <b>A</b></span> <span>Control <b>A</b></span> <span>Impact <b>E</b></span> <span>Spin <b>A</b></span></p><p>264 yards<br>Bad at: Rough / Sand / Curve</p></div></div>
 
 <p class="art">Pictures from the Items menu, enlarged with an AI upscaler. © 2004 Sony Computer Entertainment / Clap Hanz.</p>
+
+## Exact Numbers
+
+The North American numbers behind the letters. The codes are the names used in the game's files. The letters are also in a [CSV file](../downloads/golfer-stats.csv), and so are the [codes](../downloads/golfer-names.csv).
+
+[Download as CSV](../downloads/golfer-stats-(raw).csv)
+
+<div class="data" markdown>
+
+| golfer | power | driver carry (230 x power) | control (lower = straighter) | impact | spin | curve | shot shape | rough | sand | rain | approach | power shots | power shots at full loyalty | four unknown values | golfer code | voice code |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Phoebe | 1.01 | 232 | 0.9 | 1.2 | 1.05 | 1.0 | straight |  |  |  |  | 9 | 13 | 0 0 0 0 | pc00 | pho |
+| Mike | 1.02 | 235 | 0.9 | 1.15 | 0.95 | 1.0 | draw | good |  |  |  | 12 | 16 | 0 0 0 0 | pc01 | mik |
+| Emma | 0.98 | 225 | 0.95 | 1.25 | 1.15 | 1.0 | straight |  | good |  |  | 8 | 12 | 0 0 0 0 | pc02 | emm |
+| Sam | 1.09 | 251 | 0.85 | 0.95 | 1.0 | 0.8 | straight |  |  |  |  | 12 | 16 | 2 1 0 1 | pc03 | sam |
+| Misaki | 1.05 | 241 | 0.7 | 1.05 | 1.1 | 1.0 | straight |  | bad |  |  | 9 | 13 | 0 1 0 0 | pc04 | mis |
+| Brad | 1.07 | 246 | 1.15 | 1.0 | 1.2 | 1.2 | fade |  |  |  |  | 10 | 14 | 0 1 2 0 | pc05 | bra |
+| Chaos | 1.16 | 267 | 1.3 | 0.95 | 0.9 | 1.0 | draw | good |  |  | bad | 15 | 19 | 2 1 0 1 | pc06 | cha |
+| Regis | 0.98 | 225 | 0.95 | 1.25 | 1.05 | 1.2 | fade | good | good |  |  | 8 | 12 | 0 0 0 0 | pc07 | reg |
+| Maya | 1.14 | 262 | 1.05 | 0.95 | 0.95 | 0.9 | straight | good |  |  |  | 12 | 16 | 1 2 0 1 | pc08 | may |
+| Falcon | 1.14 | 262 | 0.9 | 0.85 | 1.05 | 1.1 | straight |  |  |  | bad | 9 | 13 | 1 2 2 0 | pc09 | fal |
+| Renee | 1.12 | 258 | 0.6 | 0.85 | 1.0 | 0.9 | fade | bad |  |  |  | 9 | 13 | 2 2 0 0 | pc10 | ren |
+| Z | 1.17 | 269 | 0.6 | 0.75 | 0.95 | 0.9 | draw | bad |  | bad |  | 15 | 19 | 2 2 2 1 | pc11 | zzz |
+| Mel | 1.02 | 235 | 1.15 | 1.15 | 1.15 | 1.0 | fade |  | good |  |  | 10 | 14 | 0 0 0 0 | pc12 | mel |
+| Allan | 1.03 | 237 | 0.8 | 1.15 | 0.95 | 1.0 | draw |  |  |  |  | 10 | 14 | 0 0 0 1 | pc13 | all |
+| Tiffany | 1.0 | 230 | 0.85 | 1.2 | 1.0 | 1.0 | straight |  |  |  |  | 10 | 14 | 0 0 0 0 | pc14 | tif |
+| Kamala | 1.11 | 255 | 0.7 | 0.9 | 1.0 | 1.0 | straight |  | bad |  |  | 10 | 14 | 1 2 2 0 | pc15 | kam |
+| Toni | 1.1 | 253 | 0.9 | 0.9 | 1.1 | 1.0 | fade |  | good |  |  | 8 | 12 | 1 1 0 0 | pc16 | ton |
+| T-Bone | 1.16 | 267 | 1.0 | 0.85 | 1.2 | 1.0 | fade |  |  |  | bad | 12 | 16 | 2 2 0 0 | pc17 | tbo |
+| Lin | 1.06 | 244 | 1.1 | 1.1 | 1.2 | 1.2 | straight |  | bad |  |  | 10 | 14 | 0 2 0 0 | pc18 | lin |
+| Louise | 1.14 | 262 | 0.6 | 0.85 | 1.2 | 0.6 | straight | bad | bad |  |  | 10 | 14 | 2 2 2 1 | pc19 | lou |
+| Zeus | 1.13 | 260 | 0.6 | 0.9 | 0.9 | 1.0 | draw |  |  | bad |  | 12 | 16 | 1 1 0 0 | pc20 | zeu |
+| Hubert | 1.08 | 248 | 0.95 | 1.0 | 1.0 | 0.9 | straight |  |  |  |  | 8 | 12 | 0 1 0 0 | pc21 | hub |
+| Ratchet | 1.15 | 264 | 0.6 | 0.8 | 1.0 | 0.9 | straight |  |  |  |  | 10 | 14 | 2 2 2 1 | pc22 | rat |
+| Jak | 1.17 | 269 | 0.8 | 0.75 | 1.2 | 0.7 | fade |  |  |  |  | 12 | 16 | 2 2 2 1 | pc23 | jak |
+
+</div>

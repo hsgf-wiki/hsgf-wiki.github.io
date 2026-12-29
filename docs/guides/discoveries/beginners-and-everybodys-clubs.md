@@ -32,4 +32,4 @@
 <tr><td>Standard 50/50/50/50</td><td>Beginners 35/50/75/50</td><td>Big Air 70/26/50/50</td><td>Pin Hole 50/81/50/50</td></tr>
 <tr><td>Turbo Spin 50/26/50/76</td><td>Infinity 64/71/50/64</td><td>Straight 50/50/50/50</td><td>Sidespin 50/26/50/50</td></tr>
 </table>
-<p>The club formula, used on the ball values in "<a href="../../../tables/club-and-ball-stats/">club and ball stats.csv</a>", also comes within about 2 points.</p>
+<p>The club formula, used on the ball values in "<a href="../../../game/items/#club-and-ball-numbers">club and ball stats.csv</a>", also comes within about 2 points.</p>

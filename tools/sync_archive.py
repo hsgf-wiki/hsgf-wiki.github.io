@@ -5,7 +5,7 @@ Usage: python3 tools/sync_archive.py "<archive folder>"
 Only files and codes listed here are published. An unlisted code stops the
 sync, so a private test code cannot reach the site by accident.
 credits.md is hand-written and never touched. In index.md, only the text between
-the "latest" markers changes.
+the "latest" markers changes, and in game/items.md only what follows the "tables" marker.
 """
 import csv
 import re
@@ -15,6 +15,7 @@ from pathlib import Path
 import dialogue
 import discoveries
 import gallery
+import merge
 import pictures
 import sections
 import text_page
@@ -69,14 +70,6 @@ CODES = {
     ]),
     "SCUS-97401_235155D7.pnach": ("May 2004 alpha", ["Unlock All Menus"]),
 }
-# Short introductions shown above a table.
-TABLE_NOTES = {
-    "club and ball stats": "See [Items](../game/items.md) for pictures and what each club and ball does.",
-    "shop prices": "See [Items](../game/items.md) for pictures of the clubs, balls, capsules and extras.",
-    "passwords": "Enter these under **Options > Password**. A **for sale** password puts the item in the shop, and you still have to buy it. "
-                 "A **full loyalty** password raises that golfer or caddie to full loyalty. "
-                 "See [Passwords](../guides/passwords.md) for which ones have been tested.",
-}
 # Records found since the last archive: (heading in records.txt, video, HTML text). They go first in the list under it.
 EXTRA_RECORDS = [
     ("LONGEST DOUBLE EAGLES", "https://youtu.be/BmLAnck9G2s",
@@ -124,7 +117,6 @@ def add_table(pages, path, heading, source):
     pages[download] = raw
     rows.insert(1, ["---"] * width)
     pages[path] = (f"---\nhide: [toc]\n---\n\n# {heading}\n\n[Download as CSV](../{download})\n\n"
-                   + (TABLE_NOTES[source.stem] + "\n\n" if source.stem in TABLE_NOTES else "")
                    + "\n".join("| " + " | ".join(r) + " |" for r in rows) + "\n")
 
 
@@ -216,6 +208,7 @@ def main():
     links = {}
     for folder, names, ext in (("guides", GUIDES, "txt"), ("history", HISTORY, "txt"), ("tables", TABLES + HISTORY_TABLES, "csv")):
         links.update({f"{n}.{ext}": f"{folder}/{slug(n)}/" for n in names})
+    links.update({f"{n}.csv": merge.address(n) for n in merge.HOMES})
     text_page.LINKS.update(links)
 
     for folder, source, names in (("guides", "13-info", GUIDES), ("history", "15-history", HISTORY)):
@@ -228,7 +221,7 @@ def main():
         source = "15-history" if name in HISTORY_TABLES else "13-info"
         add_table(pages, f"tables/{slug(name)}.md", title(name), archive / source / f"{name}.csv")
     pages["tables/index.md"] = ("# Tables\n\nClick a column heading to sort. Type in the box above a table to search it.\n\n"
-                                + "\n".join(item(n) for n in TABLES + HISTORY_TABLES) + "\n")
+                                + "\n".join(item(n) for n in TABLES + HISTORY_TABLES if n not in merge.HOMES) + "\n")
 
     info = archive / "13-info"
     pages["guides/caddie-dialogue-trees.md"], pages["downloads/caddie-lines.csv"] = dialogue.page()
@@ -240,6 +233,8 @@ def main():
     pictures.add_figures(pages)
     gallery.apply(pages)
     pages.update(discoveries.pages(read(info / "discoveries.txt"), pages.pop("guides/discoveries.md")))
+
+    merge.apply(pages)
 
     mods = archive / "14-mods"
     add_text(pages, "mods/how-to-install-mods.md", "How to install mods", read(mods / "how to install mods.txt"))

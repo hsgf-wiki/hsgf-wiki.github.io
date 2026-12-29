@@ -6,7 +6,7 @@ You buy items with the points you earn in single player. New stock comes in as y
 
 ## Clubs
 
-Clubs for sale also come in A-class and Special versions, which are stronger. Each one needs the class below it first. The rank here is for the B-class club. The exact numbers are in [club and ball stats](../tables/club-and-ball-stats.md), and the ranks for the other classes are in [shop stock](../guides/discoveries/shop-and-stage-trials.md#normal-shop-stock).
+Clubs for sale also come in A-class and Special versions, which are stronger. Each one needs the class below it first. The rank here is for the B-class club. The exact numbers are in [the table below](#club-and-ball-numbers), and the ranks for the other classes are in [shop stock](../guides/discoveries/shop-and-stage-trials.md#normal-shop-stock).
 
 <div class="cards small"><div class="card item"><img src="../../assets/img/items/club-standard.webp" width="128" height="144" alt="Standard" loading="lazy"><p><strong>Standard</strong></p><p>No strengths or weaknesses.</p><p>Yours from the start.</p></div>
 <div class="card item"><img src="../../assets/img/items/club-everybodys.webp" width="128" height="144" alt="Everybody&#x27;s" loading="lazy"><p><strong>Everybody&#x27;s</strong></p><p>The Easy Mode club. You only choose the direction and the power. Shorter shots.</p><p>Turn on Easy Mode before a round. Not in VS Mode.</p></div>
@@ -76,4 +76,154 @@ The five Hot Tips cover loyalty, rising shots, homing shots, stronger Super Back
 
 ## Costumes, Caddies and Courses
 
-The shop sells these too. See [golfers](golfers.md), [caddies](caddies.md) and [courses](courses/index.md) for pictures and how to get each one, and [shop prices](../tables/shop-prices.md) for the full price list.
+The shop sells these too. See [golfers](golfers.md), [caddies](caddies.md) and [courses](courses/index.md) for pictures and how to get each one, and [all shop prices](#all-shop-prices) for what they cost.
+
+<!-- tables -->
+
+## Club and Ball Numbers
+
+These are added to the golfer's own numbers.
+
+[Download as CSV](../downloads/club-and-ball-stats.csv)
+
+<div class="data" markdown>
+
+| type | name | class | power | control (lower = straighter) | impact | spin | curve | special effect |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| club | Standard | all | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 |  |
+| club | Beginners | all | -0.04 | 0.0 | 0.15 | 0.0 | 0.0 |  |
+| club | Big Air | B-class | 0.04 | 0.0 | -0.15 | 0.0 | 0.0 |  |
+| club | Big Air | A-class | 0.05 | 0.0 | -0.15 | 0.0 | 0.0 |  |
+| club | Big Air | Special | 0.06 | 0.0 | -0.15 | 0.0 | 0.0 |  |
+| club | Pin Hole | B-class | 0.0 | -0.2 | -0.15 | 0.0 | 0.0 |  |
+| club | Pin Hole | A-class | 0.0 | -0.23 | -0.15 | 0.0 | 0.0 |  |
+| club | Pin Hole | Special | 0.0 | -0.25 | -0.15 | 0.0 | 0.0 |  |
+| club | Turbo Spin | B-class | 0.0 | 0.0 | -0.15 | 0.15 | 0.0 |  |
+| club | Turbo Spin | A-class | 0.0 | 0.0 | -0.15 | 0.18 | 0.0 |  |
+| club | Turbo Spin | Special | 0.0 | 0.0 | -0.15 | 0.2 | 0.0 |  |
+| club | Infinity | B-class | 0.02 | -0.1 | -0.15 | 0.05 | 0.0 |  |
+| club | Infinity | A-class | 0.03 | -0.13 | -0.15 | 0.08 | 0.0 |  |
+| club | Infinity | Special | 0.04 | -0.15 | -0.15 | 0.1 | 0.0 |  |
+| club | 100t Hammer | B-class | 0.06 | 0.2 | -0.07 | -0.1 | 0.0 |  |
+| club | 100t Hammer | A-class | 0.07 | 0.2 | -0.07 | -0.1 | 0.0 |  |
+| club | 100t Hammer | Special | 0.08 | 0.2 | -0.07 | -0.1 | 0.0 |  |
+| club | Everybody's | all | -0.06 | 0.15 | 0.0 | 0.0 | 0.0 |  |
+| ball | Standard |  | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 |  |
+| ball | Beginners |  | -0.02 | 0.0 | 0.07 | 0.0 | 0.0 |  |
+| ball | Big Air |  | 0.03 | 0.15 | 0.0 | 0.0 | 0.0 |  |
+| ball | Pin Hole |  | 0.0 | -0.15 | 0.0 | 0.0 | -0.2 |  |
+| ball | Turbo Spin |  | 0.0 | 0.15 | 0.0 | 0.1 | 0.0 |  |
+| ball | Infinity |  | 0.02 | -0.1 | 0.0 | 0.05 | -0.2 |  |
+| ball | Sidespin |  | 0.0 | 0.15 | 0.0 | 0.0 | 0.2 |  |
+| ball | Straight |  | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | cancels the golfer's natural draw / fade |
+
+</div>
+
+## All Shop Prices
+
+[Download as CSV](../downloads/shop-prices.csv)
+
+<div class="data" markdown>
+
+| item id | category | item | price (points) |
+| --- | --- | --- | --- |
+| 3 | Club | Big Air Club | 8000 |
+| 4 | Club | Pin Hole Club | 10000 |
+| 5 | Club | Turbo Spin Club | 6000 |
+| 6 | Club | Infinity Club | 11000 |
+| 7 | Club | 100t Hammer Club | 8500 |
+| 9 | Ball | Beginners Ball | 5000 |
+| 10 | Ball | Big Air Ball | 8000 |
+| 11 | Ball | Pin Hole Ball | 7000 |
+| 12 | Ball | Turbo Spin Ball | 6000 |
+| 13 | Ball | Infinity Ball | 10000 |
+| 14 | Ball | Straight Ball | 4500 |
+| 15 | Ball | Sidespin Ball | 5000 |
+| 17 | Course | Aloha Beach Resort | 10000 |
+| 18 | Course | Western Valley C.C. | 20000 |
+| 19 | Course | Bagpipe Classic | 30000 |
+| 20 | Course | United Forest G.C. | 40000 |
+| 22 | Course | Day Dream G.C. | 45000 |
+| 23 | Course | Wild Green C.C. | 35000 |
+| 24 | Course | Silk Road Classic | 15000 |
+| 25 | Course | Blue Lagoon C.C. | 25000 |
+| 28 | Course | Mini-golf 2 | 12000 |
+| 31 | Caddie | Kayla | 6500 |
+| 33 | Caddie | Simon | 5500 |
+| 34 | Caddie | Sophie | 4500 |
+| 35 | Caddie | Kaz | 8500 |
+| 36 | Caddie | Mochi | 7500 |
+| 37 | Caddie | Clank | 7000 |
+| 38 | Caddie | Daxter | 10000 |
+| 39 | Costume | Phoebe's costume | 8000 |
+| 40 | Costume | Mike's costume | 9000 |
+| 41 | Costume | Emma's costume | 10000 |
+| 42 | Costume | Sam's costume | 16000 |
+| 43 | Costume | Misaki's costume | 12000 |
+| 44 | Costume | Brad's costume | 14000 |
+| 45 | Costume | Chaos' costume | 18000 |
+| 46 | Costume | Regis' costume | 15000 |
+| 47 | Costume | Maya's costume | 20000 |
+| 48 | Costume | Falcon's costume | 22000 |
+| 49 | Costume | Renee's costume | 22000 |
+| 50 | Costume | Z's costume | 25000 |
+| 51 | Costume | Mel's costume | 5500 |
+| 52 | Costume | Allan's costume | 12000 |
+| 53 | Costume | Tiffany's costume | 16000 |
+| 54 | Costume | Kamala's costume | 21000 |
+| 55 | Costume | Toni's costume | 21000 |
+| 56 | Costume | T-Bone's costume | 23000 |
+| 57 | Costume | Lin's costume | 5500 |
+| 58 | Costume | Louise's costume | 10000 |
+| 59 | Costume | Zeus' costume | 18000 |
+| 60 | Costume | Hubert's costume | 20000 |
+| 63 | Capsule | Capsule 01 | 4000 |
+| 64 | Capsule | Capsule 02 | 4000 |
+| 65 | Capsule | Capsule 03 | 5000 |
+| 66 | Capsule | Capsule 04 | 5500 |
+| 67 | Capsule | Capsule 05 | 4000 |
+| 68 | Capsule | Capsule 06 | 4000 |
+| 69 | Capsule | Capsule 07 | 5000 |
+| 70 | Capsule | Capsule 08 | 5000 |
+| 71 | Capsule | Capsule 09 | 4000 |
+| 72 | Capsule | Capsule 10 | 6000 |
+| 73 | Capsule | Capsule 11 | 5000 |
+| 75 | Other | Wallpaper Set 1 | 2500 |
+| 76 | Other | Wallpaper Set 2 | 4500 |
+| 77 | Other | HSG CD/Music | 5500 |
+| 78 | Other | HSG CD/Voice | 10000 |
+| 79 | Other | HSG Rules | 3500 |
+| 80 | Other | Hecklets | 4000 |
+| 81 | Other | Voice Changer | 7500 |
+| 82 | Other | Landing Grid | 7000 |
+| 83 | Other | Extra Video | 6500 |
+| 84 | Other | Replay Cam A | 5000 |
+| 85 | Other | Replay Cam B | 6500 |
+| 86 | Other | Replay Cam C | 8000 |
+| 87 | Other | Extra Pose Cam | 10000 |
+| 88 | Other | Extra Swing Cam | 14000 |
+| 89 | Other | Hot Tip 1 | 1000 |
+| 90 | Other | Hot Tip 2 | 1500 |
+| 91 | Other | Hot Tip 3 | 2000 |
+| 92 | Other | Hot Tip 4 | 2500 |
+| 93 | Other | Hot Tip 5 | 3000 |
+| 94 | Other | Menu Character Phoebe | 2000 |
+| 95 | Other | Menu Character Brad | 3500 |
+| 96 | Other | Menu Character Renee | 5000 |
+| 99 | Other | Pinch-hit Coupon | 1000 |
+|  | Club | Standard Club | not sold (owned from start or earned in play) |
+|  | Club | Beginners Club | not sold (owned from start or earned in play) |
+|  | Club | Everybody's Club | not sold (owned from start or earned in play) |
+|  | Ball | Standard Ball | not sold (owned from start or earned in play) |
+|  | Course | Mt. Sakura C.C. | not sold (owned from start or earned in play) |
+|  | Course | Northern Fox C.C. | not sold (owned from start or earned in play) |
+|  | Course | Fujizakura C.C. | not sold (owned from start or earned in play) |
+|  | Course | Kawana Hotel G.C. | not sold (owned from start or earned in play) |
+|  | Course | Samurai Golf Club | not sold (owned from start or earned in play) |
+|  | Caddie | Amy | not sold (owned from start or earned in play) |
+|  | Caddie | Bertha | not sold (owned from start or earned in play) |
+|  | Caddie | Greg | not sold (owned from start or earned in play) |
+|  | Costume | Ratchet's costume | not sold (owned from start or earned in play) |
+|  | Costume | Jak's costume | not sold (owned from start or earned in play) |
+
+</div>

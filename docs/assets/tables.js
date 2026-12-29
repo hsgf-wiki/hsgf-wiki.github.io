@@ -1,7 +1,6 @@
-// Sorting for every data table, and a search box on long ones.
+// Sorting for every data table (the Tables pages, and tables in a "data" box on other pages), and a search box on long ones.
 document$.subscribe(() => {
-  if (!/\/tables\/./.test(location.pathname)) return;
-  document.querySelectorAll(".md-typeset table").forEach((table) => {
+  document.querySelectorAll(/\/tables\/./.test(location.pathname) ? ".md-typeset table" : ".md-typeset .data table").forEach((table) => {
     const body = table.tBodies[0];
     if (!table.tHead || !body || table.dataset.ready) return;
     table.dataset.ready = "1";

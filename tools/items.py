@@ -117,7 +117,7 @@ You buy items with the points you earn in single player. New stock comes in as y
 
 ## Clubs
 
-Clubs for sale also come in A-class and Special versions, which are stronger. Each one needs the class below it first. The rank here is for the B-class club. The exact numbers are in [club and ball stats](../tables/club-and-ball-stats.md), and the ranks for the other classes are in [shop stock](../guides/discoveries/shop-and-stage-trials.md#normal-shop-stock).
+Clubs for sale also come in A-class and Special versions, which are stronger. Each one needs the class below it first. The rank here is for the B-class club. The exact numbers are in [the table below](#club-and-ball-numbers), and the ranks for the other classes are in [shop stock](../guides/discoveries/shop-and-stage-trials.md#normal-shop-stock).
 
 {grid(clubs)}
 
@@ -141,7 +141,9 @@ The five Hot Tips cover loyalty, rising shots, homing shots, stronger Super Back
 
 ## Costumes, Caddies and Courses
 
-The shop sells these too. See [golfers](golfers.md), [caddies](caddies.md) and [courses](courses/index.md) for pictures and how to get each one, and [shop prices](../tables/shop-prices.md) for the full price list.
+The shop sells these too. See [golfers](golfers.md), [caddies](caddies.md) and [courses](courses/index.md) for pictures and how to get each one, and [all shop prices](#all-shop-prices) for what they cost.
+
+<!-- tables -->
 """, encoding="utf-8")
     print(len(clubs), len(balls), len(capsules), len(extras), "items")
 

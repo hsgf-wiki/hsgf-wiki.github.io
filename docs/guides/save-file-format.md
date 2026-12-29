@@ -35,13 +35,13 @@
 <tr><td>84</td><td>32-bit</td><td>games played (LIKELY "No. of Games" on the Status screen). In the code, this is the counter that unlocks Kawana at 9.</td></tr>
 <tr><td>88</td><td>16-bit</td><td>first-place finishes in Tournament mode, up to 999 (GAME.BIN 0x67BE50). LIKELY "No. of Wins" on the Status screen.</td></tr>
 <tr><td>124</td><td>32-bit</td><td>points (LIKELY)</td></tr>
-<tr><td>128</td><td>59</td><td>items, one byte each. Items 1-24 are the golfers' costumes, in the golfer order in <a href="../../tables/golfer-names/">golfer names.csv</a>. See "States".</td></tr>
+<tr><td>128</td><td>59</td><td>items, one byte each. Items 1-24 are the golfers' costumes, in the golfer order in <a href="../../game/golfers/#exact-numbers">golfer names.csv</a>. See "States".</td></tr>
 <tr><td>187</td><td>1</td><td>next to the items (LIKELY the number of Pinch-hit Coupons)</td></tr>
 <tr><td>212</td><td>13</td><td>courses you own, in course order</td></tr>
 <tr><td>225</td><td>13</td><td>back tees unlocked, 1 for each course</td></tr>
 <tr><td>238</td><td>13</td><td>mirrored course unlocked, 1 for each course</td></tr>
 <tr><td>251</td><td>13</td><td>Advanced Mode unlocked, 1 for each course</td></tr>
-<tr><td>264</td><td>10</td><td>caddies you own, in the order in <a href="../../tables/caddie-names/">caddie names.csv</a> (Amy first)</td></tr>
+<tr><td>264</td><td>10</td><td>caddies you own, in the order in <a href="../../game/caddies/#file-codes">caddie names.csv</a> (Amy first)</td></tr>
 <tr><td>274</td><td>10</td><td>caddie loyalty state (see "Loyalty")</td></tr>
 <tr><td>284</td><td>24</td><td>golfer states (see "Golfers")</td></tr>
 <tr><td>504</td><td>63,280</td><td>score and play records (see "Records")</td></tr>

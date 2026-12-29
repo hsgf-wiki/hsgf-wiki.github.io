@@ -1,4 +1,4 @@
-"""Write docs/game/animals.md from data/creature-places.json: every animal, vehicle and sound, and the holes that load it.
+"""Write docs/game/creatures.md from data/creature-places.json: every animal, vehicle and sound, and the holes that load it.
 
 Usage: python tools/animals.py
 The data was read from the North American disc: the models that each hole's file has, for each season.
@@ -66,7 +66,7 @@ def main():
     picture = lambda c: f'<img class="mini" src="../../assets/img/items/{ALSO[c]}.webp" alt="" loading="lazy"> ' if c in ALSO else ""
     table = lambda head, rows: f"| {head} | Where | When |\n| --- | --- | --- |\n" + "\n".join(f"| {picture(c)}{n} | {where(d)} | {when(d)} |" for n, c, d in rows)
     unnamed = sum(not d["name"] for d in data.values())
-    page = f"""# Course Animals
+    page = f"""# Creatures
 
 Animals, vehicles and a few odd things live on the courses. This page lists all the ones we could name in the North American game, and where to look for them.
 
@@ -89,7 +89,7 @@ You can hear these, but there's nothing to see.
 
 <p class="art">Art from the game, © 2004 Sony Computer Entertainment / Clap Hanz.</p>
 """
-    (ROOT / "docs/game/animals.md").write_text(page, encoding="utf-8")
+    (ROOT / "docs/game/creatures.md").write_text(page, encoding="utf-8")
     print(len(used), "animals,", len(things), "things,", len(sounds), "sounds,", unnamed, "unnamed")
 
 

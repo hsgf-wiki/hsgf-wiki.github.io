@@ -2,7 +2,7 @@
 
 The North American and European versions could be played online. The servers are gone, but the screens and text are still on the disc.
 
-<div class="pictures"><figure><img src="../../assets/img/shots/online-meter.webp" alt="An online match: Phoebe on the tee while another player's speech bubble says doh" loading="lazy"><figcaption>Speech bubbles could pop up mid-swing. The green number is the time you have left.</figcaption></figure><figure><img src="../../assets/img/shots/putting-grid.webp" alt="Jak putts for the win while a speech bubble says be quiet" loading="lazy"><figcaption>Putting for the win. Both pictures are from the opening movie.</figcaption></figure></div>
+<div class="pictures even"><figure><img src="../../assets/img/shots/online-meter.webp" alt="An online match: Phoebe on the tee while another player's speech bubble says doh" loading="lazy"><figcaption>Speech bubbles could pop up mid-swing. The green number is the time you have left.</figcaption></figure><figure><img src="../../assets/img/shots/putting-grid.webp" alt="Jak putts for the win while a speech bubble says be quiet" loading="lazy"><figcaption>Putting for the win. Both pictures are from the opening movie.</figcaption></figure></div>
 
 ## Which Versions Had It
 
@@ -45,7 +45,7 @@ The rankings compared scores for each course and tee, next to each player's [HSG
 
 Japan had a separate online game, *Minna no Golf Online*. It came out on June 12, 2003 with a monthly fee, and closed on October 31, 2005. Players walked around a lobby as small characters.
 
-<div class="pictures"><figure><img src="../../assets/img/shots/mngo-lobby.webp" alt="Small characters chatting around a fountain in a lobby" loading="lazy"><figcaption>The lobby</figcaption></figure><figure><img src="../../assets/img/shots/mngo-garden.webp" alt="Characters chatting in an indoor garden" loading="lazy"><figcaption>Chatting in the garden</figcaption></figure><figure><img src="../../assets/img/shots/mngo-leaderboard.webp" alt="A leaderboard with scores, points and comments" loading="lazy"><figcaption>Scores and ranks after each hole</figcaption></figure><figure><img src="../../assets/img/shots/mngo-100-players.webp" alt="A grid of many players' screens at once" loading="lazy"><figcaption>The ad promises tournaments with 100 players at once</figcaption></figure></div>
+<div class="pictures even"><figure><img src="../../assets/img/shots/mngo-lobby.webp" alt="Small characters chatting around a fountain in a lobby" loading="lazy"><figcaption>The lobby</figcaption></figure><figure><img src="../../assets/img/shots/mngo-garden.webp" alt="Characters chatting in an indoor garden" loading="lazy"><figcaption>Chatting in the garden</figcaption></figure><figure><img src="../../assets/img/shots/mngo-leaderboard.webp" alt="A leaderboard with scores, points and comments" loading="lazy"><figcaption>Scores and ranks after each hole</figcaption></figure><figure><img src="../../assets/img/shots/mngo-100-players.webp" alt="A grid of many players' screens at once" loading="lazy"><figcaption>The ad promises tournaments with 100 players at once</figcaption></figure></div>
 
 These are from two promo movies on the first Japanese disc of *Minna no Golf 4*. See [cutscenes](cutscenes.md#minna-no-golf-online-promos).
 

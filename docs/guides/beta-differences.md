@@ -91,6 +91,8 @@
 <tr><td>Jak</td><td>power 1.16 -&gt; 1.17, curve 0.60 -&gt; 0.70, power shots 14 -&gt; 12, no longer bad at approach shots</td></tr>
 </table>
 
+[Download every number as CSV](../downloads/beta-number-changes.csv). It also has four values whose use isn't known: Ratchet's first (1 -> 2) and third (0 -> 2), and Jak's third (0 -> 2) and fourth (0 -> 1).
+
 ## VS Mode Levels
 
 <p>These decide how much XP a win gives. The beta's numbers match the Japanese game's, where some of these places belong to other golfers. That's why Tiffany, a starter, is level 4 and Ratchet is only level 2.</p>

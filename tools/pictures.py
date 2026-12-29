@@ -251,7 +251,7 @@ def golfers(source):
         return '<div class="cards small">' + "\n".join(out) + "</div>\n"
 
     return ("---\nhide: [toc]\n---\n\n# Golfers\n\nEvery version has 24 golfers. The yards are their carry with standard clubs.\n\n" + tabs((
-        ("us", "The [stats table](../tables/golfer-stats.md) can be sorted, and [unlock conditions](../guides/unlock-conditions.md) says how to get them. "
+        ("us", "The [exact numbers](#exact-numbers) are below, and [unlock conditions](../guides/unlock-conditions.md) says how to get them. "
                f"The beta and demo only have {', '.join(BETA[:-1])} and {BETA[-1]}. "
                "[Some stats changed](../guides/beta-differences.md#golfer-stats) after them.\n\n" + cards("us", us)),
         ("jp", "*Minna no Golf 4*. The names are the ones in our [English patch](../mods/mng4-english-patch.md). "

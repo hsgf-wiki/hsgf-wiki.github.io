@@ -2,7 +2,7 @@
 
 
 <ol>
-<li value="1"><strong>Shop stock and courses:</strong> found: normal stock, prizes, special rewards and courses (sections <a href="../../../guides/discoveries/prizes/">2</a>-<a href="../../../guides/discoveries/shop-and-stage-trials/">4</a>). <b class="mark open">Open</b>: the details marked <b class="mark open">Open</b> in sections <a href="../../../guides/discoveries/special-rewards/">3</a> and <a href="../../../guides/discoveries/shop-and-stage-trials/">4</a>.
+<li value="1"><strong>Shop stock and courses:</strong> found: normal stock, prizes, special rewards and courses (sections <a href="../../../guides/tournament-prizes/">2</a>-<a href="../../../guides/discoveries/shop-and-stage-trials/">4</a>). <b class="mark open">Open</b>: the details marked <b class="mark open">Open</b> in sections <a href="../../../guides/discoveries/special-rewards/">3</a> and <a href="../../../guides/discoveries/shop-and-stage-trials/">4</a>.
 </li>
 <li value="2"><strong>Unused betting modes:</strong> found: five bets have scoring code, but their display is never created. Olympic has text but no scoring call (section <a href="../../../guides/discoveries/betting-modes/">8</a>).
 </li>
@@ -51,7 +51,7 @@
 
 <p>Scripts in xb-tools (they don't test anything in the game):</p>
 <ul>
-<li>unlock_tables.py re-checks parts of sections <a href="../../../guides/discoveries/afgsha/">1</a> and <a href="../../../guides/discoveries/prizes/">2</a>, and section <a href="../../../guides/discoveries/beginners-and-everybodys-clubs/">5</a>'s club values. shop_stock.py re-checks the shop rules in section <a href="../../../guides/discoveries/shop-and-stage-trials/">4</a>.
+<li>unlock_tables.py re-checks parts of sections <a href="../../../guides/discoveries/afgsha/">1</a> and <a href="../../../guides/tournament-prizes/">2</a>, and section <a href="../../../guides/discoveries/beginners-and-everybodys-clubs/">5</a>'s club values. shop_stock.py re-checks the shop rules in section <a href="../../../guides/discoveries/shop-and-stage-trials/">4</a>.
 </li>
 <li>For section <a href="../../../guides/discoveries/ai-shots-and-the-grid/">9</a>, compare_hole1.py runs full shots with the game's own code (using ee_emu.py), cup_hole1.py adds the cup and flagstick, chipin_hole1.py finds chip-in aims and their chances, hole1_shot_sim.py tests the recorded SW shot, and wind_drift.py is a first-landing check. They only print.
 </li>

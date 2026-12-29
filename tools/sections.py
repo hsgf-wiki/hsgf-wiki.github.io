@@ -17,7 +17,8 @@ SECTIONS = {
             ("golfers/", "Golfers", "All 24, with stats, in every version", "golfers/us-mel"),
             ("caddies/", "Caddies", "All 10, and how to get them", "caddies/us-daxter"),
             ("courses/", "Courses", "Every hole of all 15 courses", "courses/02"),
-            ("animals/", "Course Animals", "Pandas, UFOs and where to find them", "animals/ba-23")]),
+            ("creatures/", "Creatures", "Pandas, UFOs and where to find them", "animals/ba-23"),
+            ("spectators/", "Spectators", "All 93 people in the crowd", "shots/gallery")]),
         ("What's in It", [
             ("items/", "Items", "Every club, ball and capsule", "items/club-100t-hammer"),
             ("music/", "Music", "How the songs are made", "items/hsg-cd-music"),
@@ -44,36 +45,32 @@ SECTIONS = {
             ("beta-differences/", "Beta Differences", "Everything that changed after the public beta", "golfers/us-t-bone"),
             ("early-builds/", "Early Builds", "A May 2004 alpha and two later betas", "misc/wonderland")])]),
     "tables/index.md": ("03", "golfers/us-hubert", "Every number in one place. Click a heading to sort, or type in the box above a table to search it.", [
-        ("Golfers and Caddies", [
-            ("golfer-stats/", "Golfer Stats", "Power, control, impact and spin", "golfers/us-chaos"),
-            ("golfer-stats-raw/", "Golfer Stats (Raw)", "The numbers behind the letters", "golfers/us-z"),
-            ("golfer-names/", "Golfer Names", "What everyone is called in each version", "golfers/jp-purin"),
-            ("caddie-names/", "Caddie Names", "The same for the caddies", "caddies/us-kayla")]),
-        ("Gear, Holes and Unlocks", [
-            ("club-and-ball-stats/", "Club and Ball Stats", "What each club and ball changes", "items/club-infinity"),
-            ("impact-windows/", "Impact Windows", "How many frames you get", "shots/icon-note"),
-            ("hole-info/", "Hole Info", "Par, length and height of every hole", "courses/12"),
-            ("shop-prices/", "Shop Prices", "What everything costs", "items/pinch-hit-coupon"),
+        ("Golfers and Gear", [
+            ("../game/golfers/#exact-numbers", "Golfer Numbers", "The numbers behind the letters", "golfers/us-chaos"),
+            ("../game/items/#club-and-ball-numbers", "Club and Ball Numbers", "What each club and ball changes", "items/club-infinity"),
+            ("../game/items/#all-shop-prices", "Shop Prices", "What everything costs", "items/pinch-hit-coupon"),
+            ("impact-windows/", "Impact Windows", "How many frames you get", "shots/icon-note")]),
+        ("Holes and Unlocks", [
+            ("hole-info/", "Hole Info", "Par and length of every hole", "courses/12"),
             ("vs-xp-table/", "VS XP Table", "XP for each VS Mode win", "golfers/us-misaki"),
-            ("passwords/", "Passwords", "All 102 passwords and how they work", "misc/key"),
+            ("../guides/passwords/#all-102-passwords", "Passwords", "All 102, with what they give you", "misc/key"),
             ("mng4-national-tournament-passwords/", "Minna no Golf 4 National Tournament Passwords", "Made passwords for the Japanese version", "golfers/jp-aya")]),
         ("Records and People", [
-            ("score-records/", "Score Records", "The best known scores", "shots/hole-in-one"),
-            ("voice-cast/", "Voice Cast", "Who voices who", "items/hsg-cd-voice"),
-            ("credits/", "Credits", "Everyone who made the game", "shots/credits-sakura"),
-            ("box-art/", "Box Art", "Covers from every region", "misc/cover-usa-greatest-hits"),
-            ("beta-number-changes/", "Beta Number Changes", "Stats that changed before release", "golfers/us-regis")])]),
+            ("../history/records/#best-scores", "Score Records", "The best known scores", "shots/hole-in-one"),
+            ("../history/credits/#voice-cast", "Voice Cast", "Who voices who", "items/hsg-cd-voice"),
+            ("../history/credits/#full-staff-list", "Staff", "Everyone who made the game", "shots/credits-sakura"),
+            ("../history/box-art/#serials-and-barcodes", "Serials and Barcodes", "Every edition of the game", "misc/cover-usa-greatest-hits")])]),
     "codes.md": ("07", "golfers/us-louise", "Cheat codes and fixes for the PCSX2 emulator.", [
         ("", [
-            ("#gallery-freeze-fix", "Gallery Freeze Fix", "Stops rounds freezing on Now Loading", "shots/nice-shot"),
+            ("#gallery-freeze-fix", "Gallery Freeze Fix", "Stops rounds freezing on Now Loading", "shots/gallery"),
             ("#hardware-renderer-dark-bar-fix", "Dark Bar Fix", "Fixes the dark shot meter", "shots/meter"),
-            ("#wind-up-to-255", "Wind Up to 255", "A 9 can become as much as 255", "items/capsule-balloon"),
+            ("#wind-up-to-255", "Wind Up to 255", "A 9 can become as much as 255", "shots/wind-64"),
             ("#chip-in-bonus-over-300-points", "Chip-In Bonus", "Goes past 300 points", "shots/opening-europe"),
             ("#minigolf-points-no-50-or-5-limit", "Minigolf Points", "No 50 or -5 limit", "courses/14"),
             ("#copy-victory-poses-in-replays", "Copy Victory Poses", "Japan's replay trick", "items/extra-pose-cam"),
             ("#sam-and-hubert-near-hole-lines", "Sam and Hubert Lines", "Brings back an unused voice line", "golfers/us-sam"),
-            ("#give-me-some-sugar-caddies-only", "Give Me Some Sugar", "Every caddie says the same thing", "caddies/us-amy"),
-            ("#unlock-all-menus", "Unlock All Menus", "For the May 2004 alpha", "misc/wonderland")])]),
+            ("#give-me-some-sugar-caddies-only", "Give Me Some Sugar", "Every caddie says the same thing", "caddies/us-bertha"),
+            ("#unlock-all-menus", "Unlock All Menus", "For the May 2004 alpha", "shots/alpha-main-menu")])]),
     "mods/index.md": ("10", "golfers/us-jak", "Change how the game looks, or play the Japanese version in English.", [
         ("", [
             ("how-to-install-mods/", "How to Install Mods", "The Sly Cooper mod and the Jak and Ratchet costumes", "golfers/us-ratchet"),
@@ -93,8 +90,7 @@ SECTIONS = {
             ("../changelog/", "Changelog", "What each version of the archive added", "items/hsg-rules"),
             ("../game/music/", "Music", "What the soundfonts have in them", "items/hsg-cd-music"),
             ("../game/typefaces/", "Typefaces", "See all the fonts", "typefaces/score-calls-game"),
-            ("../game/cutscenes/", "Cutscenes", "The movies in folder 07", "shots/clap-hanz"),
-            ("../credits/", "Wiki Credits", "Who made the wiki", "golfers/us-allan")])]),
+            ("../game/cutscenes/", "Cutscenes", "The movies in folder 07", "shots/clap-hanz")])]),
 }
 PHOTOS = ("courses/", "shots/", "misc/game", "misc/won")   # these fill the card; the rest are cut-outs
 

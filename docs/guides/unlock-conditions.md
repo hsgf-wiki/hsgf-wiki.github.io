@@ -21,7 +21,7 @@
 <ul>
 <li>Beat a golfer in VS Mode (Normal) to unlock them.
 </li>
-<li>Beat them again in Hard Mode for their costume. The shop also sells costumes (see <a href="../../tables/shop-prices/">shop prices.csv</a>).
+<li>Beat them again in Hard Mode for their costume. The shop also sells costumes (see <a href="../../game/items/#all-shop-prices">shop prices.csv</a>).
 </li>
 <li>RATCHET AND JAK HAVE NO KNOWN COSTUMES, only slots in the item list. Whether you can play either on Hard isn't known.
 </li></ul>
@@ -38,7 +38,7 @@
 
 <p class="line" style="margin-left:1em">"This Item is not yet in stock. It will become available as the game progresses." "Current points. (Use to make purchases in shops.)"</p>
 
-<p><a href="../../tables/shop-prices/">shop prices.csv</a> lists all 84 items the shop sells, with their prices in points. The Pinch-hit Coupon (1,000 points) is in stock from the start. A player saw it in the Rookie shop.</p>
+<p><a href="../../game/items/#all-shop-prices">shop prices.csv</a> lists all 84 items the shop sells, with their prices in points. The Pinch-hit Coupon (1,000 points) is in stock from the start. A player saw it in the Rookie shop.</p>
 
 <p class="line">These are NEVER SOLD. Apart from the costume slots, you start with them or earn them another way:</p>
 <table>
@@ -165,7 +165,7 @@ Blue Lagoon &gt; Bagpipe Classic &gt; Wild Green &gt; United Forest &gt; Day Dre
 
 ## Oddities
 
-<p>The master item list has a name, "Erika", that matches no golfer, caddie or item. Why isn't known. It isn't a shop item: an earlier <a href="../../tables/shop-prices/">shop prices.csv</a> gave the Pinch-hit Coupon's slot this name by mistake.</p>
+<p>The master item list has a name, "Erika", that matches no golfer, caddie or item. Why isn't known. It isn't a shop item: an earlier <a href="../../game/items/#all-shop-prices">shop prices.csv</a> gave the Pinch-hit Coupon's slot this name by mistake.</p>
 
 ## Not Decoded Yet
 

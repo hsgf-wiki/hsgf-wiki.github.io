@@ -8,7 +8,6 @@
 <a class="card button pick" href="../game/music/"><img src="../assets/img/items/hsg-cd-music.webp" alt="" loading="lazy" class="cut"><strong>Music</strong><span>What the soundfonts have in them</span></a>
 <a class="card button pick" href="../game/typefaces/"><img src="../assets/img/typefaces/score-calls-game.webp" alt="" loading="lazy" class="sign"><strong>Typefaces</strong><span>See all the fonts</span></a>
 <a class="card button pick" href="../game/cutscenes/"><img src="../assets/img/shots/clap-hanz.webp" alt="" loading="lazy" class="photo"><strong>Cutscenes</strong><span>The movies in folder 07</span></a>
-<a class="card button pick" href="../credits/"><img src="../assets/img/golfers/us-allan.webp" alt="" loading="lazy" class="cut"><strong>Wiki Credits</strong><span>Who made the wiki</span></a>
 </div>
 <!-- /cards -->
 
@@ -127,14 +126,14 @@
 </table>
 
 <p><strong>13-info</strong> Tables and notes about the game:</p>
-<p><strong><a href="../tables/golfer-names/">golfer names.csv</a></strong> golfer codes (pc00-pc23) and voice-folder codes</p>
+<p><strong><a href="../game/golfers/#exact-numbers">golfer names.csv</a></strong> golfer codes (pc00-pc23) and voice-folder codes</p>
 <table>
 <tr><td></td><td>with real names</td></tr>
-<tr><td><a href="../tables/golfer-stats/">golfer stats.csv</a></td><td>every golfer's power (carry yards), control, impact, spin and good/bad conditions, with the standard clubs, as shown in the game</td></tr>
-<tr><td><a href="../tables/caddie-names/">caddie names.csv</a></td><td>the same for the caddies</td></tr>
+<tr><td><a href="../game/golfers/#exact-numbers">golfer stats.csv</a></td><td>every golfer's power (carry yards), control, impact, spin and good/bad conditions, with the standard clubs, as shown in the game</td></tr>
+<tr><td><a href="../game/caddies/#file-codes">caddie names.csv</a></td><td>the same for the caddies</td></tr>
 <tr><td><a href="../guides/caddie-dialogue-trees/">caddie dialogue trees.txt</a></td><td>which caddie lines mean the shot is going in, out of bounds, etc.</td></tr>
 <tr><td><a href="../tables/hole-info/">hole info.csv</a></td><td>par, handicap (stroke index) and length of every hole on every course</td></tr>
-<tr><td><a href="../tables/shop-prices/">shop prices.csv</a></td><td>every shop item with its price in points, plus the items that are never sold</td></tr>
+<tr><td><a href="../game/items/#all-shop-prices">shop prices.csv</a></td><td>every shop item with its price in points, plus the items that are never sold</td></tr>
 <tr><td><a href="../guides/shot-system/">shot system.txt</a></td><td>how the swing, impact, spin, ball flight, rolling and putting work, worked out from the game code</td></tr>
 <tr><td><a href="../guides/wind-guide/">wind guide.txt</a></td><td>how windy each course gets in each season, the odds of each wind, and the holes where it leans one way</td></tr>
 <tr><td><a href="../guides/version-differences/">version differences.txt</a></td><td>what changed between the Japanese, American, European and Korean games, plus the American beta and demo</td></tr>
@@ -151,8 +150,8 @@
 <p><strong><a href="../tables/mng4-national-tournament-passwords/">mng4 national tournament passwords.csv</a></strong> </p>
 <table>
 <tr><td></td><td>made passwords for Minna no Golf 4's National Tournament (see <a href="../guides/discoveries/">discoveries.txt</a>, section 17)</td></tr>
-<tr><td><a href="../tables/golfer-stats-raw/">golfer stats (raw).csv</a></td><td>every golfer's exact stat values from the disc (power, control, impact, spin, curve, etc.)</td></tr>
-<tr><td><a href="../tables/club-and-ball-stats/">club and ball stats.csv</a></td><td>every club's and ball's stat changes</td></tr>
+<tr><td><a href="../game/golfers/#exact-numbers">golfer stats (raw).csv</a></td><td>every golfer's exact stat values from the disc (power, control, impact, spin, curve, etc.)</td></tr>
+<tr><td><a href="../game/items/#club-and-ball-numbers">club and ball stats.csv</a></td><td>every club's and ball's stat changes</td></tr>
 <tr><td><a href="../tables/impact-windows/">impact windows.csv</a></td><td>inner / outer impact zone (in frames) for every golfer and club</td></tr>
 <tr><td><a href="../guides/passwords/">passwords.txt</a> / .csv</td><td>all 102 passwords the game accepts, how they are made, and 32 loyalty passwords</td></tr>
 <tr><td><a href="../guides/discoveries/">discoveries.txt</a></td><td>a secret unlock-everything name, shop stock rules, prizes, special rewards, Stage Trials, the AI's score plan, shot cameras, how points are scored, pin and flag sizes and more, from the game's code. The unlock rules are now tested in play; each section says what has been tested. Also the European version's frame rate and swing timing (section 16) and Minna no Golf 4's National Tournament passwords (section 17)</td></tr>
@@ -185,12 +184,12 @@
 <tr><td><a href="../history/videos/">videos.txt</a></td><td>links to commercials, trailers and other promo videos, plus the 2004 PGA Tour event</td></tr>
 <tr><td><a href="../history/legacy/">legacy.txt</a></td><td>guest characters, tie-ins, real golf links, sales and the series since then</td></tr>
 <tr><td><a href="../history/records/">records.txt</a></td><td>the best scores on every course, minigolf records and rare shots</td></tr>
-<tr><td><a href="../tables/score-records/">score records.csv</a></td><td>the scores with links to every run and video</td></tr>
+<tr><td><a href="../history/records/#best-scores">score records.csv</a></td><td>the scores with links to every run and video</td></tr>
 <tr><td><a href="../history/credits/">credits.txt</a></td><td>who made the game, the voice actors and their roles, and how the versions' credits differ</td></tr>
-<tr><td><a href="../tables/credits/">credits.csv</a></td><td>every name in the credits of all the versions</td></tr>
-<tr><td><a href="../tables/voice-cast/">voice cast.csv</a></td><td>the voice actors for each golfer and caddy</td></tr>
+<tr><td><a href="../history/credits/#full-staff-list">credits.csv</a></td><td>every name in the credits of all the versions</td></tr>
+<tr><td><a href="../history/credits/#voice-cast">voice cast.csv</a></td><td>the voice actors for each golfer and caddy</td></tr>
 <tr><td><a href="../history/box-art/">box art.txt</a></td><td>the covers from every region, the magazine ad and the official art, with links</td></tr>
-<tr><td><a href="../tables/box-art/">box art.csv</a></td><td>every cover with its serial number and barcode</td></tr>
+<tr><td><a href="../history/box-art/#serials-and-barcodes">box art.csv</a></td><td>every cover with its serial number and barcode</td></tr>
 <tr><td>box art and ads\</td><td>the pictures:</td></tr>
 <tr><td>covers\</td><td>box scans from the USA, Japan, Asia, Korea, Europe and Australia, and some discs with the biggest scans in "full quality (large)"</td></tr>
 <tr><td>print ad\</td><td>the two-page American magazine ad</td></tr>

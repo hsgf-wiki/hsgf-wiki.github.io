@@ -71,3 +71,15 @@
 </li>
 <li>Replay Cam C: 0x67D8B0-0x67D96C checks +772 in this round's record (0x5127E4) and the other courses' saved records. +772 is the longest chip-in. 0x5643A8-0x5644B8 updates it when the ball is holed without the putter (club 13), for par or better, if the starting distance to the pin is longer. OFFMN.BIN 0x5B5C80 converts it to yards.
 </li></ul>
+
+### The Prize Draw, Step by Step
+
+<ul>
+<li>0x67CB50 lists every prize at or below your stage (byte 0x51BE9C) that you don't own. For clubs, you must already have the class below. If there are fewer than 9, it adds one Pinch-hit Coupon. Then it shuffles the list.
+</li>
+<li>You own your prize (0x67DC10) straight away. It isn't put in the shop.
+</li>
+<li>Password XKWGFZ, "lowers the tournament stage", is handled by code that changes the same byte.
+</li>
+<li>Swapped prize: at stage 2, the table says Lin's costume (reward 69). The ownership check (0x67CBAC) and the code that gives the prize (0x6659E4) both replace it with Tiffany's (reward 65). The reason isn't known.
+</li></ul>

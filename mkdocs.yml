@@ -27,7 +27,8 @@ nav:
       - Golfers: game/golfers.md
       - Caddies: game/caddies.md
       - Items: game/items.md
-      - Course Animals: game/animals.md
+      - Creatures: game/creatures.md
+      - Spectators: game/spectators.md
       - Online Play: game/online.md
       - Cutscenes: game/cutscenes.md
       - Music: game/music.md
@@ -65,7 +66,6 @@ nav:
           - Discoveries:
               - guides/discoveries/index.md
               - "AFGSHA, the Unlock-Everything Name": guides/discoveries/afgsha.md
-              - "Tournament Prizes": guides/discoveries/prizes.md
               - "Special Rewards, Mochi and Capsules": guides/discoveries/special-rewards.md
               - "Shop, Stage Trials and Course Awards": guides/discoveries/shop-and-stage-trials.md
               - "Beginners and Everybody's Clubs": guides/discoveries/beginners-and-everybodys-clubs.md
@@ -90,22 +90,10 @@ nav:
           - Early Builds: guides/early-builds.md
   - Tables:
       - tables/index.md
-      - Golfer Names: tables/golfer-names.md
-      - Caddie Names: tables/caddie-names.md
-      - Golfer Stats: tables/golfer-stats.md
-      - Golfer Stats (Raw): tables/golfer-stats-raw.md
-      - Club and Ball Stats: tables/club-and-ball-stats.md
       - Impact Windows: tables/impact-windows.md
       - Hole Info: tables/hole-info.md
-      - Shop Prices: tables/shop-prices.md
       - VS XP Table: tables/vs-xp-table.md
-      - Passwords: tables/passwords.md
       - Minna no Golf 4 National Tournament Passwords: tables/mng4-national-tournament-passwords.md
-      - Beta Number Changes: tables/beta-number-changes.md
-      - Score Records: tables/score-records.md
-      - Voice Cast: tables/voice-cast.md
-      - Box Art: tables/box-art.md
-      - Credits: tables/credits.md
   - Codes: codes.md
   - Mods:
       - mods/index.md
