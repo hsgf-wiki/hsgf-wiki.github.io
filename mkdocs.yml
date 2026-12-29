@@ -112,6 +112,7 @@ nav:
       - Contents: archive.md
       - Changelog: changelog.md
       - Wiki Credits: credits.md
+      - Contact Us: contact.md
 markdown_extensions:
   - tables
   - attr_list

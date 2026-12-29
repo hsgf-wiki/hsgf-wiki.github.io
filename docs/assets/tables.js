@@ -76,3 +76,29 @@ document$.subscribe(() => {
   phone.onchange = fit;
   document.querySelectorAll(".md-typeset details, .md-typeset .tabbed-set").forEach((part) => ["toggle", "change"].forEach((name) => part.addEventListener(name, () => requestAnimationFrame(fit))));
 });
+
+// A second scroll bar on top of every table that's wider than the page.
+document$.subscribe(() => document.querySelectorAll(".md-typeset__scrollwrap").forEach((wrap) => {
+  if (wrap.dataset.top) return;
+  wrap.dataset.top = "1";
+  const bar = document.createElement("div");
+  const inner = document.createElement("div");
+  bar.className = "scroll-top";
+  bar.hidden = true;
+  bar.setAttribute("aria-hidden", "true");
+  bar.tabIndex = -1;
+  bar.append(inner);
+  wrap.before(bar);
+  const fit = () => {
+    bar.hidden = wrap.scrollWidth <= wrap.clientWidth + 1;
+    inner.style.width = wrap.scrollWidth - wrap.clientWidth + bar.clientWidth + "px";
+    bar.scrollLeft = wrap.scrollLeft;
+  };
+  const follow = (from, to) => from.addEventListener("scroll", () => { if (Math.abs(to.scrollLeft - from.scrollLeft) > 1) to.scrollLeft = from.scrollLeft; }, {passive: true});
+  follow(bar, wrap);
+  follow(wrap, bar);
+  const watch = new ResizeObserver(fit);
+  watch.observe(wrap);
+  if (wrap.firstElementChild) watch.observe(wrap.firstElementChild);
+  fit();
+}));
