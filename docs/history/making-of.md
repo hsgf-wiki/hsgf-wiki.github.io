@@ -131,16 +131,25 @@ Sony announced the American release on August 17, 2004. It promised 34 golfers a
 
 ## Video Reviews
 
-We found no TV or video review from 2004. These are newer, and the summaries are ours, from the automatic captions.
+### Professional Reviews
+
+- **[GameSpot](https://www.gamespot.com/reviews/hot-shots-golf-fore-review/1900-6105735/)**, August 2004 (4 min 17 s): the video is on the same page as Ryan Davis's written review, which gives the game 7.3 out of 10. It's also in [GameFAQs' list of videos](https://gamefaqs.gamespot.com/ps2/919159-hot-shots-golf-fore/videos). We haven't watched it yet, so there's no summary of the video here.
+
+It's the only one we found from a professional outlet. IGN's videos of the game on YouTube are short gameplay clips.
+
+### Fan Reviews
+
+The summaries are ours, from the automatic captions.
 
 - **[TTBurger PlayStation](https://www.youtube.com/watch?v=FMGra1dQcXU)**, May 2024: 9.5 out of 10. Likes the large cast, the smoother controls, and Easy Mode for beginners. Finds mini golf frustrating, the opponents uneven, and the game very close to Hot Shots Golf 3.
 - **[PS2 or Die](https://www.youtube.com/watch?v=XozAMnOq8qc)**, November 2024: "absolutely a fantastic golf game". Beat VS Mode in about 12 hours as part of a plan to finish every PS2 game, and likes that matches are 9 holes instead of 18. One hooded opponent near the end took over an hour and a half to beat.
 
-For reviews from 2004 and 2005, see [Critic Reviews](critic-reviews.md).
+For written reviews from 2004 and 2005, see [Critic Reviews](critic-reviews.md).
 
 ## Still Missing
 
-- A longer interview with Clap Hanz about this game, probably in a Japanese magazine from 2003, or a TV review from 2004.
+- A longer interview with Clap Hanz about this game, probably in a Japanese magazine from 2003.
+- A TV review of the game.
 - Exactly when work on the game began. "Nearly two years" points to late 2001 or early 2002. A [fan wiki](https://everybodys-hotshots.fandom.com/wiki/Hot_Shots_Golf_Fore!) says around September or October 2002, without a source.
 
 If you have any of these, for example in an old magazine, please post them in #hsgf-archive.
