@@ -3,7 +3,8 @@
 if (matchMedia("(hover: hover)").matches) {
   const LINKS = ".md-tabs__link, .md-sidebar--primary a.md-nav__link";
   const SCRIPT = document.currentScript?.src || location.href;
-  const TIME = 790;                                 // the animation and the fade, in milliseconds (extra.css)
+  const TIME = 1050;                                // the animation, the hold and the fade, in milliseconds (extra.css)
+  const thumb = new URL("img/misc/glove-thumb.webp", SCRIPT);
   const page = document.documentElement;
   const host = (a) => a.closest(".md-tabs__item") || a;
   let picked, start, link;
@@ -37,13 +38,23 @@ if (matchMedia("(hover: hover)").matches) {
   try { saved = JSON.parse(sessionStorage.getItem("glove")); sessionStorage.removeItem("glove"); } catch {}
   if (saved && Date.now() - saved.at < 8000) {
     const a = [...document.querySelectorAll(LINKS)].find((x) => x.href.split("#")[0] === saved.href.split("#")[0] && x.matches(".md-tabs__link") === saved.sign);
-    if (a) pick(a, Math.min(saved.from, TIME));
+    if (a) {
+      page.classList.add("glove-away");
+      const picture = new Image();                  // wait until it's ready to draw, or the first frames would be lost
+      picture.src = thumb;
+      picture.decode().then(() => requestAnimationFrame(() => pick(a, Math.min(saved.from, TIME))), clear);
+    }
   }
-  // Have the pictures ready before the first click.
-  const ready = (e) => {
-    if (!e.target.closest?.(LINKS)) return;
-    new Image().src = new URL("img/misc/glove-ok.webp", SCRIPT);
-    document.removeEventListener("mouseover", ready);
-  };
-  document.addEventListener("mouseover", ready);
+  // Pointing at a link fetches its page (and the thumbs-up), so a click opens it with hardly a break in the animation.
+  const fetched = new Set([location.href.split("#")[0]]);
+  document.addEventListener("mouseover", (e) => {
+    const a = e.target.closest?.(LINKS), url = a?.href?.split("#")[0];
+    if (!url || a.origin !== location.origin || fetched.has(url) || navigator.connection?.saveData) return;
+    if (fetched.size === 1) new Image().src = thumb;
+    fetched.add(url);
+    const hint = document.createElement("link");
+    hint.rel = "prefetch";
+    hint.href = url;
+    document.head.append(hint);
+  });
 }

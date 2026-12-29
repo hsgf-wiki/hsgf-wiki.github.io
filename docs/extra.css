@@ -96,8 +96,8 @@
   .md-sidebar--primary .md-sidebar__scrollwrap { margin-inline: -.5rem; } .md-sidebar--primary .md-nav__list { overflow: visible !important; } .md-sidebar--primary .md-sidebar__inner { width: 10.7rem; margin-left: .7rem; padding: 0; }
   html:not(.glove-away) .md-sidebar--primary a.md-nav__link:is(:hover, :focus-visible)::after, .md-sidebar--primary a.md-nav__link.picked::after { --w: 2.35rem; content: ""; z-index: 3; left: calc(.62rem - var(--w) * .89); top: calc(.45em - var(--w) * .703); transform: rotate(-7deg); }
 }
-/* The thumbs-up after a click (assets/glove.js): nine frames in 0.59 seconds, as in the game, then a quick fade. */
-html .md-tabs .md-tabs__item.picked::after, html .md-sidebar--primary a.md-nav__link.picked::after { background: url(assets/img/misc/glove-ok.webp) 0 0 / 900% 100% no-repeat; animation: thumbs-up .59s steps(9, jump-none) var(--from, 0ms) both, glove-out .2s ease-in calc(.59s + var(--from, 0ms)) forwards; }
+/* The thumbs-up after a click (assets/glove.js): half a second at 60 frames a second, as in the game. Then the thumb stays up a moment and fades. */
+html .md-tabs .md-tabs__item.picked::after, html .md-sidebar--primary a.md-nav__link.picked::after { background: url(assets/img/misc/glove-thumb.webp) 0 0 / 3100% 100% no-repeat; animation: thumbs-up .5s steps(31, jump-none) var(--from, 0ms) both, glove-out .2s ease-in calc(.85s + var(--from, 0ms)) forwards; }
 @keyframes thumbs-up { from { background-position: 0 0; } to { background-position: 100% 0; } }
 @keyframes glove-out { to { opacity: 0; visibility: hidden; } }
 @media (prefers-reduced-motion: reduce) { html .md-tabs .md-tabs__item.picked::after, html .md-sidebar--primary a.md-nav__link.picked::after { content: none; } .md-tabs__item::after, .md-sidebar--primary a.md-nav__link::after { background-image: url(assets/img/misc/glove-still.webp); } .md-sidebar--primary a.md-nav__link { transition: none; } }
