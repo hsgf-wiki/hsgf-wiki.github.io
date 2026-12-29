@@ -12,7 +12,7 @@ RULE = re.compile(r"^(=|-){4,}\s*$")
 BULLET = re.compile(r"^( *)(\*|-|\d+\.) +(?=\S)")
 GAP = re.compile(r"[^\s.!?] {2,}\S|[.!?] {3,}\S")
 WIDE_GAP = re.compile(r"\S {3,}\S")
-URL = re.compile(r"https?://[^\s<>\"]+[^\s<>\".,;:)]")
+URL = re.compile(r"https?://(?:[^\s<>\"()]|\([^\s<>\"()]*\))+(?<![.,;:])")
 # First cells of rows that are column headings.
 HEADERS = set("""Golfer|Golfers|Beta|Clubs|Trial|Club|shot|Pin distance|number|flag|icon|Camera|Save|Course
 Finish|Build|Byte|Column 9|At power|Range|Normal range|Total spin|Bounce number|Second shot|Version|Setting

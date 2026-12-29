@@ -6,6 +6,8 @@ hide: [toc]
 
 [Download as CSV](../downloads/shop-prices.csv)
 
+See [Items](../game/items.md) for pictures of the clubs, balls, capsules and extras.
+
 | item id | category | item | price (points) |
 | --- | --- | --- | --- |
 | 3 | Club | Big Air Club | 8000 |

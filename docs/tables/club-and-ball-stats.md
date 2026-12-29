@@ -6,6 +6,8 @@ hide: [toc]
 
 [Download as CSV](../downloads/club-and-ball-stats.csv)
 
+See [Items](../game/items.md) for pictures and what each club and ball does.
+
 | type | name | class | power | control (lower = straighter) | impact | spin | curve | special effect |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | club | Standard | all | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 |  |

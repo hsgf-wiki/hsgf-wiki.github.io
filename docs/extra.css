@@ -70,3 +70,5 @@
 .md-typeset .face { display: grid; grid-template-columns: 15rem 1fr; align-items: center; gap: .6rem 1rem; padding: .7rem .9rem; background: #2f4a72; }
 .md-typeset .face img { max-width: 100%; height: auto; }
 @media (max-width: 60em) { .md-typeset .face { grid-template-columns: 1fr; } }
+.md-typeset .card.item { padding-top: .6rem; } .md-typeset .card.item img { aspect-ratio: auto; width: auto; height: 6rem; margin: auto; object-fit: contain; }
+.md-typeset .pictures.one { display: block; } .md-typeset .pictures.one figure { max-width: 34rem; margin: 0; } .md-typeset .pictures.one img { width: 100%; height: auto; }

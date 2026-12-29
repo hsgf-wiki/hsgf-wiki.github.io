@@ -47,6 +47,8 @@ ABOUT = {
 GUIDES = """shot system|discoveries|wind guide|unlock conditions|hsg rank|passwords
 tournament prizes|caddie dialogue trees|save file format|unused content
 version differences|beta differences|early builds""".replace("\n", "|").split("|")
+# Hand-written pages (guides/getting-started.md, and game/items.md from tools/items.py) aren't in the archive.
+FIRST = {"guides": "- [Getting Started](getting-started.md): The controls, your first swing and every game mode\n"}
 TABLES = """golfer names|caddie names|golfer stats|golfer stats (raw)|club and ball stats
 impact windows|hole info|shop prices|vs xp table|passwords
 mng4 national tournament passwords|beta number changes""".replace("\n", "|").split("|")
@@ -67,6 +69,8 @@ CODES = {
 }
 # Short introductions shown above a table.
 TABLE_NOTES = {
+    "club and ball stats": "See [Items](../game/items.md) for pictures and what each club and ball does.",
+    "shop prices": "See [Items](../game/items.md) for pictures of the clubs, balls, capsules and extras.",
     "passwords": "Enter these under **Options > Password**. A **for sale** password puts the item in the shop, and you still have to buy it. "
                  "A **full loyalty** password raises that golfer or caddie to full loyalty. "
                  "See [Passwords](../guides/passwords.md) for which ones have been tested.",
@@ -216,7 +220,7 @@ def main():
         for name in names:
             if name != "caddie dialogue trees":  # rebuilt as tables by dialogue.py
                 add_text(pages, f"{folder}/{slug(name)}.md", title(name), read(archive / source / f"{name}.txt"))
-        pages[f"{folder}/index.md"] = f"# {folder.title()}\n\n" + "\n".join(map(item, names)).replace("(discoveries.md)", "(discoveries/index.md)") + "\n"
+        pages[f"{folder}/index.md"] = f"# {folder.title()}\n\n" + FIRST.get(folder, "") + "\n".join(map(item, names)).replace("(discoveries.md)", "(discoveries/index.md)") + "\n"
 
     for name in TABLES + HISTORY_TABLES:
         source = "15-history" if name in HISTORY_TABLES else "13-info"

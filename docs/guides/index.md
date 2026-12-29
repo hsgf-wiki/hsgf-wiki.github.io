@@ -1,5 +1,6 @@
 # Guides
 
+- [Getting Started](getting-started.md): The controls, your first swing and every game mode
 - [Shot System](shot-system.md): The swing meter, impact, spin, ball flight and putting
 - [Discoveries](discoveries/index.md): Secrets and mechanics found in the game's code
 - [Wind Guide](wind-guide.md): How windy each course gets, by season

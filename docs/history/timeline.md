@@ -85,6 +85,6 @@
 <p class="line"><a href="https://archive.org/details/hot-shots-golf-fore-usa-alpha-2004-05-07">https://archive.org/details/hot-shots-golf-fore-usa-alpha-2004-05-07</a></p>
 <p class="line"><a href="https://archive.org/details/hot-shots-golf-fore-usa-beta-2004-07-05">https://archive.org/details/hot-shots-golf-fore-usa-beta-2004-07-05</a></p>
 <p class="line"><a href="https://archive.org/details/everybodys-golf-4-beta-slus-29126">https://archive.org/details/everybodys-golf-4-beta-slus-29126</a></p>
-<p class="line"><a href="https://hiddenpalace.org/Everybody&#x27;s_Golf_4_(Jun_16,_2005_prototype">https://hiddenpalace.org/Everybody&#x27;s_Golf_4_(Jun_16,_2005_prototype</a>)</p>
+<p class="line"><a href="https://hiddenpalace.org/Everybody&#x27;s_Golf_4_(Jun_16,_2005_prototype)">https://hiddenpalace.org/Everybody&#x27;s_Golf_4_(Jun_16,_2005_prototype)</a></p>
 <p class="line"><a href="https://www.youtube.com/watch?v=_Zrpm9VapqU">https://www.youtube.com/watch?v=_Zrpm9VapqU</a></p>
 <p><a href="https://news.golfdigest.co.jp/jlpga/2573/article/35635/1/">https://news.golfdigest.co.jp/jlpga/2573/article/35635/1/</a></p>

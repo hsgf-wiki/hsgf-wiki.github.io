@@ -8,7 +8,7 @@ It's one game with three names and two casts.
 <a class="card" href="caddies/"><img src="../assets/img/courses/09.webp" alt="" loading="lazy"><img src="../assets/img/caddies/us-daxter.webp" alt="" loading="lazy" class="who"><strong>Caddies</strong></a>
 </div>
 
-[Music](music.md) explains how the songs are made and what the soundfonts have in them. [Typefaces](typefaces.md) shows eleven fonts based on the game's lettering.
+[Items](items.md) has every club, ball and capsule. [Music](music.md) explains how the songs are made and what the soundfonts have in them. [Typefaces](typefaces.md) shows eleven fonts based on the game's lettering.
 
 ## Every Version
 

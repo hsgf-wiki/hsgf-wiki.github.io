@@ -26,6 +26,7 @@ nav:
       - game/index.md
       - Golfers: game/golfers.md
       - Caddies: game/caddies.md
+      - Items: game/items.md
       - Music: game/music.md
       - Typefaces: game/typefaces.md
       - Courses:
@@ -48,6 +49,7 @@ nav:
   - Guides:
       - guides/index.md
       - Playing:
+          - Getting Started: guides/getting-started.md
           - Shot System: guides/shot-system.md
           - Wind Guide: guides/wind-guide.md
           - Caddie Dialogue Trees: guides/caddie-dialogue-trees.md

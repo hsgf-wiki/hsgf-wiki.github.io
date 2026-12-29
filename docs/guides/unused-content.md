@@ -55,4 +55,4 @@
 
 ## 5. Can't Be Checked From Data
 
-<p>Unused menus, modes or text inside the program code would need the game decompiled, which it hasn't been. 12-game-text holds every readable string, including debug text.</p>
+<p>The files alone can't show unused menus or modes inside the program code. Those come from decompiling the game, which is still in progress. So far that has turned up a developer menu and unused betting modes (see <a href="../../guides/discoveries/">discoveries.txt</a>). 12-game-text holds every readable string, including debug text.</p>

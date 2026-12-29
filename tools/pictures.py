@@ -291,6 +291,8 @@ It's one game with three names and two casts.
 <a class="card" href="caddies/">{img("../", "courses/09.webp", "")}{img("../", "caddies/us-daxter.webp", "", ' class="who"')}<strong>Caddies</strong></a>
 </div>
 
+[Items](items.md) has every club, ball and capsule. [Music](music.md) explains how the songs are made and what the soundfonts have in them. [Typefaces](typefaces.md) shows eleven fonts based on the game's lettering.
+
 ## Every version
 
 | Version | Name | Released | Golfers | Caddies | Courses | Online |

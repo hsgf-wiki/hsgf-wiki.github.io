@@ -29,7 +29,7 @@ How the 2004 PlayStation 2 golf game works, with codes, records and history. It'
 
 -   **[Guides](guides/index.md)**
 
-    Learn the [shot system](guides/shot-system.md), read the [wind](guides/wind-guide.md) and [unlock everything](guides/unlock-conditions.md).
+    New here? [Get started](guides/getting-started.md). Then learn the [shot system](guides/shot-system.md), read the [wind](guides/wind-guide.md) and [unlock everything](guides/unlock-conditions.md).
 
 -   **[Tables](tables/index.md)**
 
