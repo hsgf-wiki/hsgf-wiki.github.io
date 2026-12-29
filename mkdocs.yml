@@ -117,6 +117,7 @@ nav:
       - Changelog: changelog.md
       - Wiki Credits: credits.md
       - Contact Us: contact.md
+hooks: [tools/new_tabs.py]
 markdown_extensions:
   - tables
   - attr_list

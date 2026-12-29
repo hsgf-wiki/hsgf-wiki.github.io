@@ -2,12 +2,16 @@
 
 The best scores on every course, from both tees. They come from speedrun.com, Sony's old rankings and what players have posted, up to **December 29, 2026**.
 
+{{PICKER}}
+
 [Download as CSV](../downloads/leaderboards.csv)
 
 ## How to Read Them
 
-- Each player is listed once per board, with their best score. If that isn't on video, their best video is in the notes.
-- The number in brackets is the strokes. Tied players share a place.
+- Each player is listed once per board, with their best score. If that isn't on video, their best video is under **Status**.
+- The number in brackets is the strokes. Players with the same score share a place, whatever their points.
+- **Points** are from the same round. They're empty if the source doesn't list them.
+- The boards are drawn like the game's own online rankings, which closed with its servers.
 - Boards stop after about 10 players. The full lists are linked under **Proof**.
 - Hot Shots Golf Fore! and *Minna no Golf 4* share the boards, because the courses are the same.
 
@@ -22,11 +26,11 @@ The best scores on every course, from both tees. They come from speedrun.com, So
 
 ### Tournaments
 
-Only [official national tournaments](national-tournaments.md) count here. None of them used the Big Cup, and the notes say if one had a special rule like rain or strong wind. Unofficial ones aren't listed.
+Only [official national tournaments](national-tournaments.md) count here. None of them used the Big Cup, and **Status** says if one had a special rule like rain or strong wind. Unofficial ones aren't listed.
 
 ### Console or Emulator?
 
-Speedrun.com accepts both, so **Played on** shows which one was used. It's empty when the source doesn't say. Hiro's page doesn't count emulator scores, so some players have a lower total there.
+Speedrun.com accepts both, so **Status** shows which one was used. Other sources don't say. Hiro's page doesn't count emulator scores, so some players have a lower total there.
 
 {{BOARDS}}
 

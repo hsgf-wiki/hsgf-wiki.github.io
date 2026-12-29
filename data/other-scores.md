@@ -17,7 +17,7 @@
 </li>
 <li>THE -28 ON FUJIZAKURA IS ONLY IN TEXT, but it's believable: Gotoppe's <a href="http://www7b.biglobe.ne.jp/~min40up/tro3.jpg">trophy list</a> says a -25 came only 11th in Japan in the same tournament (the last column).
 </li>
-<li>MOST POINTS IN A ROUND: 6,518, on <a href="https://x.com/HY3JOJOJO/status/2073137982983618798">HY3's record screen</a> in July 2026. It doesn't say which course.
+<li>MOST POINTS IN A ROUND: 7,390, by タカナオ (Takanao) on Mt. Sakura, in a -27 round in <a href="https://web.archive.org/web/20050214061154/http://www.mingol.net/mg4/rank/index.php?S=&event_id=4">Sony's 2nd national tournament</a> in 2004. Next is Dando's 6,931 in the same tournament. Ni-ni's -28 on Fujizakura had <a href="http://www7b.biglobe.ne.jp/~min40up/07J.html">6,744</a>. The most we've seen since the rankings closed is 6,518, on <a href="https://x.com/HY3JOJOJO/status/2073137982983618798">HY3's record screen</a>.
 </li></ul>
 
 ### Best Totals

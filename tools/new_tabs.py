@@ -1,0 +1,16 @@
+"""mkdocs hook: links to other sites open in a new tab."""
+import re
+
+
+def on_post_page(output, page, config):
+    def external(match):
+        tag = match[0]
+        if match[1].startswith(config["site_url"]) or "target=" in tag:
+            return tag
+        rel = re.search(r'\brel="([^"]*)"', tag)
+        if rel:
+            tag = tag.replace(rel[0], f'rel="{rel[1]} noopener"') if "noopener" not in rel[1] else tag
+        else:
+            tag = tag[:-1] + ' rel="noopener">'
+        return tag[:-1] + ' target="_blank">'
+    return re.sub(r'<a\b[^>]*?\bhref="?(https?://[^"\s>]+)[^>]*>', external, output)
