@@ -6,6 +6,7 @@
 <div class="cards picks">
 <a class="card button pick" href="timeline/"><img src="../assets/img/misc/cover-japan.webp" alt="" loading="lazy" class="cut"><strong>Timeline</strong><span>Release dates, disc dates and online play</span></a>
 <a class="card button pick" href="making-of/"><img src="../assets/img/golfers/us-t-bone.webp" alt="" loading="lazy" class="cut"><strong>Making Of</strong><span>How the voices and the American version were made</span></a>
+<a class="card button pick" href="what-players-said/"><img src="../assets/img/shots/online-meter.webp" alt="" loading="lazy" class="photo"><strong>What Players Said</strong><span>Forum posts about the beta, online play and Japan&#x27;s tournaments</span></a>
 <a class="card button pick" href="records/"><img src="../assets/img/shots/hole-in-one.webp" alt="" loading="lazy" class="photo"><strong>Records</strong><span>The best scores and rarest shots</span></a>
 <a class="card button pick" href="critic-reviews/"><img src="../assets/img/golfers/us-emma.webp" alt="" loading="lazy" class="cut"><strong>Critic Reviews</strong><span>Scores and summaries of 59 reviews</span></a>
 <a class="card button pick" href="videos/"><img src="../assets/img/items/extra-video.webp" alt="" loading="lazy" class="cut"><strong>Videos</strong><span>Commercials, trailers and promo videos</span></a>

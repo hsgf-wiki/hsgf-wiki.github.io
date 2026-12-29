@@ -10,20 +10,28 @@
 
 ### As Good as or Better Than the Boards Above
 
+<p>None of these are Tournament Mode rounds, which is what the speedrun.com boards use.</p>
+
+<ul>
+<li>OFFICIAL: played while Sony ran the tournament. Each of these tournaments is in Gotoppe's <a href="http://www7b.biglobe.ne.jp/~min40up/tro.html">trophy list</a>, and only players Sony ranked got a trophy.
+</li>
+<li>UNOFFICIAL: played with a national tournament's settings, but not ranked by Sony. Yuki's video titles name the tournament, and they were posted long after the rankings closed.
+</li></ul>
+
 <div class="data" markdown>
 
-| course | tee | strokes | to par | player | date | best on speedrun.com | source |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Fujizakura C.C. | Front | 43 | -28 | に～に (Ni-ni) | July 20-31, 2007 | -26 | [40UP, last tournament](http://www7b.biglobe.ne.jp/~min40up/07J.html) |
-| Silk Road Classic | Back | 47 | -25 | に～に (Ni-ni) | 2006, in Advanced Mode | -24 | [40UP, 2006](http://www7b.biglobe.ne.jp/~min40up/2006king.html) |
-| Northern Fox C.C. | Back | 47 | -25 | ゆき (Yuki) | posted December 24, 2026 | -24 | [YouTube](https://youtu.be/H3Mf8jO01tY) |
-| United Forest G.C. | Back | 48 | -24 | に～に (Ni-ni) | May 30 to June 20, 2007, in the rain | -23 | [40UP](http://www7b.biglobe.ne.jp/~min40up/07H.html) |
-| Bagpipe Classic | Back | 48 | -24 | 真田木綿 (Sanada Momen) | 2006 | -24 | [40UP, 2006](http://www7b.biglobe.ne.jp/~min40up/2006king.html) |
-| Bagpipe Classic | Back | 48 | -24 | ごとっぺ (Gotoppe) | January 10-30, 2007 | -24 | [40UP](http://www7b.biglobe.ne.jp/~min40up/07A.html) |
-| Blue Lagoon C.C. | Back | 48 | -24 | ごとっぺ (Gotoppe) | 2006, in strong wind | -24 | [40UP, 2006](http://www7b.biglobe.ne.jp/~min40up/2006king.html) |
-| Blue Lagoon C.C. | Back | 48 | -24 | に～に (Ni-ni) | 2006 | -24 | [40UP, 2006](http://www7b.biglobe.ne.jp/~min40up/2006king.html) |
-| Wild Green C.C. | Back | 48 | -24 | に～に (Ni-ni) | 2006 | -24 | [40UP, 2006](http://www7b.biglobe.ne.jp/~min40up/2006king.html) |
-| Kawana Hotel G.C. | Back | 48 | -23 | ゆき (Yuki) | posted December 24, 2025 | -23 | [YouTube](https://youtu.be/vg6iEG9Psro) |
+| course | tee | strokes | to par | player | round | date | best on speedrun.com | source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Fujizakura C.C. | Front | 43 | -28 | に～に (Ni-ni) | Official National Tournament | July 20-31, 2007 | -26 | [40UP, last tournament](http://www7b.biglobe.ne.jp/~min40up/07J.html) |
+| Silk Road Classic | Back | 47 | -25 | に～に (Ni-ni) | Official National Tournament | 2006, in Advanced Mode | -24 | [40UP, 2006](http://www7b.biglobe.ne.jp/~min40up/2006king.html) |
+| Northern Fox C.C. | Back | 47 | -25 | ゆき (Yuki) | Unofficial (57th National Tournament) | posted December 24, 2026 | -24 | [YouTube](https://youtu.be/H3Mf8jO01tY) |
+| United Forest G.C. | Back | 48 | -24 | に～に (Ni-ni) | Official National Tournament | May 30 to June 20, 2007, in the rain | -23 | [40UP](http://www7b.biglobe.ne.jp/~min40up/07H.html) |
+| Bagpipe Classic | Back | 48 | -24 | 真田木綿 (Sanada Momen) | Official National Tournament | 2006 | -24 | [40UP, 2006](http://www7b.biglobe.ne.jp/~min40up/2006king.html) |
+| Bagpipe Classic | Back | 48 | -24 | ごとっぺ (Gotoppe) | Official National Tournament | January 10-30, 2007 | -24 | [40UP](http://www7b.biglobe.ne.jp/~min40up/07A.html) |
+| Blue Lagoon C.C. | Back | 48 | -24 | ごとっぺ (Gotoppe) | Official National Tournament | 2006, in strong wind | -24 | [40UP, 2006](http://www7b.biglobe.ne.jp/~min40up/2006king.html) |
+| Blue Lagoon C.C. | Back | 48 | -24 | に～に (Ni-ni) | Official National Tournament | 2006 | -24 | [40UP, 2006](http://www7b.biglobe.ne.jp/~min40up/2006king.html) |
+| Wild Green C.C. | Back | 48 | -24 | に～に (Ni-ni) | Official National Tournament | 2006 | -24 | [40UP, 2006](http://www7b.biglobe.ne.jp/~min40up/2006king.html) |
+| Kawana Hotel G.C. | Back | 48 | -23 | ゆき (Yuki) | Unofficial (42nd National Tournament) | posted December 24, 2025 | -23 | [YouTube](https://youtu.be/vg6iEG9Psro) |
 
 </div>
 
@@ -67,7 +75,7 @@
 
 ### The Old Online Rankings
 
-<p>Hot Shots Golf Fore! had its own online rankings until June 30, 2008. We found people talking about them, but no picture of them and no scores from the finished game.</p>
+<p>Hot Shots Golf Fore! had its own online rankings until <a href="../../game/online/">its servers closed</a>. We found people talking about them, but no picture of them and no scores from the finished game.</p>
 
 <ul>
 <li>2004 PUBLIC BETA: 1st place on Aloha Beach was a -11 with 3,470 points. Only 18-hole tournaments counted. (<a href="https://www.neogaf.com/threads/hot-shots-golf-fore-public-beta.4664/page-2">NeoGAF</a>)

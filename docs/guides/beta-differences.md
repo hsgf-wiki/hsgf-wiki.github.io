@@ -6,6 +6,8 @@
 
 <p>Out of 1,619 shared files, 240 are different. The beta has 7 files the final game doesn't, and leaves out 4,552 files that the final game has, mostly the missing golfers, caddies and courses.</p>
 
+See [What Players Said](../history/what-players-said.md#the-public-beta-july-2004) for what testers thought of it.
+
 ## The Best Ones
 
 <ul>

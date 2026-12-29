@@ -80,6 +80,7 @@ SECTIONS = {
         ("", [
             ("timeline/", "Timeline", "Release dates, disc dates and online play", "misc/cover-japan"),
             ("making-of/", "Making Of", "How the voices and the American version were made", "golfers/us-t-bone"),
+            ("what-players-said/", "What Players Said", "Forum posts about the beta, online play and Japan's tournaments", "shots/online-meter"),
             ("records/", "Records", "The best scores and rarest shots", "shots/hole-in-one"),
             ("critic-reviews/", "Critic Reviews", "Scores and summaries of 59 reviews", "golfers/us-emma"),
             ("videos/", "Videos", "Commercials, trailers and promo videos", "items/extra-video"),

@@ -50,9 +50,10 @@ ABOUT = {
 GUIDES = """shot system|discoveries|wind guide|unlock conditions|hsg rank|passwords
 tournament prizes|caddie dialogue trees|save file format|unused content
 version differences|beta differences|early builds""".replace("\n", "|").split("|")
-# Hand-written pages (guides/getting-started.md, history/making-of.md, and game/items.md from tools/items.py) aren't in the archive.
+# Hand-written pages (guides/getting-started.md, history/making-of.md, history/what-players-said.md, and game/items.md from tools/items.py) aren't in the archive.
 FIRST = {"guides": "- [Getting Started](getting-started.md): The controls, your first swing and every game mode\n",
-         "history": "- [Making Of](making-of.md): How the voices and the American version were made\n"}
+         "history": "- [Making Of](making-of.md): How the voices and the American version were made\n"
+                    "- [What Players Said](what-players-said.md): Forum posts about the beta, online play and Japan's tournaments\n"}
 TABLES = """golfer names|caddie names|golfer stats|golfer stats (raw)|club and ball stats
 impact windows|hole info|shop prices|vs xp table|passwords
 mng4 national tournament passwords|beta number changes""".replace("\n", "|").split("|")
@@ -236,6 +237,8 @@ def main():
     pages["game/caddies.md"] = pictures.caddies(info / "caddie names.csv", read(info / "discoveries.txt"))
     pages["game/index.md"] = pictures.index()
     pages["history/records.md"] = add_records(pages["history/records.md"])
+    beta = pages["guides/beta-differences.md"]
+    pages["guides/beta-differences.md"] = beta.replace("\n## ", "\nSee [What Players Said](../history/what-players-said.md#the-public-beta-july-2004) for what testers thought of it.\n\n## ", 1)
     pictures.add_figures(pages)
     gallery.apply(pages)
     pages.update(discoveries.pages(read(info / "discoveries.txt"), pages.pop("guides/discoveries.md")))

@@ -41,6 +41,8 @@ Whoever made the event picked these. They come from the menu graphics on the Nor
 
 The rankings compared scores for each course and tee, next to each player's [HSG Rank](../guides/hsg-rank.md).
 
+See [What Players Said](../history/what-players-said.md) for how people remember online play.
+
 ## Minna no Golf Online
 
 Japan had a separate online game, *Minna no Golf Online*. It came out on June 12, 2003 with a monthly fee, and closed on October 31, 2005. Players walked around a lobby as small characters.
