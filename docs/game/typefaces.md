@@ -90,4 +90,10 @@ Pixel Text and Label Text have no outline in the game, and Help Text only has a 
 
 <img src="../../assets/img/typefaces/outlined.webp" width="1113" height="988" loading="lazy" alt="Eight rows, each with the game's own lettering next to the outlined typeface: Main Menu, Birdie, Long Putt, Bare Ground, Bong!, 456, S Rank and World Star">
 
+## More Colors
+
+The game draws its score calls and ranks in several colors, so there are 12 more fonts for those. Each one has its own shading and outline color. The gold Birdie and S Rank are in the picture above.
+
+<img src="../../assets/img/typefaces/more-colors.webp" width="1386" height="1324" loading="lazy" alt="Twelve rows, each with the game's own lettering next to the color version: Hole in One, Double Eagle, Eagle, Par, Bogey, Double Bogey, Triple Bogey and A Rank to E Rank">
+
 <p class="art">Original lettering © 2004 Sony Computer Entertainment / Clap Hanz.</p>
