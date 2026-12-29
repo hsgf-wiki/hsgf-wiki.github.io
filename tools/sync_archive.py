@@ -54,7 +54,7 @@ version differences|beta differences|early builds""".replace("\n", "|").split("|
 FIRST = {"guides": "- [Getting Started](getting-started.md): The controls, your first swing and every game mode\n",
          "history": "- [Making Of](making-of.md): How the voices and the American version were made\n"
                     "- [What Players Said](what-players-said.md): Forum posts about the beta, online play and Japan's tournaments\n"
-                    "- [National Tournaments](national-tournaments.md): Every official one we know of, with its rules\n"}
+                    "- [National Tournaments](national-tournaments.md): All 135 official and unofficial ones, with their rules\n"}
 TABLES = """golfer names|caddie names|golfer stats|golfer stats (raw)|club and ball stats
 impact windows|hole info|shop prices|vs xp table|passwords
 mng4 national tournament passwords|beta number changes""".replace("\n", "|").split("|")

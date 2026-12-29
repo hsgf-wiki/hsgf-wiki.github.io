@@ -82,7 +82,7 @@ SECTIONS = {
             ("making-of/", "Making Of", "How the voices and the American version were made", "golfers/us-t-bone"),
             ("what-players-said/", "What Players Said", "Forum posts about the beta, online play and Japan's tournaments", "shots/online-meter"),
             ("records/", "Records", "The best scores and rarest shots", "shots/hole-in-one"),
-            ("national-tournaments/", "National Tournaments", "Every official one we know of, with its rules", "golfers/jp-aya"),
+            ("national-tournaments/", "National Tournaments", "All 135 official and unofficial ones, with their rules", "golfers/jp-aya"),
             ("critic-reviews/", "Critic Reviews", "Scores and summaries of 59 reviews", "golfers/us-emma"),
             ("videos/", "Videos", "Commercials, trailers and promo videos", "items/extra-video"),
             ("legacy/", "Legacy", "Guest characters, real golf links and sales", "caddies/us-clank"),

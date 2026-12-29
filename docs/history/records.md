@@ -83,7 +83,7 @@
 <ul>
 <li>RANKED BY SONY: played while the tournament was open. Each one is in Gotoppe's <a href="http://www7b.biglobe.ne.jp/~min40up/tro.html">trophy list</a>, and only players Sony ranked got a trophy.
 </li>
-<li>PLAYED LATER: the same kind of tournament, but Sony had stopped ranking scores. Yuki's videos show no "unofficial" stamp, and the tournament numbers fit Sony's.
+<li>PLAYED LATER: the same kind of tournament, but Sony had stopped ranking scores. Both of Yuki's tournaments are on <a href="../national-tournaments/">Sony's list</a> of official ones, with the same settings.
 </li></ul>
 
 <div class="data" markdown>

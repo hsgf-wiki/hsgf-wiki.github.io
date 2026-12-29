@@ -1,19 +1,29 @@
 # National Tournaments
 
-*Minna no Golf 4*, the Japanese version, has a National Tournament mode. Sony gave out codes on its website and ranked the scores players sent in. It ran [more than 130 tournaments](https://game.watch.impress.co.jp/docs/20070608/golf.htm) from December 2003 to July 31, 2007.
+*Minna no Golf 4*, the Japanese version, has a National Tournament mode. Sony gave out codes on its website, mingol.net, and ranked the scores players sent in. This page lists every tournament, from Sony's [archived](https://web.archive.org/web/20050307195347/http://www.mingol.net/mg4/tour/index.php?S=) [pages](https://web.archive.org/web/20070814075028/http://www.mingol.net/mg4/home/news.php?S=).
 
-We know of 76 official ones so far.
+## In Short
+
+- Sony ran **135 tournaments**: 100 official and 35 unofficial.
+- They ran from **December 15, 2003 to July 31, 2007**.
+- The **Big Cup** was only used in unofficial tournaments. So were **+2 stroke penalties** and **no backspin**.
+- The mode still works with a code, but nobody ranks the scores now.
 
 ## Official or Unofficial?
 
-- **Look for the stamp.** The game puts an orange 非公式大会 (unofficial tournament) stamp at the bottom left of the tournament's details screen. No stamp means the code has an official number.
-- **Only the number in the code matters.** From 257 up, the game calls it unofficial. The rules don't change that, so a tournament with the Big Cup can still be official.
-- **The name doesn't tell you.** Both kinds use the same list of names.
-- **It's not full proof.** Anyone can make a code with a low number, so check the name, number and rules against the lists below too.
+Sony ran both kinds on the same site, each with its own numbers. The unofficial ones were for trying unusual rules, and players even suggested two of them.
 
-We've only found one unofficial tournament: the 24th, called the Cherry Cup, in [March 2006](https://mixi.jp/view_bbs.pl?comm_id=107571&id=5160571).
+| | Official | Unofficial |
+| --- | --- | --- |
+| How many | 100 | 35 |
+| Strong wind, rain on every hole, Advanced Mode | Sometimes | Rarely |
+| Mirrored course | Sometimes | None we know of |
+| Big Cup, +2 strokes, no backspin | Never | Nearly always |
 
-An official tournament can still be played today with its code, but Sony no longer ranks the score.
+- **In the game:** an unofficial tournament has an orange 非公式大会 stamp at the bottom left of its details screen.
+- **In the code:** only the tournament's number decides that. From 257 up, the game adds the stamp.
+- **The name doesn't tell you.** Some names were used for both kinds.
+- **Check the settings too.** Anyone can make a code without the stamp, so compare the number, course, golfer and rules with the lists below.
 
 ## Rules That Change the Score
 
@@ -25,105 +35,177 @@ An official tournament can still be played today with its code, but Sony no long
 | Advanced Mode | Harder. Some of the on-screen help is turned off. |
 | +2 strokes | Harder. A penalty for rough, sand or hitting a tree. |
 | No backspin | Harder |
-| Golfer, club or ball limits | Usually harder, because you can't pick the best ones |
 | Mirrored course | Different. Left and right are swapped. |
-| Fixed wind, pins or rain | Different. Every try has the same conditions, so you can practice them. |
 | Handicap | Doesn't change your score. It adds a second ranking. |
 
-**A code can't set a breeze.** It can only pick normal or strong wind.
+Every tournament's wind was either random or strong. A code can't set a breeze.
 
-## The Main List
+## How It Worked
 
-These come from [40UP](http://www7b.biglobe.ne.jp/~min40up/), a group that held its own contest inside the official tournaments, and a member's [trophies from Sony](http://www7b.biglobe.ne.jp/~min40up/tro.html). The last column is the group's best score, not the best in Japan. None of them list the Big Cup.
+- It was free. You signed up with an email address, on a computer or a phone.
+- Sony usually ran two tournaments at a time, and three at a time for part of 2004.
+- You typed the site's code into the game, played, then typed the game's result code into the site. You could send in a better score as often as you liked.
+- Each player got their own code, and a new one every time they asked. A friend's code didn't count.
+- The top 100 won gold or silver trophies. The top 10 could join the Hall of Fame if they sent Sony their play data.
+- Sony rated each tournament's difficulty in ten steps, from Rookie to King. Advanced Mode was "off the scale".
+- The first tournament was huge: 68,142 players asked for a code.
+
+These come from Sony's [FAQ](https://web.archive.org/web/20060503090529/http://www.mingol.net/mg4/faq/index.php?S=) and [first ranking page](https://web.archive.org/web/20050214110435/http://www.mingol.net/mg4/rank/index.php?S=&event_id=1).
+
+## Official Tournaments
+
 
 <div class="data" markdown>
 
-| no. | year | tournament | course | tees | golfer | clubs and balls | special rule | 40UP's best |
+| no. | tournament | started | course | tees | golfer | clubs and balls | special rule | handicap |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 4 | 2004 | Setsubun Tournament | Western Valley | Front | Musashi | Beginners |  | -21 |
-|  | 2004 | Hinamatsuri Ladies | United Forest | Front | Sakura | Beginners clubs, Standard balls | Strong wind | -17 |
-|  | 2004 | Rapeseed Blossom Grand Prix | Silk Road | Front | Garuda | Standard | Strong wind | -21 |
-|  | 2004 | Sakura Tournament | Bagpipe | Front | Doggie | Standard clubs, Beginners balls | Strong wind | -17 |
-|  | 2004 | Satsuki National | Blue Lagoon | Back | Falcon | Standard | Strong wind | -21 |
-|  | 2004 | Hydrangea Championship | Wild Green | Back | Nina | Standard | Strong wind | -19 |
-|  | 2004 | Father's Day Masters | Day Dream | Back | Men only | Standard |  | -17 |
-|  | 2004 | Orihime Ladies | United Forest | Back | Women only | Standard |  | -19 |
-|  | 2004 | Scorching Heat Grand Prix | Blue Lagoon | Back | Sylvia | Standard | Strong wind | -20 |
-|  | 2004 | Rhinoceros Beetle Masters | Wild Green | Back | Cougar | Standard |  | -21 |
-|  | 2004 | Bell Cricket Masters | Day Dream | Back | Nanako | Standard |  | -14 |
-|  | 2004 | Autumn Championship | Silk Road | Back | Shark | Standard | Strong wind | -20 |
-| 26 | 2004 | Sports Day Championship | United Forest | Back | Rin | Standard | Strong wind | -18 |
-|  | 2004 | Matsutake Tournament | Bagpipe | Back | Garuda | Standard | Strong wind | -20 |
-|  | 2005 | Winter Holiday Cup | Blue Lagoon | Back | Aya | Standard | Advanced Mode | -17 |
-|  | 2005 | Kadomatsu Tournament | Day Dream | Back | Musashi | Standard |  | -16 |
-|  | 2005 | Kisaragi Grand Prix | Wild Green | Back | Sylvia | Standard | Strong wind | -19 |
-|  | 2005 | Winter Open | United Forest | Back | Vader | Standard | Mirrored course | -20 |
-|  | 2005 | Spring Equinox Masters | Silk Road | Back | Leila | Standard | Strong wind | -22 |
-|  | 2005 | Medaka Open | Bagpipe | Back | Rose | Standard | Advanced Mode | -18 |
-|  | 2005 | Koinobori Open | Blue Lagoon | Back | Bronson | Standard | Mirrored course | -22 |
-|  | 2005 | Fresh Leaves Classic | Day Dream | Back | Suzuki | Standard |  | -16 |
-|  | 2005 | Rainy Season Open | United Forest | Back | Shark | Standard | Rain on every hole | -18 |
-|  | 2005 | Wardrobe Change Cup | Wild Green | Back | Marion | Standard | Strong wind | -19 |
-|  | 2005 | Mosquito Coil Open | Silk Road | Back | Hitomi | Standard | Mirrored course | -22 |
-|  | 2005 | Wind Chime Masters | Blue Lagoon | Back | Sakura | Standard | Advanced Mode | -19 |
-|  | 2005 | Morning Glory Open | Bagpipe | Back | Falcon | Standard |  | -22 |
-|  | 2005 | September Championship | Day Dream | Back | Vader | Standard | Mirrored course | -20 |
-|  | 2005 | Chestnut Burr Masters | United Forest | Back | Nina | Standard |  | -22 |
-|  | 2005 | Autumn Leaves | Wild Green | Back | Z | Standard |  | -22 |
-|  | 2005 | Dried Persimmon Tournament | Silk Road | Back | Leila | Standard | Mirrored course | -22 |
-|  | 2005 | Leaf Bonfire National | Blue Lagoon | Back | Men only | Standard | Advanced Mode | -22 |
-|  | 2006 | Year's End Memorial | Bagpipe | Back | Marion | Standard |  | -22 |
-|  | 2006 | Narcissus Tournament | United Forest | Back | Cougar | Standard | Mirrored course | -21 |
-|  | 2006 | Camellia Grand Prix | Day Dream | Back | Hitomi | Standard |  | -17 |
-|  | 2006 | Daisy Masters | Wild Green | Back | Suzuki | Standard | Strong wind | -19 |
-|  | 2006 | Cyclamen Pro-Am | Silk Road | Back | Rose | Standard |  | -24 |
-|  | 2006 | Bamboo Shoot Masters | Blue Lagoon | Back | Rin | Standard | Mirrored course | -23 |
-|  | 2006 | Spring Championship | Day Dream | Back | Falcon | Standard | Advanced Mode | -20 |
-|  | 2006 | Iris Masters | Bagpipe | Back | Vader | Standard |  | -23 |
-|  | 2006 | Hydrangea Championship | United Forest | Back | Gloria | Standard | Rain on every hole | -21 |
-|  | 2006 | Tree Frog Cup | Silk Road | Back | Gonzou | Standard | Mirrored course | -22 |
-|  | 2006 | Summer's Door Open | Wild Green | Back | Z | Standard |  | -23 |
-|  | 2006 | Scorching Heat Grand Prix | Blue Lagoon | Back | Sylvia | Standard | Strong wind | -24 |
-|  | 2006 | Rhinoceros Beetle Masters | Bagpipe | Back | Men only | Standard |  | -24 |
-|  | 2006 | Bell Cricket Masters | Day Dream | Back | Rin | Standard | Mirrored course | -20 |
-|  | 2006 | Tasty Saury Open | United Forest | Back | Suzuki | Standard |  | -19 |
-|  | 2006 | Wine Masters | Silk Road | Back | Rose | Any | Advanced Mode | -25 |
-|  | 2006 | Ginkgo Masters | Wild Green | Back | Shark | Standard |  | -24 |
-|  | 2006 | Mingol Masters | Blue Lagoon | Back | Women only | Standard |  | -24 |
-|  | 2007 | First Sunrise Tournament | Day Dream | Back | Falcon |  | Mirrored course |  |
-|  | 2007 | Ozoni Grand Prix | Bagpipe | Back | Nina | Standard |  | -24 |
-|  | 2007 | North Wind Classic | United Forest | Back | Garuda | Standard | Strong wind | -22 |
-|  | 2007 | Violet Masters | Silk Road | Back | Sylvia | Standard |  | -23 |
-|  | 2007 | Graduation Photo Cup | Blue Lagoon | Back | Musashi | Standard | Mirrored course | -23 |
-|  | 2007 | Rapeseed Blossom Grand Prix | Wild Green | Back | Rin | Standard |  | -22 |
-|  | 2007 | Koinobori Open | Day Dream | Back | Men only | Standard | Advanced Mode | -21 |
-|  | 2007 | Satsuki National | Bagpipe | Back | Cougar | Standard |  | -23 |
-|  | 2007 | Rainy Season Open | United Forest | Back | Rose | Standard | Rain on every hole | -24 |
-|  | 2007 | Wardrobe Change Cup | Western Valley | Back | Rin | Standard | Strong wind | -23 |
-|  | 2007 | Mingol Championship | Fujizakura | Front | Any | Any |  | -28 |
+| 1 | Mingol Championship | Dec&nbsp;15,&nbsp;2003 | Fujizakura | Front | Aya | Everybody's clubs, Standard balls |  | No |
+| 2 | Kite-Flying Grand Prix | Jan&nbsp;16,&nbsp;2004 | Mt. Sakura | Front | Kazuma | Standard |  | No |
+| 3 | Oshiruko Grand Prix | Jan&nbsp;16,&nbsp;2004 | Northern Fox | Front | Purin | Everybody's clubs, any balls |  | Yes |
+| 4 | Setsubun Tournament | Feb&nbsp;2,&nbsp;2004 | Western Valley | Front | Musashi | Beginners |  | No |
+| 5 | Valentine Ladies | Feb&nbsp;14,&nbsp;2004 | Blue Lagoon | Front | Any woman | Any |  | Yes |
+| 6 | Hinamatsuri Ladies | Mar&nbsp;15,&nbsp;2004 | United Forest | Front | Sakura | Beginners clubs, Standard balls | Strong wind | No |
+| 7 | White Day Open | Mar&nbsp;15,&nbsp;2004 | Kawana Hotel | Front | Any man | Standard |  | Yes |
+| 8 | Rapeseed Blossom Grand Prix | Apr&nbsp;1,&nbsp;2004 | Silk Road | Front | Garuda | Standard | Strong wind | No |
+| 9 | Cherry Blossom Cup | Apr&nbsp;1,&nbsp;2004 | Mt. Sakura | Front | Bronson | Everybody's clubs, any balls |  | Yes |
+| 10 | Sakura Tournament | Apr&nbsp;15,&nbsp;2004 | Bagpipe | Front | Doggie | Standard clubs, Beginners balls | Strong wind | No |
+| 11 | Dandelion Cup | Apr&nbsp;15,&nbsp;2004 | Aloha Beach | Front | Marion | Beginners |  | Yes |
+| 12 | Fujisankei Memorial Mingol Open | Apr&nbsp;28,&nbsp;2004 | Kawana Hotel | Back | Any man | Any | Strong wind | Yes |
+| 13 | Satsuki National | May&nbsp;10,&nbsp;2004 | Blue Lagoon | Back | Falcon | Standard | Strong wind | No |
+| 14 | Hydrangea Championship | May&nbsp;31,&nbsp;2004 | Wild Green | Back | Nina | Standard | Strong wind | No |
+| 15 | Father's Day Masters | Jun&nbsp;15,&nbsp;2004 | Day Dream | Back | Any man | Standard |  | No |
+| 16 | Orihime Ladies | Jul&nbsp;1,&nbsp;2004 | United Forest | Back | Any woman | Standard |  | No |
+| 17 | Summer's Door Open | Jul&nbsp;1,&nbsp;2004 | Mt. Sakura | Front | Hitomi | Any |  | Yes |
+| 18 | Scorching Heat Grand Prix | Jul&nbsp;20,&nbsp;2004 | Blue Lagoon | Back | Sylvia | Standard | Strong wind | No |
+| 19 | Beach Opening Classic | Jul&nbsp;20,&nbsp;2004 | Aloha Beach | Front | Any | Any |  | Yes |
+| 20 | Rhinoceros Beetle Masters | Aug&nbsp;10,&nbsp;2004 | Wild Green | Back | Cougar | Standard |  | No |
+| 21 | Cool Evening Grand Prix | Aug&nbsp;10,&nbsp;2004 | Fujizakura | Front | Any | Any |  | Yes |
+| 22 | Bell Cricket Masters | Aug&nbsp;31,&nbsp;2004 | Day Dream | Back | Nanako | Standard |  | No |
+| 23 | Red Dragonfly Memorial | Aug&nbsp;31,&nbsp;2004 | Northern Fox | Front | Any | Any |  | Yes |
+| 24 | Autumn Championship | Sep&nbsp;20,&nbsp;2004 | Silk Road | Back | Shark | Standard | Strong wind | No |
+| 25 | Harvest Moon Classic | Sep&nbsp;20,&nbsp;2004 | Mt. Sakura | Front | Any | Any |  | Yes |
+| 26 | Sports Day Championship | Oct&nbsp;10,&nbsp;2004 | United Forest | Back | Rin | Standard |  | No |
+| 27 | Autumn Leaves Championship | Oct&nbsp;10,&nbsp;2004 | Kawana Hotel | Front | Any | Any |  | Yes |
+| 28 | Matsutake Tournament | Nov&nbsp;1,&nbsp;2004 | Bagpipe | Back | Garuda | Standard | Strong wind | No |
+| 29 | Ginkgo Masters | Nov&nbsp;1,&nbsp;2004 | Aloha Beach | Front | Any | Any |  | Yes |
+| 30 | 1st Anniversary Mingol Classic | Nov&nbsp;22,&nbsp;2004 | Silk Road | Front | Any | Any |  | Yes |
+| 31 | Winter Holiday Cup | Dec&nbsp;22,&nbsp;2004 | Blue Lagoon | Back | Aya | Standard | Advanced Mode | No |
+| 32 | Kadomatsu Tournament | Jan&nbsp;11,&nbsp;2005 | Day Dream | Back | Musashi | Standard |  | No |
+| 33 | New Spring Cup | Jan&nbsp;11,&nbsp;2005 | Western Valley | Back | Purin | Any | Mirrored course | Yes |
+| 34 | Kisaragi Grand Prix | Feb&nbsp;1,&nbsp;2005 | Wild Green | Back | Sylvia | Standard | Strong wind | No |
+| 35 | Winter Open | Feb&nbsp;20,&nbsp;2005 | United Forest | Back | Vader | Standard | Mirrored course | No |
+| 36 | North Wind Classic | Feb&nbsp;20,&nbsp;2005 | Fujizakura | Back | Nina | Any |  | Yes |
+| 37 | Spring Equinox Masters | Mar&nbsp;10,&nbsp;2005 | Silk Road | Back | Leila | Standard | Strong wind | No |
+| 38 | Medaka Open | Apr&nbsp;1,&nbsp;2005 | Bagpipe | Back | Rose | Standard | Advanced Mode | No |
+| 39 | Entrance Cup | Apr&nbsp;1,&nbsp;2005 | Aloha Beach | Back | Cougar | Any |  | Yes |
+| 40 | Koinobori Open | Apr&nbsp;20,&nbsp;2005 | Blue Lagoon | Back | Bronson | Standard | Mirrored course | No |
+| 41 | Fresh Leaves Classic | May&nbsp;10,&nbsp;2005 | Day Dream | Back | Suzuki | Standard |  | No |
+| 42 | Clam-Digging Cup | May&nbsp;10,&nbsp;2005 | Kawana Hotel | Back | Gloria | Any |  | Yes |
+| 43 | Rainy Season Open | May&nbsp;30,&nbsp;2005 | United Forest | Back | Shark | Standard | Rain on every hole | No |
+| 44 | Wardrobe Change Cup | Jun&nbsp;20,&nbsp;2005 | Wild Green | Back | Marion | Standard | Strong wind | No |
+| 45 | Snail Cup | Jun&nbsp;20,&nbsp;2005 | Western Valley | Not known | Gonzou | Any |  | Yes |
+| 46 | Mosquito Coil Open | Jul&nbsp;10,&nbsp;2005 | Silk Road | Back | Hitomi | Standard | Mirrored course | No |
+| 47 | Wind Chime Masters | Jul&nbsp;30,&nbsp;2005 | Blue Lagoon | Back | Sakura | Standard | Advanced Mode | No |
+| 48 | Test of Courage Ladies | Jul&nbsp;30,&nbsp;2005 | Mt. Sakura | Back | Any woman | Any |  | Yes |
+| 49 | Morning Glory Open | Aug&nbsp;20,&nbsp;2005 | Bagpipe | Back | Falcon | Standard |  | No |
+| 50 | September Championship | Sep&nbsp;10,&nbsp;2005 | Day Dream | Back | Vader | Standard | Mirrored course | No |
+| 51 | Dumpling Tournament | Sep&nbsp;10,&nbsp;2005 | Fujizakura | Not known | Rin | Not known |  | Yes |
+| 52 | Chestnut Burr Masters | Sep&nbsp;30,&nbsp;2005 | United Forest | Back | Nina | Standard |  | No |
+| 53 | Autumn Leaves | Oct&nbsp;20,&nbsp;2005 | Wild Green | Back | Z | Standard |  | No |
+| 54 | Halloween Cup | Oct&nbsp;20,&nbsp;2005 | Aloha Beach | Back | Sylvia | Any |  | Yes |
+| 55 | Dried Persimmon Tournament | Nov&nbsp;10,&nbsp;2005 | Silk Road | Back | Leila | Standard | Mirrored course | No |
+| 56 | 2nd Anniversary Leaf Bonfire National | Nov&nbsp;30,&nbsp;2005 | Blue Lagoon | Back | Any man | Standard | Advanced Mode | No |
+| 57 | 2nd Anniversary Bagworm Grand Prix | Nov&nbsp;30,&nbsp;2005 | Northern Fox | Back | Any woman | Any |  | Yes |
+| 58 | Year's End Memorial | Dec&nbsp;20,&nbsp;2005 | Bagpipe | Back | Marion | Standard |  | No |
+| 59 | Narcissus Tournament | Jan&nbsp;10,&nbsp;2006 | United Forest | Back | Cougar | Standard | Mirrored course | No |
+| 60 | Hyacinth Cup | Jan&nbsp;10,&nbsp;2006 | Fujizakura | Not known | Kazuma | Any |  | Yes |
+| 61 | Camellia Grand Prix | Jan&nbsp;30,&nbsp;2006 | Day Dream | Back | Hitomi | Standard |  | No |
+| 62 | Daisy Masters | Feb&nbsp;20,&nbsp;2006 | Wild Green | Back | Suzuki | Standard | Strong wind | No |
+| 63 | Strawberry Open | Feb&nbsp;20,&nbsp;2006 | Western Valley | Not known | Purin | Not known |  | Yes |
+| 64 | Cyclamen Pro-Am | Mar&nbsp;10,&nbsp;2006 | Silk Road | Back | Rose | Standard |  | No |
+| 65 | Bamboo Shoot Masters | Mar&nbsp;30,&nbsp;2006 | Blue Lagoon | Back | Rin | Standard | Mirrored course | No |
+| 66 | New Term Open | Mar&nbsp;30,&nbsp;2006 | Mt. Sakura | Back | Sakura | Any |  | Yes |
+| 67 | Spring Championship | Apr&nbsp;20,&nbsp;2006 | Day Dream | Back | Falcon | Standard | Advanced Mode | No |
+| 68 | Iris Masters | May&nbsp;10,&nbsp;2006 | Bagpipe | Back | Vader | Standard |  | No |
+| 69 | School Outing Tournament | May&nbsp;10,&nbsp;2006 | Fujizakura | Back | Any woman | Any |  | Yes |
+| 70 | Hydrangea Championship | May&nbsp;30,&nbsp;2006 | United Forest | Back | Gloria | Standard | Rain on every hole | No |
+| 71 | Tree Frog Cup | Jun&nbsp;20,&nbsp;2006 | Silk Road | Back | Gonzou | Standard | Mirrored course | No |
+| 72 | Rain Boots Classic | Jun&nbsp;20,&nbsp;2006 | Western Valley | Not known | Nina | Not known |  | Yes |
+| 73 | Summer's Door Open | Jul&nbsp;10,&nbsp;2006 | Wild Green | Back | Z | Standard |  | No |
+| 74 | Scorching Heat Grand Prix | Jul&nbsp;30,&nbsp;2006 | Blue Lagoon | Back | Sylvia | Standard | Strong wind | No |
+| 75 | Cicada Pro-Am | Jul&nbsp;30,&nbsp;2006 | Mt. Sakura | Not known | Musashi | Not known |  | Yes |
+| 76 | Rhinoceros Beetle Masters | Aug&nbsp;20,&nbsp;2006 | Bagpipe | Back | Any man | Standard |  | No |
+| 77 | Bell Cricket Masters | Sep&nbsp;10,&nbsp;2006 | Day Dream | Back | Rin | Standard | Mirrored course | No |
+| 78 | Pampas Grass Classic | Sep&nbsp;10,&nbsp;2006 | Fujizakura | Not known | Cougar | Not known |  | Yes |
+| 79 | Tasty Saury Open | Sep&nbsp;30,&nbsp;2006 | United Forest | Back | Suzuki | Standard |  | No |
+| 80 | Wine Masters | Oct&nbsp;20,&nbsp;2006 | Silk Road | Back | Rose | Any | Advanced Mode | No |
+| 81 | Potato-Digging Classic | Oct&nbsp;20,&nbsp;2006 | Western Valley | Not known | Bronson | Not known |  | Yes |
+| 82 | Ginkgo Masters | Nov&nbsp;10,&nbsp;2006 | Wild Green | Back | Shark | Standard |  | No |
+| 83 | 3rd Anniversary Mingol Masters | Nov&nbsp;30,&nbsp;2006 | Blue Lagoon | Back | Any woman | Standard |  | No |
+| 84 | 3rd Anniversary Mingol Open | Nov&nbsp;30,&nbsp;2006 | Not known | Not known | Not known | Not known |  | Yes |
+| 85 | First Sunrise Tournament | Dec&nbsp;20,&nbsp;2006 | Day Dream | Back | Falcon | Standard | Mirrored course | No |
+| 86 | Ozoni Grand Prix | Jan&nbsp;10,&nbsp;2007 | Bagpipe | Back | Nina | Standard |  | No |
+| 87 | New Year Open | Jan&nbsp;10,&nbsp;2007 | Fujizakura | Not known | Vader | Not known |  | Yes |
+| 88 | North Wind Classic | Jan&nbsp;30,&nbsp;2007 | United Forest | Back | Garuda | Standard | Strong wind | No |
+| 89 | Violet Masters | Feb&nbsp;20,&nbsp;2007 | Silk Road | Back | Sylvia | Standard |  | No |
+| 90 | Winter Open | Feb&nbsp;20,&nbsp;2007 | Aloha Beach | Not known | Z | Not known |  | Yes |
+| 91 | Graduation Photo Cup | Mar&nbsp;10,&nbsp;2007 | Blue Lagoon | Back | Musashi | Standard | Mirrored course | No |
+| 92 | Rapeseed Blossom Grand Prix | Mar&nbsp;30,&nbsp;2007 | Wild Green | Back | Rin | Standard |  | No |
+| 93 | Cherry Blossom Cup | Mar&nbsp;30,&nbsp;2007 | Kawana Hotel | Not known | Suzuki | Not known |  | Yes |
+| 94 | Koinobori Open | Apr&nbsp;20,&nbsp;2007 | Day Dream | Back | Any man | Standard | Advanced Mode | No |
+| 95 | Satsuki National | May&nbsp;10,&nbsp;2007 | Bagpipe | Back | Cougar | Standard |  | No |
+| 96 | Fresh Leaves Classic | May&nbsp;10,&nbsp;2007 | Northern Fox | Not known | Sakura | Not known |  | Yes |
+| 97 | Rainy Season Open | May&nbsp;30,&nbsp;2007 | United Forest | Back | Rose | Standard | Rain on every hole | No |
+| 98 | Wardrobe Change Cup | Jun&nbsp;20,&nbsp;2007 | Western Valley | Back | Rin | Standard | Strong wind | No |
+| 99 | Clam-Digging Cup | Jun&nbsp;20,&nbsp;2007 | Silk Road | Not known | Suzuki | Not known |  | Yes |
+| 100 | Mingol Championship | Jul&nbsp;10,&nbsp;2007 | Fujizakura | Front | Any | Any |  | No |
 
 </div>
 
-## Others We Know Of
+## Unofficial Tournaments
 
-Most of these come from [Mattsun's scorecards](https://web.archive.org/web/20260210063813/http://www.iam.ne.jp/~matusato-lfb/mingol/mingol4.html), which give Sony's numbers but not the courses. The 42nd and 57th are from [Yuki's](https://youtu.be/vg6iEG9Psro) [videos](https://youtu.be/H3Mf8jO01tY). They have no stamp, and their numbers fit the season they're set in.
+<div class="data" markdown>
 
-| no. | tournament | when and rules |
-| --- | --- | --- |
-| 1 | Mingol Championship | December 15, 2003 to January 15, 2004. Fujizakura, Aya only |
-| 2 | Kite-Flying Grand Prix | 2004 |
-| 3 | Oshiruko Grand Prix | 2004 |
-| 5 | Valentine Ladies | 2004 |
-| 7 | White Day Open | 2004 |
-| 12 | Fujisankei Memorial Mingol Open | 2004 |
-| 17 | Summer's Door Open | 2004 |
-| 19 | Beach Opening Classic | 2004 |
-| 21 | Cool Evening Grand Prix | 2004 |
-| 23 | Red Dragonfly Memorial | 2004 |
-| 25 | Harvest Moon Classic | 2004 |
-| 30 | 1st Anniversary Mingol Classic | 2004 |
-| 42 | Clam-Digging Cup | Probably spring 2005. Kawana Hotel, back tees, spring, Gloria only |
-| 51 | Dumpling Tournament | 2005 |
-| 57 | Bagworm Grand Prix | Probably late 2005. Northern Fox, back tees, winter, women only |
+| no. | tournament | started | course | tees | golfer | clubs and balls | special rule |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | Mother's Day Ladies | May&nbsp;10,&nbsp;2004 | Fujizakura | Back | Any woman | Any | Big Cup |
+| 2 | Rain Boots Classic | May&nbsp;31,&nbsp;2004 | Northern Fox | Back | Z | Any | +2 for sand |
+| 3 | Tree Frog Cup | Jun&nbsp;15,&nbsp;2004 | Western Valley | Back | Suzuki | Any | Rain on every hole |
+| 4 | Hikoboshi Masters | Jul&nbsp;1,&nbsp;2004 | Silk Road | Back | Any man | Any | +2 for hitting a tree |
+| 5 | Shaved Ice Memorial | Jul&nbsp;20,&nbsp;2004 | Kawana Hotel | Back | Leila | Any | No backspin |
+| 6 | Bon Dance Tournament | Aug&nbsp;10,&nbsp;2004 | Bagpipe | Back | Vader | Any | Big Cup |
+| 7 | Acorn Classic | Aug&nbsp;31,&nbsp;2004 | Western Valley | Back | Gonzou | Any | +2 for rough |
+| 8 | Cosmos Tournament | Sep&nbsp;20,&nbsp;2004 | Blue Lagoon | Back | Gloria | Any | +2 for sand |
+| 9 | Kannazuki Classic | Oct&nbsp;10,&nbsp;2004 | Wild Green | Back | Rose | Any | Big Cup |
+| 10 | Shichi-Go-San Ladies | Nov&nbsp;1,&nbsp;2004 | Fujizakura | Back | Any woman | Any | +2 for hitting a tree |
+| 11 | Year End Memorial | Dec&nbsp;22,&nbsp;2004 | Northern Fox | Back | Kazuma | Any | No backspin |
+| 12 | Snowscape Championship | Feb&nbsp;1,&nbsp;2005 | Kawana Hotel | Back | Falcon | Any | +2 for rough |
+| 13 | White Day Open | Mar&nbsp;10,&nbsp;2005 | Mt. Sakura | Back | Z | Any | +2 for sand |
+| 14 | Carnation Cup | Apr&nbsp;20,&nbsp;2005 | Northern Fox | Back | Any woman | Any | Big Cup |
+| 15 | Bridal Ladies | May&nbsp;30,&nbsp;2005 | Fujizakura | Back | Nanako | Any | No backspin |
+| 16 | Parasol Tournament | Jul&nbsp;10,&nbsp;2005 | Aloha Beach | Back | Doggie | Any | +2 for rough |
+| 17 | Grape Grand Prix | Aug&nbsp;20,&nbsp;2005 | Northern Fox | Back | Garuda | Any | +2 for hitting a tree |
+| 18 | Mushroom-Picking Cup | Sep&nbsp;30,&nbsp;2005 | Kawana Hotel | Not known | Musashi | Not known | +2 for sand |
+| 19 | Mingol Beginners' Cup | Sep&nbsp;30,&nbsp;2005 | Mt. Sakura | Back | Any | Any | Big Cup |
+| 20 | Realistic Scores Wanted! | Oct&nbsp;10,&nbsp;2005 | Day Dream | Back | Doggie | Any | Strong wind, Advanced Mode, +2 for sand |
+| 21 | Winter Wind Open | Nov&nbsp;10,&nbsp;2005 | Western Valley | Not known | Aya | Any | Big Cup |
+| 22 | First Sunrise Tournament | Dec&nbsp;20,&nbsp;2005 | Mt. Sakura | Back | Bronson | Any | No backspin |
+| 23 | Bean-Throwing Classic | Jan&nbsp;30,&nbsp;2006 | Kawana Hotel | Not known | Any | Any | +2 for rough |
+| 24 | Cherry Cup | Mar&nbsp;10,&nbsp;2006 | Aloha Beach | Back | Shark | Any | +2 for hitting a tree |
+| 25 | Kintaro Cup | Apr&nbsp;20,&nbsp;2006 | Northern Fox | Back | Nanako | Any | Big Cup |
+| 26 | Snail Cup | May&nbsp;30,&nbsp;2006 | Kawana Hotel | Not known | Garuda | Not known | +2 for sand |
+| 27 | Beach Opening Classic | Jul&nbsp;10,&nbsp;2006 | Aloha Beach | Not known | Leila | Not known | No backspin |
+| 28 | Sunflower Classic | Aug&nbsp;20,&nbsp;2006 | Northern Fox | Not known | Any woman | Not known | Big Cup |
+| 29 | Autumn Championship | Sep&nbsp;30,&nbsp;2006 | Aloha Beach | Not known | Marion | Not known | +2 for rough |
+| 30 | Matsutake Tournament | Nov&nbsp;10,&nbsp;2006 | Mt. Sakura | Not known | Hitomi | Not known | +2 for hitting a tree |
+| 31 | New Year Open | Dec&nbsp;20,&nbsp;2006 | Northern Fox | Not known | Gloria | Not known | +2 for sand |
+| 32 | Kisaragi Grand Prix | Jan&nbsp;30,&nbsp;2007 | Western Valley | Not known | Nanako | Not known | Big Cup |
+| 33 | Sakura Tournament | Mar&nbsp;10,&nbsp;2007 | Mt. Sakura | Not known | Leila | Not known | Not known |
+| 34 | Mother's Day Ladies | Apr&nbsp;20,&nbsp;2007 | Fujizakura | Front | Any woman | Any | +2 for rough |
+| 35 | Father's Day Masters | May&nbsp;30,&nbsp;2007 | Aloha Beach | Not known | Shark | Not known | +2 for hitting a tree |
+
+</div>
+
+"Not known" means the details page wasn't saved and Sony's news didn't say. Some of the rules for later tournaments come from [40UP](http://www7b.biglobe.ne.jp/~min40up/king.html).
 
 See [how the codes work](../guides/discoveries/japanese-national-tournament.md) and the [best scores](records.md#scores-that-arent-on-speedruncom).
