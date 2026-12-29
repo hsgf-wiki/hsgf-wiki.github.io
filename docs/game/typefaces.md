@@ -40,7 +40,7 @@ The narrow font of the menu help. Every letter is as wide as the game's own.
 
 EAGLE, BIRDIE and NICE PUTT! Capitals only.
 
-<div class="face"><img src="../../assets/img/typefaces/score-calls-game.webp" width="268" height="78" alt="In the game: BIRDIE"><img src="../../assets/img/typefaces/score-calls.webp" width="595" height="126" alt="The Score Calls typeface: a sample line, the alphabet and the numbers"></div>
+<div class="face"><img src="../../assets/img/typefaces/score-calls-game.webp" width="268" height="78" alt="In the game: BIRDIE"><img src="../../assets/img/typefaces/score-calls.webp" width="591" height="126" alt="The Score Calls typeface: a sample line, the alphabet and the numbers"></div>
 
 ### Round Captions
 
@@ -94,6 +94,6 @@ Pixel Text and Label Text have no outline in the game, and Help Text only has a 
 
 The game draws its score calls and ranks in several colors, so there are 12 more fonts for those. Each one has its own shading and outline color. The gold Birdie and S Rank are in the picture above.
 
-<img src="../../assets/img/typefaces/more-colors.webp" width="1472" height="1324" loading="lazy" alt="Twelve rows, each with the game's own lettering next to the color version: Hole in One, Double Eagle, Eagle, Par, Bogey, Double Bogey, Triple Bogey and A Rank to E Rank">
+<img src="../../assets/img/typefaces/more-colors.webp" width="1470" height="1324" loading="lazy" alt="Twelve rows, each with the game's own lettering next to the color version: Hole in One, Double Eagle, Eagle, Par, Bogey, Double Bogey, Triple Bogey and A Rank to E Rank">
 
 <p class="art">Original lettering © 2004 Sony Computer Entertainment / Clap Hanz.</p>
