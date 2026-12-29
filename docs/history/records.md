@@ -146,7 +146,7 @@
 <p>Hot Shots Golf Fore! had its own online rankings until <a href="../../game/online/">its servers closed</a>. We found people talking about them, but no picture of them and no scores from the finished game.</p>
 
 <ul>
-<li>2004 PUBLIC BETA: 1st place on Aloha Beach was a -11 with 3,470 points. Only 18-hole tournaments counted. (<a href="https://www.neogaf.com/threads/hot-shots-golf-fore-public-beta.4664/page-2">NeoGAF</a>)
+<li>2004 PUBLIC BETA: 1st place on Aloha Beach was a -11 with 3,470 points on July 8. Two days later, a player said they saw a -16, probably on the same course. Only 18-hole tournaments counted. (<a href="https://www.neogaf.com/threads/hot-shots-golf-fore-public-beta.4664/page-2">NeoGAF</a>)
 </li>
 <li>AUGUST 23, 2004: a player mentions the online rankings and a weekly top 100. (<a href="https://www.nintendoworldreport.com/forums/index.php?topic=10156.0">Nintendo World Report</a>)
 </li>

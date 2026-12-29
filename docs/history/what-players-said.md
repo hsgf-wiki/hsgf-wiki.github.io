@@ -4,13 +4,40 @@ Highlights from forums and message boards, from the 2004 public beta to today. T
 
 ## The Public Beta, July 2004
 
-From a [NeoGAF thread](https://www.neogaf.com/threads/hot-shots-golf-fore-public-beta.4664/) that ran from July 7 to 13. See [Beta Differences](../guides/beta-differences.md) for what the beta had in it.
+From a [NeoGAF thread](https://www.neogaf.com/threads/hot-shots-golf-fore-public-beta.4664/) that ran from July 7 to 14. See [Beta Differences](../guides/beta-differences.md) for what was on the disc.
 
-- **Waiting was the biggest complaint.** Players finished a hole, then sat in the lobby for up to two minutes until the time ran out, even when everybody was done.
-- **They liked** the wind and water, and how power shots looked. Some found the greens a little slower than in Hot Shots Golf 3.
-- **They didn't like** the caddies' lines, the one-line chat or having no voice chat. The beta didn't come with a real manual.
-- **The rankings only counted 18-hole tournaments.** First place on Aloha Beach was a -11 with 3,470 points.
-- **Sony sent testers a survey** by email around July 13.
+### Getting In
+
+- Testers signed up through PlayStation Underground, Sony's fan club, and registered their network adaptor. One found a sign-up page for Best Buy employees too.
+- The discs came by UPS, and several people in the thread had theirs by July 8. The beta was due to end on July 23.
+- It didn't come with a real manual. Someone later found one on Sony's website.
+
+### Playing Online
+
+- **Waiting was the big complaint.** After each hole, players sat in the lobby until the timer ran out, even when everyone had finished. One waited more than two minutes a hole. Another quit a tournament over it.
+- **A shorter timer had its own problem.** On the normal setting, some players ran out of time and were retired.
+- **Chat was awkward.** Each player had one line of text, and only 7 players fit on the screen in a tournament of up to 50.
+- **Voice chat was the most wanted feature.** One player said they might not go online without it.
+- **The rankings only counted 18-hole tournaments.** On July 8, first place on Aloha Beach was a -11 with 3,470 points. Two days later, someone saw a player shoot a -16, probably on the same course.
+- **Ranks carried over.** One player said a *Hot Shots Golf 3* save on the same memory card brought your old rank with it.
+
+### The Game Itself
+
+- **They liked** the wind blowing leaves and rippling the water, and the bigger explosion on power shots.
+- **It was hard for beginners.** "Mario Golf this is not!" wrote one, who had a -5 on Northern Fox a day later.
+- **The greens felt slower** than in *Hot Shots Golf 3*. One player kept missing putts on Aloha Beach that used to go in.
+- **The caddies got the most jokes.** Players quoted Amy's "Holy vaccination!" and Bertha's "I'll cook you sausages!" and "Drink a gallon of milk!" One called the dialogue hilarious, then added, "By hilarious, I mean really bad".
+
+### The Survey
+
+Sony emailed testers a survey on July 13. Two players said what they asked for:
+
+- voice chat and a friends list
+- a normal chat window
+- no waiting once everyone has finished a hole
+- characters from the Japanese version, such as the *Ape Escape* monkey as a caddie
+
+Others doubted any of it would happen so late. They had a point: the [final disc](timeline.md) was made on July 15, two days after the survey.
 
 ## Launch, August and September 2004
 
