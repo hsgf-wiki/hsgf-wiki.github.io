@@ -35,6 +35,7 @@ The small pictures in `docs/assets/img` come from the archive. To remake them:
 `tools/leaderboard.py --fetch` rebuilds the Leaderboards page with the newest speedrun.com scores.
 Scores from anywhere else go in `data/leaderboard.csv`, one per line.
 Hiro's totals and Advanced Mode scores are in `data/hiro-totals.csv` and `data/advanced-mode.csv`.
+Speedrun.com has no points, so the ones shown in videos go in `data/video-points.csv`.
 `tools/discoveries.py` splits discoveries.txt into pages and holds the quick answers.
 A phrase from the archive backs each answer; if it's gone, the sync stops.
 

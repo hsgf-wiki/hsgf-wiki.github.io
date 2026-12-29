@@ -2,6 +2,8 @@
 
 The best scores on every course, from both tees. They come from speedrun.com, Sony's old rankings and what players have posted, up to **December 29, 2026**.
 
+**Thanks to Hiro (ひろうち９２ｔ).** Many of these scores come from [Hiro's leaderboard](https://hiro-games.digick.jp/mingol/mg4_Record.htm), which Hiro has kept since 2021, with help from [HY3](https://x.com/HY3JOJOJO). Hiro also has a [Minna no Golf blog](https://hiro-games.digick.jp/mingol/), a [YouTube channel](https://www.youtube.com/channel/UCWMH_p9dW8kCm2eRvZYCXww) and an [X account](https://x.com/Hiro92t).
+
 {{PICKER}}
 
 [Download as CSV](../downloads/leaderboards.csv). For the best shots and rounds, see [Records](records.md).
@@ -9,8 +11,9 @@ The best scores on every course, from both tees. They come from speedrun.com, So
 ## How to Read Them
 
 - Each player is listed once per board, with their best score. If that isn't on video, their best video is under **Status**.
-- The number in brackets is the strokes. Players with the same score share a place, whatever their points.
+- The number in brackets is the strokes. Players with the same score are ranked by points. If we don't know a player's points, they're listed after the ones we do, and they share a place.
 - **Points** are from the same round. They're empty if the source doesn't list them.
+- National tournaments ran for two to four weeks, and we don't know the day of each round. The date is the month when most of the tournament took place, like 2007-07.
 - The boards are drawn like the game's own online rankings, which closed with its servers.
 - Open **more players** at the bottom of a board for the rest. They have no place number, because Sony's rankings have too many players to list them all. The full lists are linked under **Proof**.
 - Hot Shots Golf Fore! and *Minna no Golf 4* share the boards, because the courses are the same.
@@ -49,7 +52,7 @@ These add up a player's best score on all 12 courses from both tees, so 24 score
 
 {{TOTALS}}
 
-Hiro's page has been going since 2021, and had 32 players for *Minna no Golf 4*. Some are from Sony's rankings in the 2000s.
+This is Hiro's own ranking, from [the June 14, 2026 list](https://hiro-games.digick.jp/mingol/mg4_Record_260614.htm). It had 32 players for *Minna no Golf 4*. Some are from Sony's rankings in the 2000s.
 
 ## Advanced Mode
 
@@ -62,4 +65,5 @@ The best totals are Rasetsu's -559 and HY3's -558. Ni-ni's -25 on the Silk Road 
 ## Add Your Score
 
 - **With a full video:** send it to [speedrun.com](https://www.speedrun.com/hot_shots_golf_fore).
-- **Without one:** [contact us](../contact.md) with a picture of the scorecard, and say whether you played on a console or an emulator.
+- **With a picture of your record screen:** send it to [Hiro on X](https://x.com/Hiro92t), by reply or direct message. Hiro's leaderboard only takes console scores.
+- **With only a scorecard:** [contact us](../contact.md) with a picture of the scorecard, and say whether you played on a console or an emulator.

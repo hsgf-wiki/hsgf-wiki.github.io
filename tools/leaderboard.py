@@ -4,6 +4,7 @@ Usage: python tools/leaderboard.py [--fetch]
 
 --fetch first downloads the current speedrun.com boards into data/speedrun-boards.csv.
 Scores from anywhere else go in data/leaderboard.csv by hand. Each player is listed once per board, with their best score.
+Speedrun.com has no points: the ones that a video's title or description gives go in data/video-points.csv.
 """
 import csv
 import html
@@ -29,10 +30,10 @@ COURSES = {
     "Samurai Golf Club": ("n93xnj29", 27, "samurai-golf-club"),
 }
 MINIGOLF = {"Mini Golf 1": "9kv1q63k", "Mini Golf 2": "9d8zoewd"}
-# Best proof first. It decides which score is shown when a player has the same one twice.
+# Best proof first. It decides which score is shown when a player has the same score and points twice.
 PROOF = ["Video", "Scorecard", "Record screen", "Sony's ranking", "40UP", "Hiro's leaderboard"]
 SONY = "Sony's ranking"
-ENOUGH, MOST = 10, 20   # Sony's players are listed in whole groups of tied scores until there are 10 rows, but never more than 20
+ENOUGH, MOST = 10, 20   # Sony's players are listed until a new score starts after place 10, or up to place 10 if that would take more than 20 rows
 
 
 def board(url):
@@ -66,7 +67,9 @@ def load():
     for path in (FILES["speedrun"], FILES["other"]):
         with path.open(encoding="utf-8") as file:
             rows += [{"platform": "", "points": "", **row, "score": int(row["score"])} for row in csv.DictReader(file)]
+    known = dict(read("video-points.csv")[1:])
     for row in rows:
+        row["points"] = row["points"] or known.get(row["link"], "")
         if row["proof"] not in PROOF:
             raise SystemExit(f"unknown proof: {row}")
     return rows
@@ -75,32 +78,36 @@ def load():
 def ranking(rows, course, tee):
     """[(place, row, the player's best video if the row isn't one)], how many of Sony's players were left out, and at which score.
 
-    Sony's saved pages have far more players than fit, so they stop with the group of tied scores that reaches ENOUGH.
-    Everyone from the other sources is listed. Below that point a place would be wrong, so it's None."""
+    Players with the same score are ranked by points. If a source has no points, its players share the place after the ones who have them.
+    Sony's saved pages have far more players than fit, so they stop at ENOUGH or MOST. Everyone from the other sources is listed.
+    Below the last score that has all of Sony's players, a place would be wrong, so it's None."""
     up = -1 if course in MINIGOLF else 1
+    points = lambda r: int(r["points"] or 0)
+    rank = lambda r: (up * r["score"], -points(r))
     best, video = {}, {}
     for row in sorted((r for r in rows if (r["course"], r["tee"]) == (course, tee)),
-                      key=lambda r: (up * r["score"], PROOF.index(r["proof"]), -int(r["points"] or 0), r["date"] or "9", r["player"])):
+                      key=lambda r: (*rank(r), PROOF.index(r["proof"]), r["date"] or "9", r["player"])):
         best.setdefault(row["player"], row)
         if row["proof"] == "Video":
             video.setdefault(row["player"], row)
     order = list(best.values())
     kept = {r["player"] for r in rows if (r["course"], r["tee"]) == (course, tee) and r["proof"] != SONY}   # always listed
     sony = any(r["proof"] == SONY for r in order)
-    scores = [r["score"] for r in order]
-    out, cut = [], None
+    scores, ranks = [r["score"] for r in order], [rank(r) for r in order]
+    out, last, left = [], None, 0
     for row in order:
-        place = scores.index(row["score"]) + 1
-        if sony and cut is None and place > ENOUGH:
-            cut = (row["score"], 0)
-        if sony and cut is None and place > 1 and place - 1 + scores.count(row["score"]) > MOST:
-            cut = (row["score"], sum(r["proof"] == SONY and r["score"] == row["score"] and r["player"] not in kept for r in order))
-        if cut and row["proof"] == SONY and row["player"] not in kept:
+        first = scores.index(row["score"]) + 1
+        place = ranks.index(rank(row)) + 1
+        if sony and last is None and (first > ENOUGH or first > 1 and first - 1 + scores.count(row["score"]) > MOST):
+            last = row["score"] if first <= ENOUGH else row["score"] - 1   # the last score with places
+        if last is not None and row["score"] != last:
+            place = None
+        if last is not None and row["proof"] == SONY and row["player"] not in kept and (place is None or place > ENOUGH):
+            left += place is not None
             continue
-        ranked = not cut or row["score"] == cut[0] and cut[1]
         known = video.get(row["player"])
-        out.append((place if ranked else None, row, known if known is not row else None))
-    return out, cut if cut and cut[1] else None
+        out.append((place, row, known if known is not row else None))
+    return out, (last, left) if left else None
 
 
 def minus(score):

@@ -1,11 +1,11 @@
 ## Best Scores
 
-<p>The <a href="../leaderboards/">Leaderboards</a> have the best scores on every course, from both tees. These are the highlights.</p>
+<p>The <a href="../leaderboards/">Leaderboards</a> have the best scores on every course, from both tees. Many of them come from <a href="https://hiro-games.digick.jp/mingol/mg4_Record.htm">Hiro's leaderboard</a>. These are the highlights.</p>
 
 <ul>
 <li>THE LOWEST ROUND ON VIDEO: NawidNation's -28 on Mt. Sakura, on November 12, 2026. It had 10 eagles and 8 birdies, with no pars. <a href="https://youtu.be/8khxEHSlMFQ">https://youtu.be/8khxEHSlMFQ</a>
 </li>
-<li>THREE OTHER PLAYERS HAD A -28: Dando and Koku on Mt. Sakura, in Sony's 2nd national tournament in 2004, and Ni-ni on Fujizakura, in the 100th in 2007. Fujizakura is a par 71, so Ni-ni's 43 strokes is the lowest of all.
+<li>THREE OTHER PLAYERS HAD A -28: Dando and Koku on Mt. Sakura, in Sony's 2nd national tournament in January 2004, and Ni-ni on Fujizakura, in the 100th in July 2007. Fujizakura is a par 71, so Ni-ni's 43 strokes is the lowest of all.
 </li>
 <li>THE -28 ON FUJIZAKURA IS ONLY IN TEXT, but it's believable: Gotoppe's <a href="http://www7b.biglobe.ne.jp/~min40up/tro3.jpg">trophy list</a> says a -25 came only 11th in Japan in the same tournament (the last column).
 </li>

@@ -219,3 +219,4 @@ body { background: var(--back) repeating-linear-gradient(135deg, var(--stripe) 0
 .md-typeset .ranking table:not([class]) td, .md-typeset .ranking > p:last-child { font: 700 .74rem/1.5 Label, var(--md-text-font); }
 .md-typeset .ranking details { margin: 0; padding: 0; background: none; border: 0; box-shadow: none; font-size: inherit; } .md-typeset .ranking summary { margin: 0; padding: .45rem .7rem .45rem 1.9rem; font: 700 .76rem/1.5 Label, var(--head); color: #fff; background: var(--a); border: 0; text-shadow: 0 1px #000a; } .md-typeset .ranking summary::before { left: .6rem; top: .55rem; background: #fff; } .md-typeset .ranking summary::after { color: #fff; }
 .md-typeset .ranking .bar b { white-space: nowrap; }
+.md-typeset .ranking > table + p, .md-typeset .ranking > .md-typeset__scrollwrap + p { margin: .2rem 0 .5rem; padding: 0 .7rem; }
