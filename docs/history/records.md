@@ -68,7 +68,13 @@
 
 ## Scores That Aren't on Speedrun.com
 
-<p>Checked on December 29, 2026. Minna no Golf 4 had national tournaments from 2003 to July 2007. Players sent in a password after their round, and Sony ranked everyone. Most of the scores below come from <a href="http://www7b.biglobe.ne.jp/~min40up/">40UP</a>, a memorial site for a group of Japanese players over 40, last updated between 2008 and 2010. It lists the scores as text, so there's no video or picture to check them with.</p>
+<p>Checked on December 29, 2026. These are from National Tournament mode in Minna no Golf 4, the Japanese version. Most are listed on <a href="http://www7b.biglobe.ne.jp/~min40up/">40UP</a>, a site by a group of Japanese players over 40.</p>
+
+### Is That the Same as Tournament Mode?
+
+<p>No. National Tournament is a separate mode, in the menu slot where Hot Shots Golf Fore! has online play. A code sets the course, tees, wind, rain and any limits, so everyone gets the same conditions, and you play 18 holes alone. See <a href="../../guides/discoveries/japanese-national-tournament/">how the codes work</a>.</p>
+
+<p>From December 2003 to <a href="https://game.watch.impress.co.jp/docs/20070608/golf.htm">July 31, 2007</a>, Sony gave out the codes and ranked the scores players sent in. You could replay a round until the deadline. The official rankings are gone, but the mode still works, and people still play it with a code.</p>
 
 ### As Good as or Better Than the Boards Above
 
@@ -89,6 +95,30 @@
 
 </div>
 
+### How Sure Are They?
+
+<ul>
+<li>THE -28 HAS NO PROOF WE COULD FIND: no scorecard, picture or video, only <a href="http://www7b.biglobe.ne.jp/~min40up/07J.html">text on 40UP</a>. It's believable, though. Gotoppe's <a href="http://www7b.biglobe.ne.jp/~min40up/tro3.jpg">trophy list</a> says a -25 came only 11th in Japan in the same tournament (the last column).
+</li>
+<li>THE BEST PROOF: Gotoppe's -24 on Bagpipe. This <a href="http://www7b.biglobe.ne.jp/~min40up/victory.jpg">picture of Sony's own ranking page</a> shows it 1st out of 1,665 players.
+</li>
+<li>ON VIDEO: Yuki's rounds on Northern Fox and Kawana Hotel.
+</li>
+<li>HOLE-BY-HOLE SCORECARDS: the only ones we found are Mattsun's, for <a href="https://web.archive.org/web/20260210063813/http://www.iam.ne.jp/~matusato-lfb/mingol/mingol4.html">15 tournaments</a> up to a -24. ◎ is an eagle, ○ is a birdie and － is a par.
+</li></ul>
+
+### How to Read the Japanese Site
+
+<p>The front page of <a href="http://www7b.biglobe.ne.jp/~min40up/">40UP</a> only has two links, at the bottom.</p>
+
+<table>
+<tr><td>Ｋｉｎｇ戦</td><td>The group's winners. Pick <a href="http://www7b.biglobe.ne.jp/~min40up/2004king.html">2004</a>, <a href="http://www7b.biglobe.ne.jp/~min40up/2005king.html">2005</a>, <a href="http://www7b.biglobe.ne.jp/~min40up/2006king.html">2006</a> or <a href="http://www7b.biglobe.ne.jp/~min40up/2007king.html">2007</a>. In 2007, click a tournament's name for everyone's scores.</td></tr>
+<tr><td>ﾌﾟﾛﾌｨｰﾙ</td><td>Gotoppe's <a href="http://www7b.biglobe.ne.jp/~min40up/profile.html">profile</a>, with links to the <a href="http://www7b.biglobe.ne.jp/~min40up/07TOP.html">winning -24</a> and the <a href="http://www7b.biglobe.ne.jp/~min40up/tro.html">trophies</a></td></tr>
+<tr><td>ＲＴ / ＢＴ</td><td>Front tees / back tees</td></tr>
+<tr><td>ワンダーランド</td><td>Wonderland, which is Day Dream in the American game</td></tr>
+<tr><td>強風, 雨, 上級, ミラー</td><td>Strong wind, rain, Advanced Mode, mirrored course</td></tr>
+</table>
+
 ### How Good Were Players in the 2000s?
 
 <ul>
@@ -102,6 +132,18 @@
 </li></ul>
 
 <p>We found no scores posted in English in the 2000s that beat these.</p>
+
+### The Old Online Rankings
+
+<p>Hot Shots Golf Fore! had its own online rankings until June 30, 2008. We found people talking about them, but no picture of them and no scores from the finished game.</p>
+
+<ul>
+<li>2004 PUBLIC BETA: 1st place on Aloha Beach was a -11 with 3,470 points. Only 18-hole tournaments counted. (<a href="https://www.neogaf.com/threads/hot-shots-golf-fore-public-beta.4664/page-2">NeoGAF</a>)
+</li>
+<li>AUGUST 23, 2004: a player mentions the online rankings and a weekly top 100. (<a href="https://www.nintendoworldreport.com/forums/index.php?topic=10156.0">Nintendo World Report</a>)
+</li>
+<li>SEPTEMBER 5, 2004: "I heard that the cheaters have already ruined the scoreboards." (<a href="https://animesuperhero.com/forums/threads/hot-shots-golf-fore.3708851/">Anime Superhero</a>)
+</li></ul>
 
 ## Minigolf
 
