@@ -43,7 +43,7 @@ How the 2004 PlayStation 2 golf game works, with codes, records and history. It'
 
 -   **[History](history/index.md)**
 
-    See the [best scores](history/records.md), a [timeline](history/timeline.md), [reviews](history/critic-reviews.md) and the [voice cast](history/credits.md).
+    See the [best scores](history/leaderboards.md), [records](history/records.md), a [timeline](history/timeline.md), [reviews](history/critic-reviews.md) and the [voice cast](history/credits.md).
 
 -   **[The Archive](archive.md)**
 

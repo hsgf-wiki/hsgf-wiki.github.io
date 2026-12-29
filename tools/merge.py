@@ -13,7 +13,7 @@ HOMES = {
     "caddie names": ("game/caddies", "File Codes"),
     "club and ball stats": ("game/items", "Club and Ball Numbers"), "shop prices": ("game/items", "All Shop Prices"),
     "passwords": ("guides/passwords", "All 102 Passwords"), "beta number changes": ("guides/beta-differences", "Golfer Stats"),
-    "score records": ("history/records", "Best Scores"), "box art": ("history/box-art", "Serials and Barcodes"),
+    "score records": ("history/leaderboards", "How to Read Them"), "box art": ("history/box-art", "Serials and Barcodes"),
     "voice cast": ("history/credits", "Voice Cast"), "credits": ("history/credits", "Full Staff List"),
 }
 PRIZES = "guides/discoveries/prizes"

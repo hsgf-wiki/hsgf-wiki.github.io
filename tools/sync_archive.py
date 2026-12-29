@@ -15,7 +15,6 @@ from pathlib import Path
 import dialogue
 import discoveries
 import gallery
-import leaderboard
 import merge
 import pictures
 import sections
@@ -132,15 +131,11 @@ def add_records(page):
         page, count = re.subn(rf"(## {re.escape(heading)}\n\n<ul>\n)", lambda m: f'{m[1]}<li>{text} <a href="{video}">{video}</a>\n</li>\n', page)
         if count != 1:
             raise SystemExit(f"records.txt: no list under {heading}")
-    # The scores are laid out by hand: change records.txt and these files together.
-    data = Path(__file__).parents[1] / "data"
-    rows = leaderboard.load()
-    scores = (data / "other-scores.md").read_text(encoding="utf-8").replace("{{SUMMARY}}", leaderboard.summary(rows)).replace("{{TOTAL}}", leaderboard.video_total(rows, "NawidNation"))
-    advanced = (data / "advanced-records.md").read_text(encoding="utf-8")
-    for start, end, text in (("Best Scores", "Minigolf", scores), ("Advanced Mode", "Longest Drive", advanced)):
-        page, count = re.subn(rf"(?is)## {start}\n.*?(?=## {end}\n)", lambda m: text, page)
-        if count != 1:
-            raise SystemExit(f"records.txt: can't find {start}")
+    # The scores, minigolf and Advanced Mode are on the Leaderboards page. Records only has the highlights: change records.txt and this file together.
+    scores = (Path(__file__).parents[1] / "data/other-scores.md").read_text(encoding="utf-8")
+    page, count = re.subn(r"(?is)## Best Scores\n.*?(?=## Longest Drive\n)", lambda m: scores, page)
+    if count != 1:
+        raise SystemExit("records.txt: can't find the scores")
     return page
 
 

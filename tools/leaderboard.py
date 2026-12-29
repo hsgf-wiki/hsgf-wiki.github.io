@@ -31,7 +31,8 @@ COURSES = {
 MINIGOLF = {"Mini Golf 1": "9kv1q63k", "Mini Golf 2": "9d8zoewd"}
 # Best proof first. It decides which score is shown when a player has the same one twice.
 PROOF = ["Video", "Scorecard", "Record screen", "Sony's ranking", "40UP", "Hiro's leaderboard"]
-ENOUGH, MOST = 10, 20   # whole groups of tied scores are listed until there are 10 rows, but never more than 20
+SONY = "Sony's ranking"
+ENOUGH, MOST = 10, 20   # Sony's players are listed in whole groups of tied scores until there are 10 rows, but never more than 20
 
 
 def board(url):
@@ -72,7 +73,10 @@ def load():
 
 
 def ranking(rows, course, tee):
-    """[(place, row, the player's best video if the row isn't one)], and the group of tied scores that was cut, if any."""
+    """[(place, row, the player's best video if the row isn't one)], how many of Sony's players were left out, and at which score.
+
+    Sony's saved pages have far more players than fit, so they stop with the group of tied scores that reaches ENOUGH.
+    Everyone from the other sources is listed. Below that point a place would be wrong, so it's None."""
     up = -1 if course in MINIGOLF else 1
     best, video = {}, {}
     for row in sorted((r for r in rows if (r["course"], r["tee"]) == (course, tee)),
@@ -81,20 +85,22 @@ def ranking(rows, course, tee):
         if row["proof"] == "Video":
             video.setdefault(row["player"], row)
     order = list(best.values())
+    kept = {r["player"] for r in rows if (r["course"], r["tee"]) == (course, tee) and r["proof"] != SONY}   # always listed
+    sony = any(r["proof"] == SONY for r in order)
     scores = [r["score"] for r in order]
-    out, more = [], None
+    out, cut = [], None
     for row in order:
         place = scores.index(row["score"]) + 1
-        if place > ENOUGH:
-            break
-        if place - 1 + scores.count(row["score"]) > MOST and place > 1:
-            left = [r for r in order if r["score"] == row["score"]]
-            shown = [r for r in left if r["proof"] != "Sony's ranking"]
-            out += [(place, r, video.get(r["player"])) for r in shown]
-            more = (row["score"], len(left) - len(shown))
-            break
-        out.append((place, row, video.get(row["player"])))
-    return [(p, r, v if v and v is not r else None) for p, r, v in out], more
+        if sony and cut is None and place > ENOUGH:
+            cut = (row["score"], 0)
+        if sony and cut is None and place > 1 and place - 1 + scores.count(row["score"]) > MOST:
+            cut = (row["score"], sum(r["proof"] == SONY and r["score"] == row["score"] and r["player"] not in kept for r in order))
+        if cut and row["proof"] == SONY and row["player"] not in kept:
+            continue
+        ranked = not cut or row["score"] == cut[0] and cut[1]
+        known = video.get(row["player"])
+        out.append((place if ranked else None, row, known if known is not row else None))
+    return out, cut if cut and cut[1] else None
 
 
 def minus(score):
@@ -123,24 +129,47 @@ def table(rows, course, tee):
     out = [f'<div class="ranking{" green" if tee == "Back" else ""}"><p class="bar">{emblem(course)}<strong>{course}</strong>{right}</p>',
            "<table><thead><tr><th></th><th><i>Player</i></th>" + ("<th><i>Score</i></th>" if par else "")
            + "<th><i>Points</i></th><th><i>Proof</i></th><th><i>Date</i></th><th><i>Status</i></th></tr></thead><tbody>"]
-    for place, row, video in ranked:
+    def line(place, row, video):
         status = [html.escape(x) for x in (row["platform"], row["note"][:1].upper() + row["note"][1:]) if x]
         if video:
             status.append(f"{minus(video['score'])} on video")
         score = f"<td><b>{minus(row['score'])}</b> ({par + row['score']})</td>" if par else ""
         points = f"{int(row['points']):,}" if row["points"] else "" if par else f"<b>{row['score']}</b>"
-        out.append(f'<tr><td>{place}</td><td>{html.escape(row["player"])}</td>{score}<td>{points}</td>'
-                   f'<td><a href="{html.escape(row["link"])}">{row["proof"]}</a></td><td>{row["date"]}</td><td>{", ".join(status)}</td></tr>')
-    out.append("</tbody></table>" + (f"<p>{more[1]} more players had {minus(more[0])} in Sony's rankings.</p>" if more else "") + "</div>")
+        return (f'<tr><td>{place or ""}</td><td>{html.escape(row["player"])}</td>{score}<td>{points}</td>'
+                f'<td><a href="{html.escape(row["link"])}">{row["proof"]}</a></td><td>{row["date"]}</td><td>{", ".join(status)}</td></tr>')
+    head = out.pop()
+    top, rest = [x for x in ranked if x[0]], [x for x in ranked if not x[0]]
+    out += [head, *(line(*x) for x in top), "</tbody></table>"]
+    if more:
+        out.append(f"<p>{more[1]} more players had {minus(more[0])} in Sony's rankings.</p>")
+    if rest:
+        out += [f"<details><summary>{len(rest)} more players</summary>", head, *(line(*x) for x in rest), "</tbody></table></details>"]
+    out.append("</div>")
     return "\n".join(out)
 
 
-def advanced():
-    """HY3's Advanced Mode record screens, December 5, 2026: https://x.com/HY3JOJOJO/status/2129192040659558730"""
-    front = [27, 25, 24, 23, 23, 24, 21, 24, 23, 24, 23, 24]
-    back = [25, 24, 24, 22, 21, 23, 21, 23, 22, 22, 23, 23]
-    return ('<div class="ranking"><p class="bar"><strong>HY3</strong></p>\n<table><thead><tr><th></th><th><i>Course</i></th><th><i>Front</i></th><th><i>Back</i></th></tr></thead><tbody>'
-            + "".join(f"<tr><td>{emblem(c)}</td><td>{c}</td><td><b>-{f}</b></td><td><b>-{b}</b></td></tr>" for c, f, b in zip(COURSES, front, back)) + "</tbody></table></div>")
+def read(name):
+    with (ROOT / "data" / name).open(encoding="utf-8") as file:
+        return list(csv.reader(file))
+
+
+def small(title, right, heads, rows):
+    return (f'<div class="ranking"><p class="bar"><strong>{title}</strong>{right}</p>\n<table><thead><tr>' + "".join(f"<th>{h and f'<i>{h}</i>'}</th>" for h in heads)
+            + "</tr></thead><tbody>" + "".join("<tr>" + "".join(f"<td>{c}</td>" for c in row) + "</tr>" for row in rows) + "</tbody></table></div>")
+
+
+def advanced(tee):
+    """Hiro's Advanced Mode lists of June 14, 2026, with HY3's newer scores: https://x.com/HY3JOJOJO/status/2129192040659558730"""
+    heads, *rows = read("advanced-mode.csv")
+    rows = [r for r in rows if r[1] == tee]
+    lines = [[emblem(r[0]), r[0]] + [f"<b>{x}</b>" for x in r[2:]] for r in rows]
+    table = small("Advanced Mode", f'<b class="tee {tee.lower()}">{tee} Tees</b>', ["", "Course"] + heads[2:], lines)
+    return table.replace('class="ranking"', 'class="ranking green"') if tee == "Back" else table
+
+
+def totals():
+    """Hiro's leaderboard on June 14, 2026: https://hiro-games.digick.jp/mingol/mg4_Record_260614.htm"""
+    return small("Hiro's Leaderboard", "<b>June 14, 2026</b>", ["", "Player", "Total"], [[p, html.escape(n), f"<b>{t}</b>"] for p, n, t in read("hiro-totals.csv")[1:]])
 
 
 def page(rows):
@@ -150,28 +179,9 @@ def page(rows):
         boards.append(f"## {course}\n\nPar {par}{' (9 holes)' if par == 27 else ''}. [About this course](../game/courses/{link}.md).\n\n{tabs}")
     minigolf = "\n\n".join(f"### {course}\n\n{table(rows, course, '')}" for course in MINIGOLF)
     text = (ROOT / "data/leaderboard.md").read_text(encoding="utf-8")
-    for mark, value in {"PICKER": picker(), "BOARDS": "\n\n".join(boards), "MINIGOLF": minigolf, "ADVANCED": advanced()}.items():
+    for mark, value in {"PICKER": picker(), "BOARDS": "\n\n".join(boards), "MINIGOLF": minigolf, "ADVANCED": "\n\n".join(f'=== "{t} Tees"\n\n' + "\n".join(f"    {x}" for x in advanced(t).split("\n")) for t in TEES), "TOTALS": totals(), "TOTAL": video_total(rows, "NawidNation")}.items():
         text = text.replace("{{" + mark + "}}", value)
     return text
-
-
-def summary(rows):
-    """The Best Scores table on Records: the best score on every course, and the best one on video."""
-    out = ["| Course | Tees | Best score | Best on video |", "| --- | --- | --- | --- |"]
-    for course in COURSES:
-        for tee in TEES:
-            ranked, _ = ranking(rows, course, tee)
-            top = [r for p, r, _ in ranked if p == 1]
-            videos = sorted((r for r in rows if (r["course"], r["tee"], r["proof"]) == (course, tee, "Video")), key=lambda r: (r["score"], r["date"]))
-            first = []
-            for r in videos:
-                if r["score"] == videos[0]["score"]:
-                    first.append(r)
-
-            def names(group):
-                return ", ".join(f"[{html.escape(r['player']).replace('_', chr(92) + '_')}]({r['link']})" for r in group[:3]) + (f" and {len(group) - 3} more" if len(group) > 3 else "")
-            out.append(f"| {course} | {tee} | **{minus(top[0]['score'])}** {names(top)} | **{minus(first[0]['score'])}** {names(first)} |")
-    return "\n".join(out)
 
 
 def video_total(rows, player):
@@ -190,7 +200,7 @@ def main():
         for course in [*COURSES, *MINIGOLF]:
             for tee in TEES if course in COURSES else [""]:
                 for place, r, _ in ranking(rows, course, tee)[0]:
-                    writer.writerow([course, tee, place, r["score"], r["points"], r["player"], r["date"], r["proof"], r["platform"], r["note"], r["link"]])
+                    writer.writerow([course, tee, place or "", r["score"], r["points"], r["player"], r["date"], r["proof"], r["platform"], r["note"], r["link"]])
 
 
 if __name__ == "__main__":

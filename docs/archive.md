@@ -184,7 +184,7 @@
 <tr><td><a href="../history/videos/">videos.txt</a></td><td>links to commercials, trailers and other promo videos, plus the 2004 PGA Tour event</td></tr>
 <tr><td><a href="../history/legacy/">legacy.txt</a></td><td>guest characters, tie-ins, real golf links, sales and the series since then</td></tr>
 <tr><td><a href="../history/records/">records.txt</a></td><td>the best scores on every course, minigolf records and rare shots</td></tr>
-<tr><td><a href="../history/records/#best-scores">score records.csv</a></td><td>the scores with links to every run and video</td></tr>
+<tr><td><a href="../history/leaderboards/#how-to-read-them">score records.csv</a></td><td>the scores with links to every run and video</td></tr>
 <tr><td><a href="../history/credits/">credits.txt</a></td><td>who made the game, the voice actors and their roles, and how the versions' credits differ</td></tr>
 <tr><td><a href="../history/credits/#full-staff-list">credits.csv</a></td><td>every name in the credits of all the versions</td></tr>
 <tr><td><a href="../history/credits/#voice-cast">voice cast.csv</a></td><td>the voice actors for each golfer and caddy</td></tr>

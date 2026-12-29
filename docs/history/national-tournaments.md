@@ -1,6 +1,6 @@
 # National Tournaments
 
-*Minna no Golf 4*, the Japanese version, has a National Tournament mode. Sony gave out codes on its website, mingol.net, and ranked the scores players sent in. This page lists every tournament, from Sony's [archived](https://web.archive.org/web/20050307195347/http://www.mingol.net/mg4/tour/index.php?S=) [pages](https://web.archive.org/web/20070814075028/http://www.mingol.net/mg4/home/news.php?S=).
+*Minna no Golf 4*, the Japanese version, has a National Tournament mode. It's separate from Tournament Mode, and sits where Hot Shots Golf Fore! has online play. Sony gave out codes on its website, mingol.net, and ranked the scores players sent in. This page lists every tournament, from Sony's [archived](https://web.archive.org/web/20050307195347/http://www.mingol.net/mg4/tour/index.php?S=) [pages](https://web.archive.org/web/20070814075028/http://www.mingol.net/mg4/home/news.php?S=).
 
 ## In Short
 
@@ -51,6 +51,30 @@ Every tournament's wind was either random or strong. A code can't set a breeze.
 - The first tournament was huge: 68,142 players entered.
 
 These come from Sony's [FAQ](https://web.archive.org/web/20060503090529/http://www.mingol.net/mg4/faq/index.php?S=) and [first ranking page](https://web.archive.org/web/20050214110435/http://www.mingol.net/mg4/rank/index.php?S=&event_id=1).
+
+## How Good Were Players in the 2000s?
+
+<ul>
+<li>THE LAST TOURNAMENT: Ni-ni's -28 won the group's final contest by three strokes. The next two players had -25, and the site itself calls the -28 "impossible".
+</li>
+<li>FIRST IN JAPAN: Gotoppe's -24 on Bagpipe came 1st out of 1,665 players. The <a href="http://www7b.biglobe.ne.jp/~min40up/07TOP.html">story of the round</a> has a rising chip-in on hole 1, snow from hole 5, and two more chip-ins on holes 14 and 16.
+</li>
+<li>-21 COULD BE FAR DOWN THE LIST: Gotoppe's lowest placing in 128 tournaments was 2,313th out of 31,915, with a -21. (<a href="http://www7b.biglobe.ne.jp/~min40up/profile.html">Profile</a>)
+</li>
+<li>ONE PLAYER'S RESULTS: まっつん (Mattsun) kept a <a href="https://web.archive.org/web/20260210063813/http://www.iam.ne.jp/~matusato-lfb/mingol/mingol4.html">list of 15 tournaments</a>, last updated in March 2006. The best was a -24 in the 25th tournament, which came 90th out of 2,942.
+</li></ul>
+
+## How to Read 40UP
+
+<p><a href="http://www7b.biglobe.ne.jp/~min40up/">40UP</a> is a site by a group of Japanese players over 40, who held their own contest in 60 of the tournaments. Its front page only has two links, at the bottom.</p>
+
+<table>
+<tr><td>Ｋｉｎｇ戦</td><td>The group's winners. Pick <a href="http://www7b.biglobe.ne.jp/~min40up/2004king.html">2004</a>, <a href="http://www7b.biglobe.ne.jp/~min40up/2005king.html">2005</a>, <a href="http://www7b.biglobe.ne.jp/~min40up/2006king.html">2006</a> or <a href="http://www7b.biglobe.ne.jp/~min40up/2007king.html">2007</a>. In 2007, click a tournament's name for everyone's scores.</td></tr>
+<tr><td>ﾌﾟﾛﾌｨｰﾙ</td><td>Gotoppe's <a href="http://www7b.biglobe.ne.jp/~min40up/profile.html">profile</a>, with links to the <a href="http://www7b.biglobe.ne.jp/~min40up/07TOP.html">winning -24</a> and the <a href="http://www7b.biglobe.ne.jp/~min40up/tro.html">trophies</a></td></tr>
+<tr><td>ＲＴ / ＢＴ</td><td>Front tees / back tees</td></tr>
+<tr><td>ワンダーランド</td><td>Wonderland, which is Day Dream in the American game</td></tr>
+<tr><td>強風, 雨, 上級, ミラー</td><td>Strong wind, rain, Advanced Mode, mirrored course</td></tr>
+</table>
 
 ## Official Tournaments
 
