@@ -64,5 +64,4 @@ The best totals here are Rasetsu's -559 and HY3's -558. Most of the scores come 
 ## Add Your Score
 
 - **With a full video:** send it to [speedrun.com](https://www.speedrun.com/hot_shots_golf_fore).
-- **With a picture of your record screen:** send it to [Hiro on X](https://x.com/Hiro92t), by reply or direct message. Hiro's leaderboard only takes console scores.
-- **With only a scorecard:** [contact us](../contact.md) with a picture of the scorecard. Tell us the tee, Normal or Advanced Mode, the date, and whether you played on a console or an emulator. A picture of the Status Check after the round shows the tee and the mode.
+- **With a picture of your scorecard or record screen:** post it in the HSG Discord. There's an invite on the [speedrun.com page](https://www.speedrun.com/hot_shots_golf_fore). Tell us the tee, Normal or Advanced Mode, the date, and whether you played on a console or an emulator. A picture of the Status Check after the round shows the tee and the mode.
