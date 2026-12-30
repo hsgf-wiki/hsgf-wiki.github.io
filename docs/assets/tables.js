@@ -279,3 +279,17 @@ document$.subscribe(() => document.querySelectorAll(".ranking[data-search]").for
   board.before(bar);
   show();
 }));
+
+// Videos (tools/videos.py): the picture turns into YouTube's player when it's clicked.
+document.addEventListener("click", (event) => {
+  const card = event.target.closest("a.video");
+  if (!card || event.ctrlKey || event.metaKey || event.shiftKey || !event.target.closest(".screen")) return;
+  event.preventDefault();
+  const id = card.dataset.video, frame = document.createElement("iframe");
+  frame.src = `https://www.youtube-nocookie.com/embed/${id.startsWith("PL") ? `videoseries?list=${id}&` : `${id}?`}autoplay=1`;
+  frame.title = card.querySelector(".name").textContent;
+  frame.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
+  frame.allowFullscreen = true;
+  frame.referrerPolicy = "strict-origin-when-cross-origin";
+  card.querySelector(".screen").replaceChildren(frame);
+});

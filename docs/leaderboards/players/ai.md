@@ -1,6 +1,6 @@
 # あい (Ai)
 
-<div class="player"><a class="head" href="../../../game/golfers/gloria/" title="Gloria" aria-label="Gloria" style="--x:5;--y:2"></a><div><p>Posts pictures of scorecards and record screens on X.</p><dl><div><dt>Overall</dt><dd>6 of 2,319</dd></div><div><dt>Boards</dt><dd>24</dd></div><div><dt>Best place</dt><dd>1</dd></div><div><dt>First places</dt><dd>2</dd></div><div><dt>Top 10s</dt><dd>10</dd></div><div><dt>Total</dt><dd>-576</dd></div></dl></div></div>
+<div class="player"><a class="head" href="../../../game/golfers/gloria/" title="Gloria" aria-label="Gloria" style="--x:5;--y:2"></a><div><p>Posts pictures of scorecards and record screens on X.</p><dl><div><dt>Overall</dt><dd>6 of 2,318</dd></div><div><dt>Boards</dt><dd>24</dd></div><div><dt>Best place</dt><dd>1</dd></div><div><dt>First places</dt><dd>2</dd></div><div><dt>Top 10s</dt><dd>10</dd></div><div><dt>Total</dt><dd>-576</dd></div></dl></div></div>
 
 [X (Twitter)](https://x.com/kokoa14142)
 

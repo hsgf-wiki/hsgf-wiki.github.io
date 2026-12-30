@@ -21,7 +21,7 @@ The best scores on every course, from both tees. They come from speedrun.com, So
 - Japanese names have a reading in brackets. We wrote most of them ourselves, so [tell us](../contact.md) if yours is wrong.
 - Each course's page also has a **Record History** that shows who held the record and when.
 - The boards are drawn like the game's own online rankings, which closed with its servers. Scroll inside a board, or drag the green handle, to see every player.
-- The places are for the scores we have. Every score from Sony's saved top 100 lists of official national tournaments is here, except the 60th and the 63rd, because we don't know which tee they used. Lower scores weren't saved.
+- The places are for the scores we have. Every score from Sony's saved top 100 lists of official national tournaments is here, except the 60th and the 63rd, because we don't know which tee they used. One more score is left out because its points don't fit the score. Lower scores weren't saved.
 - **Advanced Mode** has its own tab, because it hides most of the numbers on the screen.
 - The picture is the character from that round. If we don't know it, it's the one the player usually picks, or the one on their entry on Hiro's page.
 - Every player has a page. Tap a name to open it, or search for one on the [Players](players/index.md) list. **Overall** is their place on that list, which is sorted by first places, then top 10s.

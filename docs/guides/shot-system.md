@@ -133,7 +133,12 @@
 <p class="line">About the 2-frame check: the game keeps a counter for every button, updated once per frame. It reads 0 on the first frame the button is down, then 1, 2, 3 and so on while it stays held. "Fewer than 2" means the direction is on its first or second frame of being held when the impact is judged, a window of 2 frames (about 33 ms). This part is confirmed in the code.</p>
 <p>Tested in play: pressing the direction up to about 2 frames after the impact button still works, and any later it doesn't register at all. So the impact is judged a couple of frames after you press the button, and the 2-frame counter is measured from that moment. In practice, press the direction together with the impact button or just after it, not before.</p>
 
+<p>NawidNation shows how to do it:</p>
+<p><a href="https://www.youtube.com/watch?v=9Cf_gL12VFw">https://www.youtube.com/watch?v=9Cf_gL12VFw</a></p>
+
 ### Same-Direction Shots
+
+<p><a href="https://www.youtube.com/watch?v=jNHID0HeomQ">https://www.youtube.com/watch?v=jNHID0HeomQ</a></p>
 
 <p class="art">The "skull" shots</p>
 

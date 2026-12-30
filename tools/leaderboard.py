@@ -100,6 +100,10 @@ def full_name(name):
     return f"{name} ({READINGS[name]})"
 
 
+# Scores in Sony's lists that stay off the boards: 6,400 points is about 1,500 more than any other -20 in that tournament
+LEFT_OUT = {("1", "ＬＡＩＮ")}
+
+
 def tournaments():
     """{number: (golfer, what a score from it has in common with the others)} from the table on the National Tournaments page
 
@@ -127,7 +131,7 @@ def load(paths=tuple(FILES[x] for x in ("speedrun", "other"))):
     if FILES["other"] in paths:
         # We don't know the tee of two tournaments, so their scores can't go on a board.
         rows += [{"platform": "", "character": "", **official[number][1], "player": player, "score": int(score), "points": points}
-                 for number, player, score, points in read("sony-rankings.csv")[1:] if official[number][1]["tee"] in TEES]
+                 for number, player, score, points in read("sony-rankings.csv")[1:] if official[number][1]["tee"] in TEES and (number, player) not in LEFT_OUT]
     details = {link: rest for link, *rest in read("run-details.csv")[1:]}
     played = collections.defaultdict(collections.Counter)
     for row in rows:

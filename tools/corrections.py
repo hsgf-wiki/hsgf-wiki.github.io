@@ -44,8 +44,42 @@ SECTIONS = {
 }
 RENAMED = {PAL: ("## The Swing Meter Is 20% Slower in Real Time", "## The Impact Zones Last 20% Longer")}
 
+# Course -> the walkthrough video that goes above its holes
+WALKTHROUGHS = {
+    "aloha-beach-resort": "ttpifayhoGQ",
+    "bagpipe-classic": "dCZiZE8Ekhc",
+    "blue-lagoon": "1YLz8NqbBng",
+    "day-dream": "CG7yuowLYI4",
+    "fujizakura": "4iasarbumRc",
+    "kawana-hotel": "7UH9HoqjKwQ",
+    "mt-sakura": "mrGPm9VpKXA",
+    "northern-fox": "cWxyLDLtt-Y",
+    "silk-road-classic": "tVB8KcDAjQE",
+    "united-forest": "e5itSfx6s-g",
+    "western-valley": "P1weyhsZ7to",
+    "wild-green": "XqYmTkpOwq0",
+}
+
 # (page, old words, new words)
 WORDS = [
+    # The videos have players now, so their addresses aren't on the page (tools/videos.py).
+    ("history/videos", "Note: _Yq9GkelpPI is the cut without the price.", 'Note: "The Golf Commentator" is the cut without the price.'),
+    ("history/videos", "## North America\n", """## Tutorials
+
+<p>NawidNation's walkthroughs of all 12 full courses, and how to do a super backspin, hit skull shots and reach HSG Man. Each walkthrough is on its <a href="../../game/courses/">course's page</a> too.</p>
+
+<p><a href="https://www.youtube.com/playlist?list=PL1ohVoAy2GHYtgj4-Q0xOnpvKZXxQO_Yt">https://www.youtube.com/playlist?list=PL1ohVoAy2GHYtgj4-Q0xOnpvKZXxQO_Yt</a></p>
+
+## North America
+"""),
+    ("history/videos", "These are links to other people's uploads, so some may disappear.", "The ads and trailers are other people's uploads, so some may disappear."),
+    ("guides/shot-system", "### Same-Direction Shots\n", """<p>NawidNation shows how to do it:</p>
+<p><a href="https://www.youtube.com/watch?v=9Cf_gL12VFw">https://www.youtube.com/watch?v=9Cf_gL12VFw</a></p>
+
+### Same-Direction Shots
+
+<p><a href="https://www.youtube.com/watch?v=jNHID0HeomQ">https://www.youtube.com/watch?v=jNHID0HeomQ</a></p>
+"""),
     # Special Rewards takes in the details that Unlock Conditions and Tournament Prizes repeated.
     (SPECIAL, re.compile(r'(on any course \(<b class="mark sure">Tested in play</b>\))\. In the code, a counter.*?"games played" record\.</td>', re.S), r"\1. Training and multiplayer don't count.</td>"),
     (SPECIAL, "Mode 7 is mini-golf (0x662190 saves its hole scores and best totals), and 0x512502 is the round's total. On Mini-golf 1, the rating cutoffs are 200, 161, 120, 81 and 41 (SYSTEM.BIN 0x32B190).",
@@ -160,6 +194,10 @@ def titles(text):
     text = text.replace('discoveries/">Discoveries</a>, section 1.', 'discoveries/afgsha/">AFGSHA</a>.')
     text = re.sub(rf"\bsections? {link}\d+</a>'s", lambda m: f'<a href="{m[1]}">{name[m[2]]}</a>:', text)
     return re.sub(rf"(?:\b[Ss]ections? )?{link}\d+</a>", lambda m: f'<a href="{m[1]}">{name[m[2]]}</a>', text)
+
+for course, video in WALKTHROUGHS.items():
+    more = (" Hole 10 has its own tutorial.", "\n<https://www.youtube.com/watch?v=k0D0imCfNC0>") if course == "silk-road-classic" else ("", "")
+    WORDS.append((f"game/courses/{course}", "## Holes\n", f"## Walkthrough\n\nNawidNation's guide to the whole course.{more[0]}\n\n<https://www.youtube.com/watch?v={video}>{more[1]}\n\n## Holes\n"))
 
 
 def apply(page, text, quiet=False):

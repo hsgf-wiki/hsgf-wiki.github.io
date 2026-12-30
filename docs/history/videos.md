@@ -2,13 +2,19 @@
 
 <p class="source-title">HOT SHOTS GOLF FORE! - COMMERCIALS, TRAILERS AND PROMO VIDEOS</p>
 
-<p class="line">These are links to other people's uploads, so some may disappear. When the same ad</p>
+<p class="line">The ads and trailers are other people's uploads, so some may disappear. When the same ad</p>
 <p>was uploaded more than once, all the copies we found are listed together.</p>
+
+## Tutorials
+
+<p>NawidNation's walkthroughs of all 12 full courses, and how to do a super backspin, hit skull shots and reach HSG Man. Each walkthrough is on its <a href="../../game/courses/">course's page</a> too.</p>
+
+<p><a href="https://www.youtube.com/playlist?list=PL1ohVoAy2GHYtgj4-Q0xOnpvKZXxQO_Yt">https://www.youtube.com/playlist?list=PL1ohVoAy2GHYtgj4-Q0xOnpvKZXxQO_Yt</a></p>
 
 ## North America
 
 <p class="line">Hot Shots Golf Fore! - TV ad, 2004 (30 s)</p>
-<p class="line" style="margin-left:1em">A golf commentator in a dark, cluttered room talks viewers through a tournament on his TV (The Blaire Classic). At least two cuts: one ends with PlayStation 2 Online and a PlayStation 2 price of $149. Note: _Yq9GkelpPI is the cut without the price.</p>
+<p class="line" style="margin-left:1em">A golf commentator in a dark, cluttered room talks viewers through a tournament on his TV (The Blaire Classic). At least two cuts: one ends with PlayStation 2 Online and a PlayStation 2 price of $149. Note: "The Golf Commentator" is the cut without the price.</p>
 <p class="line" style="margin-left:1em"><a href="https://www.youtube.com/watch?v=dDljSaCx8L8">https://www.youtube.com/watch?v=dDljSaCx8L8</a></p>
 <p class="line" style="margin-left:1em"><a href="https://www.youtube.com/watch?v=_Yq9GkelpPI">https://www.youtube.com/watch?v=_Yq9GkelpPI</a></p>
 <p class="line" style="margin-left:1em"><a href="https://www.youtube.com/watch?v=2pnWjEz8aWM">https://www.youtube.com/watch?v=2pnWjEz8aWM</a></p>

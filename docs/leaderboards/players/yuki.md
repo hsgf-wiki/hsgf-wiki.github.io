@@ -1,6 +1,6 @@
 # ゆき (Yuki)
 
-<div class="player"><a class="head" href="../../../game/golfers/sylvia/" title="Sylvia" aria-label="Sylvia" style="--x:6;--y:1"></a><div><p>Makes round videos, some of them in national tournaments.</p><dl><div><dt>Overall</dt><dd>11 of 2,319</dd></div><div><dt>Boards</dt><dd>24</dd></div><div><dt>Best place</dt><dd>1</dd></div><div><dt>First places</dt><dd>1</dd></div><div><dt>Top 10s</dt><dd>1</dd></div><div><dt>Total</dt><dd>-534</dd></div></dl></div></div>
+<div class="player"><a class="head" href="../../../game/golfers/sylvia/" title="Sylvia" aria-label="Sylvia" style="--x:6;--y:1"></a><div><p>Makes round videos, some of them in national tournaments.</p><dl><div><dt>Overall</dt><dd>11 of 2,318</dd></div><div><dt>Boards</dt><dd>24</dd></div><div><dt>Best place</dt><dd>1</dd></div><div><dt>First places</dt><dd>1</dd></div><div><dt>Top 10s</dt><dd>1</dd></div><div><dt>Total</dt><dd>-534</dd></div></dl></div></div>
 
 [X (Twitter)](https://x.com/7C5fCdI1uC40066)
 
