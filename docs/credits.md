@@ -4,7 +4,7 @@
 
 **GreatSymphonia** helped with the decompilation that much of this wiki is based
 on. He set up its repository, got NawidNation started with Ghidra and the other
-tools, and got the game running at 60 fps on Vulkan.
+tools, and added Linux support.
 
 They're co-owners of the HSGF decompilation project.
 
