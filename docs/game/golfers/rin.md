@@ -20,6 +20,7 @@ All rounds on the [Leaderboards](../../leaderboards/index.md) that we know were 
 <tr><td class="n s">-23</td><td class="n t">5250</td><td class="p">爆笑アラさん</td><td class="c"><a href="../../../leaderboards/blue-lagoon/">Blue Lagoon C.C.</a></td><td>Back</td><td class="d">2006-04</td><td><a href="https://web.archive.org/web/20070814132554/http://www.mingol.net/mg4/rank/index.php?S=&amp;event_id=91">Sony's ranking</a></td></tr>
 <tr><td class="n s">-23</td><td class="n t">5175</td><td class="p"><a href="../../../leaderboards/players/satori1707/">satori1707</a></td><td class="c"><a href="../../../leaderboards/aloha-beach-resort/">Aloha Beach Resort</a></td><td>Back</td><td class="d">2017-09-05</td><td><a href="https://www.speedrun.com/hot_shots_golf_fore/runs/yjog9poz">Video</a></td></tr>
 <tr><td class="n s">-22</td><td class="n t">4990</td><td class="p"><a href="../../../leaderboards/players/satori1707/">satori1707</a></td><td class="c"><a href="../../../leaderboards/blue-lagoon/">Blue Lagoon C.C.</a></td><td>Back</td><td class="d">2015-07-29</td><td><a href="https://www.speedrun.com/hot_shots_golf_fore/runs/zng5wo7m">Video</a></td></tr>
+<tr><td class="n s">-14</td><td class="n t">3940</td><td class="p"><a href="../../../leaderboards/players/musiccreator/">MusicCreator</a></td><td class="c"><a href="../../../leaderboards/silk-road-classic/">Silk Road Classic</a></td><td>Regular</td><td class="d">2021-09-20</td><td><a href="https://www.youtube.com/watch?v=-QbmiObp_Ek">Video</a></td></tr>
 </tbody></table></div>
 
 ## Exact Numbers

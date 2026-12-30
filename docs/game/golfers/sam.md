@@ -8,6 +8,15 @@ hide: [toc]
 
 [How to get each golfer](../../guides/unlock-conditions.md#golfers-and-costumes-vs-mode).
 
+## Best Rounds
+
+All rounds on the [Leaderboards](../../leaderboards/index.md) that we know were played with Sam.
+
+<div class="ranking golfer"><p class="bar"><strong>Sam</strong></p>
+<table><thead><tr><th class="s"><i>Score</i></th><th class="t"><i>Points</i></th><th class="p"><i>Player</i></th><th><i>Course</i></th><th><i>Tee</i></th><th><i>Date</i></th><th><i>Proof</i></th></tr></thead><tbody>
+<tr><td class="n s">-5</td><td class="n t">2870</td><td class="p"><a href="../../../leaderboards/players/cgd-country-gamer-dude/">CGD: Country Gamer Dude</a></td><td class="c"><a href="../../../leaderboards/aloha-beach-resort/">Aloha Beach Resort</a></td><td>Regular</td><td class="d">2025-07-23</td><td><a href="https://www.youtube.com/watch?v=URBiyV2L93E">Video</a></td></tr>
+</tbody></table></div>
+
 ## Exact Numbers
 
 <table class="facts"><tr><th>Power</th><td>1.09</td></tr><tr><th>Driver</th><td>251 yards</td></tr><tr><th>Control</th><td>0.85 (lower is straighter)</td></tr><tr><th>Impact</th><td>0.95</td></tr><tr><th>Spin</th><td>1.0</td></tr><tr><th>Curve</th><td>0.8</td></tr><tr><th>Shot shape</th><td>straight</td></tr><tr><th>Rough</th><td>normal</td></tr><tr><th>Sand</th><td>normal</td></tr><tr><th>Rain</th><td>normal</td></tr><tr><th>Approach</th><td>normal</td></tr><tr><th>Power shots</th><td>12, or 16 at full loyalty</td></tr></table>

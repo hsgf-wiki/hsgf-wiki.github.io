@@ -8,7 +8,7 @@ hide: [toc]
 
 ## Best Rounds
 
-The best 10 of 30 rounds on the [Leaderboards](../../leaderboards/index.md) that we know were played with Aya.
+The best 10 of 35 rounds on the [Leaderboards](../../leaderboards/index.md) that we know were played with Aya.
 
 <div class="ranking golfer"><p class="bar"><strong>Aya</strong></p>
 <table><thead><tr><th class="s"><i>Score</i></th><th class="t"><i>Points</i></th><th class="p"><i>Player</i></th><th><i>Course</i></th><th><i>Tee</i></th><th><i>Date</i></th><th><i>Proof</i></th></tr></thead><tbody>

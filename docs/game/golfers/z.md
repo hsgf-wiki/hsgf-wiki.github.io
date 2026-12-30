@@ -15,8 +15,8 @@ All rounds on the [Leaderboards](../../leaderboards/index.md) that we know were 
 <div class="ranking golfer"><p class="bar"><strong>Z</strong></p>
 <table><thead><tr><th class="s"><i>Score</i></th><th class="t"><i>Points</i></th><th class="p"><i>Player</i></th><th><i>Course</i></th><th><i>Tee</i></th><th><i>Date</i></th><th><i>Proof</i></th></tr></thead><tbody>
 <tr><td class="n s">-21</td><td class="n t">5038</td><td class="p"><a href="../../../leaderboards/players/golf-gamer-king/">Golf Gamer King</a></td><td class="c"><a href="../../../leaderboards/blue-lagoon/">Blue Lagoon C.C.</a></td><td>Regular</td><td class="d">2026-10-13</td><td><a href="https://www.youtube.com/watch?v=fh1lyLbIfl0">Video</a></td></tr>
-<tr><td class="n s">-20</td><td class="n t">4790</td><td class="p"><a href="../../../leaderboards/players/jonanaman/">Jonanaman</a></td><td class="c"><a href="../../../leaderboards/mt-sakura/">Mt. Sakura C.C.</a></td><td>Regular</td><td class="d">2025-04-19</td><td>Scorecard</td></tr>
-<tr><td class="n s">-19</td><td class="n t">4690</td><td class="p">Gnorxon</td><td class="c"><a href="../../../leaderboards/mt-sakura/">Mt. Sakura C.C.</a></td><td>Regular</td><td class="d">2026-11-02</td><td>Scorecard</td></tr>
+<tr><td class="n s">-20</td><td class="n t">4790</td><td class="p"><a href="../../../leaderboards/players/jonanaman/">Jonanaman</a></td><td class="c"><a href="../../../leaderboards/mt-sakura/">Mt. Sakura C.C.</a></td><td>Regular</td><td class="d">2025-04-19</td><td><a href="../../../assets/img/proof/jonanaman-mt-sakura-front.webp" target="_blank">Scorecard</a></td></tr>
+<tr><td class="n s">-19</td><td class="n t">4690</td><td class="p"><a href="../../../leaderboards/players/gnorxon/">Gnorxon</a></td><td class="c"><a href="../../../leaderboards/mt-sakura/">Mt. Sakura C.C.</a></td><td>Regular</td><td class="d">2026-11-02</td><td><a href="../../../assets/img/proof/gnorxon-mt-sakura-front.webp" target="_blank">Scorecard</a></td></tr>
 </tbody></table></div>
 
 ## Exact Numbers

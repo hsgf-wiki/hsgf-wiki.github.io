@@ -56,7 +56,7 @@ def rounds(name, scores):
     for course, tee, mode, place, row, _ in mine[:ROUNDS]:
         lines.append(f'<tr><td class="n s">{boards.minus(row["score"])}</td><td class="n t">{row["points"]}</td><td class="p">{boards.named(row["player"], HAS_PAGE, "../../../leaderboards/")}</td>'
                      f'<td class="c"><a href="../../../leaderboards/{boards.COURSES[course][2]}/">{boards.COURSES[course][3]}</a></td><td>{boards.TEE_NAMES[tee].replace(" Tee", "")}{", Advanced" if mode else ""}</td>'
-                     f'<td class="d">{row["date"]}</td><td>{boards.proof_of(row)}</td></tr>')
+                     f'<td class="d">{row["date"]}</td><td>{boards.proof_of(row, "../../../")}</td></tr>')
     count = f"The best {ROUNDS} of {len(mine)}" if len(mine) > ROUNDS else "All"
     return (f"## Best Rounds\n\n{count} rounds on the [Leaderboards](../../leaderboards/index.md) that we know were played with {name}.\n\n"
             f'<div class="ranking golfer"><p class="bar"><strong>{name}</strong></p>\n<table><thead><tr><th class="s"><i>Score</i></th><th class="t"><i>Points</i></th><th class="p"><i>Player</i></th><th><i>Course</i></th>'

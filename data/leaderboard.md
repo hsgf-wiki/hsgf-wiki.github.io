@@ -24,21 +24,23 @@ The best scores on every course, from both tees. They come from speedrun.com, So
 | Proof | What it is |
 | --- | --- |
 | Video | A full round you can watch. Most were checked by the moderators of [speedrun.com](https://www.speedrun.com/hot_shots_golf_fore), and the rest by us. The score, points and character are what the video shows. |
-| Scorecard | A picture of the scorecard, posted by the player on X or in the speedrunning Discord. Discord pictures have no link, because only members can open them. |
-| Record screen | A picture of the game's own list of a player's best scores, posted on X or Discord |
+| Scorecard | A picture of the scorecard, posted by the player on X or in the speedrunning Discord. We keep a copy of the ones from Discord, because only members can open them there. |
+| Record screen | The game's own list of a player's best scores, in a picture or at the end of a video |
 | Sony's ranking | A page from Sony's site, saved by the Internet Archive. Players sent in a code from the game, not a picture. |
 | 40UP | Text on a [Japanese players' site](../history/national-tournaments.md#how-to-read-40up). Sony's page for that tournament wasn't saved. |
 | Hiro's leaderboard | A number on [Hiro's page](https://hiro-games.digick.jp/mingol/mg4_Record.htm), where players send in their record screens. It has all 24 boards, and it doesn't say when a score was made. |
 
 ### Which Rounds Count
 
-Only rounds with the game's normal rules or an official national tournament's. Rounds with the Big Cup, other special rules or cheats aren't on these boards.
+Only rounds with the game's normal rules or an official national tournament's. Rounds with other special rules or cheats aren't on these boards. Big Cup rounds have [their own](big-cup.md).
+
+Some pictures don't show the tee. Those rounds are listed under Regular Tee unless the player said otherwise.
 
 Only [official national tournaments](../history/national-tournaments.md) count here. None of them used the Big Cup, and **Status** says if one had a special rule like rain or strong wind. Unofficial ones aren't listed.
 
 ### Console or Emulator?
 
-Speedrun.com accepts both. **EMU** under **Status** means the run was played on an emulator instead of a PS2. Speedrun.com runs without it were played on a PS2. Sony's rankings and Hiro's leaderboard only have PS2 scores, so some players have a lower total on Hiro's page. Pictures posted on X don't always say.
+Speedrun.com accepts both. **EMU** under **Status** means the run was played on an emulator instead of a PS2. Speedrun.com runs without it were played on a PS2. Sony's rankings and Hiro's leaderboard only have PS2 scores, so some players have a lower total on Hiro's page. Other videos and pictures don't always say, so a round without **EMU** isn't always from a PS2.
 
 ## Best Totals
 
@@ -59,4 +61,4 @@ The best totals here are Rasetsu's -559 and HY3's -558. Most of the scores come 
 
 - **With a full video:** send it to [speedrun.com](https://www.speedrun.com/hot_shots_golf_fore).
 - **With a picture of your record screen:** send it to [Hiro on X](https://x.com/Hiro92t), by reply or direct message. Hiro's leaderboard only takes console scores.
-- **With only a scorecard:** [contact us](../contact.md) with a picture of the scorecard, and say whether you played on a console or an emulator.
+- **With only a scorecard:** [contact us](../contact.md) with a picture of the scorecard. Tell us the tee, Normal or Advanced Mode, the date, and whether you played on a console or an emulator. A picture of the Status Check after the round shows the tee and the mode.

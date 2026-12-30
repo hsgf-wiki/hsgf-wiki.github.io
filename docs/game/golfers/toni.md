@@ -8,6 +8,15 @@ hide: [toc]
 
 [How to get each golfer](../../guides/unlock-conditions.md#golfers-and-costumes-vs-mode).
 
+## Best Rounds
+
+All rounds on the [Leaderboards](../../leaderboards/index.md) that we know were played with Toni.
+
+<div class="ranking golfer"><p class="bar"><strong>Toni</strong></p>
+<table><thead><tr><th class="s"><i>Score</i></th><th class="t"><i>Points</i></th><th class="p"><i>Player</i></th><th><i>Course</i></th><th><i>Tee</i></th><th><i>Date</i></th><th><i>Proof</i></th></tr></thead><tbody>
+<tr><td class="n s">-4</td><td class="n t">2750</td><td class="p">T-_-B Gaming</td><td class="c"><a href="../../../leaderboards/mt-sakura/">Mt. Sakura C.C.</a></td><td>Regular</td><td class="d">2024-08-11</td><td><a href="https://www.youtube.com/watch?v=m9oM6T3nJvs">Video</a></td></tr>
+</tbody></table></div>
+
 ## Exact Numbers
 
 <table class="facts"><tr><th>Power</th><td>1.1</td></tr><tr><th>Driver</th><td>253 yards</td></tr><tr><th>Control</th><td>0.9 (lower is straighter)</td></tr><tr><th>Impact</th><td>0.9</td></tr><tr><th>Spin</th><td>1.1</td></tr><tr><th>Curve</th><td>1.0</td></tr><tr><th>Shot shape</th><td>fade</td></tr><tr><th>Rough</th><td>normal</td></tr><tr><th>Sand</th><td>good</td></tr><tr><th>Rain</th><td>normal</td></tr><tr><th>Approach</th><td>normal</td></tr><tr><th>Power shots</th><td>8, or 12 at full loyalty</td></tr></table>
