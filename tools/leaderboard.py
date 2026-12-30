@@ -215,7 +215,8 @@ def status_of(row, video):
     note = re.sub(r"^(\d+)(\w\w) national tournament", lambda m: f'<abbr title="{m[0]}">NT{m[1]}</abbr>', note)
     parts = [x for x in ('<abbr title="Played on an emulator">EMU</abbr>' if row["platform"] == "Emulator" else "", note) if x]
     if video:
-        parts.append(f"{'player' if parts else 'Player'} has {minus(video['score']) if par else video['score']} on video")
+        text = f"{'player' if parts else 'Player'} has {minus(video['score']) if par else video['score']} on video"
+        parts.append(f'<a href="{html.escape(video["link"])}">{text}</a>' if video["link"] else text)
     return ", ".join(parts)
 
 
