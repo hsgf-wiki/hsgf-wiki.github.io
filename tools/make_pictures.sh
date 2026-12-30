@@ -17,6 +17,11 @@ for n in $(seq 1 13); do
 done
 job magick "$walls/crs14.png" -alpha off -resize 640x480! -quality 78 "$out/courses/14.webp"
 job magick "$walls/crs15.png" -alpha off -resize 640x480! -quality 78 "$out/courses/15.webp"
+# The homepage's backgrounds: wallpapers 1 to 15, the ones that aren't courses
+mkdir -p "$out/walls"
+for n in $(seq -w 1 15); do
+  job magick "$walls/$n.png" -alpha off -resize 640x480! -quality 78 "$out/walls/$n.webp"
+done
 
 job magick "$archive/13-info/early builds/early allan.png" -resize 1100x -quality 82 "$out/misc/early-allan.webp"
 job magick "$archive/13-info/early builds/jak 2 outfit.png" -resize 1000x -quality 82 "$out/misc/jak-2-outfit.webp"

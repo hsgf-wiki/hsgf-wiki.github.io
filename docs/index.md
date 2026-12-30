@@ -2,6 +2,9 @@
 hide: [navigation, toc]
 ---
 
+<div class="scenery"></div>
+<script src="assets/scenery.js"></script>
+
 <div class="hero" markdown>
 
 # Hot Shots Golf Fore! Wiki
