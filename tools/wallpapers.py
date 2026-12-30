@@ -30,7 +30,7 @@ TYPOS = [
         ("all the thrills and [excitements]", "excitement")]),
     ("In the Menus", [
         ("A [diginified] golfer famous for his power shots.", "dignified. So much for that"),
-        ("The Tourney Stage was [downed].", "Your Tourney Stage went down. Man down!"),
+        ("The Tourney Stage was [downed].", "Your Tourney Stage went down"),
         ("The love to (name) [becomes deep].", "Your love for (name) grows deeper. You get this from a loyalty password"),
         ("It [became possible to confront] all characters.", "You can now play against all characters. No need for a confrontation"),
         ("Price-reduction sale is [carried out in a store].", "The shop is having a sale. Not just any store, a store"),
