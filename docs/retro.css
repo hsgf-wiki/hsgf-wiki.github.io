@@ -26,7 +26,7 @@ body { background: var(--back) repeating-linear-gradient(135deg, var(--stripe) 0
 .md-tabs__link { display: block; box-sizing: border-box; width: 5.85rem; height: 2.14rem; margin: 0; padding: 0 .7rem 0 .2rem; font: .98rem/2.2rem Signpost, var(--head); text-align: center; white-space: nowrap; opacity: 1; color: var(--sign); background: url(assets/img/misc/sign.webp) center / 100% 100% no-repeat; filter: drop-shadow(0 2px 2px #0009);
   /* Carved into the wood, as on the game's main menu: an amber shadow above, a cream edge below, and no outline. */
   letter-spacing: .021em; word-spacing: .13em; text-shadow: 0 -.03em #a25c05, .02em -.06em #a86a0a, .045em -.085em #b5800f, -.01em .05em #f6ecd8, -.02em .09em #f1e6d2; }
-.md-tabs__link[href$="leaderboards/"], .md-tabs__item--active:nth-child(5) .md-tabs__link { width: 8rem; }
+.md-tabs__item:nth-child(5) .md-tabs__link { width: 8rem; }
 .md-tabs__link:hover, .md-tabs__link:focus { color: var(--sign); filter: brightness(1.12) drop-shadow(0 2px 2px #0009); }
 .md-tabs__item--active .md-tabs__link, .md-tabs__item--active .md-tabs__link:hover { color: var(--sign); filter: brightness(1.08) drop-shadow(0 0 1px #ffd23d) drop-shadow(0 0 1px #ffd23d) drop-shadow(0 0 4px #ffc83d); }
 .md-tabs__item:nth-child(9n+1) { --sign: #b60a09; } .md-tabs__item:nth-child(9n+2) { --sign: #04640c; } .md-tabs__item:nth-child(9n+3) { --sign: #2f38d8; } .md-tabs__item:nth-child(9n+4) { --sign: #005f7d; } .md-tabs__item:nth-child(9n+5) { --sign: #7a5200; } .md-tabs__item:nth-child(9n+6) { --sign: #6f22a4; } .md-tabs__item:nth-child(9n+7) { --sign: #c20050; } .md-tabs__item:nth-child(9n+8) { --sign: #983c00; } .md-tabs__item:nth-child(9n+9) { --sign: #343c54; }

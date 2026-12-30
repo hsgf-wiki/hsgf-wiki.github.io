@@ -221,6 +221,12 @@ def totals():
             f'<th class="s"><i>Total</i></th><th></th></tr></thead><tbody>{lines}</tbody></table></div>')
 
 
+def total(boards, mode):
+    """A player's best scores added up, if they have one on all 24 boards"""
+    scores = [b[4]["score"] for b in boards if b[2] == mode and b[0] in list(COURSES)[:12]]
+    return sum(scores) if len(scores) == 24 else None
+
+
 def player_pages(rows, found, has_page):
     about = {name: (text, links) for name, text, links in read("players.csv")[1:]}
     out, listed = {}, []
@@ -228,15 +234,13 @@ def player_pages(rows, found, has_page):
         firsts, tens = sum(b[3] == 1 for b in boards), sum(b[3] <= 10 for b in boards)
         faces = collections.Counter(b[4]["character"] for b in boards if b[4]["character"])
         face = faces.most_common(1)[0][0] if faces else ""
-        listed.append((-firsts, -tens, -len(boards), min(b[3] for b in boards), player, face))
+        sums = [total(boards, mode) for mode in ("", "Advanced")]
+        listed.append((-firsts, -tens, -len(boards), min(b[3] for b in boards), player, face, sums))
         if player not in has_page:
             continue
         text, links = about.get(player, ("", ""))
         facts = [("Boards", len(boards)), ("Best place", min(b[3] for b in boards)), ("First places", firsts), ("Top 10s", tens)]
-        for mode, label in (("", "Total"), ("Advanced", "Advanced total")):
-            scores = [b[4]["score"] for b in boards if b[2] == mode and b[0] in list(COURSES)[:12]]
-            if len(scores) == 24:
-                facts.append((label, minus(sum(scores))))
+        facts += [(label, minus(value)) for label, value in zip(("Total", "Advanced total"), sums) if value is not None]
         parts = [f"# {html.escape(player)}", '<div class="player">' + head(face, "../../../") + "<div>" + (f"<p>{html.escape(text)}</p>" if text else "")
                  + '<dl>' + "".join(f"<div><dt>{a}</dt><dd>{b}</dd></div>" for a, b in facts) + "</dl></div></div>"]
         if links:
@@ -257,11 +261,11 @@ def player_pages(rows, found, has_page):
             parts.append("\n".join([*lines, "</tbody></table></div>"]))
         parts.append("[All players](index.md). [How to read the boards](../index.md#how-to-read-them).")
         out[f"players/{address(player)}.md"] = "\n\n".join(parts) + "\n"
-    lines = ['<div class="ranking"><p class="bar"><strong>Players</strong></p>\n<table><thead><tr><th class="p"><i>Player</i></th><th></th><th><i>1st Places</i></th><th><i>Top 10s</i></th>'
-             "<th><i>Boards</i></th><th><i>Best Place</i></th></tr></thead><tbody>"]
-    for firsts, tens, boards, best, player, face in sorted(listed):
-        lines.append(f'<tr><td class="p">{named(player, has_page, "")}</td><td class="h">{head(face, "../../../")}</td><td class="n k">{-firsts}</td><td class="n k">{-tens}</td><td class="n k">{-boards}</td><td class="n k">{best}</td></tr>')
-    out["players/index.md"] = (f"# Players\n\nAll {len(listed)} players on the [Leaderboards](../index.md), sorted by first places, then top 10s. Players on {PAGE} boards or more have their own page.\n\n"
+    lines = ['<div class="ranking"><p class="bar"><strong>Players</strong></p>\n<table><thead><tr><th class="p"><i>Player</i></th><th></th><th><i>1sts</i></th><th><i>Top&nbsp;10s</i></th>'
+             "<th><i>Boards</i></th><th><i>Best</i></th><th><i>Total</i></th><th><i>Advanced</i></th></tr></thead><tbody>"]
+    for firsts, tens, boards, best, player, face, sums in sorted(listed):
+        lines.append(f'<tr><td class="p">{named(player, has_page, "")}</td><td class="h">{head(face, "../../../")}</td><td class="n k">{-firsts}</td><td class="n k">{-tens}</td><td class="n k">{-boards}</td><td class="n k">{best}</td>' + "".join(f'<td class="n k">{"" if x is None else minus(x)}</td>' for x in sums) + "</tr>")
+    out["players/index.md"] = (f"# Players\n\nAll {len(listed)} players on the [Leaderboards](../index.md), sorted by first places, then top 10s. Players on {PAGE} boards or more have their own page. **Best** is a player's best place on any board. **Total** and **Advanced** add up a player's best scores on all 12 courses from both tees, for players who have all 24.\n\n"
                                + "\n".join([*lines, "</tbody></table></div>"]).replace('href="players/', 'href="') + "\n")
     return out
 
