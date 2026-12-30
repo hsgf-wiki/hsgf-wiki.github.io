@@ -10,7 +10,7 @@ hide: [toc]
 
 ## Best Rounds
 
-All rounds on the [Leaderboards](../../leaderboards/index.md) that we know were played with Ratchet.
+The best 10 of 20 rounds on the [Leaderboards](../../leaderboards/index.md) that we know were played with Ratchet.
 
 <div class="ranking golfer"><p class="bar"><strong>Ratchet</strong></p>
 <table><thead><tr><th class="s"><i>Score</i></th><th class="t"><i>Points</i></th><th class="p"><i>Player</i></th><th><i>Course</i></th><th><i>Tee</i></th><th><i>Date</i></th><th><i>Proof</i></th></tr></thead><tbody>
@@ -23,7 +23,7 @@ All rounds on the [Leaderboards](../../leaderboards/index.md) that we know were 
 <tr><td class="n s">-18</td><td class="n t">4510</td><td class="p"><a href="../../../leaderboards/players/crickurz-d/">CrickURZ=D</a></td><td class="c"><a href="../../../leaderboards/aloha-beach-resort/">Aloha Beach Resort</a></td><td>Regular</td><td class="d">2026-09-16</td><td><a href="../../../assets/img/proof/crickurz-d-aloha-beach-front.webp" target="_blank">Scorecard</a></td></tr>
 <tr><td class="n s">-18</td><td class="n t">4430</td><td class="p">elijah_blue</td><td class="c"><a href="../../../leaderboards/silk-road-classic/">Silk Road Classic</a></td><td>Back</td><td class="d">2024-04-02</td><td><a href="../../../assets/img/proof/elijah-blue-silk-road-back.webp" target="_blank">Scorecard</a></td></tr>
 <tr><td class="n s">-18</td><td class="n t">4310</td><td class="p"><a href="../../../leaderboards/players/gnorxon/">Gnorxon</a></td><td class="c"><a href="../../../leaderboards/blue-lagoon/">Blue Lagoon C.C.</a></td><td>Regular</td><td class="d">2026-12-10</td><td><a href="../../../assets/img/proof/gnorxon-blue-lagoon-front.webp" target="_blank">Scorecard</a></td></tr>
-<tr><td class="n s">-14</td><td class="n t">3800</td><td class="p"><a href="../../../leaderboards/players/gnorxon/">Gnorxon</a></td><td class="c"><a href="../../../leaderboards/wild-green/">Wild Green C.C.</a></td><td>Regular</td><td class="d">2026-12-18</td><td><a href="../../../assets/img/proof/gnorxon-wild-green-front.webp" target="_blank">Scorecard</a></td></tr>
+<tr><td class="n s">-15</td><td class="n t"></td><td class="p"><a href="../../../leaderboards/players/ogbeturtle/">OGBeturtle</a></td><td class="c"><a href="../../../leaderboards/mt-sakura/">Mt. Sakura C.C.</a></td><td>Regular</td><td class="d">2020-05-03</td><td><a href="https://www.youtube.com/watch?v=NZF9O1ul968&amp;t=10s">Video</a></td></tr>
 </tbody></table></div>
 
 ## Exact Numbers

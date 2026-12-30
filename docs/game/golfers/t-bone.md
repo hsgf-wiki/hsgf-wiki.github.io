@@ -10,7 +10,7 @@ hide: [toc]
 
 ## Best Rounds
 
-The best 10 of 12 rounds on the [Leaderboards](../../leaderboards/index.md) that we know were played with T-Bone.
+The best 10 of 14 rounds on the [Leaderboards](../../leaderboards/index.md) that we know were played with T-Bone.
 
 <div class="ranking golfer"><p class="bar"><strong>T-Bone</strong></p>
 <table><thead><tr><th class="s"><i>Score</i></th><th class="t"><i>Points</i></th><th class="p"><i>Player</i></th><th><i>Course</i></th><th><i>Tee</i></th><th><i>Date</i></th><th><i>Proof</i></th></tr></thead><tbody>
@@ -20,10 +20,10 @@ The best 10 of 12 rounds on the [Leaderboards](../../leaderboards/index.md) that
 <tr><td class="n s">-22</td><td class="n t"></td><td class="p"><a href="../../../leaderboards/players/jigglykong/">Jigglykong</a></td><td class="c"><a href="../../../leaderboards/mt-sakura/">Mt. Sakura C.C.</a></td><td>Regular</td><td class="d">2024-04-16</td><td><a href="../../../assets/img/proof/jigglykong-mt-sakura-front.webp" target="_blank">Scorecard</a></td></tr>
 <tr><td class="n s">-22</td><td class="n t"></td><td class="p"><a href="../../../leaderboards/players/jigglykong/">Jigglykong</a></td><td class="c"><a href="../../../leaderboards/western-valley/">Western Valley C.C.</a></td><td>Regular</td><td class="d">2024-04-20</td><td><a href="../../../assets/img/proof/jigglykong-western-valley-front.webp" target="_blank">Scorecard</a></td></tr>
 <tr><td class="n s">-21</td><td class="n t">5067</td><td class="p"><a href="../../../leaderboards/players/team-latinite/">Team Latinite</a></td><td class="c"><a href="../../../leaderboards/united-forest/">United Forest G.C.</a></td><td>Regular</td><td class="d">2019-10-27</td><td><a href="../../../assets/img/proof/team-latinite-united-forest-front.webp" target="_blank">Scorecard</a></td></tr>
+<tr><td class="n s">-20</td><td class="n t">4760</td><td class="p"><a href="../../../leaderboards/players/potty/">Potty</a></td><td class="c"><a href="../../../leaderboards/western-valley/">Western Valley C.C.</a></td><td>Regular</td><td class="d">2022-07-10</td><td><a href="https://www.youtube.com/watch?v=Zh5kyevc1Xo&amp;t=1120s">Video</a></td></tr>
 <tr><td class="n s">-20</td><td class="n t">4750</td><td class="p"><a href="../../../leaderboards/players/team-latinite/">Team Latinite</a></td><td class="c"><a href="../../../leaderboards/kawana-hotel/">Kawana Hotel G.C.</a></td><td>Regular, Advanced</td><td class="d">2014-07-15</td><td><a href="https://www.youtube.com/watch?v=FRvevPDgk5o">Video</a></td></tr>
 <tr><td class="n s">-20</td><td class="n t">4530</td><td class="p">Samiversal</td><td class="c"><a href="../../../leaderboards/silk-road-classic/">Silk Road Classic</a></td><td>Regular</td><td class="d">2025-02-04</td><td><a href="../../../assets/img/proof/samiversal-silk-road-front.webp" target="_blank">Scorecard</a></td></tr>
 <tr><td class="n s">-19</td><td class="n t">4704</td><td class="p"><a href="../../../leaderboards/players/jonanaman/">Jonanaman</a></td><td class="c"><a href="../../../leaderboards/bagpipe-classic/">Bagpipe Classic</a></td><td>Regular</td><td class="d">2025-03-21</td><td><a href="../../../assets/img/proof/jonanaman-bagpipe-front.webp" target="_blank">Scorecard</a></td></tr>
-<tr><td class="n s">-19</td><td class="n t">4576</td><td class="p"><a href="../../../leaderboards/players/gnorxon/">Gnorxon</a></td><td class="c"><a href="../../../leaderboards/kawana-hotel/">Kawana Hotel G.C.</a></td><td>Regular</td><td class="d">2026-11-18</td><td><a href="../../../assets/img/proof/gnorxon-kawana-hotel-front.webp" target="_blank">Scorecard</a></td></tr>
 </tbody></table></div>
 
 ## Exact Numbers

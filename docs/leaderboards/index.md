@@ -25,7 +25,7 @@ The best scores on every course, from both tees. They come from speedrun.com, So
 | --- | --- |
 | Video | A full round you can watch. Most were checked by the moderators of [speedrun.com](https://www.speedrun.com/hot_shots_golf_fore), and the rest by us. The score, points and character are what the video shows. |
 | Scorecard | A picture of the scorecard, posted by the player on X or in the speedrunning Discord. We keep a copy of the ones from Discord, because only members can open them there. |
-| Record screen | The game's own list of a player's best scores, in a picture or at the end of a video |
+| Record screen | The game's own best score for a player, from its list of records or the screen before each hole, in a picture or a video |
 | Sony's ranking | A page from Sony's site, saved by the Internet Archive. Players sent in a code from the game, not a picture. |
 | 40UP | Text on a [Japanese players' site](../history/national-tournaments.md#how-to-read-40up). Sony's page for that tournament wasn't saved. |
 | Hiro's leaderboard | A number on [Hiro's page](https://hiro-games.digick.jp/mingol/mg4_Record.htm), where players send in their record screens. It has all 24 boards, and it doesn't say when a score was made. |
