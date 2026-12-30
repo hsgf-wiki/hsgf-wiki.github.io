@@ -122,7 +122,7 @@ document$.subscribe(() => document.querySelectorAll(".ranking:not(.picker) .md-t
   if (wrap.dataset.rail) return;
   wrap.dataset.rail = "1";
   const table = wrap.querySelector("table"), body = table.tBodies[0];
-  while (body.rows.length < 7) {
+  while (body.rows.length < 7 && !wrap.closest(".history")) {
     const blank = body.rows[0].cloneNode(true);
     [...blank.cells].forEach((cell) => cell.replaceChildren());
     blank.setAttribute("aria-hidden", "true");
@@ -177,4 +177,57 @@ document$.subscribe(() => document.querySelectorAll(".ranking:not(.picker) .md-t
   const watch = new ResizeObserver(fit);
   watch.observe(wrap);
   watch.observe(table);
+}));
+
+// The Leaderboards: a name that's too long for one line gets smaller until it fits.
+document$.subscribe(() => document.querySelectorAll(".ranking:not(.picker) table").forEach((table) => {
+  if (table.dataset.names) return;
+  table.dataset.names = "1";
+  const names = [...table.querySelectorAll("tbody td.p")].filter((cell) => cell.textContent.trim()).map((cell) => {
+    const span = document.createElement("span");
+    span.append(...cell.childNodes);
+    cell.append(span);
+    return [cell, span];
+  });
+  let last = 0;
+  const fit = (again) => {
+    const width = names[0]?.[0].clientWidth;
+    if (!width || (!again && width === last)) return;
+    last = width;
+    names.forEach(([, span]) => { span.style.fontSize = ""; });
+    const style = getComputedStyle(names[0][0]);
+    const room = width - parseFloat(style.paddingLeft) - parseFloat(style.paddingRight), sizes = names.map(() => parseFloat(style.fontSize));
+    // Letters don't shrink evenly, so some need a second or third go.
+    for (let go = 0; go < 3; go++) {
+      const wide = names.map(([, span]) => span.offsetWidth);
+      names.forEach(([, span], i) => { if (wide[i] > room) span.style.fontSize = `${sizes[i] = Math.floor((sizes[i] * (room - 1) * 20) / wide[i]) / 20}px`; });
+    }
+  };
+  new ResizeObserver(() => fit()).observe(table);
+  document.fonts.ready.then(() => fit(true));
+}));
+
+// The Players page: a search box that takes Japanese names or their readings.
+document$.subscribe(() => document.querySelectorAll(".ranking[data-search]").forEach((board) => {
+  if (board.dataset.ready) return;
+  board.dataset.ready = "1";
+  const plain = (s) => s.normalize("NFKC").toLowerCase();
+  const rows = [...board.querySelectorAll("tbody tr")].map((row) => [row, plain(row.cells[0].textContent)]);
+  const bar = document.createElement("div"), box = document.createElement("input"), count = document.createElement("span");
+  bar.className = "table-search players";
+  box.type = "search";
+  box.placeholder = "Search players";
+  box.setAttribute("aria-label", "Search players");
+  count.setAttribute("role", "status");
+  const show = () => {
+    const words = plain(box.value).split(/\s+/).filter(Boolean);
+    let shown = 0;
+    rows.forEach(([row, name]) => { shown += !(row.hidden = !words.every((word) => name.includes(word))); });
+    count.textContent = `${shown} of ${rows.length} players`;
+    board.querySelector(".md-typeset__scrollwrap").scrollTop = 0;
+  };
+  box.addEventListener("input", show);
+  bar.append(box, count);
+  board.before(bar);
+  show();
 }));

@@ -4,6 +4,8 @@ hide: [toc]
 
 # Day Dream G.C.
 
+<div class="scenery" style="background-image:url(../../../assets/img/courses/07.webp)"></div>
+
 <div class="course-top"><img src="../../../assets/img/courses/07.webp" alt="Day Dream G.C." loading="lazy"><table class="facts"><tr><th>Holes</th><td>18</td></tr><tr><th>Par</th><td>72</td></tr><tr><th>Regular tees</th><td>6,917 yards</td></tr><tr><th>Back tees</th><td>7,181 yards</td></tr><tr><th>How to get it</th><td>Pass the World Star Stage Trial, or play 10 rounds on United Forest to put it in the shop.</td></tr><tr><th><a href="../../../guides/wind-guide/">Wind</a>, m/s (average)</th><td>Spring 3-9 (5.5), summer 3-9 (5.5), fall 3-9 (5.5), winter 3-9 (5.7)</td></tr><tr><th>In Japan</th><td>Wonderland C.C. <span lang="ja">(ワンダーランドＣ．Ｃ．)</span></td></tr><tr><th>Versions</th><td>Also Wonderland in the American alpha, beta and demo. Japan's picture has the Statue of Liberty</td></tr></table></div>
 
 ## Holes

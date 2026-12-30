@@ -4,6 +4,8 @@ hide: [toc]
 
 # Mini Golf 2
 
+<div class="scenery" style="background-image:url(../../../assets/img/courses/15.webp)"></div>
+
 <div class="course-top"><img src="../../../assets/img/courses/15.webp" alt="Mini Golf 2" loading="lazy"><table class="facts"><tr><th>Holes</th><td>9</td></tr><tr><th>Par</th><td>27</td></tr><tr><th>How to get it</th><td>Score 120 or more points in one round of minigolf.</td></tr><tr><th>In Japan</th><td>Putt Golf Advanced <span lang="ja">(パットゴルフ上級)</span></td></tr></table></div>
 
 ## Holes

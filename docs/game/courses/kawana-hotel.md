@@ -4,6 +4,8 @@ hide: [toc]
 
 # Kawana Hotel G.C.
 
+<div class="scenery" style="background-image:url(../../../assets/img/courses/12.webp)"></div>
+
 <div class="course-top"><img src="../../../assets/img/courses/12.webp" alt="Kawana Hotel G.C." loading="lazy"><table class="facts"><tr><th>Holes</th><td>18</td></tr><tr><th>Par</th><td>71</td></tr><tr><th>Regular tees</th><td>5,907 yards</td></tr><tr><th>Back tees</th><td>6,409 yards</td></tr><tr><th>How to get it</th><td>Play 10 rounds on any course. Training and multiplayer don't count.</td></tr><tr><th><a href="../../../guides/wind-guide/">Wind</a>, m/s (average)</th><td>Spring 0-7 (3.4), summer 0-7 (3.4), fall 0-7 (3.4), winter 0-8 (4.4)</td></tr></table></div>
 
 ## Holes

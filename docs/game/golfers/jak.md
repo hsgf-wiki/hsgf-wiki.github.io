@@ -10,14 +10,14 @@ hide: [toc]
 
 ## Best Rounds
 
-The best 10 of 30 rounds on the [Leaderboards](../../leaderboards/index.md) that we know were played with Jak.
+The best 10 of 29 rounds on the [Leaderboards](../../leaderboards/index.md) that we know were played with Jak.
 
 <div class="ranking golfer"><p class="bar"><strong>Jak</strong></p>
 <table><thead><tr><th class="s"><i>Score</i></th><th class="t"><i>Points</i></th><th class="p"><i>Player</i></th><th><i>Course</i></th><th><i>Tee</i></th><th><i>Date</i></th><th><i>Proof</i></th></tr></thead><tbody>
 <tr><td class="n s">-25</td><td class="n t">5692</td><td class="p"><a href="../../../leaderboards/players/nawidnation/">NawidNation</a></td><td class="c"><a href="../../../leaderboards/western-valley/">Western Valley C.C.</a></td><td>Regular</td><td class="d">2024-04-11</td><td><a href="https://www.youtube.com/watch?v=KWbNNgCEwWs">Video</a></td></tr>
 <tr><td class="n s">-25</td><td class="n t">5683</td><td class="p"><a href="../../../leaderboards/players/nawidnation/">NawidNation</a></td><td class="c"><a href="../../../leaderboards/wild-green/">Wild Green C.C.</a></td><td>Regular</td><td class="d">2024-04-20</td><td><a href="https://www.youtube.com/watch?v=Rwt6J0HdN9c">Video</a></td></tr>
 <tr><td class="n s">-25</td><td class="n t">5529</td><td class="p"><a href="../../../leaderboards/players/nawidnation/">NawidNation</a></td><td class="c"><a href="../../../leaderboards/northern-fox/">Northern Fox C.C.</a></td><td>Regular</td><td class="d">2024-03-29</td><td><a href="https://youtu.be/S8tcd2N1urA">Video</a></td></tr>
-<tr><td class="n s">-24</td><td class="n t">5720</td><td class="p"><a href="../../../leaderboards/players/nawidnation/">NawidNation</a></td><td class="c"><a href="../../../leaderboards/mt-sakura/">Mt. Sakura C.C.</a></td><td>Regular, Advanced</td><td class="d">2019-10</td><td><a href="https://youtu.be/FYRKXNEicms">Video</a></td></tr>
+<tr><td class="n s">-24</td><td class="n t">5720</td><td class="p"><a href="../../../leaderboards/players/nawidnation/">NawidNation</a></td><td class="c"><a href="../../../leaderboards/mt-sakura/">Mt. Sakura C.C.</a></td><td>Regular, Advanced</td><td class="d">2019-10-10</td><td><a href="https://youtu.be/FYRKXNEicms">Video</a></td></tr>
 <tr><td class="n s">-24</td><td class="n t">5533</td><td class="p"><a href="../../../leaderboards/players/nawidnation/">NawidNation</a></td><td class="c"><a href="../../../leaderboards/bagpipe-classic/">Bagpipe Classic</a></td><td>Regular</td><td class="d">2023-09-28</td><td><a href="https://www.youtube.com/watch?v=YdN6MKc_uOs">Video</a></td></tr>
 <tr><td class="n s">-24</td><td class="n t">5455</td><td class="p"><a href="../../../leaderboards/players/nawidnation/">NawidNation</a></td><td class="c"><a href="../../../leaderboards/blue-lagoon/">Blue Lagoon C.C.</a></td><td>Regular</td><td class="d">2024-04-01</td><td><a href="https://youtu.be/1dLEGuvs138">Video</a></td></tr>
 <tr><td class="n s">-24</td><td class="n t">5443</td><td class="p"><a href="../../../leaderboards/players/potty/">Potty</a></td><td class="c"><a href="../../../leaderboards/mt-sakura/">Mt. Sakura C.C.</a></td><td>Regular</td><td class="d">2024-09-06</td><td><a href="../../../assets/img/proof/potty-mt-sakura-front.webp" target="_blank">Scorecard</a></td></tr>

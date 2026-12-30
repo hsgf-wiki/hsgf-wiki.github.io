@@ -10,9 +10,10 @@ walls=$archive/02-images/menu/bmp/wall
 art="$archive/15-history/box art and ads"
 job() { while [ "$(jobs -rp | wc -l)" -ge 6 ]; do wait -n; done; "$@" & }
 
-# Course paintings: wallpapers 16 to 28 are courses 1 to 13. Minigolf has no painting, so use its photos.
+# Course paintings: wallpapers 16 to 28 are courses 1 to 13, but 22 is Wild Green (8) and 23 is Day Dream (7). Minigolf has no painting, so use its photos.
 for n in $(seq 1 13); do
-  job magick "$walls/$((n + 15)).png" -alpha off -resize 640x480! -quality 78 "$out/courses/$(printf %02d "$n").webp"
+  wall=$((n + 15)); case $n in 7) wall=23 ;; 8) wall=22 ;; esac
+  job magick "$walls/$wall.png" -alpha off -resize 640x480! -quality 78 "$out/courses/$(printf %02d "$n").webp"
 done
 job magick "$walls/crs14.png" -alpha off -resize 640x480! -quality 78 "$out/courses/14.webp"
 job magick "$walls/crs15.png" -alpha off -resize 640x480! -quality 78 "$out/courses/15.webp"

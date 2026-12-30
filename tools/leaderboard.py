@@ -4,6 +4,8 @@ Usage: python tools/leaderboard.py [--fetch]
 
 --fetch first downloads the current speedrun.com boards into data/speedrun-boards.csv.
 Scores from anywhere else go in data/leaderboard.csv by hand, and Big Cup rounds in data/big-cup.csv. A link like proof/name.webp is a picture in docs/assets/img/proof/. Each player is listed once per board, with their best score.
+A Japanese name needs its reading in data/name-readings.csv, unless it already has one in brackets.
+A date like "by 2025-03-02" means the score was made on that day or earlier.
 Speedrun.com doesn't list points, characters or Advanced Mode: what its videos show goes in data/run-details.csv.
 """
 import collections
@@ -39,14 +41,14 @@ COURSES = {
 MINIGOLF = {"Mini Golf 1": "9kv1q63k", "Mini Golf 2": "9d8zoewd"}
 # Best proof first. It decides which score is shown when a player has the same score and points twice.
 PROOF = ["Video", "Scorecard", "Record screen", "Sony's ranking", "40UP", "Hiro's leaderboard"]
-SAME = {"K": "K_", "puni_9140": "ぷに (puni_9140)", "ぷに (Puni)": "ぷに (puni_9140)"}   # one player under two names
+SAME = {"K": "K_", "puni_9140": "ぷに (puni_9140)", "ぷに (Puni)": "ぷに (puni_9140)", "鴉（カラス）": "鴉(カラス) (Karasu)", "ベアー": "ベア― (Bear)"}   # one player under two names (all of ベアー's best tournament scores are on Hiro's page as ベア―)
 # The order of the pictures in assets/img/misc/heads.webp: Minna no Golf 4's golfers, then the American game's
 HEADS = ("Aya Kazuma Purin Musashi Sakura Garuda Bronson Doggie Marion Falcon Nina Z Suzuki Hitomi Sylvia Leila Cougar Vader Nanako Gonzou Shark Gloria Rin Rose "
          "Phoebe Mike Emma Sam Misaki Brad Chaos Regis Maya - Renee - Mel Allan Tiffany Kamala Toni T-Bone Lin Louise Zeus Hubert Ratchet Jak").split()
 # The icons players picked for Hiro's leaderboard
 ICONS = {"HY3": "Vader", "ラセツ (Rasetsu)": "Leila", "うえさん (Uesan)": "Rose", "あい (Ai)": "Gloria", "K_": "Rose", "ぷに (puni_9140)": "Aya", "あおずきん (Aozukin)": "Sakura",
          "ゆき (Yuki)": "Sylvia", "RYO": "Rose", "アマデウス (Amadeus)": "Z", "ひろうち９２ｔ (Hiro)": "Purin", "むーち (Muuchi)": "Sakura", "もっぴー (Moppii)": "Gloria",
-         "しゅんY12 (Shun Y12)": "Cougar", "紅蓮": "Falcon", "ナカケンカイザー (Nakaken Kaiser)": "Rose"}
+         "しゅんY12 (Shun Y12)": "Cougar", "紅蓮 (Guren)": "Falcon", "ナカケンカイザー (Nakaken Kaiser)": "Rose"}
 
 
 def board(url):
@@ -82,6 +84,20 @@ def read(name):
         return list(csv.reader(file))
 
 
+READINGS = dict(read("name-readings.csv")[1:])
+
+
+def full_name(name):
+    """The name the player uses, with its reading in brackets if it's Japanese"""
+    if name in SAME:
+        return SAME[name]
+    if re.search(r"\([^)]*[A-Za-z0-9]", name) or not re.search("[\u3040-\u309a\u30a1-\u30fa\u3400-\u9fff]", name):
+        return name
+    if name not in READINGS:
+        raise SystemExit(f"{name} needs a reading in data/name-readings.csv")
+    return f"{name} ({READINGS[name]})"
+
+
 def load(paths=tuple(FILES[x] for x in ("speedrun", "other"))):
     rows = []
     for path in paths:
@@ -98,7 +114,7 @@ def load(paths=tuple(FILES[x] for x in ("speedrun", "other"))):
             raise SystemExit(f"unknown proof: {row}")
         if row["proof"] in ("Sony's ranking", "40UP", "Hiro's leaderboard"):   # These only have console scores
             row["platform"] = "Console"
-        row["player"] = SAME.get(row["player"], row["player"])
+        row["player"] = full_name(row["player"])
         for key, value in zip(("points", "character", "mode"), details.get(row["link"], ())):
             row[key] = row[key] or value
         if details.get(row["link"], ("",))[-1]:   # the video shows another score than speedrun.com
@@ -203,6 +219,46 @@ def status_of(row, video):
     return ", ".join(parts)
 
 
+def day(row):
+    """The date, or the month after "by" if we only know the score is from then or earlier"""
+    date = row["date"]
+    return f'<abbr title="Made on or before {date[3:]}">{date[:10]}</abbr>' if date.startswith("by ") else date
+
+
+def records(rows, course, tee, mode=""):
+    """Every dated score that beat all the earlier ones, newest first. A month counts as its last day."""
+    up = -1 if course in MINIGOLF else 1
+    when = lambda r: (r["date"].removeprefix("by ") + "-99-99")[:10]
+    best, out = None, []
+    for row in sorted((r for r in rows if (r["course"], r["tee"], r["mode"]) == (course, tee, mode) and r["date"]),
+                      key=lambda r: (when(r), up * r["score"], -int(r["points"] or 0), r["date"].startswith("by "), PROOF.index(r["proof"]))):
+        if best is None or up * row["score"] < best:
+            best = up * row["score"]
+            out.append(row)
+    return out[::-1]
+
+
+def history(rows, course, tee, mode="", has_page=()):
+    """The records of one board as HTML"""
+    par = course in COURSES
+    lines = [f'<tr><td class="d">{day(r)}</td><td class="p">{named(r["player"], has_page)}</td>' + (f'<td class="n s">{minus(r["score"])}</td>' if par else "")
+             + f'<td class="n t">{r["points"] if par else r["score"]}</td><td class="h">{head(r["character"])}</td><td class="u">{status_of(r, None)}</td><td>{proof_of(r)}</td></tr>' for r in records(rows, course, tee, mode)]
+    title = f"{TEE_NAMES[tee]}{', Advanced Mode' if mode else ''}" if tee else course
+    return (f'<div class="ranking history"><p class="bar"><strong>{title}</strong></p>\n<table><thead><tr><th><i>Date</i></th><th class="p"><i class="art">Player</i></th>' + ('<th class="s"><i class="art">Score</i></th>' if par else "")
+            + '<th class="t"><i class="art">Points</i></th><th></th><th class="u"><i class="art">Status</i></th><th><i>Proof</i></th></tr></thead><tbody>\n' + "\n".join(lines) + "\n</tbody></table></div>")
+
+
+HISTORY = "## Record History\n\nEach score that beat every earlier one we have a date for, newest first. Many old scores were never saved, so there may have been others in between.\n\n"
+
+
+def side(*links):
+    """Links under the page's name in the side menu (overrides/partials/toc.html)"""
+    return "---\nside:\n" + "".join(f"  - {{title: {title}, url: {url}}}\n" for title, url in links) + "---\n\n"
+
+
+BOARD_HELP = ("How to read the boards", '"leaderboards/#how-to-read-them"')
+
+
 def table(rows, course, tee, mode="", has_page=(), label=""):
     """One board as HTML, laid out like the game's online ranking screen."""
     par = course in COURSES
@@ -215,15 +271,14 @@ def table(rows, course, tee, mode="", has_page=(), label=""):
     for place, row, video in ranking(rows, course, tee, mode):
         score = f'<td class="n s">{minus(row["score"])}</td>' if par else ""
         out.append(f'<tr><td class="n">{place}</td><td class="p">{named(row["player"], has_page)}</td>{score}<td class="n t">{row["points"] if par else row["score"]}</td>'
-                   f'<td class="h">{head(row["character"])}</td><td class="u">{status_of(row, video)}</td><td class="d">{row["date"]}</td>'
+                   f'<td class="h">{head(row["character"])}</td><td class="u">{status_of(row, video)}</td><td class="d">{day(row)}</td>'
                    f'<td>{proof_of(row)}</td></tr>')
     return "\n".join([*out, "</tbody></table></div>"])
 
 
 def totals():
     """Hiro's leaderboard on June 14, 2026: https://hiro-games.digick.jp/mingol/mg4_Record_260614.htm"""
-    names = {"K": "K_", "ぷに (Puni)": "ぷに (puni_9140)"}
-    lines = "".join(f'<tr><td class="n">{place}</td><td class="p">{html.escape(name)}</td><td class="n s">{total}</td><td class="h">{head(ICONS.get(names.get(name, name), ""))}</td></tr>'
+    lines = "".join(f'<tr><td class="n">{place}</td><td class="p">{html.escape(full_name(name))}</td><td class="n s">{total}</td><td class="h">{head(ICONS.get(full_name(name), ""), "../")}</td></tr>'
                     for place, name, total in read("hiro-totals.csv")[1:])
     return ('<div class="ranking"><p class="bar"><strong>Hiro\'s Leaderboard</strong><b>June 14, 2026</b></p>\n<table><thead><tr><th></th><th class="p"><i class="art">Player</i></th>'
             f'<th class="s"><i>Total</i></th><th></th></tr></thead><tbody>{lines}</tbody></table></div>')
@@ -275,14 +330,14 @@ def player_pages(rows, found, has_page):
                 link = f"{COURSES[course][2]}/" if par else "mini-golf/"
                 lines.append(f'<tr><td class="n">{place}</td><td class="c"><a href="../../{link}">{COURSES[course][3] if par else course}</a></td><td>{TEE_NAMES.get(tee, "").replace(" Tee", "")}</td>'
                              f'<td class="n s">{minus(row["score"]) if par else ""}</td><td class="n t">{row["points"] if par else row["score"]}</td><td class="h">{head(row["character"], "../../../")}</td>'
-                             f'<td class="u">{status_of(row, video)}</td><td class="d">{row["date"]}</td><td>{proof_of(row, "../../../")}</td></tr>')
+                             f'<td class="u">{status_of(row, video)}</td><td class="d">{day(row)}</td><td>{proof_of(row, "../../../")}</td></tr>')
             parts.append("\n".join([*lines, "</tbody></table></div>"]))
         parts.append("[All players](index.md). [How to read the boards](../index.md#how-to-read-them).")
         out[f"players/{address(player)}.md"] = "\n\n".join(parts) + "\n"
-    lines = ['<div class="ranking"><p class="bar"><strong>Players</strong></p>\n<table><thead><tr><th class="p"><i class="art">Player</i></th><th></th><th><i>1sts</i></th><th><i>Top&nbsp;10s</i></th>'
+    lines = ['<div class="ranking" data-search="players"><p class="bar"><strong>Players</strong></p>\n<table><thead><tr><th class="p"><i class="art">Player</i></th><th></th><th><i>1sts</i></th><th><i>Top&nbsp;10s</i></th>'
              "<th><i>Boards</i></th><th><i>Best</i></th><th><i>Total</i></th><th><i>Advanced</i></th></tr></thead><tbody>"]
     for firsts, tens, boards, best, player, face, sums in sorted(listed):
-        lines.append(f'<tr><td class="p">{named(player, has_page, "")}</td><td class="h">{head(face, "../../../")}</td><td class="n k">{-firsts}</td><td class="n k">{-tens}</td><td class="n k">{-boards}</td><td class="n k">{best}</td>' + "".join(f'<td class="n k">{"" if x is None else minus(x)}</td>' for x in sums) + "</tr>")
+        lines.append(f'<tr><td class="p">{named(player, has_page, "")}</td><td class="h">{head(face, "../../")}</td><td class="n k">{-firsts}</td><td class="n k">{-tens}</td><td class="n k">{-boards}</td><td class="n k">{best}</td>' + "".join(f'<td class="n k">{"" if x is None else minus(x)}</td>' for x in sums) + "</tr>")
     out["players/index.md"] = (f"# Players\n\nAll {len(listed)} players on the [Leaderboards](../index.md), sorted by first places, then top 10s. Players on {PAGE} boards or more have their own page. **Best** is a player's best place on any board. **Total** and **Advanced** add up a player's best scores on all 12 courses from both tees, for players who have all 24.\n\n"
                                + "\n".join([*lines, "</tbody></table></div>"]).replace('href="players/', 'href="') + "\n")
     return out
@@ -331,16 +386,43 @@ def pages(rows):
         tabs = [tab(TEE_NAMES[tee], table(rows, course, tee, "", has_page)) for tee in TEES]
         if any(r["course"] == course and r["mode"] for r in rows):
             tabs.append(tab("Advanced Mode", *(table(rows, course, tee, "Advanced", has_page) for tee in TEES if ranking(rows, course, tee, "Advanced"))))
-        out[f"{link}.md"] = (f"# {name} {{: .on-board }}\n\nPar {par}{' for 9 holes' if par == 27 else ''}. {f'In Japan: <span lang="ja">{JAPAN[course]}</span>. ' if course in JAPAN else ''}[About this course](../game/courses/{link}.md). [How to read the boards](index.md#how-to-read-them).\n\n"
-                             + scenery(list(COURSES).index(course) + 1) + "\n\n".join(tabs) + "\n")
-    out["mini-golf.md"] = ("# Mini Golf\n\nHigher is better here. [How to read the boards](index.md#how-to-read-them).\n\n" + scenery(14) + "\n\n".join(
-        f"## {course}\n\n[About this course](../game/courses/{course.lower().replace(' ', '-')}.md).\n\n{table(rows, course, '', '', has_page)}" for course in MINIGOLF) + "\n")
+        boards = [history(rows, course, tee, mode, has_page) for mode in ("", "Advanced") for tee in TEES if ranking(rows, course, tee, mode)]
+        out[f"{link}.md"] = (side((f"Course info (par {par})", f"game/courses/{link}/"), BOARD_HELP) + f"# {name} {{: .on-board }}\n\n"
+                             + scenery(list(COURSES).index(course) + 1) + "\n\n".join(tabs) + "\n\n" + HISTORY + "\n\n".join(boards) + "\n")
+    out["mini-golf.md"] = (side(*((f"About {c}", f"game/courses/{c.lower().replace(' ', '-')}/") for c in MINIGOLF), BOARD_HELP) + "# Mini Golf\n\nHigher is better here.\n\n" + scenery(14)
+                           + "\n\n".join(f"## {course}\n\n{table(rows, course, '', '', has_page)}" for course in MINIGOLF)
+                           + "\n\n" + HISTORY + "\n\n".join(history(rows, course, "", "", has_page) for course in MINIGOLF) + "\n")
     out["big-cup.md"] = (ROOT / "data/big-cup.md").read_text(encoding="utf-8").replace("{{BOARDS}}", big_cup(has_page))
     text = (ROOT / "data/leaderboard.md").read_text(encoding="utf-8")
     for mark, value in {"PICKER": picker(), "TOTALS": totals(), "TOTAL": video_total(rows, "NawidNation")}.items():
         text = text.replace("{{" + mark + "}}", value)
     out["index.md"] = text
     return out
+
+
+def feature(rows):
+    """The panel about the Leaderboards on the homepage"""
+    found = places(rows)
+    normal = [r for r in rows if r["course"] in COURSES and not r["mode"]]
+    first = lambda some: min(some, key=lambda r: (r["score"], -int(r["points"] or 0)))
+    sums = {mode: min((t, player) for player, boards in found.items() if (t := total(boards, mode)) is not None) for mode in ("", "Advanced")}
+    face = lambda player: collections.Counter(b[4]["character"] for b in found[player] if b[4]["character"]).most_common(1)[0][0]
+    cards = [(label, r["score"], r["player"], r["character"], f"{COURSES[r['course']][3]}, {r['date'][-10:][:4]}", list(COURSES).index(r["course"]) + 1, COURSES[r["course"]][2])
+             for label, r in (("Best round", first(normal)), ("Best on video", first(r for r in normal if r["proof"] == "Video")), ("Best in Advanced Mode", first(r for r in rows if r["mode"])))]
+    cards.insert(2, ("Best total", sums[""][0], sums[""][1], face(sums[""][1]), "All 12 courses, both tees", 10, f"players/{address(sums[''][1])}"))
+    lines = "".join(f'<a href="leaderboards/{link}/" style="--course:url(../assets/img/courses/{picture:02}.webp)"><em>{label}</em><b>{minus(score)}</b><span><i class="face" style="--x:{HEADS.index(who) % 8};--y:{HEADS.index(who) // 8}"></i><strong>{html.escape(player)}</strong></span><small>{where}</small></a>'
+                    for label, score, player, who, where, picture, link in cards)
+    return (f'<div class="feature"><p class="title"><span class="new">NEW</span> <a href="leaderboards/">Leaderboards</a></p>'
+            f"<p>{sum(map(len, found.values())):,} scores from {len(found)} players, from Sony's 2004 rankings to this year's best rounds. Who holds the record on your favorite course?</p>"
+            f'<div class="records">{lines}</div><p class="go"><a href="leaderboards/">See the Leaderboards</a> <a href="leaderboards/#add-your-score">Add your score</a></p></div>')
+
+
+def ticker(rows):
+    """The newest records we know the day of, in one line that moves (retro.css). The copy makes it go round without a gap."""
+    new = [r for mode in ("", "Advanced") for c in COURSES for tee in TEES for r in records(rows, c, tee, mode) if re.fullmatch(r"\d{4}-\d\d-\d\d", r["date"])]
+    new = sorted(new, key=lambda r: r["date"], reverse=True)[:8]
+    lines = "".join(f'<a href="leaderboards/{COURSES[r["course"]][2]}/#record-history"{{0}}><b>{minus(r["score"])}</b> {html.escape(r["player"])}, {COURSES[r["course"]][3]} {TEE_NAMES[r["tee"]]}{", Advanced" if r["mode"] else ""} <small>{r["date"]}</small></a>' for r in new)
+    return (f'<div class="ticker"><strong>Latest records</strong><div><p>{lines.replace("{0}", "")}<span aria-hidden="true">{lines.replace("{0}", " tabindex=-1")}</span></p></div></div>')
 
 
 def video_total(rows, player):
@@ -357,6 +439,8 @@ def main():
         old.unlink()
     for name, text in pages(rows).items():
         (OUT / name).write_text(text, encoding="utf-8")
+    home = ROOT / "docs/index.md"
+    home.write_text(re.sub(r"(?s)(?<=<!-- feature -->).*?(?=<!-- /feature -->)", lambda m: ticker(rows) + feature(rows), home.read_text(encoding="utf-8")), encoding="utf-8")
     with (ROOT / "docs/downloads/leaderboards.csv").open("w", newline="", encoding="utf-8") as file:
         writer = csv.writer(file, lineterminator="\n")
         writer.writerow(["course", "tee", "mode", "place", "score", "points", "player", "character", "date", "proof", "played on", "notes", "link"])

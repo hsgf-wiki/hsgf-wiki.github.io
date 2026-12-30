@@ -10,7 +10,7 @@ hide: [toc]
 
 ## Best Rounds
 
-The best 10 of 20 rounds on the [Leaderboards](../../leaderboards/index.md) that we know were played with Ratchet.
+The best 10 of 23 rounds on the [Leaderboards](../../leaderboards/index.md) that we know were played with Ratchet.
 
 <div class="ranking golfer"><p class="bar"><strong>Ratchet</strong></p>
 <table><thead><tr><th class="s"><i>Score</i></th><th class="t"><i>Points</i></th><th class="p"><i>Player</i></th><th><i>Course</i></th><th><i>Tee</i></th><th><i>Date</i></th><th><i>Proof</i></th></tr></thead><tbody>
@@ -18,12 +18,12 @@ The best 10 of 20 rounds on the [Leaderboards](../../leaderboards/index.md) that
 <tr><td class="n s">-25</td><td class="n t">5581</td><td class="p"><a href="../../../leaderboards/players/nawidnation/">NawidNation</a></td><td class="c"><a href="../../../leaderboards/aloha-beach-resort/">Aloha Beach Resort</a></td><td>Back</td><td class="d">2024-10-12</td><td><a href="https://youtu.be/UYdo2_1syps">Video</a></td></tr>
 <tr><td class="n s">-24</td><td class="n t">5666</td><td class="p"><a href="../../../leaderboards/players/nawidnation/">NawidNation</a></td><td class="c"><a href="../../../leaderboards/northern-fox/">Northern Fox C.C.</a></td><td>Back</td><td class="d">2024-10-14</td><td><a href="https://www.youtube.com/watch?v=0XwGI62ARos">Video</a></td></tr>
 <tr><td class="n s">-24</td><td class="n t">5446</td><td class="p"><a href="../../../leaderboards/players/nawidnation/">NawidNation</a></td><td class="c"><a href="../../../leaderboards/silk-road-classic/">Silk Road Classic</a></td><td>Regular</td><td class="d">2024-04-21</td><td><a href="https://youtu.be/dU5M_Nh0u8A">Video</a></td></tr>
+<tr><td class="n s">-22</td><td class="n t">5087</td><td class="p"><a href="../../../leaderboards/players/kamikaze/">Kamikaze</a></td><td class="c"><a href="../../../leaderboards/mt-sakura/">Mt. Sakura C.C.</a></td><td>Regular</td><td class="d">2019-08-18</td><td><a href="https://youtu.be/YQ0lkdnd-HE">Video</a></td></tr>
+<tr><td class="n s">-21</td><td class="n t">4820</td><td class="p"><a href="../../../leaderboards/players/peachfanclub/">Peachfanclub</a></td><td class="c"><a href="../../../leaderboards/kawana-hotel/">Kawana Hotel G.C.</a></td><td>Regular</td><td class="d">2018-06-29</td><td><a href="https://youtu.be/Dt_7VqWHa-M">Video</a></td></tr>
 <tr><td class="n s">-19</td><td class="n t">4528</td><td class="p"><a href="../../../leaderboards/players/gnorxon/">Gnorxon</a></td><td class="c"><a href="../../../leaderboards/fujizakura/">Fujizakura C.C.</a></td><td>Regular</td><td class="d">2026-12-04</td><td><a href="../../../assets/img/proof/gnorxon-fujizakura-front.webp" target="_blank">Scorecard</a></td></tr>
 <tr><td class="n s">-19</td><td class="n t">4440</td><td class="p"><a href="../../../leaderboards/players/gnorxon/">Gnorxon</a></td><td class="c"><a href="../../../leaderboards/aloha-beach-resort/">Aloha Beach Resort</a></td><td>Regular</td><td class="d">2026-12-10</td><td><a href="../../../assets/img/proof/gnorxon-aloha-beach-front.webp" target="_blank">Scorecard</a></td></tr>
 <tr><td class="n s">-18</td><td class="n t">4510</td><td class="p"><a href="../../../leaderboards/players/crickurz-d/">CrickURZ=D</a></td><td class="c"><a href="../../../leaderboards/aloha-beach-resort/">Aloha Beach Resort</a></td><td>Regular</td><td class="d">2026-09-16</td><td><a href="../../../assets/img/proof/crickurz-d-aloha-beach-front.webp" target="_blank">Scorecard</a></td></tr>
 <tr><td class="n s">-18</td><td class="n t">4430</td><td class="p">elijah_blue</td><td class="c"><a href="../../../leaderboards/silk-road-classic/">Silk Road Classic</a></td><td>Back</td><td class="d">2024-04-02</td><td><a href="../../../assets/img/proof/elijah-blue-silk-road-back.webp" target="_blank">Scorecard</a></td></tr>
-<tr><td class="n s">-18</td><td class="n t">4310</td><td class="p"><a href="../../../leaderboards/players/gnorxon/">Gnorxon</a></td><td class="c"><a href="../../../leaderboards/blue-lagoon/">Blue Lagoon C.C.</a></td><td>Regular</td><td class="d">2026-12-10</td><td><a href="../../../assets/img/proof/gnorxon-blue-lagoon-front.webp" target="_blank">Scorecard</a></td></tr>
-<tr><td class="n s">-15</td><td class="n t"></td><td class="p"><a href="../../../leaderboards/players/ogbeturtle/">OGBeturtle</a></td><td class="c"><a href="../../../leaderboards/mt-sakura/">Mt. Sakura C.C.</a></td><td>Regular</td><td class="d">2020-05-03</td><td><a href="https://www.youtube.com/watch?v=NZF9O1ul968&amp;t=10s">Video</a></td></tr>
 </tbody></table></div>
 
 ## Exact Numbers

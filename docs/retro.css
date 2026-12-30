@@ -184,6 +184,10 @@ body { background: var(--back) repeating-linear-gradient(135deg, var(--stripe) 0
   .table-search input { font-size: 16px; }
 }
 
+/* The game's button pictures (tools/buttons.py) */
+.md-typeset img.button { display: inline-block; height: 1.45em; width: auto; margin: 0 .08em; padding: 0; border: 0; border-radius: 0; box-shadow: none; background: none; vertical-align: -.36em; }
+[data-md-color-scheme="slate"] .md-typeset img.button { filter: brightness(1.5); }
+
 /* Leaderboards: the game's online ranking screens (WNRankingChip). --u is one pixel of the game's screen, so the sizes are the game's own:
    a row is 24 high with a line of 2 above and below, 4 apart. The game's numbers are 18 high; these are 14, so they don't drown out the other columns. */
 @font-face { font-family: Label; src: url(assets/fonts/label.woff2) format("woff2"); font-weight: 700; font-display: swap; }
@@ -216,7 +220,9 @@ body { background: var(--back) repeating-linear-gradient(135deg, var(--stripe) 0
 .md-typeset .ranking table:not([class]) tbody tr:nth-child(n) td:last-child { border-radius: 0 calc(6 * var(--u)) calc(6 * var(--u)) 0 / 0 calc(6 * var(--u)) calc(10 * var(--u)) 0; box-shadow: inset calc(2 * var(--u)) 0 #3f3c3b, inset calc(-2 * var(--u)) 0 #3f3c3b, inset 0 calc(2 * var(--u)) #3f3c3b, inset 0 calc(-2 * var(--u)) #3f3c3b; }
 .md-typeset .ranking table:not([class]) tbody tr:nth-child(n) td.n { font: calc(20 * var(--u)) / 1 Ranking, var(--head); -webkit-text-stroke-width: calc(3 * var(--u)); }
 .md-typeset .ranking table:not([class]) tbody tr:nth-child(n) td:is(.s, .t) { --g: #a9a29c; width: 1%; text-align: right; }
-.md-typeset .ranking table:not([class]) tbody tr:nth-child(n) td.p { --g: #b3aea9; font: calc(17 * var(--u)) / calc(11.5 * var(--u)) Help, var(--md-text-font); color: #37322d; white-space: normal; }
+/* Names stay on one line. assets/tables.js makes the long ones smaller, down to what fits. */
+.md-typeset .ranking table:not([class]) tbody tr:nth-child(n) td.p { --g: #b3aea9; width: 34%; max-width: 0; overflow: hidden; font: calc(17 * var(--u)) / 1.2 Help, var(--md-text-font); color: #37322d; }
+.md-typeset .ranking td.p > span { display: inline-block; vertical-align: middle; }
 .md-typeset .ranking table:not([class]) tbody tr:nth-child(n) td.u { white-space: normal; }
 .md-typeset .ranking table:not([class]) tbody tr:nth-child(n) td.h { width: calc(30 * var(--u)); padding: 0 calc(1 * var(--u)) 0 calc(3 * var(--u)); }
 .md-typeset .ranking .head { display: block; width: calc(24 * var(--u)); height: calc(24 * var(--u)); margin: auto; background: url(assets/img/misc/heads.webp) calc(var(--x) * 100% / 7) calc(var(--y) * 100% / 5) / 800% 600%; }
@@ -235,11 +241,42 @@ body { background: var(--back) repeating-linear-gradient(135deg, var(--stripe) 0
 @media (min-width: 76.25em) { .scenery { display: block; position: fixed; inset: -20px; z-index: -1; background: center / cover; filter: blur(3px) saturate(.9); } [data-md-color-scheme="slate"] .scenery { filter: blur(3px) saturate(.9) brightness(.45); } }
 .md-typeset h1.on-board { position: absolute; width: 1px; height: 1px; margin: 0; padding: 0; border: 0; overflow: hidden; clip-path: inset(50%); }
 /* Player pages */
-.md-typeset .ranking table:not([class]) tbody tr:nth-child(n) td.p:first-child { width: auto; min-width: 0; padding-left: calc(8 * var(--u)); text-align: left; } .md-typeset .ranking table:not([class]) tbody tr:nth-child(n) td.k { text-align: center; }
+.md-typeset .ranking table:not([class]) tbody tr:nth-child(n) td.p:first-child { width: 34%; min-width: 8.6rem; padding-left: calc(8 * var(--u)); text-align: left; } .md-typeset .ranking table:not([class]) tbody tr:nth-child(n) td.k { text-align: center; }
 .md-typeset .ranking table:not([class]) tbody tr:nth-child(n) td.c { --g: #b3aea9; font-size: .74rem; } .md-typeset .ranking table:not([class]) tbody tr:nth-child(n) td.p a { color: inherit; text-decoration: none; } .md-typeset .ranking td.p a:is(:hover, :focus-visible) { text-decoration: underline; }
 .md-typeset .player { display: flex; align-items: center; gap: 1rem; margin: 1em 0; padding: .7rem 1rem; background: var(--panel); border: 1px solid var(--frame); border-radius: .45rem; }
 .md-typeset .player .head { flex: none; width: 4.2rem; height: 4.2rem; background: url(assets/img/misc/heads.webp) calc(var(--x) * 100% / 7) calc(var(--y) * 100% / 5) / 800% 600%; }
 .md-typeset .player p { margin: 0 0 .4rem; } .md-typeset .player dl { display: flex; flex-wrap: wrap; gap: .3rem 1.4rem; margin: 0; } .md-typeset .player dt { font-size: .62rem; } .md-typeset .player dd { margin: 0; font: 700 1rem/1.2 Label, var(--head); }
+/* The Leaderboards on the homepage */
+.md-typeset .feature { --u: .065rem; margin: 0 0 1.4rem; padding: .8rem 1rem 1rem; color: #fff; background: linear-gradient(#3f4a86e6, #232b57f2), url(assets/img/misc/ranking-course.webp) center / cover; border: 2px solid #e4e8f2; border-radius: .45rem; box-shadow: 0 0 0 1px #2c3355, 0 2px 8px #0006; }
+.md-typeset .feature p { margin: .2rem 0 .7rem; } .md-typeset .feature .title { display: flex; align-items: center; gap: .6rem; margin: 0; font: 1.9rem/1.2 Titles, var(--head); }
+.md-typeset .feature .title a { color: #fff; text-decoration: none; -webkit-text-stroke: .26rem #24242c; paint-order: stroke fill; }
+.md-typeset .feature .new { flex: none; padding: .1rem .45rem; font: 700 .85rem/1.4 var(--head); color: #3d2a00; background: var(--gold); border: 1px solid #7a5200; border-radius: .2rem; box-shadow: inset 1px 1px #fff; animation: new 1.1s steps(2, jump-none) infinite; }
+@keyframes new { to { background: #ff5a4d; color: #fff; } }
+.md-typeset .feature .records { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .7rem; }
+.md-typeset .feature .records a { position: relative; display: flex; flex-direction: column; align-items: center; gap: .15rem; min-width: 0; padding: .5rem .4rem .6rem; overflow: hidden; color: #fff; text-align: center; text-decoration: none; background: linear-gradient(#10183a59, #10183ad9), var(--course) center / cover; border: 2px solid #ffd23d; border-radius: .4rem; transition: transform .15s, box-shadow .15s; }
+.md-typeset .feature .records a:is(:hover, :focus-visible) { transform: translateY(-.2rem) scale(1.02); box-shadow: 0 .3rem 1rem #ffd23d80; }
+.md-typeset .feature .records em { font: 700 .72rem/1.3 Label, var(--head); color: #ffe08a; text-shadow: 0 1px 2px #000; } .md-typeset .feature .records b { white-space: nowrap; font: 2.6rem/1 Ranking, var(--head); -webkit-text-stroke: .3rem #24242c; paint-order: stroke fill; }
+.md-typeset .feature .records span { display: flex; align-items: center; justify-content: center; gap: .3rem; max-width: 100%; } .md-typeset .feature .records strong { font: .8rem/1.2 Help, var(--md-text-font); text-shadow: 0 1px 2px #000, 0 0 3px #000; }
+.md-typeset .feature .records small { font-size: .62rem; text-shadow: 0 1px 2px #000; } .md-typeset .feature .face { flex: none; width: 1.9rem; height: 1.9rem; background: url(assets/img/misc/heads.webp) calc(var(--x) * 100% / 7) calc(var(--y) * 100% / 5) / 800% 600%; }
+.md-typeset .feature .go { display: flex; flex-wrap: wrap; gap: .5rem; margin: .8rem 0 0; } .md-typeset .feature .go a { padding: .3rem .8rem; font-weight: 700; color: #3d2a00; text-decoration: none; background: linear-gradient(#ffe88f, #f2b622); border: 1px solid #7a5200; border-radius: .3rem; box-shadow: inset 1px 1px #fff; } .md-typeset .feature .go a:is(:hover, :focus-visible) { background: linear-gradient(#fff3bd, #ffc93d); }
+@media (max-width: 60em) { .md-typeset .feature .records { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 30em) { .md-typeset .feature { padding: .6rem .6rem .8rem; } .md-typeset .feature .title { font-size: 1.35rem; } .md-typeset .feature .new { font-size: .7rem; } .md-typeset .feature .records b { font-size: 1.9rem; letter-spacing: -.04em; } .md-typeset .feature .records strong { font-size: .68rem; } .md-typeset .feature .face { width: 1.5rem; height: 1.5rem; } }
+/* One slim line of the latest records. It stops while the pointer is on it. */
+.md-typeset .ticker { display: flex; align-items: center; margin: 0 0 .8rem; overflow: hidden; color: #fff; background: #1c2450; border: 1px solid #2c3355; border-radius: .3rem; font-size: .72rem; }
+.md-typeset .ticker > strong { flex: none; padding: .3rem .6rem; font-family: var(--head); color: #3d2a00; background: var(--gold); } .md-typeset .ticker > div { overflow: hidden; }
+.md-typeset .ticker p { display: flex; width: max-content; margin: 0; animation: ticker 70s linear infinite; } .md-typeset .ticker span { display: flex; } .md-typeset .ticker:is(:hover, :focus-within) p { animation-play-state: paused; }
+.md-typeset .ticker a { padding: .3rem 1.2rem; color: #fff; text-decoration: none; white-space: nowrap; } .md-typeset .ticker a:is(:hover, :focus-visible) { color: #ffe08a; text-decoration: underline; } .md-typeset .ticker b { color: #ffe08a; } .md-typeset .ticker small { opacity: .75; }
+@keyframes ticker { to { transform: translateX(-50%); } }
+@media (prefers-reduced-motion: reduce) { .md-typeset .feature .new, .md-typeset .ticker p { animation: none; } .md-typeset .ticker > div { overflow-x: auto; } .md-typeset .ticker span { display: none; } }
+/* The homepage's seventh box fills its row */
+@media (min-width: 45em) { .md-typeset .hero ~ .grid.cards > ul > li:nth-child(7) { grid-column: 1 / -1; } }
+/* The 88x31 buttons */
+img.button-88 { width: 88px; height: 31px; margin: 0 .2rem 0 0; padding: 0; border: 0; border-radius: 0; box-shadow: none; vertical-align: middle; image-rendering: pixelated; }
+/* Record history: the date is first, and there's no place */
+.md-typeset .ranking.history table:not([class]) tbody tr:nth-child(n) td.d:first-child { width: calc(100 * var(--u)); padding: 0 calc(6 * var(--u)); }
+.md-typeset .ranking.history .rail { display: none; } .md-typeset .ranking.history .md-typeset__scrollwrap { margin-right: calc(6 * var(--u)); }
+.md-typeset .ranking abbr { text-decoration: none; }
+.md-typeset .table-search.players { margin: 1em 0 .5em; }
 /* The course list */
 .md-typeset .picker .top { margin: 0; padding: .35rem .6rem .1rem; font: calc(26 * var(--u)) / 1.3 Titles, var(--head); text-align: center; color: #fff; background: #5b67a4; -webkit-text-stroke: calc(4 * var(--u)) #26449c; paint-order: stroke fill; }
 .md-typeset .picker .bar { justify-content: center; padding-bottom: .3rem; } .md-typeset .picker .bar b { margin: 0; min-width: calc(270 * var(--u)); color: #ff6f6a; }
@@ -255,7 +292,7 @@ body { background: var(--back) repeating-linear-gradient(135deg, var(--stripe) 0
   .md-typeset .ranking { --u: .05rem; } .md-typeset .ranking .bar strong { font-size: calc(19 * var(--u)); } .md-typeset .ranking .bar b { min-width: 0; font-size: calc(17 * var(--u)); }
   .md-typeset .picker .top { font-size: calc(21 * var(--u)); } .md-typeset .picker > div { gap: .4rem; padding: .4rem; } .md-typeset .picker a { padding: .3rem; } .md-typeset .picker a b { font-size: .74rem; } .md-typeset .picker img { width: 1.6rem; height: 1.12rem; }
   .md-typeset .ranking table:not([class]) tbody tr:nth-child(n) td { font-size: .62rem; } .md-typeset .ranking table:not([class]) tbody tr:nth-child(n) td.u { white-space: nowrap; }
-  .md-typeset .ranking table:not([class]) tbody tr:nth-child(n) td { padding-inline: calc(3 * var(--u)); } .md-typeset .ranking table:not([class]) tbody tr:nth-child(n) td:first-child { width: calc(35 * var(--u)); min-width: calc(35 * var(--u)); padding-inline: 0; } .md-typeset .ranking table:not([class]) tbody tr:nth-child(n) td.p { min-width: 6rem; font-size: calc(12 * var(--u)); line-height: calc(11.5 * var(--u)); padding-block: 0; }
+  .md-typeset .ranking table:not([class]) tbody tr:nth-child(n) td { padding-inline: calc(3 * var(--u)); } .md-typeset .ranking table:not([class]) tbody tr:nth-child(n) td:first-child { width: calc(35 * var(--u)); min-width: calc(35 * var(--u)); padding-inline: 0; } .md-typeset .ranking table:not([class]) tbody tr:nth-child(n) td.p { min-width: 8.6rem; font-size: calc(14 * var(--u)); padding-block: 0; }
   .md-typeset .ranking table[data-slides]:not([class]) :is(td, th):first-child { position: sticky; left: 0; z-index: 1; } .md-typeset .ranking table[data-slides]:not([class]) th:first-child { z-index: 3; }
   .md-typeset .ranking table[data-slides]:not([class]) tbody tr:nth-child(n) td.p { position: sticky; left: calc(35 * var(--u)); z-index: 1; }
 }

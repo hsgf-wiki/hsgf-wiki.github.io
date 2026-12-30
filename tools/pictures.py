@@ -170,7 +170,7 @@ def course_page(number, name, group, keys, boards, wind, near):
     note = ("Handicap 1 is the hardest hole." if mini else
             "Lengths are in yards, in a straight line from tee to pin. Handicap 1 is the hardest hole. The signs are the billboards standing on the hole.")
     links = "".join(f'<a class="md-button" href="../{course_slug(n)}/">{a}{html.escape(n)}{b}</a>' for n, a, b in near if n)
-    return (f'---\nhide: [toc]\n---\n\n# {name}\n\n<div class="course-top">{img("../../../", f"courses/{number:02}.webp", name)}'
+    return (f'---\nhide: [toc]\n---\n\n# {name}\n\n<div class="scenery" style="background-image:url(../../../assets/img/courses/{number:02}.webp)"></div>\n\n<div class="course-top">{img("../../../", f"courses/{number:02}.webp", name)}'
             f'<table class="facts">{"".join(f"<tr><th>{a}</th><td>{b}</td></tr>" for a, b in facts)}</table></div>\n\n'
             f'## Holes\n\n<table class="holes">{head}{"".join(table)}</table>\n\n{note}\n\n'
             f'## Hole maps\n\nMade from the game\'s ground data, with the green at the top. Light green is the fairway, tan is most likely sand and blue is water. '

@@ -12,9 +12,13 @@ The best scores on every course, from both tees. They come from speedrun.com, So
 
 - Each player is listed once per board, with their best score. If that isn't on video, their best video is under **Status**.
 - Players with the same score are ranked by points. If we don't know a player's points, they're listed after the ones we do, and they share a place.
-- **Points** are from the same round. They're empty if the source doesn't list them.
+- **Points** are from the same round. They're empty if the source doesn't list them. For a few videos that stop before the final total, we added the last hole's points ourselves.
 - **NT25** under **Status** means the 25th [national tournament](../history/national-tournaments.md), and a special rule like rain comes after it. **NT25 replay** means the tournament's password was used years later. Some tournaments also ranked players by a handicap score, but these boards always use the real one.
 - National tournaments ran for two to four weeks, and we don't know the day of each round. The date is the month when most of the tournament took place, like 2007-07.
+- **by 2025-03** means the score was made in that month or earlier. Pictures of record screens show many scores at once, not when each was made. HY3's dates are from the days HY3 posted most of the scores, and the others are from the first list or picture we know that has them. Many of these scores are much older.
+- If a game save and an upload disagree on a round's date, we use the save's date for console rounds.
+- Japanese names have a reading in brackets. We wrote most of them ourselves, so [tell us](../contact.md) if yours is wrong.
+- Each course's page also has a **Record History** that shows who held the record and when.
 - The boards are drawn like the game's own online rankings, which closed with its servers. Scroll inside a board, or drag the green handle, to see every player.
 - The places are for the scores we have. Sony's lists have many more players, so follow the link under **Proof** for the full one.
 - **Advanced Mode** has its own tab, because it hides most of the numbers on the screen.
@@ -28,7 +32,7 @@ The best scores on every course, from both tees. They come from speedrun.com, So
 | Record screen | The game's own best score for a player, from its list of records or the screen before each hole, in a picture or a video |
 | Sony's ranking | A page from Sony's site, saved by the Internet Archive. Players sent in a code from the game, not a picture. |
 | 40UP | Text on a [Japanese players' site](../history/national-tournaments.md#how-to-read-40up). Sony's page for that tournament wasn't saved. |
-| Hiro's leaderboard | A number on [Hiro's page](https://hiro-games.digick.jp/mingol/mg4_Record.htm), where players send in their record screens. It has all 24 boards, and it doesn't say when a score was made. |
+| Hiro's leaderboard | A number on [Hiro's page](https://hiro-games.digick.jp/mingol/mg4_Record.htm), where players send in their record screens. It has all 24 boards, and it doesn't say when a score was made. Our dates are from the first of five versions of the page, from March 2025 to June 2026, that has the score. |
 
 ### Which Rounds Count
 

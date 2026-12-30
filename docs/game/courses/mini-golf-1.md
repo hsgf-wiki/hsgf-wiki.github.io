@@ -4,6 +4,8 @@ hide: [toc]
 
 # Mini Golf 1
 
+<div class="scenery" style="background-image:url(../../../assets/img/courses/14.webp)"></div>
+
 <div class="course-top"><img src="../../../assets/img/courses/14.webp" alt="Mini Golf 1" loading="lazy"><table class="facts"><tr><th>Holes</th><td>9</td></tr><tr><th>Par</th><td>27</td></tr><tr><th>How to get it</th><td>You have it from the start.</td></tr><tr><th>In Japan</th><td>Putt Golf Beginner <span lang="ja">(パットゴルフ初級)</span></td></tr><tr><th>Versions</th><td>In the beta and demo. Japan, the beta and the demo have holes 5 and 8 in each other's places</td></tr></table></div>
 
 ## Holes

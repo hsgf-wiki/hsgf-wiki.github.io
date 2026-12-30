@@ -4,6 +4,8 @@ hide: [toc]
 
 # Blue Lagoon C.C.
 
+<div class="scenery" style="background-image:url(../../../assets/img/courses/10.webp)"></div>
+
 <div class="course-top"><img src="../../../assets/img/courses/10.webp" alt="Blue Lagoon C.C." loading="lazy"><table class="facts"><tr><th>Holes</th><td>18</td></tr><tr><th>Par</th><td>72</td></tr><tr><th>Regular tees</th><td>6,419 yards</td></tr><tr><th>Back tees</th><td>6,697 yards</td></tr><tr><th>How to get it</th><td>Pass the Pro Stage Trial, or play 5 rounds on Western Valley to put it in the shop.</td></tr><tr><th><a href="../../../guides/wind-guide/">Wind</a>, m/s (average)</th><td>Spring 0-7 (3.4), summer 0-7 (3.4), fall 0-7 (3.4), winter 0-7 (3.7)</td></tr></table></div>
 
 ## Holes

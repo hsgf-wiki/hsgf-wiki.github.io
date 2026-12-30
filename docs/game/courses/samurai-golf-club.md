@@ -4,6 +4,8 @@ hide: [toc]
 
 # Samurai Golf Club
 
+<div class="scenery" style="background-image:url(../../../assets/img/courses/13.webp)"></div>
+
 <div class="course-top"><img src="../../../assets/img/courses/13.webp" alt="Samurai Golf Club" loading="lazy"><table class="facts"><tr><th>Holes</th><td>9</td></tr><tr><th>Par</th><td>27</td></tr><tr><th>Regular tees</th><td>993 yards</td></tr><tr><th>Back tees</th><td>1,140 yards</td></tr><tr><th>How to get it</th><td>You have it from the start.</td></tr><tr><th><a href="../../../guides/wind-guide/">Wind</a>, m/s (average)</th><td>Spring 0-7 (3.4), summer 0-7 (3.4), fall 0-7 (3.4), winter 0-7 (3.7)</td></tr><tr><th>In Japan</th><td>Matsukaze Golf Club <span lang="ja">(松風ゴルフクラブ)</span></td></tr><tr><th>Versions</th><td>In the beta and demo</td></tr></table></div>
 
 ## Holes

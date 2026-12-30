@@ -8,8 +8,6 @@ hide: [navigation, toc]
 
 How the 2004 PlayStation 2 golf game works, with codes, records and history. It's *Minna no Golf 4* in Japan and *Everybody's Golf* in Europe.
 
-<span class="new">NEW</span> <!-- latest -->[Archive 1.5, Dec 25, 2026](changelog.md)<!-- /latest -->
-
 <div class="cast"></div>
 <script src="assets/cast.js"></script>
 <script>cast(document.querySelector(".hero .cast"));</script>
@@ -17,9 +15,11 @@ How the 2004 PlayStation 2 golf game works, with codes, records and history. It'
 
 </div>
 
+<!-- feature --><div class="ticker"><strong>Latest records</strong><div><p><a href="leaderboards/mt-sakura/#record-history"><b>-27</b> HY3, Mt. Sakura C.C. Regular Tee, Advanced <small>2026-12-05</small></a><a href="leaderboards/samurai-golf-club/#record-history"><b>-9</b> Golf Gamer King, Samurai G.C. Regular Tee, Advanced <small>2026-06-16</small></a><a href="leaderboards/wild-green/#record-history"><b>-24</b> HY3, Wild Green C.C. Regular Tee, Advanced <small>2025-09-14</small></a><a href="leaderboards/aloha-beach-resort/#record-history"><b>-24</b> HY3, Aloha Beach Resort Back Tee, Advanced <small>2025-05-12</small></a><a href="leaderboards/aloha-beach-resort/#record-history"><b>-25</b> HY3, Aloha Beach Resort Regular Tee, Advanced <small>2025-05-06</small></a><a href="leaderboards/day-dream/#record-history"><b>-23</b> ラセツ (Rasetsu), Day Dream G.C. Regular Tee, Advanced <small>2025-04-25</small></a><a href="leaderboards/northern-fox/#record-history"><b>-24</b> HY3, Northern Fox C.C. Regular Tee, Advanced <small>2025-04-13</small></a><a href="leaderboards/kawana-hotel/#record-history"><b>-23</b> HY3, Kawana Hotel G.C. Back Tee, Advanced <small>2025-04-06</small></a><span aria-hidden="true"><a href="leaderboards/mt-sakura/#record-history" tabindex=-1><b>-27</b> HY3, Mt. Sakura C.C. Regular Tee, Advanced <small>2026-12-05</small></a><a href="leaderboards/samurai-golf-club/#record-history" tabindex=-1><b>-9</b> Golf Gamer King, Samurai G.C. Regular Tee, Advanced <small>2026-06-16</small></a><a href="leaderboards/wild-green/#record-history" tabindex=-1><b>-24</b> HY3, Wild Green C.C. Regular Tee, Advanced <small>2025-09-14</small></a><a href="leaderboards/aloha-beach-resort/#record-history" tabindex=-1><b>-24</b> HY3, Aloha Beach Resort Back Tee, Advanced <small>2025-05-12</small></a><a href="leaderboards/aloha-beach-resort/#record-history" tabindex=-1><b>-25</b> HY3, Aloha Beach Resort Regular Tee, Advanced <small>2025-05-06</small></a><a href="leaderboards/day-dream/#record-history" tabindex=-1><b>-23</b> ラセツ (Rasetsu), Day Dream G.C. Regular Tee, Advanced <small>2025-04-25</small></a><a href="leaderboards/northern-fox/#record-history" tabindex=-1><b>-24</b> HY3, Northern Fox C.C. Regular Tee, Advanced <small>2025-04-13</small></a><a href="leaderboards/kawana-hotel/#record-history" tabindex=-1><b>-23</b> HY3, Kawana Hotel G.C. Back Tee, Advanced <small>2025-04-06</small></a></span></p></div></div><div class="feature"><p class="title"><span class="new">NEW</span> <a href="leaderboards/">Leaderboards</a></p><p>1,571 scores from 279 players, from Sony's 2004 rankings to this year's best rounds. Who holds the record on your favorite course?</p><div class="records"><a href="leaderboards/mt-sakura/" style="--course:url(../assets/img/courses/01.webp)"><em>Best round</em><b>-28</b><span><i class="face" style="--x:1;--y:0"></i><strong>弾道 (Dando)</strong></span><small>Mt. Sakura C.C., 2004</small></a><a href="leaderboards/mt-sakura/" style="--course:url(../assets/img/courses/01.webp)"><em>Best on video</em><b>-28</b><span><i class="face" style="--x:3;--y:5"></i><strong>NawidNation</strong></span><small>Mt. Sakura C.C., 2026</small></a><a href="leaderboards/players/hy3/" style="--course:url(../assets/img/courses/10.webp)"><em>Best total</em><b>-601</b><span><i class="face" style="--x:1;--y:2"></i><strong>HY3</strong></span><small>All 12 courses, both tees</small></a><a href="leaderboards/mt-sakura/" style="--course:url(../assets/img/courses/01.webp)"><em>Best in Advanced Mode</em><b>-27</b><span><i class="face" style="--x:1;--y:2"></i><strong>HY3</strong></span><small>Mt. Sakura C.C., 2026</small></a></div><p class="go"><a href="leaderboards/">See the Leaderboards</a> <a href="leaderboards/#add-your-score">Add your score</a></p></div><!-- /feature -->
+
 <div class="cards tiles">
 <a class="card" href="game/courses/"><img src="assets/img/courses/02.webp" alt=""><strong>Courses</strong></a>
-<a class="card" href="game/golfers/"><img src="assets/img/courses/08.webp" alt=""><img class="who" src="assets/img/golfers/us-mel.webp" alt=""><strong>Golfers</strong></a>
+<a class="card" href="game/golfers/"><img src="assets/img/courses/07.webp" alt=""><img class="who" src="assets/img/golfers/us-mel.webp" alt=""><strong>Golfers</strong></a>
 <a class="card" href="game/caddies/"><img src="assets/img/courses/09.webp" alt=""><img class="who" src="assets/img/caddies/us-daxter.webp" alt=""><strong>Caddies</strong></a>
 </div>
 
@@ -43,14 +43,18 @@ How the 2004 PlayStation 2 golf game works, with codes, records and history. It'
 
 -   **[History](history/index.md)**
 
-    See the [best scores](leaderboards/index.md), [records](history/records.md), a [timeline](history/timeline.md), [reviews](history/critic-reviews.md) and the [voice cast](history/credits.md).
+    See the [records](history/records.md), a [timeline](history/timeline.md), [reviews](history/critic-reviews.md) and the [voice cast](history/credits.md).
 
 -   **[The Archive](archive.md)**
 
-    What's in the fan archive of music, models and courses, and [what each version added](changelog.md).
+    What's in the fan archive of music, models and courses. The latest is <!-- latest -->[Archive 1.5, Dec 25, 2026](changelog.md)<!-- /latest -->.
+
+-   **[Contact Us](contact.md)**
+
+    Found a mistake, or want something added? [Tell us](contact.md). You can also [add your score](leaderboards/index.md#add-your-score) or [link to this wiki](contact.md#link-to-us).
 
 </div>
 
-Made by NawidNation and GreatSymphonia. See the [wiki credits](credits.md). Questions or changes? [Contact us](contact.md).
+Made by NawidNation and GreatSymphonia. See the [wiki credits](credits.md).
 
 This is a fan project, not affiliated with Sony or Clap Hanz. It doesn't include the game.

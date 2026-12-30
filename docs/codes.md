@@ -1,7 +1,7 @@
 # PCSX2 Codes
 
 <!-- cards -->
-<div class="banner" style="--course: url(../assets/img/courses/07.webp)"><p>Cheat codes and fixes for the PCSX2 emulator.</p><img src="../assets/img/golfers/us-louise.webp" alt="" loading="lazy"></div>
+<div class="banner" style="--course: url(../assets/img/courses/08.webp)"><p>Cheat codes and fixes for the PCSX2 emulator.</p><img src="../assets/img/golfers/us-louise.webp" alt="" loading="lazy"></div>
 
 <div class="cards picks">
 <a class="card button pick" href="#gallery-freeze-fix"><img src="../assets/img/shots/gallery.webp" alt="" loading="lazy" class="photo"><strong>Gallery Freeze Fix</strong><span>Stops rounds freezing on Now Loading</span></a>

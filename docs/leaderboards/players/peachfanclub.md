@@ -1,0 +1,16 @@
+# Peachfanclub
+
+<div class="player"><a class="head" href="../../../game/golfers/ratchet/" title="Ratchet" aria-label="Ratchet" style="--x:6;--y:5"></a><div><dl><div><dt>Boards</dt><dd>3</dd></div><div><dt>Best place</dt><dd>6</dd></div><div><dt>First places</dt><dd>0</dd></div><div><dt>Top 10s</dt><dd>1</dd></div></dl></div></div>
+
+<div class="ranking"><p class="bar"><strong>Normal Mode</strong></p>
+<table><thead><tr><th></th><th class="p"><i>Course</i></th><th><i>Tee</i></th><th class="s"><i class="art">Score</i></th><th class="t"><i class="art">Points</i></th><th></th><th class="u"><i class="art">Status</i></th><th><i>Date</i></th><th><i>Proof</i></th></tr></thead><tbody>
+<tr><td class="n">52</td><td class="c"><a href="../../blue-lagoon/">Blue Lagoon C.C.</a></td><td>Regular</td><td class="n s">-17</td><td class="n t">4446</td><td class="h"><a class="head" href="../../../game/golfers/ratchet/" title="Ratchet" aria-label="Ratchet" style="--x:6;--y:5"></a></td><td class="u"></td><td class="d">2018-06-28</td><td><a href="https://youtu.be/2iWjEOilj60">Video</a></td></tr>
+<tr><td class="n">53</td><td class="c"><a href="../../kawana-hotel/">Kawana Hotel G.C.</a></td><td>Regular</td><td class="n s">-21</td><td class="n t">4820</td><td class="h"><a class="head" href="../../../game/golfers/ratchet/" title="Ratchet" aria-label="Ratchet" style="--x:6;--y:5"></a></td><td class="u"></td><td class="d">2018-06-29</td><td><a href="https://youtu.be/Dt_7VqWHa-M">Video</a></td></tr>
+</tbody></table></div>
+
+<div class="ranking"><p class="bar"><strong>Advanced Mode</strong></p>
+<table><thead><tr><th></th><th class="p"><i>Course</i></th><th><i>Tee</i></th><th class="s"><i class="art">Score</i></th><th class="t"><i class="art">Points</i></th><th></th><th class="u"><i class="art">Status</i></th><th><i>Date</i></th><th><i>Proof</i></th></tr></thead><tbody>
+<tr><td class="n">6</td><td class="c"><a href="../../mt-sakura/">Mt. Sakura C.C.</a></td><td>Regular</td><td class="n s">-20</td><td class="n t">4979</td><td class="h"><a class="head" href="../../../game/golfers/jak/" title="Jak" aria-label="Jak" style="--x:7;--y:5"></a></td><td class="u"></td><td class="d">2018-06-15</td><td><a href="https://youtu.be/nz739uw1X4o">Video</a></td></tr>
+</tbody></table></div>
+
+[All players](index.md). [How to read the boards](../index.md#how-to-read-them).

@@ -4,6 +4,8 @@ hide: [toc]
 
 # United Forest G.C.
 
+<div class="scenery" style="background-image:url(../../../assets/img/courses/05.webp)"></div>
+
 <div class="course-top"><img src="../../../assets/img/courses/05.webp" alt="United Forest G.C." loading="lazy"><table class="facts"><tr><th>Holes</th><td>18</td></tr><tr><th>Par</th><td>72</td></tr><tr><th>Regular tees</th><td>6,740 yards</td></tr><tr><th>Back tees</th><td>6,971 yards</td></tr><tr><th>How to get it</th><td>Pass the Major Stage Trial, or play 10 rounds on Wild Green to put it in the shop.</td></tr><tr><th><a href="../../../guides/wind-guide/">Wind</a>, m/s (average)</th><td>Spring 3-9 (5.5), summer 3-9 (5.5), fall 3-9 (5.5), winter 3-9 (5.7)</td></tr></table></div>
 
 ## Holes

@@ -4,6 +4,8 @@ hide: [toc]
 
 # Bagpipe Classic
 
+<div class="scenery" style="background-image:url(../../../assets/img/courses/04.webp)"></div>
+
 <div class="course-top"><img src="../../../assets/img/courses/04.webp" alt="Bagpipe Classic" loading="lazy"><table class="facts"><tr><th>Holes</th><td>18</td></tr><tr><th>Par</th><td>72</td></tr><tr><th>Regular tees</th><td>6,584 yards</td></tr><tr><th>Back tees</th><td>6,816 yards</td></tr><tr><th>How to get it</th><td>Pass the Seeded Pro Stage Trial, or play 10 rounds on Blue Lagoon to put it in the shop.</td></tr><tr><th><a href="../../../guides/wind-guide/">Wind</a>, m/s (average)</th><td>Spring 0-8 (4.2), summer 0-8 (4.2), fall 0-8 (4.2), winter 0-8 (4.4)</td></tr></table></div>
 
 ## Holes

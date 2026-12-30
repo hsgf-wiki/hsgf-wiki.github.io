@@ -3,6 +3,7 @@ site_url: https://hsgf-wiki.github.io/
 site_description: How Hot Shots Golf Fore! (PS2) works, with codes, tables, records and history.
 theme:
   name: material
+  custom_dir: overrides
   font: false
   logo: assets/icon.webp
   favicon: assets/icon.png
@@ -18,6 +19,9 @@ theme:
       primary: custom
       accent: custom
       toggle: {icon: material/weather-sunny, name: Light mode}
+copyright: >-
+  <a href="/contact/#link-to-us"><img class="button-88" src="/assets/img/misc/hsgf-wiki-88x31.png" width="88" height="31" alt="Link to this wiki" loading="lazy"></a>
+  <img class="button-88" src="/assets/img/misc/best-viewed-88x31.png" width="88" height="31" alt="Best viewed on a PlayStation 2" loading="lazy">
 extra_css: [extra.css, retro.css]
 extra_javascript: [assets/tables.js, assets/gallery.js, assets/glove.js]
 nav:
@@ -135,6 +139,7 @@ nav:
       - Wiki Credits: credits.md
       - Contact Us: contact.md
 hooks: [tools/new_tabs.py, tools/listed_pages.py]
+hooks: [tools/buttons.py]
 markdown_extensions:
   - tables
   - attr_list

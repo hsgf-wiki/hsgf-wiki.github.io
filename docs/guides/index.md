@@ -1,7 +1,7 @@
 # Guides
 
 <!-- cards -->
-<div class="banner" style="--course: url(../assets/img/courses/08.webp)"><p>Learn to play, unlock everything, or look inside the game.</p><img src="../assets/img/caddies/us-greg.webp" alt="" loading="lazy"></div>
+<div class="banner" style="--course: url(../assets/img/courses/07.webp)"><p>Learn to play, unlock everything, or look inside the game.</p><img src="../assets/img/caddies/us-greg.webp" alt="" loading="lazy"></div>
 
 ## Playing
 

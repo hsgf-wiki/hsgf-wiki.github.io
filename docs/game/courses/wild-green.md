@@ -4,6 +4,8 @@ hide: [toc]
 
 # Wild Green C.C.
 
+<div class="scenery" style="background-image:url(../../../assets/img/courses/08.webp)"></div>
+
 <div class="course-top"><img src="../../../assets/img/courses/08.webp" alt="Wild Green C.C." loading="lazy"><table class="facts"><tr><th>Holes</th><td>18</td></tr><tr><th>Par</th><td>72</td></tr><tr><th>Regular tees</th><td>6,539 yards</td></tr><tr><th>Back tees</th><td>6,829 yards</td></tr><tr><th>How to get it</th><td>Pass the National Champion Stage Trial, or play 10 rounds on Bagpipe Classic to put it in the shop.</td></tr><tr><th><a href="../../../guides/wind-guide/">Wind</a>, m/s (average)</th><td>Spring 0-8 (4.2), summer 0-8 (4.2), fall 0-8 (4.2), winter 0-8 (4.4)</td></tr></table></div>
 
 ## Holes
