@@ -78,11 +78,11 @@ def main():
             count += 1
             messages.append(f"- {html.escape(line.split(' ', 1)[1], quote=False)}")
     gallery = lambda figures: f'<div class="gallery disc walls">{"".join(figures)}</div>\n'
-    screens = [figure("loading", "tip", "Most messages"), figure("loading", "tournament", "The three tournament ranks"), figure("loading", "course", "Before a round", "The course's painting with its name")]
+    screens = [figure("loading", "tip", "Most messages"), figure("loading", "tournament", "The three tournament ranks"), figure("loading", "course", "VTR replays", "The course's painting with its name")]
     (ROOT / "docs/game/wallpapers.md").write_text(
         "# Wallpapers and Loading Screens\n\nThe 28 wallpapers for the game's menus, every message it shows while it loads, and its [best typos](#typos). Click a picture to see it larger.\n\n"
         "## Photos\n\nYou have wallpapers 1 to 5 from the start. [Wallpaper Set 1](items.md) adds 6 to 15.\n\n" + gallery(photos)
-        + "\n## Course Paintings\n\n[Wallpaper Set 2](items.md) adds these. The game also shows them while a course loads. The names are the courses they show.\n\n" + gallery(paintings)
+        + "\n## Course Paintings\n\n[Wallpaper Set 2](items.md) adds these. The game also shows them while a VTR replay loads. The names are the courses they show.\n\n" + gallery(paintings)
         + "\n## Loading Screens\n\n" + gallery(screens)
         + f"\n## Loading Messages\n\nAll {count} from the North American version, with the game's own spelling but not its spacing. The order is ours.\n" + "\n".join(messages)
         + "\n\n## Typos\n\nThe best ones we found in the North American version. We don't know if every menu message shows up in play.\n\n" + typos()
