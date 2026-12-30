@@ -107,7 +107,10 @@ def main():
                          f"| lie | {' | '.join(CLUBS)} | approach |\n|{' --- |' * (len(CLUBS) + 2)}\n" + "".join(f"| {lie} | {' | '.join(f)} |\n" for lie, f in windows[name].items()))
         parts.append("[All golfers](../golfers.md).\n")
         (OUT / f"{slug(name)}.md").write_text("\n".join(p for p in parts if p), encoding="utf-8")
-    text = re.sub(r'(<div class="card person"><img [^>]*><p><strong>)(?:<a [^>]*>)?([^<]+)(?:</a>)?(</strong>)', lambda m: f'{m[1]}<a href="{slug(m[2])}/">{m[2]}</a>{m[3]}', text)
+    # Europe has other names for some golfers, so those cards go by the picture.
+    pages = {slug(name) for name in cards}
+    link = lambda m: slug(m[3]) if slug(m[3]) in pages else m[2]
+    text = re.sub(r'(<div class="card person"><img [^>]*?golfers/\w\w-([\w-]+)\.webp[^>]*><p><strong>)(?:<a [^>]*>)?([^<]+)(?:</a>)?(</strong>)', lambda m: f'{m[1]}<a href="{link(m)}/">{m[3]}</a>{m[4]}', text)
     page.write_text(text, encoding="utf-8")
     print(len(cards), "golfers")
 

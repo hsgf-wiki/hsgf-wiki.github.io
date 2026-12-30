@@ -131,6 +131,24 @@ def where(yards, length):
     return "by the tee" if share < .3 else "by the green" if share > .75 else "along the way"
 
 
+def ground(number, hole):
+    """What a hole is made of, as a bar and in words, from data/hole-ground.csv (tools/hole_ground.py)"""
+    with (Path(__file__).resolve().parent.parent / "data/hole-ground.csv").open(encoding="utf-8") as file:
+        for r in csv.DictReader(file):
+            if (int(r["course"]), int(r["hole"])) == (number, hole):
+                shares = [(kind, int(r[kind])) for kind in ("fairway", "rough", "sand", "water", "green")]
+                other = 100 - sum(share for _, share in shares)
+                shares += [("other", other)] if other > 0 else []
+                bar = "".join(f'<i class="{kind}" style="flex:{share}"></i>' for kind, share in shares if share)
+                words = "<br>".join(f"{kind.capitalize()} {share}%" for kind, share in shares if share and kind != "green")
+                return f'<br>Green {r["green length"]} × {r["green width"]} yards</p><div class="ground" aria-hidden="true">{bar}</div><p class="shares">{words}'
+    return ""
+
+
+GROUND_NOTE = (" The bar and the percentages are the ground within 20 yards of the fairway and the green, and of the straight line to the pin on par 3s. "
+               "**Other** is mostly paths, tees and rock. A green's first number is its length as you see it from the tee, and the second is its width.")
+
+
 def course_page(number, name, group, keys, boards, wind, near):
     regular, back = keys
     mini = number > 13
@@ -148,7 +166,7 @@ def course_page(number, name, group, keys, boards, wind, near):
         yards = "" if mini else f"<td>{r[regular]}</td><td>{r[back]}</td>"
         table.append(f'<tr><td><a href="#hole-{hole}">{hole}</a></td><td><span class="par p{par}">{par}</span></td>{yards}'
                      f'<td>{r["handicap (stroke index)"]}</td>' + ("" if mini else f"<td>{sign}</td>") + "</tr>")
-        about = f"Par {par}" + ("" if mini else f", {r[regular]} yards<br>{r[back]} from the back")
+        about = f"Par {par}" + ("" if mini else f", {r[regular]} yards<br>{r[back]} from the back" + ground(number, hole))
         maps.append(f'<div class="card map" id="hole-{hole}"><p class="flag p{par}"><strong>Hole {hole}</strong></p>'
                     f'{img("../../../", f"maps/{number:02}-{hole:02}.webp", f"Map of hole {hole}, green at the top")}<p>{about}</p></div>')
         if hole == 9 and len(group) == 18:
@@ -174,7 +192,7 @@ def course_page(number, name, group, keys, boards, wind, near):
             f'<table class="facts">{"".join(f"<tr><th>{a}</th><td>{b}</td></tr>" for a, b in facts)}</table></div>\n\n'
             f'## Holes\n\n<table class="holes">{head}{"".join(table)}</table>\n\n{note}\n\n'
             f'## Hole maps\n\nMade from the game\'s ground data, with the green at the top. Light green is the fairway, tan is most likely sand and blue is water. '
-            f'The small squares are most likely the tees.\n\n<div class="cards maps">{"".join(maps)}</div>\n\n<p class="course-links">{links}</p>\n\n{NOTE}')
+            f'The small squares are most likely the tees.{"" if mini else GROUND_NOTE}\n\n<div class="cards maps">{"".join(maps)}</div>\n\n<p class="course-links">{links}</p>\n\n{NOTE}')
 
 
 def courses(source, wind_text):

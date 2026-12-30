@@ -135,6 +135,8 @@ body { background: var(--back) repeating-linear-gradient(135deg, var(--stripe) 0
 .md-typeset .cards.maps { grid-template-columns: repeat(auto-fill, minmax(8.6rem, 1fr)); }
 .md-typeset .card.map { scroll-margin-top: 5rem; } .md-typeset .card.map:target { border-color: #ffc53a; box-shadow: 0 0 0 3px #ffc53a; }
 .md-typeset .card.map .flag { margin: 0; padding: .2rem .6rem; color: #fff; box-shadow: inset 0 0 0 99px #0000, inset 1px 1px #ffffff66; } .md-typeset .card.map .flag strong { font: 700 .74rem/1.4 var(--head); }
+.md-typeset .card.map .ground { display: flex; height: .5rem; margin: .35rem .6rem; overflow: hidden; border: 1px solid #0006; border-radius: .2rem; } .md-typeset .card.map .shares { font-size: .62rem; }
+.md-typeset .ground .fairway { background: #60b048; } .md-typeset .ground .rough { background: #347a2c; } .md-typeset .ground .sand { background: #e8d69c; } .md-typeset .ground .water { background: #3e7ccc; } .md-typeset .ground .green { background: #96e278; } .md-typeset .ground .other { background: #8a8078; }
 .md-typeset .card.map img { aspect-ratio: auto; height: 11rem; object-fit: contain; padding: .5rem; }
 .md-typeset .course-links { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem; }
 @media (max-width: 45em) { .md-typeset .course-top { grid-template-columns: 1fr; } .md-typeset .cards.maps { grid-template-columns: repeat(2, 1fr); } .md-typeset table.answers :is(td, th) { display: block; width: auto !important; border-top: 0; } .md-typeset table.answers tr:first-child { display: none; } .md-typeset table.answers tr { display: block; border-top: 2px solid var(--frame); } }
