@@ -107,6 +107,7 @@ def load():
             played[row["player"]][row["character"]] += 1
     for row in rows:
         usual = played[row["player"]].most_common(1)
+        row["sure"] = bool(row["character"])
         row["character"] = row["character"] or ICONS.get(row["player"]) or (usual[0][0] if usual else "")
         if row["character"] and row["character"] not in HEADS:
             raise SystemExit(f"unknown character: {row}")
@@ -176,11 +177,11 @@ def named(player, has_page, up="../"):
     return f'<a href="{up}players/{address(player)}/">{html.escape(player)}</a>' if player in has_page else html.escape(player)
 
 
-def head(name):
+def head(name, up="../../"):
     if not name:
         return ""
     i = HEADS.index(name)
-    return f'<i class="head" title="{name}" role="img" aria-label="{name}" style="--x:{i % 8};--y:{i // 8}"></i>'
+    return f'<a class="head" href="{up}game/golfers/{name.lower()}/" title="{name}" aria-label="{name}" style="--x:{i % 8};--y:{i // 8}"></a>'
 
 
 def status_of(row, video):
@@ -236,7 +237,7 @@ def player_pages(rows, found, has_page):
             scores = [b[4]["score"] for b in boards if b[2] == mode and b[0] in list(COURSES)[:12]]
             if len(scores) == 24:
                 facts.append((label, minus(sum(scores))))
-        parts = [f"# {html.escape(player)}", '<div class="player">' + head(face) + "<div>" + (f"<p>{html.escape(text)}</p>" if text else "")
+        parts = [f"# {html.escape(player)}", '<div class="player">' + head(face, "../../../") + "<div>" + (f"<p>{html.escape(text)}</p>" if text else "")
                  + '<dl>' + "".join(f"<div><dt>{a}</dt><dd>{b}</dd></div>" for a, b in facts) + "</dl></div></div>"]
         if links:
             parts.append(" · ".join(f"[{name.replace(chr(45), chr(32))}]({link})" for name, link in (x.split(" ") for x in links.split("|"))))
@@ -251,7 +252,7 @@ def player_pages(rows, found, has_page):
                 par = course in COURSES
                 link = f"{COURSES[course][2]}/" if par else "mini-golf/"
                 lines.append(f'<tr><td class="n">{place}</td><td class="c"><a href="../../{link}">{COURSES[course][3] if par else course}</a></td><td>{TEE_NAMES.get(tee, "").replace(" Tee", "")}</td>'
-                             f'<td class="n s">{minus(row["score"]) if par else ""}</td><td class="n t">{row["points"] if par else row["score"]}</td><td class="h">{head(row["character"])}</td>'
+                             f'<td class="n s">{minus(row["score"]) if par else ""}</td><td class="n t">{row["points"] if par else row["score"]}</td><td class="h">{head(row["character"], "../../../")}</td>'
                              f'<td class="u">{status_of(row, video)}</td><td class="d">{row["date"]}</td><td><a href="{html.escape(row["link"])}">{row["proof"]}</a></td></tr>')
             parts.append("\n".join([*lines, "</tbody></table></div>"]))
         parts.append("[All players](index.md). [How to read the boards](../index.md#how-to-read-them).")
@@ -259,7 +260,7 @@ def player_pages(rows, found, has_page):
     lines = ['<div class="ranking"><p class="bar"><strong>Players</strong></p>\n<table><thead><tr><th class="p"><i>Player</i></th><th></th><th><i>1st Places</i></th><th><i>Top 10s</i></th>'
              "<th><i>Boards</i></th><th><i>Best Place</i></th></tr></thead><tbody>"]
     for firsts, tens, boards, best, player, face in sorted(listed):
-        lines.append(f'<tr><td class="p">{named(player, has_page, "")}</td><td class="h">{head(face)}</td><td class="n k">{-firsts}</td><td class="n k">{-tens}</td><td class="n k">{-boards}</td><td class="n k">{best}</td></tr>')
+        lines.append(f'<tr><td class="p">{named(player, has_page, "")}</td><td class="h">{head(face, "../../../")}</td><td class="n k">{-firsts}</td><td class="n k">{-tens}</td><td class="n k">{-boards}</td><td class="n k">{best}</td></tr>')
     out["players/index.md"] = (f"# Players\n\nAll {len(listed)} players on the [Leaderboards](../index.md), sorted by first places, then top 10s. Players on {PAGE} boards or more have their own page.\n\n"
                                + "\n".join([*lines, "</tbody></table></div>"]).replace('href="players/', 'href="') + "\n")
     return out

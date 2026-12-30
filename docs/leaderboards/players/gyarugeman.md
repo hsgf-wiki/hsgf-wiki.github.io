@@ -1,6 +1,6 @@
 # ギャルゲーマン (Gyarugeman)
 
-<div class="player"><i class="head" title="Gloria" role="img" aria-label="Gloria" style="--x:5;--y:2"></i><div><dl><div><dt>Boards</dt><dd>24</dd></div><div><dt>Best place</dt><dd>12</dd></div><div><dt>First places</dt><dd>0</dd></div><div><dt>Top 10s</dt><dd>0</dd></div><div><dt>Total</dt><dd>-542</dd></div></dl></div></div>
+<div class="player"><a class="head" href="../../../game/golfers/gloria/" title="Gloria" aria-label="Gloria" style="--x:5;--y:2"></a><div><dl><div><dt>Boards</dt><dd>24</dd></div><div><dt>Best place</dt><dd>12</dd></div><div><dt>First places</dt><dd>0</dd></div><div><dt>Top 10s</dt><dd>0</dd></div><div><dt>Total</dt><dd>-542</dd></div></dl></div></div>
 
 <div class="ranking"><p class="bar"><strong>Normal Mode</strong></p>
 <table><thead><tr><th></th><th class="p"><i>Course</i></th><th><i>Tee</i></th><th class="s"><i>Score</i></th><th class="t"><i>Points</i></th><th></th><th class="u"><i>Status</i></th><th><i>Date</i></th><th><i>Proof</i></th></tr></thead><tbody>
@@ -27,7 +27,7 @@
 <tr><td class="n">20</td><td class="c"><a href="../../fujizakura/">Fujizakura C.C.</a></td><td>Regular</td><td class="n s">-24</td><td class="n t"></td><td class="h"></td><td class="u"></td><td class="d"></td><td><a href="https://hiro-games.digick.jp/mingol/mg4_Record_260614.htm">Hiro's leaderboard</a></td></tr>
 <tr><td class="n">26</td><td class="c"><a href="../../fujizakura/">Fujizakura C.C.</a></td><td>Back</td><td class="n s">-23</td><td class="n t"></td><td class="h"></td><td class="u"></td><td class="d"></td><td><a href="https://hiro-games.digick.jp/mingol/mg4_Record_260614.htm">Hiro's leaderboard</a></td></tr>
 <tr><td class="n">44</td><td class="c"><a href="../../kawana-hotel/">Kawana Hotel G.C.</a></td><td>Regular</td><td class="n s">-23</td><td class="n t"></td><td class="h"></td><td class="u"></td><td class="d"></td><td><a href="https://hiro-games.digick.jp/mingol/mg4_Record_260614.htm">Hiro's leaderboard</a></td></tr>
-<tr><td class="n">19</td><td class="c"><a href="../../kawana-hotel/">Kawana Hotel G.C.</a></td><td>Back</td><td class="n s">-23</td><td class="n t">5325</td><td class="h"><i class="head" title="Gloria" role="img" aria-label="Gloria" style="--x:5;--y:2"></i></td><td class="u"><abbr title="42nd national tournament">NT42</abbr></td><td class="d">2005-05</td><td><a href="https://web.archive.org/web/20060202175449/http://www.mingol.net/mg4/rank/index.php?S=&amp;event_id=58">Sony's ranking</a></td></tr>
+<tr><td class="n">19</td><td class="c"><a href="../../kawana-hotel/">Kawana Hotel G.C.</a></td><td>Back</td><td class="n s">-23</td><td class="n t">5325</td><td class="h"><a class="head" href="../../../game/golfers/gloria/" title="Gloria" aria-label="Gloria" style="--x:5;--y:2"></a></td><td class="u"><abbr title="42nd national tournament">NT42</abbr></td><td class="d">2005-05</td><td><a href="https://web.archive.org/web/20060202175449/http://www.mingol.net/mg4/rank/index.php?S=&amp;event_id=58">Sony's ranking</a></td></tr>
 </tbody></table></div>
 
 [All players](index.md). [How to read the boards](../index.md#how-to-read-them).
