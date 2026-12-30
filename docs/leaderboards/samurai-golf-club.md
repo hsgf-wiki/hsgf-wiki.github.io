@@ -2,6 +2,8 @@
 
 Par 27 for 9 holes. In Japan: <span lang="ja">松風ゴルフクラブ</span>. [About this course](../game/courses/samurai-golf-club.md). [How to read the boards](index.md#how-to-read-them).
 
+<div class="scenery" style="background-image:url(../../assets/img/courses/13.webp)"></div>
+
 === "Regular Tee"
 
     <div class="ranking"><p class="bar"><strong>Samurai G.C.</strong><b class="tee front"><span class="art">Regular Tee</span></b></p>

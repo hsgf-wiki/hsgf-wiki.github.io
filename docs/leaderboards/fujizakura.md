@@ -2,6 +2,8 @@
 
 Par 71. [About this course](../game/courses/fujizakura.md). [How to read the boards](index.md#how-to-read-them).
 
+<div class="scenery" style="background-image:url(../../assets/img/courses/11.webp)"></div>
+
 === "Regular Tee"
 
     <div class="ranking"><p class="bar"><strong class="art" style="--x:1;--y:4;--w:181">Fujizakura C.C.</strong><b class="tee front"><span class="art">Regular Tee</span></b></p>

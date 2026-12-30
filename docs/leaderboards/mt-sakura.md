@@ -2,6 +2,8 @@
 
 Par 72. [About this course](../game/courses/mt-sakura.md). [How to read the boards](index.md#how-to-read-them).
 
+<div class="scenery" style="background-image:url(../../assets/img/courses/01.webp)"></div>
+
 === "Regular Tee"
 
     <div class="ranking"><p class="bar"><strong class="art" style="--x:0;--y:0;--w:185">Mt. Sakura C.C.</strong><b class="tee front"><span class="art">Regular Tee</span></b></p>

@@ -2,6 +2,8 @@
 
 Higher is better here. [How to read the boards](index.md#how-to-read-them).
 
+<div class="scenery" style="background-image:url(../../assets/img/courses/14.webp)"></div>
+
 ## Mini Golf 1
 
 [About this course](../game/courses/mini-golf-1.md).

@@ -2,6 +2,8 @@
 
 Par 72. [About this course](../game/courses/northern-fox.md). [How to read the boards](index.md#how-to-read-them).
 
+<div class="scenery" style="background-image:url(../../assets/img/courses/06.webp)"></div>
+
 === "Regular Tee"
 
     <div class="ranking"><p class="bar"><strong class="art" style="--x:0;--y:5;--w:215">Northern Fox C.C.</strong><b class="tee front"><span class="art">Regular Tee</span></b></p>

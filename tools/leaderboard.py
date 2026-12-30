@@ -256,7 +256,7 @@ def player_pages(rows, found, has_page):
         text, links = about.get(player, ("", ""))
         facts = [("Boards", len(boards)), ("Best place", min(b[3] for b in boards)), ("First places", firsts), ("Top 10s", tens)]
         facts += [(label, minus(value)) for label, value in zip(("Total", "Advanced total"), sums) if value is not None]
-        parts = [f"# {html.escape(player)}", '<div class="player">' + head(face, "../../../") + "<div>" + (f"<p>{html.escape(text)}</p>" if text else "")
+        parts = ["# " + html.escape(player).replace("\\", "&#92;"), '<div class="player">' + head(face, "../../../") + "<div>" + (f"<p>{html.escape(text)}</p>" if text else "")
                  + '<dl>' + "".join(f"<div><dt>{a}</dt><dd>{b}</dd></div>" for a, b in facts) + "</dl></div></div>"]
         if links:
             parts.append(" · ".join(f"[{name.replace(chr(45), chr(32))}]({link})" for name, link in (x.split(" ") for x in links.split("|"))))
@@ -283,6 +283,11 @@ def player_pages(rows, found, has_page):
     out["players/index.md"] = (f"# Players\n\nAll {len(listed)} players on the [Leaderboards](../index.md), sorted by first places, then top 10s. Players on {PAGE} boards or more have their own page. **Best** is a player's best place on any board. **Total** and **Advanced** add up a player's best scores on all 12 courses from both tees, for players who have all 24.\n\n"
                                + "\n".join([*lines, "</tbody></table></div>"]).replace('href="players/', 'href="') + "\n")
     return out
+
+
+def scenery(number):
+    """The course's picture, behind the page on screens wide enough to show it"""
+    return f'<div class="scenery" style="background-image:url(../../assets/img/courses/{number:02}.webp)"></div>\n\n'
 
 
 def tab(name, *boards):
@@ -324,8 +329,8 @@ def pages(rows):
         if any(r["course"] == course and r["mode"] for r in rows):
             tabs.append(tab("Advanced Mode", *(table(rows, course, tee, "Advanced", has_page) for tee in TEES if ranking(rows, course, tee, "Advanced"))))
         out[f"{link}.md"] = (f"# {name} {{: .on-board }}\n\nPar {par}{' for 9 holes' if par == 27 else ''}. {f'In Japan: <span lang="ja">{JAPAN[course]}</span>. ' if course in JAPAN else ''}[About this course](../game/courses/{link}.md). [How to read the boards](index.md#how-to-read-them).\n\n"
-                             + "\n\n".join(tabs) + "\n")
-    out["mini-golf.md"] = ("# Mini Golf\n\nHigher is better here. [How to read the boards](index.md#how-to-read-them).\n\n" + "\n\n".join(
+                             + scenery(list(COURSES).index(course) + 1) + "\n\n".join(tabs) + "\n")
+    out["mini-golf.md"] = ("# Mini Golf\n\nHigher is better here. [How to read the boards](index.md#how-to-read-them).\n\n" + scenery(14) + "\n\n".join(
         f"## {course}\n\n[About this course](../game/courses/{course.lower().replace(' ', '-')}.md).\n\n{table(rows, course, '', '', has_page)}" for course in MINIGOLF) + "\n")
     out["big-cup.md"] = (ROOT / "data/big-cup.md").read_text(encoding="utf-8").replace("{{BOARDS}}", big_cup(has_page))
     text = (ROOT / "data/leaderboard.md").read_text(encoding="utf-8")
