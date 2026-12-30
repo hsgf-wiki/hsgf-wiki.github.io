@@ -25,7 +25,7 @@
 </li>
 <li>Balls, courses and caddies: sets them all to owned. Any in state 5 (owned from the start) stay that way.
 </li>
-<li>Course awards: sets all three on every course: mirrored, back tees and Advanced Mode (section <a href="../../../guides/discoveries/shop-and-stage-trials/">4</a>).
+<li>Course awards: sets all three on every course: mirrored, back tees and Advanced Mode (<a href="../../../guides/discoveries/shop-and-stage-trials/">Shop, Stage Trials and Course Awards</a>).
 </li>
 <li>Sets all 59 "items" (costumes, capsules, extras) to owned, except the Pinch-hit Coupon. It keeps adding coupons until the game accepts no more.
 </li>
@@ -86,4 +86,4 @@
 <li>find_secret_name.py can't show Japanese kana yet. It prints the raw codes.
 </li></ul>
 
-<p>Another routine (SYSTEM.BIN 0x2E2CF0) also unlocks a lot, but only a developer setup routine calls it, and the released game skips that (section <a href="../../../guides/discoveries/developer-menu/">7</a>).</p>
+<p>Another routine (SYSTEM.BIN 0x2E2CF0) also unlocks a lot, but only a developer setup routine calls it, and the released game skips that (<a href="../../../guides/discoveries/developer-menu/">Reset Buttons and Developer Menu</a>).</p>

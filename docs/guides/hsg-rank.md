@@ -80,7 +80,7 @@
 
 ## Checked Against Real Saves (29 November 2026)
 
-<p>NawidNation's saves were only read, not changed. Holes were counted the way the game does it (SYSTEM.BIN 0x2E4290). <a href="../../guides/save-file-format/">save file format.txt</a> shows where each value is stored.</p>
+<p>NawidNation's saves were only read, not changed. Holes were counted the way the game does it (SYSTEM.BIN 0x2E4290). <a href="../../guides/save-file-format/">Save File Format</a> shows where each value is stored.</p>
 
 <table>
 <tr><th>Save</th><th>Title</th><th>XP</th><th>Tournament rank</th><th>Course experience</th></tr>
@@ -162,7 +162,7 @@
 </li>
 <li>The table is for normal offline games. Mode names come from the menu order and help text. A player confirmed that Samurai is the par 3 course. Online play wasn't traced, and some online games may not count.
 </li>
-<li>Game type 7 can also count if the value at 0x51BAC5 isn't 0. What it is isn't known.
+<li>Game type 7 can also count if the value at 0x51BAC5 isn't 0. What it is isn't known. It isn't minigolf, which is types 5 and 6.
 </li>
 <li>Quitting partway through hasn't been traced, so finish the round.
 </li></ul>
@@ -278,7 +278,7 @@
 </li>
 <li>At HSG Almighty, beating Hard Mode Jak gives 0 XP, or 2 with the bonus. Nobody else gives any.
 </li>
-<li>Ratchet and Jak have Hard levels on the disc, but the most complete save hasn't beaten either on Hard. Whether you can play them on Hard isn't known.
+<li>Ratchet and Jak have Hard levels on the disc, but the most complete save hasn't beaten either on Hard. A player says you can't play against Hard versions of them.
 </li></ul>
 
 ### Tested in Play (2026-11-29): VS Wins Give XP
@@ -318,7 +318,7 @@
 </li>
 <li>Mirrored rounds use the same records. LIKELY each hole number counts the same, mirrored or not. This hasn't been tested.
 </li>
-<li>You need to unlock the back tees on all 13 courses. Course awards unlock back tees, mirrored courses and Advanced Mode. They also use holes under par, but need fewer (see section 4 of <a href="../../guides/discoveries/shop-and-stage-trials/">discoveries.txt</a>).
+<li>You need to unlock the back tees on all 13 courses. Course awards unlock back tees, mirrored courses and Advanced Mode. They also use holes under par, but need fewer (see <a href="../../guides/discoveries/shop-and-stage-trials/">Shop, Stage Trials and Course Awards</a>).
 </li></ul>
 
 <p>"Course Experience Up" appears after a hole if you were under par and neither of those two records was already under par (GAME.BIN 0x625044). These are the same two records the HSG Man check uses. The message code doesn't check the game type itself. If it appears in a mode that doesn't save scores, that wouldn't mean the hole was saved. Where the game allows the message wasn't traced.</p>

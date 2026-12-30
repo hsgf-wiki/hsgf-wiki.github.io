@@ -9,14 +9,18 @@
 <li>Every call that sets the video mode passes PAL (3) in the European version and NTSC (2) in the North American one (SYSTEM.BIN and MOVIE.BIN). No 60 Hz option was found in the code or the menu text.
 </li></ul>
 
-## The Swing Meter Is 20% Slower in Real Time
+## The Impact Zones Last 20% Longer
 
 <ul>
-<li>The meter moves the same amount per frame in both versions: +1 step going up, -1 going down, and +0.5 for club kind 13 (0x648DAC, 0x648E50, 0x648E2C; EU 0x657594, 0x657638, 0x657614).
+<li>The cursor moves the same amount per frame in both versions: +1 step going up, -1 going down, and +0.5 for club kind 13 (0x648DAC, 0x648E50, 0x648E2C; EU 0x657594, 0x657638, 0x657614).
 </li>
-<li>At 50 frames a second, each step lasts 20 ms instead of 16.7 ms. Impact zones are the same number of frames, so each zone also lasts 20% longer. Example: a 2-frame exact zone is 40 ms instead of 33 ms, and the 56-step fairway meter takes about 1.12 s instead of 0.93 s.
+<li>At 50 frames a second, each step lasts 20 ms instead of 16.7 ms. The European meters have fewer steps to make up for it: 46, 40 and 33 instead of 56, 48 and 40. So a full meter takes almost the same time, 0.92 s instead of 0.93 s.
 </li>
-<li>So the timing isn't read faster than the frame rate. The windows are counted in frames, and PAL frames are longer. This fits players' feeling that the PAL version is easier. <b class="mark maybe">Likely</b>: one meter update per frame (it fits the physics change below).
+<li>With fewer steps, power moves in bigger ones: 2.17% instead of 1.79% on a full meter.
+</li>
+<li>The impact zones have the same number of frames in both versions, so each one lasts 20% longer in Europe. An exact impact is 1 frame, which is 20 ms instead of 16.7 ms. This fits players' feeling that the PAL version is easier.
+</li>
+<li><b class="mark maybe">Likely</b>: one meter update per frame (it fits the physics change below).
 </li></ul>
 
 ## The Physics Were Adjusted to Match

@@ -16,7 +16,7 @@
 </li>
 <li>The in-round version's code hasn't been found, even with a second search on 2026-11-29. GAME.BIN doesn't call 0x2B8280. So this section's search method can miss button combinations.
 </li>
-<li>The button names use Sony's usual order, which fits the in-round code: 11 acts as Start and 12-15 as the D-pad. Whether this reset is in the manual or on other sites wasn't checked.
+<li>The button names use Sony's usual order, which fits the in-round code: 11 acts as Start and 12-15 as the D-pad. The reset is in the American manual.
 </li></ul>
 
 ## The Developer Menu
@@ -68,7 +68,7 @@
 </li>
 <li>A "quick tap" means letting go of L3 when its last count was under 10 frames. In the button timers (0x29D258-0x29D300), 0 is a new press and -1 is the frame a button is let go.
 </li>
-<li>CORRECTION: an earlier version of this file mixed up the course and main pages. It also said 0x6CD961 needs the master switch. In fact, round setup (0x559524-0x559584) turns it on if the mode is 5 OR the master switch is on, as long as 0x51BCC8 is 0.
+<li>Round setup (0x559524-0x559584) turns it on if the mode is 5 OR the master switch is on, as long as 0x51BCC8 is 0.
 </li></ul>
 
 <p class="line">Course page (0x5934C0 input, 0x593E00 drawing)</p>
@@ -139,7 +139,7 @@
 </li>
 <li>skips other checks, including one that can decide when the ball stops rolling (0x54C990) and one in the code that checks what the ball hits (0x5529CC). What these change is <b class="mark open">Open</b>.
 </li></ul>
-<p><b class="mark maybe">Likely</b> it was made for testing the ball's flight without those effects. It isn't just a line showing the ball's path, and no line drawing was found. It could help check <a href="../../../guides/shot-system/">shot system.txt</a>'s formulas, but its results won't match normal shots. 0x581A28 also changes something once; what it does is <b class="mark open">Open</b>.</p>
+<p><b class="mark maybe">Likely</b> it was made for testing the ball's flight without those effects. It isn't just a line showing the ball's path, and no line drawing was found. It could help check <a href="../../../guides/shot-system/">Shot System</a>'s formulas, but its results won't match normal shots. 0x581A28 also changes something once; what it does is <b class="mark open">Open</b>.</p>
 
 <p class="line">Sound page (0x596B30 input, 0x596FC0 drawing)</p>
 <table>
@@ -206,7 +206,7 @@
 <ul>
 <li>Going by the table, a basic super backspin should show 22, or 62 with extra spin, unless a music-note flag is added. Those totals haven't been tested.
 </li>
-<li>202 is the sky-high skull shot (0x200) with backspin (0x2). The player who took the screenshot recognised the shot. It shows full power, exact impact, Down on the D-pad and a music note. A Japanese site's tests also say D-pad skull shots show a music note (see <a href="../../../guides/shot-system/">shot system.txt</a>).
+<li>202 is the sky-high skull shot (0x200) with backspin (0x2). The player who took the screenshot recognised the shot. It shows full power, exact impact, Down on the D-pad and a music note. A Japanese site's tests also say D-pad skull shots show a music note (see <a href="../../../guides/shot-system/">Shot System</a>).
 </li>
 <li>The only screenshot with a skull icon is a full miss (Gap Unit 7, Zone Atr 4), with SpinType 0.
 </li></ul>
@@ -219,13 +219,13 @@
 <pre class="wrap">    Power Unit 56 -&gt; Power Atr 13,  55 -&gt; 11,  52 -&gt; 1
     Gap Unit 0 -&gt; Zone Atr 9,  -1 -&gt; 1,  3 -&gt; 2,  7 -&gt; 4</pre>
 <ul>
-<li>Two more Power Atr flags are set at 0x64809C-0x6480D4. The shot physics session says 4 is for a cursor value (+160) above full power (+72). The check that leads there wasn't reread for this file. The code then adds 8 if the value is exactly full power + 3 (the number at 0x6BAB04). What they're for is <b class="mark open">Open</b>.
+<li>Two more Power Atr flags are set at 0x64809C-0x6480D4. 4 is for a cursor value (+160) above full power (+72). The check that leads there wasn't reread. The code then adds 8 if the value is exactly full power + 3 (the number at 0x6BAB04). What they're for is <b class="mark open">Open</b>.
 </li>
 <li>Gap is Gap Unit / 7 (3 / 7 = 0.428571), and a negative number is early.
 </li>
 <li>Power is very close to Power Unit / 56: 52 / 56 is 0.928571, but the screen shows 0.928581. Why is <b class="mark open">Open</b>.
 </li>
-<li>Inpact (the game's spelling) is 1.000000 or 0.000000 in the screenshots. Once the swing meter reaches state 8, it shows the hardest of five swing-button pressure readings (0x649608, from +140), as <a href="../../../guides/shot-system/">shot system.txt</a> says. In states 6 and 7, it can hold the latest single reading instead (0x6498B4). Why it's 0 in two screenshots is <b class="mark open">Open</b>. They may be from before state 8, but they don't show the state.
+<li>Inpact (the game's spelling) is 1.000000 or 0.000000 in the screenshots. Once the swing meter reaches state 8, it shows the hardest of five swing-button pressure readings (0x649608, from +140), as <a href="../../../guides/shot-system/">Shot System</a> says. In states 6 and 7, it can hold the latest single reading instead (0x6498B4). Why it's 0 in two screenshots is <b class="mark open">Open</b>. They may be from before state 8, but they don't show the state.
 </li>
 <li>Gap Bst Unit is 0 in all five; its meaning is <b class="mark open">Open</b>.
 </li>
@@ -234,7 +234,7 @@
 
 <p>A LEFTOVER 2-IRON: the debug club list (0x6BAAC0) goes 1W, 3W, 4W, 2I, 3I. The club list stored just before it, the main one (0x6BAA40), goes 1W, 3W, 4W, 5W, 3I. In play, choosing the 5W shows "ClubKind 2I". Where the 2I came from is <b class="mark open">Open</b>. Possible sources:</p>
 <ul>
-<li>The Japanese version. The shot physics session found that the Japanese site's impact tables have 2I between 4W and 3I, where this version has 5W (mg4_std_4006, linked in <a href="../../../guides/shot-system/">shot system.txt</a>). The Japanese version itself hasn't been checked.
+<li>The Japanese version. The Japanese site's impact tables have 2I between 4W and 3I, where this version has 5W (mg4_std_4006, linked in <a href="../../../guides/shot-system/">Shot System</a>). The Japanese version itself hasn't been checked.
 </li>
 <li>An earlier stage of development, or another game's list.
 </li></ul>
@@ -246,7 +246,7 @@
 <ul>
 <li><b class="mark maybe">Likely</b> this setup never runs in the normal game. It only runs if the byte at 0x2F9788 is 0. SYSTEM.BIN stores 1 there, and only reads of that byte were found.
 </li>
-<li>GAME.BIN 0x56B3A0 changes settings such as the game mode, uses the names User1-User4, and calls the second unlock routine (section <a href="../../../guides/discoveries/afgsha/">1</a>). It uses the file name "../default.txt", <b class="mark maybe">Likely</b> to read its settings. No default.txt is on the disc.
+<li>GAME.BIN 0x56B3A0 changes settings such as the game mode, uses the names User1-User4, and calls the second unlock routine (<a href="../../../guides/discoveries/afgsha/">AFGSHA, the Unlock-Everything Name</a>). It uses the file name "../default.txt", <b class="mark maybe">Likely</b> to read its settings. No default.txt is on the disc.
 </li>
 <li>Just before that file name are text labels, <b class="mark maybe">Likely</b> for the settings it reads: playmode, player_num, pc1-pc4 character and color, caddie character and color, hole_end_no, course_no, hole_no, season_no, file_no, grid_dis_disp, editor_cursor_area and editor_cursor_speed (0x6BD790-0x6BD8E0). The last two suggest an editor, but no working editor was found.
 </li></ul>
@@ -269,7 +269,7 @@
 ## The Button Combination Search
 
 <ul>
-<li>RULED OUT: 0x568F30 and 0x63D27C in GAME.BIN look like combinations, but only continue if none of those buttons is held. 0x619BA4 just reads the D-pad. The table at 0x6BAC50 is the super spin combinations in <a href="../../../guides/shot-system/">shot system.txt</a>. The OFFMN.BIN tables that looked like sequences (0x5BCE08, 0x5BCF22, 0x5BCFF2) are <b class="mark maybe">Likely</b> screen layout numbers. MENU.BIN 0x54A3E8 uses ordinary left, right and confirm controls.
+<li>RULED OUT: 0x568F30 and 0x63D27C in GAME.BIN look like combinations, but only continue if none of those buttons is held. 0x619BA4 just reads the D-pad. The table at 0x6BAC50 is the super spin combinations in <a href="../../../guides/shot-system/">Shot System</a>. The OFFMN.BIN tables that looked like sequences (0x5BCE08, 0x5BCF22, 0x5BCFF2) are <b class="mark maybe">Likely</b> screen layout numbers. MENU.BIN 0x54A3E8 uses ordinary left, right and confirm controls.
 </li>
 <li>WHAT WAS CHECKED: tests for several buttons at once in SYSTEM, OFFMN, MENU, GAME, ONMN, MOVIE and the main program (xb-tools\button_combos.py). Its other matches in SYSTEM, ONMN and the main program were <b class="mark maybe">Likely</b> not button checks, but most weren't read one by one. Other checks covered held buttons, direct button reads in GAME.BIN, groups of single-button checks in GAME.BIN, and tables that look like button sequences (not in ONMN or the main program). Some groups weren't read in full.
 </li>

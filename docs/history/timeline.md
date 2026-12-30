@@ -39,7 +39,7 @@
 <tr><td>Sep 29</td><td>Australia</td><td>Everybody's Golf released</td></tr>
 <tr><td>Oct 21</td><td>Korea</td><td>Everybody's Golf 4 disc made</td></tr>
 <tr><td>Oct 31</td><td>Japan</td><td>Minna no Golf Online closes</td></tr>
-<tr><td>Nov 2</td><td>Japan</td><td>Second budget edition (Japanese Wikipedia only)</td></tr>
+<tr><td>Nov 2</td><td>Japan</td><td>Second budget edition, <a href="../../history/box-art/#serials-and-barcodes">SCPS-19319</a></td></tr>
 </table>
 
 <p class="line">2006</p>
@@ -49,16 +49,22 @@
 
 <p class="line">2008</p>
 <table>
+<tr><td>Apr-May</td><td>USA</td><td>Online play ends, <a href="#when-north-americas-online-play-ended">according to players</a></td></tr>
 <tr><td>Jun 30</td><td>Europe</td><td>Online play closes (the date Sony Europe announced)</td></tr>
 </table>
 
-### Not Known
+## When North America's Online Play Ended
 
-<p class="line" style="margin-left:1em">When online play ended in North America.</p>
+<p>Most likely between April 21 and May 17, 2008. It comes from posts by players, because we found no announcement for North America.</p>
+<ul>
+<li><a href="https://gamefaqs.gamespot.com/boards/919159-hot-shots-golf-fore/42641565">April 21, 2008</a>: a player had just finished an online tournament.
+</li>
+<li><a href="https://gamefaqs.gamespot.com/boards/919159-hot-shots-golf-fore/43163366">May 17, 2008</a>: another couldn't connect. Two days later, somebody with the same error said the North American server was dead, but the European one still worked.
+</li>
+<li><a href="https://gamefaqs.gamespot.com/boards/919159-hot-shots-golf-fore/52772565">December 2009</a>: a player remembered the servers closing once <em>Hot Shots Golf: Out of Bounds</em> was out.
+</li></ul>
 
-## About the June 30, 2008 Date
-
-<p>Many sites say the North American servers closed on June 30, 2008. We couldn't confirm it. The notice from April 2008 came from Sony Europe. Sony America told Shacknews at the time that it had "made no announcements about shutting down the servers". The American servers may have closed the same day, but we found no proof.</p>
+<p>Many sites say the North American servers closed on June 30, 2008. We couldn't confirm it. The notice from April 2008 came from Sony Europe. Sony America told Shacknews at the time that it had "made no announcements about shutting down the servers". The posts above say the American server was already down by then.</p>
 
 <p>Did you play online in North America around 2008? If you have a dated screenshot, a forum post or a clear memory of when it stopped working, please post it in #hsgf-archive.</p>
 

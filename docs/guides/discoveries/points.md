@@ -61,10 +61,10 @@
 ## Bonuses
 
 <table>
-<tr><td>Hit the Pin</td><td>30</td><td>once per shot, if it hits the pin before it touches the green (section <a href="../../../guides/discoveries/pin-flag-and-homing-shots/">15</a>)</td></tr>
+<tr><td>Hit the Pin</td><td>30</td><td>once per shot, if it hits the pin before it touches the green (<a href="../../../guides/discoveries/pin-flag-and-homing-shots/">Pin, Flag, Rising and Homing Shots</a>)</td></tr>
 <tr><td>Hit the Flag</td><td>50</td><td>hole-out for birdie or better. It needs the ball's flag hit value (+369)</td></tr>
 <tr><td>Homing Ball</td><td>20</td><td>at least 2 counted pole hits (+296). Needs backspin of +7 or more</td></tr>
-<tr><td>Rising Ball</td><td>20</td><td>the ball rises up the pole (0x6CDA74). Needs super topspin (section <a href="../../../guides/discoveries/pin-flag-and-homing-shots/">15</a>)</td></tr>
+<tr><td>Rising Ball</td><td>20</td><td>the ball rises up the pole (0x6CDA74). Needs super topspin (<a href="../../../guides/discoveries/pin-flag-and-homing-shots/">Pin, Flag, Rising and Homing Shots</a>)</td></tr>
 <tr><td>Spiral Shot / Spiral Putt</td><td>20</td><td>hole-out with a spiral, which <b class="mark maybe">Likely</b> means the ball circled the cup</td></tr>
 </table>
 <ul>

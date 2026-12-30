@@ -37,7 +37,7 @@ ANSWERS = [
     (3, "How do I get the capsules?", "Beat a set score on certain courses, such as 7 under on Blue Lagoon.", PLAY, "Capsule 01   Blue Lagoon, 7 under or better"),
     (3, "How do I get Kawana?", "Play 10 rounds on any course. Training and multiplayer don't count.", PLAY, "10 rounds that count, on any course"),
     (3, "How do I get Mini Golf 2?", "Score 120 or more in one minigolf round.", PLAY, "score 120 or more in one mini-golf round"),
-    (4, "How do I get the other courses?", "Pass Stage Trials. The first eight each give you a course.", CODE, "The first eight trials each give you a course"),
+    (4, "How do I get the other courses?", "Pass Stage Trials. The first eight each give you a course.", PLAY, "The first eight trials each give you a course"),
     (4, "How do I get mirrored courses and back tees?", "Get 10 holes under par for the mirrored course, then 15 for the back tees. Samurai needs 5 and 9.", PLAY, "front tees, 15 holes (9), after the mirrored course"),
     (2, "What does winning a Tournament give me?", "A draw for one of 38 prizes, from your rank or below. You only get things you don't own.", PLAY, "finishing 1st in a Tournament gives you a prize draw"),
     (6, "Are there more hidden passwords?", "None were found besides the 102 known ones.", CODE, "no more passwords were found"),
@@ -55,7 +55,7 @@ ANSWERS = [
     (7, "Is there a reset button combination?", "L1 + L2 + R1 + R2 + Select + Start. Save first.", PLAY, "RESET: L1 + L2 + R1 + R2 + Select + Start"),
     (7, "Is there a developer menu?", "Yes. A cheat code opens it, with sound, character and shot tests.", PLAY, "developer menu that a cheat code can open"),
     (8, "What are the unused betting modes?", "Five bets still have scoring code, but nothing was found that lets you turn them on.", CODE, "five of the game's six bets still have scoring code"),
-    (16, "Is the European version easier?", "Its swing meter is 20% slower, so you have more time to hit the impact zone.", CODE, "THE SWING METER IS 20% SLOWER IN REAL TIME"),
+    (16, "Is the European version easier?", "Yes, a little. The impact zones last 20% longer, though the swing meter takes about the same time to fill.", CODE, "THE SWING METER IS 20% SLOWER IN REAL TIME"),
     (17, "What is the empty menu slot in Japan's version?", "A National Tournament mode opened with passwords. It works offline, and we can make new passwords.", PLAY, "The mode works offline"),
 ]
 # Shouted headings that sentence case would spoil.

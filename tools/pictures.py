@@ -350,6 +350,9 @@ def golfers(source):
 
 
 # Shop stage for each caddie, from "discoveries", section on the shop. The others are there from the start.
+RANKS = ["Rookie", "Student", "National Amateur", "World Amateur", "Pro", "Seeded Pro", "National Champion", "Major", "World Star", "King"]
+# The other way to get each one: a Tournament prize from this rank, or Mochi's own rule. From "tournament prizes" and "discoveries".
+PRIZE = {"Sophie": 3, "Simon": 4, "Kayla": 5, "Clank": 5, "Kaz": 8, "Daxter": 8}
 STAGE = {"Sophie": 4, "Simon": 5, "Kayla": 6, "Clank": 6, "Mochi": 7, "Kaz": 9, "Daxter": 9}
 JAPAN_CADDIES = {"Mari": "", "Aimi": "", "Yumippe": "Yumi in Europe", "Sean": "Greg in North America", "Ozzie": "Simon everywhere else",
                  "Sandy": "", "Gantetsu": "Kaz in North America, Arthur in Europe", "Butch": "Only in Japan", "Obaa": "Only in Japan",
@@ -369,7 +372,10 @@ def caddies(source, stages_text):
 
     us = []
     for name in (r["name"] for r in rows(source)):
-        how = f"In the shop from stage {STAGE[name]}" if name in STAGE else "Yours from the start"
+        how = "Yours from the start"
+        if name in STAGE:
+            other = f"a Tournament prize from {RANKS[PRIZE[name]]}" if name in PRIZE else "chip in for birdie or better twice in one round"
+            how = f"In the shop from {RANKS[STAGE[name]]}, or {other}"
         talk = (f'<a href="../../guides/caddie-dialogue-trees/#{name.lower()}">What {name} says</a>' if name != "Mochi"
                 else "Mochi only barks and whines")
         us.append(card(f"caddies/us-{name.lower()}.webp", name, f"{how}<br>{talk}"))

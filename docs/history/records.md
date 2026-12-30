@@ -2,7 +2,7 @@
 
 <p class="source-title">HOT SHOTS GOLF FORE! - RECORDS</p>
 
-<p>The best scores and shots we could find, checked on December 29, 2026. These are records people have posted, so somebody may have a better one that isn't online. Tool-assisted and cheated runs aren't listed.</p>
+<p>The best scores and shots we could find, checked on December 30, 2026. These are records people have posted, so somebody may have a better one that isn't online. Tool-assisted and cheated runs aren't listed.</p>
 
 ## Speedruns
 

@@ -16,7 +16,7 @@
 <div class="pictures"><figure><img src="../../assets/img/shots/meter.webp" alt="The swing meter at the bottom of the screen, with the club on the left and the ball on the right" loading="lazy"><figcaption>The meter, with the impact zones in pink and red under 0%</figcaption></figure></div>
 
 <ul>
-<li>Press once to start. The cursor waits a random 1 to 4 frames, then moves up the meter one step per frame. It always goes to the top. Press again on the way up to set the power. The cursor keeps going after that. (Simulated: the game's meter code, 0x647180, was run one frame at a time with a 9I. An earlier version of this file wrongly said the cursor stops or turns back when you set the power.)
+<li>Press once to start. The cursor waits a random 1 to 4 frames, then moves up the meter one step per frame. It always goes to the top. Press again on the way up to set the power. The cursor keeps going after that. (Simulated: the game's meter code, 0x647180, was run one frame at a time with a 9I.)
 </li>
 <li>At the top, the cursor waits one frame. Then it comes back down, one step per frame, to the impact line where it started. In 24 simulated runs with a 56-step meter, perfect impact was always 58 frames after the top, whatever power or random value was used. Setting the power didn't add a random wait. A player says the timing is the same with different powers and clubs, and with Power and Full Power.
 </li>
@@ -177,7 +177,7 @@
 <tr><td>2</td><td>outer zone</td><td>not worked out</td></tr>
 <tr><td>3</td><td>outside both zones</td><td>probably the skull</td></tr>
 </table>
-<p>The numbers are confirmed in the code. The code that draws the pictures wasn't fully traced, so the pictures come from a player's descriptions, recordings and screenshots. A putt only gets number 4. One more check can hide number 2. <a href="../../guides/discoveries/">discoveries.txt</a> says the Everybody's Club has different rules too. So a music note on its own doesn't prove flag 0x80. A single note still gets the normal exact-impact bonuses (half the control spread and a better lie roll). In a recorded shot, a single note had SpinType 0 and a 98% lie.</p>
+<p>The numbers are confirmed in the code. The code that draws the pictures wasn't fully traced, so the pictures come from a player's descriptions, recordings and screenshots. A putt only gets number 4. One more check can hide number 2. <a href="../../guides/discoveries/">Discoveries</a> says the Everybody's Club has different rules too. So a music note on its own doesn't prove flag 0x80. A single note still gets the normal exact-impact bonuses (half the control spread and a better lie roll). In a recorded shot, a single note had SpinType 0 and a 98% lie.</p>
 
 ## On-Screen Shot Indicators
 
@@ -314,7 +314,7 @@ total power = golfer + club + ball, kept between 0.94 and 1.22
 </li>
 <li>Sky-high skull shots add 15 degrees after the spin steps, up to a maximum of 60 (0x58528C-0x5852F4).
 </li>
-<li>With the TRAJECTORY test setting on (0x6CD963), power of 90% or more is rounded up to 100%. It also skips the step that includes the lie percentage roll, the code for control spread and timing error, and wind during the first flight. So its shots won't match normal ones. This was read from the code and hasn't been tested in play. See section 7 of <a href="../../guides/discoveries/developer-menu/">discoveries.txt</a>.
+<li>With the TRAJECTORY test setting on (0x6CD963), power of 90% or more is rounded up to 100%. It also skips the step that includes the lie percentage roll, the code for control spread and timing error, and wind during the first flight. So its shots won't match normal ones. This was read from the code and hasn't been tested in play. See <a href="../../guides/discoveries/developer-menu/">Reset Buttons and Developer Menu</a>.
 </li></ul>
 
 ### Direction: Why Shots Stray
@@ -441,8 +441,7 @@ then one of these:
 </li>
 <li>Sidespin curve: this is a separate push (0x54BBB8-0x54BD1C). Each frame, the ball's speed changes sideways by 0.00003 x sidespin (m per frame). It doesn't depend on the ball's speed. The push starts after 1 second and works in flight and between bounces. Sidespin fades by 1% per frame in both, even before the push starts. So in a flight of over 1 second, about 55% is left when it starts.
 </li>
-<li>An earlier version of this file called the lift push the sidespin curve. That was a mistake.
-</li>
+
 <li>Wind: two pushes every frame:
 </li></ul>
 <table>
@@ -551,7 +550,7 @@ The height map has one point every 1.28 m, so it can miss small bumps. Results t
 
 <p>Chip-in aims (simulated, not tested in play)</p>
 <ul>
-<li>For Louise's aims and chances, see "CHIP-IN CHANCES" in section 9 of <a href="../../guides/discoveries/ai-shots-and-the-grid/">discoveries.txt</a>. They include the cup, flagstick, random spread and lie roll. They replace the earlier chances here, which only used a 100% lie.
+<li>For Louise's aims and chances, see "CHIP-IN CHANCES" in <a href="../../guides/discoveries/ai-shots-and-the-grid/">AI Shots, the Grid, Wind and Impact</a>. They include the cup, flagstick, random spread and lie roll. They replace the earlier chances here, which only used a 100% lie.
 </li>
 <li>All 11 of those aims were retested with separate test code and new random shots: 280 for a single note and 280 for flag 0x80 (double note or G clef), from 118 to 119 yards. Of the 22 chances, 20 agreed within 2 standard errors. Both tests use the same simulation, so this can't find mistakes in the simulation itself.
 </li>
@@ -665,7 +664,7 @@ The random number starts at 0. It's re-rolled on frames divisible by 60 (once a 
 </li>
 <li>The cup is a real hole. When the course loads, the game cuts it out of the green's collision mesh (SYSTEM.BIN 0x2EA150 calls GAME.BIN 0x570BE0, which calls 0x570CB0). So the ball drops in through normal collisions, helped by the rim rule below. The four cup models for Mt. Sakura's seasons (CUP010-CUP013) all have 32 sides, a 7 cm radius and a flat bottom 14 cm down. How the game joins the model to the cut wasn't fully traced.
 </li>
-<li>Cup size (0x55A390-0x55A404 and 0x55BDF0-0x55BE18): it's normally 7 cm. If the game value at 0x51BCE4 is on, the radius is 1.857 times bigger (13 cm). In mode 7, it can be 55.7 cm, or that multiplied by another value. Which game settings these are wasn't checked.
+<li>Cup size (0x55A390-0x55A404 and 0x55BDF0-0x55BE18): it's normally 7 cm. If the game value at 0x51BCE4 is on, the radius is 1.857 times bigger (13 cm). This is the Big Cup rule. In mode 7, it can be 55.7 cm, or that multiplied by another value. Which game settings these are wasn't checked.
 </li>
 <li>How the game decides a ball is holed (0x550364-0x55058C): after the ball stops, the game checks what's under it. It's marked as holed if it's on surface 19 (collision code 14), less than one cup radius from the centre. The very edge, within 1 cm either side of the radius, counts as green instead. In the simulation, every ball that ended up in the cup in the putt test below was marked as holed.
 </li>
@@ -800,7 +799,7 @@ It's never shorter than a normal shot's target. Wind, slopes and spin can still 
 <tr><td>Conditions</td><td>rough, sand, rain, approach: each +1 (good), 0 or -1 (bad)</td></tr>
 <tr><td>Power shots</td><td>the base number of power shots. Full loyalty adds exactly 4: Chaos and Z have 15 -&gt; 19, Emma, Regis, Toni and Hubert 8 -&gt; 12, matching what players have counted in-game.</td></tr>
 </table>
-<p class="line" style="margin-left:1em">Four small values (0-2) at the end. Their purpose isn't known, and the launch code doesn't read them. GAME.BIN reads three of them near computer-player code (0x5880A0, 0x588120 and 0x588970). An earlier version of this file guessed they were trajectory, but Louise and Ratchet have the same four values.</p>
+<p class="line" style="margin-left:1em">Four small values (0-2) at the end. Their purpose isn't known, and the launch code doesn't read them. GAME.BIN reads three of them near computer-player code (0x5880A0, 0x588120 and 0x588970). They aren't trajectory: Louise and Ratchet have the same four values.</p>
 
 <p class="line">Clubs (address 0x363470, with B-class, A-class and Special versions) and balls (0x363770) have power, control, impact, spin and curve values that are added to the golfer's. They're all in</p>
 <p><a href="../../game/items/#club-and-ball-numbers">club and ball stats.csv</a>. For control, minus means straighter.</p>
@@ -834,7 +833,7 @@ It's never shorter than a normal shot's target. Wind, slopes and spin can still 
 <tr><td>Power Atr</td><td>1 = power graded, 2 = exactly full power, 10 = within 3 steps of full (so on a 56-step meter, 56 steps shows 13, 55 shows 11 and 52 shows 1)</td></tr>
 <tr><td>Zone Atr</td><td>1 = inner zone, 2 = outer zone, 4 = outside both zones, 8 = exact impact (so an exact impact in the inner zone shows 9)</td></tr>
 <tr><td>Gap</td><td>Gap Unit / 7. Gap Unit is the frames off, and a negative number is early.</td></tr>
-<tr><td>SpinType</td><td>see section 7 of <a href="../../guides/discoveries/developer-menu/">discoveries.txt</a> for every flag</td></tr>
+<tr><td>SpinType</td><td>see <a href="../../guides/discoveries/developer-menu/">Reset Buttons and Developer Menu</a> for every flag</td></tr>
 </table>
 <p>The code also has Power Atr flags 4 and 8 for a cursor past full power, but what they're for isn't known. Two things aren't explained: Inpact is 0 in two of the screenshots, and Power is sometimes about 0.00001 higher than Power Unit / 56. The 5W shows as "2I" (see "Club distances").</p>
 

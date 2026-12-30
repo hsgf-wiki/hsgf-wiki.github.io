@@ -7,13 +7,13 @@
 ## Guest Stars and Tie-Ins
 
 <ul>
-<li>Hot Shots Golf Fore!: Ratchet and Jak are unlockable golfers, with Clank and Daxter as caddies, in the North American and European versions.<br>
-Note: Also on the USA disc. Fan wikis call it the first Jak and Ratchet crossover; not confirmed.<br>
+<li>Hot Shots Golf Fore!: Ratchet and Jak are unlockable golfers, with Clank and Daxter as caddies, in the North American, European and Korean versions.<br>
+Note: Checked on the discs. Fan wikis call it the first Jak and Ratchet crossover; not confirmed.<br>
 <a href="https://en.wikipedia.org/wiki/Everybody%27s_Golf_4">https://en.wikipedia.org/wiki/Everybody%27s_Golf_4</a><br>
 <a href="https://sony.mediaroom.com/2004-08-17-PlayStation-2-Fans-Tee-Off-Online-With-Players-Across-the-Nation-as-Popular-Worldwide-Golf-Franchise-Returns-With-Hot-Shots-Golf-Fore">https://sony.mediaroom.com/2004-08-17-PlayStation-2-Fans-Tee-Off-Online-With-Players-Across-the-Nation-as-Popular-Worldwide-Golf-Franchise-Returns-With-Hot-Shots-Golf-Fore</a>
 </li>
-<li>Minna no Golf 4: A Pipo Monkey from Ape Escape is a caddie in the Japanese and European versions. (unconfirmed)<br>
-Note: Wikipedia only.<br>
+<li>Minna no Golf 4: A Pipo Monkey from Ape Escape is a caddie in the Japanese, European and Korean versions.<br>
+Note: Checked on the discs.<br>
 <a href="https://en.wikipedia.org/wiki/Everybody%27s_Golf_4">https://en.wikipedia.org/wiki/Everybody%27s_Golf_4</a><br>
 <a href="https://ja.wikipedia.org/wiki/%E3%81%BF%E3%82%93%E3%81%AA%E3%81%AEGOLF">https://ja.wikipedia.org/wiki/%E3%81%BF%E3%82%93%E3%81%AA%E3%81%AEGOLF</a>
 </li>
@@ -32,7 +32,7 @@ Note: Sign read from the USA disc. The real 2003 prize amount was not confirmed.
 <a href="https://ja.wikipedia.org/wiki/%E3%83%95%E3%82%B8%E3%82%B5%E3%83%B3%E3%82%B1%E3%82%A4%E3%82%AF%E3%83%A9%E3%82%B7%E3%83%83%E3%82%AF">https://ja.wikipedia.org/wiki/%E3%83%95%E3%82%B8%E3%82%B5%E3%83%B3%E3%82%B1%E3%82%A4%E3%82%AF%E3%83%A9%E3%82%B7%E3%83%83%E3%82%AF</a><br>
 <a href="https://news.golfdigest.co.jp/news/record/jgto/article/146791/1/">https://news.golfdigest.co.jp/news/record/jgto/article/146791/1/</a>
 </li>
-<li>Hot Shots Golf Fore!: PGA Tour players tried the game at the 2004 Sony Open in Hawaii pro-am. See <a href="../../history/videos/">videos.txt</a> for the details.<br>
+<li>Hot Shots Golf Fore!: PGA Tour players tried the game at the 2004 Sony Open in Hawaii pro-am. See <a href="../../history/videos/">Videos</a> for the details.<br>
 <a href="https://worthplaying.com/article/2004/1/16/news/14705-hot-shots-golf-fore-ps2-coming-to-north-america">https://worthplaying.com/article/2004/1/16/news/14705-hot-shots-golf-fore-ps2-coming-to-north-america</a>
 </li></ul>
 
@@ -79,7 +79,7 @@ Note: Counted from the character table on Japanese Wikipedia.<br>
 ## Community
 
 <ul>
-<li>Hot Shots Golf Fore!: Active leaderboards on speedrun.com; the oldest verified run is dated 2013-12-13. Best All Courses time on 2026-12-24: 1:29:26 by NawidNation.<br>
+<li>Hot Shots Golf Fore!: Active leaderboards on speedrun.com; the oldest verified run is dated 2013-12-13. Best All Courses time on 2026-12-30: 1:29:26 by NawidNation.<br>
 Note: Changes over time.<br>
 <a href="https://www.speedrun.com/hot_shots_golf_fore">https://www.speedrun.com/hot_shots_golf_fore</a>
 </li></ul>

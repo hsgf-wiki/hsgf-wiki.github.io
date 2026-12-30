@@ -2,7 +2,7 @@
 
 <p class="source-title">HOT SHOTS GOLF FORE! - WHAT CHANGED BETWEEN VERSIONS</p>
 
-<p>A comparison of seven discs: their file lists, text, samples of the files, and earlier work on the game's code. Most of it hasn't been checked in play. Release dates are in <a href="../../history/timeline/">timeline.txt</a>.</p>
+<p>A comparison of seven discs: their file lists, text, samples of the files, and earlier work on the game's code. Most of it hasn't been checked in play. Release dates are in <a href="../../history/timeline/">Timeline</a>.</p>
 
 ## The Short Version
 
@@ -35,7 +35,7 @@
 <tr><td>Unlock-all name</td><td>yes</td><td>yes (AFGSHA)</td><td>removed</td><td>removed</td></tr>
 </table>
 
-<p>The Japanese unlock-all name is written in full-width A and hiragana: A ru go n mi A. It was found in the code and hasn't been tried in play. See "<a href="../../guides/discoveries/">discoveries.txt</a>", section 1.</p>
+<p>The Japanese unlock-all name is written in full-width A and hiragana: A ru go n mi A. It was found in the code and hasn't been tried in play. See <a href="../../guides/discoveries/afgsha/">AFGSHA</a>.</p>
 
 ## Golfers
 
@@ -96,7 +96,7 @@
 </li>
 <li>Japan has two ending movies with the same names. The other versions have one.
 </li>
-<li>The voice actors are different in North America, Europe and Japan. See "<a href="../../history/credits/">credits.txt</a>" in 15-history.
+<li>The voice actors are different in North America, Europe and Japan. See <a href="../../history/credits/">Credits</a>.
 </li></ul>
 
 ## Timing: Europe Is Easier
@@ -118,15 +118,14 @@
 </li>
 <li>The opening and ending movies are different files in Japan, North America, Europe and Korea.
 </li>
-<li>Japan has two ending movies. The others have one.
-</li></ul>
+</ul>
 
 ## The Two Japanese Discs
 
 <ul>
 <li>v1.04 (November 2003) and v2.00 (May 2004) match in every file we sampled. The program files differ, but what was changed isn't known.
 </li>
-<li>v1.04 has two extra movies, PV01 (4:15) and PV02 (4:36). Both are promotional videos for Minna no Golf Online. They show its lobbies, chat and tournaments, and the equipment and fees needed to play.
+<li>v1.04 has two extra movies, PV01 (4:15) and PV02 (4:36). Both are <a href="../../game/cutscenes/#minna-no-golf-online-promos">promotional videos for Minna no Golf Online</a>.
 </li></ul>
 
 ## The American Beta and Demo (June 2004)
@@ -140,7 +139,7 @@
 <tr><td>Courses</td><td>Aloha Beach, Northern Fox, Fujizakura, Samurai and Mini Golf 1</td></tr>
 </table>
 
-<p>The full list is in "<a href="../../guides/beta-differences/">beta differences.txt</a>". What was still unfinished:</p>
+<p>The full list is in <a href="../../guides/beta-differences/">Beta Differences</a>. What was still unfinished:</p>
 <ul>
 <li>Day Dream was still called Wonderland, its Japanese name.
 </li>

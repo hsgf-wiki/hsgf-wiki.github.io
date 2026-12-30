@@ -107,7 +107,7 @@
 ## Why a Homing Ball Gets Rejected
 
 <ol>
-<li value="1">SPEED. Stronger backspin isn't always better. With no friction, homing after a pole hit would reach 3.1 m/s at +7 and 5.4 m/s at +10. The simulator's fastest were 2.8 and 5.1 m/s. In a simulated putt through the middle, the cup caught a ball at 2.07 m/s but not at 2.63. Near the edge, it has to be slower (see <a href="../../../guides/shot-system/">shot system.txt</a>).
+<li value="1">SPEED. Stronger backspin isn't always better. With no friction, homing after a pole hit would reach 3.1 m/s at +7 and 5.4 m/s at +10. The simulator's fastest were 2.8 and 5.1 m/s. In a simulated putt through the middle, the cup caught a ball at 2.07 m/s but not at 2.63. Near the edge, it has to be slower (see <a href="../../../guides/shot-system/">Shot System</a>).
 </li>
 <li value="2">IT CAN BOUNCE OFF THE POLE. Normally, hitting the pole halves the ball's bounce and doubles the friction. That doesn't happen once homing has started (+288 above 0), so the pole can throw it back out (0x54D120).
 </li>
@@ -151,7 +151,7 @@
 <tr><td>0.90 or less</td><td>can't</td><td>can't</td></tr>
 </table>
 <ul>
-<li>This fits the Japanese tests in <a href="../../../guides/shot-system/">shot system.txt</a> (9I at high spin, PW at medium, SW at low). They used exact impacts.
+<li>This fits the Japanese tests in <a href="../../../guides/shot-system/">Shot System</a> (9I at high spin, PW at medium, SW at low). They used exact impacts.
 </li>
 <li>Example: Z (0.95) needs an exact impact with the SW using Standard gear. With Turbo Spin Special clubs and the Turbo Spin ball (1.25), it's a 9I exact or a PW from the inner zone.
 </li>

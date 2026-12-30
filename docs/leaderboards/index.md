@@ -24,7 +24,8 @@ The best scores on every course, from both tees. They come from speedrun.com, So
 - The places are for the scores we have. Sony's lists have many more players, so follow the link under **Proof** for the full one.
 - **Advanced Mode** has its own tab, because it hides most of the numbers on the screen.
 - The picture is the character from that round. If we don't know it, it's the one the player usually picks, or the one on their entry on Hiro's page.
-- Hot Shots Golf Fore! and *Minna no Golf 4* share the boards, because the courses are the same. Two have other names in Japan: Day Dream is <span lang="ja">ワンダーランドＣ．Ｃ．</span> and Samurai is <span lang="ja">松風ゴルフクラブ</span>.
+- A player's name is a link if they're on three or more boards. That opens their own page. Everyone is on the [Players](players/index.md) list.
+- Hot Shots Golf Fore! and *Minna no Golf 4* share the boards, because the courses are the same. Three have other names in Japan: Mt. Sakura is <span lang="ja">さくら山温泉Ｃ．Ｃ．</span>, Day Dream is <span lang="ja">ワンダーランドＣ．Ｃ．</span> and Samurai is <span lang="ja">松風ゴルフクラブ</span>.
 
 | Proof | What it is |
 | --- | --- |

@@ -12,6 +12,7 @@ import re
 import sys
 from pathlib import Path
 
+import corrections
 import dialogue
 import discoveries
 import gallery
@@ -270,7 +271,7 @@ def main():
     sections.apply(pages)
     for name, text in pages.items():
         if name.endswith(".md"):
-            text = headings(discoveries.fix_links(text))
+            text = corrections.apply(name, headings(discoveries.fix_links(text)))
         path = DOCS / name
         path.parent.mkdir(parents=True, exist_ok=True)
         path.write_text(text, encoding="utf-8")

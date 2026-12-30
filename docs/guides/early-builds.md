@@ -12,7 +12,7 @@
 <tr><td>European beta</td><td>June 16, 2005</td><td>1,722</td><td>A small build with 3 courses and 4 golfers</td></tr>
 </table>
 
-<p>The Public Beta of June 9, 2004 sits between the first two. It has its own page, "<a href="../../guides/beta-differences/">beta differences.txt</a>".</p>
+<p>The Public Beta of June 9, 2004 sits between the first two. It has its own page, <a href="../../guides/beta-differences/">Beta Differences</a>.</p>
 
 ## The Best Ones
 
@@ -133,7 +133,7 @@
 
 ## Opening the Alpha's Locked Menus
 
-<p>Shop and Options are on the alpha's main menu, but pressing X on them does nothing. The entries under Single-Play and Data are locked too, according to the cheat's own notes. "SCUS-97401_235155D7.pnach" in this folder opens them all. It came with the alpha on the Internet Archive. We tested it in PCSX2: Shop, Options, Status, Items, Replay, Tournament, Training, VS Mode and Mini Game all open. We didn't play rounds with it.</p>
+<p>Shop and Options are on the alpha's main menu, but pressing X on them does nothing. The entries under Single-Play and Data are locked too, according to the cheat's own notes. The <a href="../../codes/">alpha's cheat file</a>, SCUS-97401_235155D7.pnach, opens them all. It came with the alpha on the Internet Archive. We tested it in PCSX2: Shop, Options, Status, Items, Replay, Tournament, Training, VS Mode and Mini Game all open. We didn't play rounds with it.</p>
 <ol>
 <li value="1">Put the file in PCSX2's "cheats" folder. Keep its name.
 </li>

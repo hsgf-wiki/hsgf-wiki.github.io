@@ -102,7 +102,7 @@
 <ul>
 <li>The game builds the real shot at SYSTEM.BIN 0x2F8280. For CPU players, it uses the exact power saved by the search (player +2436). The aim comes from the game object. In 6 tests, both matched the search exactly.
 </li>
-<li>An experimental Tournament cheat skips mistakes, usually allows 20 tries, and sets the same random state before the search and the real shot. All 6 emulator tests of it went in. The test supplied the timing, spin and perfect-impact flags. A player then used the cheat in two Tournament rounds and scored -36 in both: left-handed Z on Mt. Sakura and Louise on Aloha. The cheat isn't included in this folder.
+<li>An experimental Tournament cheat skips mistakes, usually allows 20 tries, and sets the same random state before the search and the real shot. All 6 emulator tests of it went in. The test supplied the timing, spin and perfect-impact flags. A player then used the cheat in two Tournament rounds and scored -36 in both: left-handed Z on Mt. Sakura and Louise on Aloha.
 </li></ul>
 
 ## The Best Possible Score

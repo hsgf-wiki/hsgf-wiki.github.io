@@ -111,7 +111,7 @@
 </li>
 <li>Wind builds up with height and reaches full strength 20 m above where you hit from. Low shots feel less of it.
 </li></ul>
-<p>More about this is in "<a href="../../guides/shot-system/">shot system.txt</a>" and "<a href="../../guides/discoveries/">discoveries.txt</a>".</p>
+<p>More about this is in <a href="../../guides/shot-system/">Shot System</a> and <a href="../../guides/discoveries/">Discoveries</a>.</p>
 
 ## Not Checked
 

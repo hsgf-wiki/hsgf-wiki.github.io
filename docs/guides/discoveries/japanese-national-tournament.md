@@ -8,13 +8,13 @@
 <ul>
 <li>Where the North American game has online play, the Japanese game has 全国大会 (National Tournament). Its help text says you enter a password issued on the Internet to join ("Aim to be #1 in Japan!").
 </li>
-<li>Players registered on the official site, got entry passwords there, then typed the game's RESULT password into the site for the rankings (from a 2006 mixi thread). The site is gone, so the mode looks empty now.
+<li>Players got entry passwords from Sony's site, mingol.net, then typed the game's RESULT password into it for the rankings. The site is gone, so the mode looks empty now. <a href="../../../history/national-tournaments/">National Tournaments</a> lists all 135 that Sony ran.
 </li>
 <li>The mode works offline: the password is checked on the disc, not on a server.
 </li>
 <li>On the disc: 132 tournament names (0x500A10 list), mostly seasonal (New Year Open, Valentine Ladies, Halloween Cup, Christmas Open...). Screens in MENU2\NTINFO.XB: tournament period, course, enter, interim results, "with prizes!!", "now open!", an "unofficial tournament" stamp, and every rule label.
 </li>
-<li>No original password was found online, but the keyboard screen names Sony's site, mingol.net.
+<li>No original password was found online. The keyboard screen names Sony's site, mingol.net.
 </li></ul>
 
 ## How a Password Works
@@ -65,7 +65,7 @@
 <li>Second example: はむひらいらくりはやゆきつらしあ = 第3回 お正月オープン with rules on (Big Cup, sand<br>
 and rough +2 strokes, <b class="mark maybe">Likely</b> Advanced Mode, club limit 3). <b class="mark sure">Tested</b> in the game (2026-12-16).
 </li>
-<li>"<a href="../../../tables/mng4-national-tournament-passwords/">mng4 national tournament passwords.csv</a>" in this folder has one made password for each of the 128 names in the table at MENU.BIN 0x500990: 1st edition, every rule off, no golfer limit, and the 12 courses in turn. Each one passed the decoder's check; none has been tried in the game (<b class="mark maybe">Untested</b>).
+<li>"<a href="../../../tables/mng4-national-tournament-passwords/">mng4 national tournament passwords.csv</a>" has one made password for each of the 128 names in the table at MENU.BIN 0x500990: 1st edition, every rule off, no golfer limit, and the 12 courses in turn. Each one passed the decoder's check; none of these has been tried in the game (<b class="mark maybe">Untested</b>).
 </li></ul>
 
 <p>Normal rounds pick new random weather, pin and wind seeds each time (SYSTEM 0x231B68), apart from one condition that wasn't traced. So a fixed seed doesn't explain rain always landing on the same holes.</p>

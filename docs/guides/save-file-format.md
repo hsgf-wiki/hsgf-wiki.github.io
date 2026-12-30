@@ -31,7 +31,7 @@
 <tr><td>73</td><td>1</td><td>HSG title, 0 (Sub-rank 1) to 15 (HSG Man)</td></tr>
 <tr><td>74</td><td>16-bit</td><td>HSG rank XP, 0 to 300</td></tr>
 <tr><td>76</td><td>1</td><td>tournament rank, 0 (Rookie) to 9 (King)</td></tr>
-<tr><td>80</td><td>32-bit</td><td>Stage Trial progress (see section 4 of <a href="../../guides/discoveries/shop-and-stage-trials/">discoveries.txt</a>)</td></tr>
+<tr><td>80</td><td>32-bit</td><td>Stage Trial progress (see <a href="../../guides/discoveries/shop-and-stage-trials/">Shop, Stage Trials and Course Awards</a>)</td></tr>
 <tr><td>84</td><td>32-bit</td><td>games played (LIKELY "No. of Games" on the Status screen). In the code, this is the counter that unlocks Kawana at 9.</td></tr>
 <tr><td>88</td><td>16-bit</td><td>first-place finishes in Tournament mode, up to 999 (GAME.BIN 0x67BE50). LIKELY "No. of Wins" on the Status screen.</td></tr>
 <tr><td>124</td><td>32-bit</td><td>points (LIKELY)</td></tr>
@@ -83,7 +83,7 @@
 <ul>
 <li>In all six saves, every usable golfer's low half matched their number of uses.
 </li>
-<li>In the save with the most Hard wins (22), Ratchet's and Jak's high halves are still 0. It isn't known if you can beat them on Hard.
+<li>In the save with the most Hard wins (22), Ratchet's and Jak's high halves are still 0. A player says you can't play against Hard versions of them.
 </li></ul>
 
 ## Loyalty: Clank and Daxter Start With 10 Uses
@@ -132,7 +132,7 @@
 </li>
 <li>-1 is a birdie, -2 an eagle and -3 an albatross. In these saves, 99 LIKELY means there's no score.
 </li>
-<li>To get your course experience, count the holes where the Normal or Advanced record is below 0. Count each set of tees separately. <a href="../../guides/hsg-rank/">hsg rank.txt</a> explains what it's used for.
+<li>To get your course experience, count the holes where the Normal or Advanced record is below 0. Count each set of tees separately. <a href="../../guides/hsg-rank/">HSG Rank</a> explains what it's used for.
 </li></ul>
 
 ## Not Worked Out Yet

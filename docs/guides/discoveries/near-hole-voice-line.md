@@ -20,7 +20,7 @@
 </li>
 <li>WHEN IT PLAYS: the game searches backwards through the shot's saved positions for the last one more than 2 m from the pin, measured horizontally. <b class="mark maybe">Likely</b> the line plays at the next one, as the ball comes within 2 m for the last time (0x57E118-0x57E1D8, checked at 0x57EAB4). If no saved position is more than 2 m away, no time is set, so the line <b class="mark maybe">Likely</b> doesn't play.
 </li>
-<li>WHICH CLIP: the check plays sound slot 15 (0x57EBA0). A golfer's jy_ clips go in slots starting at 12 (0x579330), so 15 is clip 3. The developer menu's sound page also lists JY3 as block 15 (section <a href="../../../guides/discoveries/developer-menu/">7</a>).
+<li>WHICH CLIP: the check plays sound slot 15 (0x57EBA0). A golfer's jy_ clips go in slots starting at 12 (0x579330), so 15 is clip 3. The developer menu's sound page also lists JY3 as block 15 (<a href="../../../guides/discoveries/developer-menu/">Reset Buttons and Developer Menu</a>).
 </li>
 <li>SAM AND HUBERT: their clips are on the disc, but a player says neither one plays in the game. That fits this check, which skips both golfers. No other direct use of slot 15 was found, but an indirect one could have been missed. The code doesn't say why they're skipped. The clips are:
 </li></ul>

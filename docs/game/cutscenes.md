@@ -39,7 +39,7 @@ The North American credits run for 2 minutes and 38 seconds, over more clips of 
 
 The first Japanese disc (v1.04) has two extra movies that advertise [Minna no Golf Online](online.md#minna-no-golf-online). The later disc (v2.00) doesn't.
 
-- **PV01** (4:15) shows the lobby, chat and tournaments, then lists the equipment you need.
+- **PV01** (4:15) shows the lobby, chat and tournaments, then lists the equipment and fees.
 - **PV02** (4:36) follows players around the lobbies, day and night, and into matches.
 
 <p class="art">Art from the game, © 2003, 2004 Sony Computer Entertainment / Clap Hanz.</p>

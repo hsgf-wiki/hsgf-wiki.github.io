@@ -5,7 +5,7 @@
 <p class="line">Addresses READ IN CODE (GAME.BIN, unless marked). A player says "no effect" can be marked as <b class="mark sure">Tested</b> (no test details were recorded). The code search still has the limits listed at the end of this section.</p>
 
 <ul>
-<li>GOLFER LOYALTY HELPS: half loyalty gives -0.05 control and +2 power shots. Full gives -0.10 and +4. A lower control number means less random spread (see <a href="../../../guides/shot-system/">shot system.txt</a>).
+<li>GOLFER LOYALTY HELPS: half loyalty gives -0.05 control and +2 power shots. Full gives -0.10 and +4. A lower control number means less random spread (see <a href="../../../guides/shot-system/">Shot System</a>).
 <ul>
 <li>The control code (0x582B10) reads the loyalty level at player +4376. When a round is set up, SYSTEM.BIN 0x2E1ED8-0x2E1EE8 gets that level from the golfer's use count (0x2E41D0, for 24 golfers). Another branch sets it to 0.
 </li>

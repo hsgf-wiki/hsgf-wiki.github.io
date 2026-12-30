@@ -7,7 +7,7 @@
 
 <p><b class="mark sure">Confirmed in code</b> (GAME.BIN 0x5882E0), except where marked</p>
 <ul>
-<li>CPU players (0x56205C) and the developer menu's AI line (section <a href="../../../guides/discoveries/developer-menu/">7</a>) both use this search.
+<li>CPU players (0x56205C) and the developer menu's AI line (<a href="../../../guides/discoveries/developer-menu/">Reset Buttons and Developer Menu</a>) both use this search.
 </li>
 <li>For each try, it resets the ball, saves the shot's random state ([0x6CDCD0] + 500) and runs the same simulation as a real shot (0x5834A0). Then it restores the random state (0x588C88 to 0x588CD4). So every try starts with the same random state, which the lie % roll and control spread use.
 </li>
@@ -17,13 +17,13 @@
 </li>
 <li>It tries up to 3 times, or 10 for the AI line without R1. At the last try, it adds another if less than 0.9 seconds have passed, and this can repeat. <b class="mark maybe">Likely</b> a faster simulation gets more tries. Some shots stop sooner: for example, if the aim can't be changed, or if the target isn't the pin and the ball finishes close enough to it.
 </li>
-<li>The AI line without R1 skips the next step, which can add timing errors and change the aim and power (0x5896E4 jumps to 0x58A7B4). With R1, or for CPU players, that step can run. It depends on the score, the target and other checks, so it doesn't always change the shot. Section <a href="../../../guides/discoveries/ai-score-plan/">12</a> has the details.
+<li>The AI line without R1 skips the next step, which can add timing errors and change the aim and power (0x5896E4 jumps to 0x58A7B4). With R1, or for CPU players, that step can run. It depends on the score, the target and other checks, so it doesn't always change the shot. <a href="../../../guides/discoveries/ai-score-plan/">The AI's Score Plan</a> has the details.
 </li>
 <li>The AI's power isn't rounded to the meter's steps. The game copies its exact value into the real shot (0x2F8354-0x2F8370). For a player, a 56-step meter moves in steps of about 1.8%. With a 135-yard club, that's about 2.4 yards per step. The AI's aim is also stored as an exact angle.
 </li>
-<li>Before its tries, each search has a 10% chance of adding both music-note flags (0x180), or 80% for golfer 5, Brad. This is the starting chance, not how often they're kept. They're removed if the shot has a timing error (0x58A898-0x58A8D0). Flag 0x80 gives the best lie % and cuts the control spread to a quarter (see <a href="../../../guides/shot-system/">shot system.txt</a>).
+<li>Before its tries, each search has a 10% chance of adding both music-note flags (0x180), or 80% for golfer 5, Brad. This is the starting chance, not how often they're kept. They're removed if the shot has a timing error (0x58A898-0x58A8D0). Flag 0x80 gives the best lie % and cuts the control spread to a quarter (see <a href="../../../guides/shot-system/">Shot System</a>).
 </li>
-<li><b class="mark maybe">Likely</b> the main reason for the perfect shots: if the real shot starts with the same random state and inputs, it should give the same result. Before a hole (game state 0), the state changes every frame (0x560054-0x560074). While setting up a shot (game state 1), no change on every frame was found, but some ground checks there can change it (0x561A28). Not every step between the AI's search and its shot was traced. The impact flags can also differ: the search uses 8 for an exact hit, while a normal exact hit shows 9. It may also miss because no try went in. EMULATOR tests support this: with perfect-impact flags (9), all 24 shots went in with the search's random state, but only 5 did with another (section <a href="../../../guides/discoveries/ai-score-plan/">12</a>).
+<li><b class="mark maybe">Likely</b> the main reason for the perfect shots: if the real shot starts with the same random state and inputs, it should give the same result. Before a hole (game state 0), the state changes every frame (0x560054-0x560074). While setting up a shot (game state 1), no change on every frame was found, but some ground checks there can change it (0x561A28). Not every step between the AI's search and its shot was traced. The impact flags can also differ: the search uses 8 for an exact hit, while a normal exact hit shows 9. It may also miss because no try went in. EMULATOR tests support this: with perfect-impact flags (9), all 24 shots went in with the search's random state, but only 5 did with another (<a href="../../../guides/discoveries/ai-score-plan/">The AI's Score Plan</a>).
 </li></ul>
 
 ## Can Players Do the Same?
@@ -80,7 +80,7 @@
 </li>
 <li>The player's estimate, from years of playing: with super backspin and SpinType flag 40 (extra spin), the first line is worth 0.5 m of crosswind and the second 1.5 m. Their golfer, gear and distances weren't recorded.
 </li>
-<li>HOW IT'S SIMULATED: compare_hole1.py (by the shot physics session) runs the game's own launch, flight, bounce, roll and stopping code in a small PS2 emulator (ee_emu.py). It uses hole 1's height map. Only the loop that searches for the launch power is rewritten. It leaves out the cup, random spread, trees and some main-pass effects, and its arithmetic is close to the PS2's, not exact.
+<li>HOW IT'S SIMULATED: compare_hole1.py runs the game's own launch, flight, bounce, roll and stopping code in a small PS2 emulator (ee_emu.py). It uses hole 1's height map. Only the loop that searches for the launch power is rewritten. It leaves out the cup, random spread, trees and some main-pass effects, and its arithmetic is close to the PS2's, not exact.
 </li>
 <li>Mt. Sakura hole 1, 9I, 118.5 yards, exact impact, 100% lie, max loyalty. All of these are for 1 m/s of wind blowing left. Spaces are 3.048 m, and "stop" includes the bounce and roll. Louise has Big Air (Special) and Infinity. Ratchet has the Standard club and ball:
 </li></ul>
@@ -92,7 +92,7 @@
 </table>
 <p class="line" style="margin-left:1em">The numbers in brackets are spaces. Flag 40 makes no difference for Louise: super backspin is already +10.</p>
 <ul>
-<li>For Louise's super backspin shot, K = 1 (1 m/s moves the ball about 1 space) is a good rule for wind alone. The other session's search for the wind that cancels an aim at each line gives 0.52 / 1.57 m/s. That's within about 5% of the player's 0.5 / 1.5. Ratchet (super + 40) gets 0.60 / 1.79. A full rerun of compare_hole1.py here gave the same numbers. This isn't proof, because the player's setup wasn't recorded.
+<li>For Louise's super backspin shot, K = 1 (1 m/s moves the ball about 1 space) is a good rule for wind alone. Another search for the wind that cancels an aim at each line gives 0.52 / 1.57 m/s. That's within about 5% of the player's 0.5 / 1.5. Ratchet (super + 40) gets 0.60 / 1.79. A full rerun of compare_hole1.py here gave the same numbers. This isn't proof, because the player's setup wasn't recorded.
 </li>
 <li>Drift isn't perfectly proportional to the wind. For Louise's super backspin, 2 m/s moves the stop 5.66 m, or 0.93 spaces per 1 m/s. So use K as a starting point.
 </li>
@@ -106,11 +106,11 @@ Examples for Louise's super backspin shot above, using K = 1:
 <tr><td>1 m/s blowing southwest</td><td>simulated directly instead: the wind moves the stop 1.90 m left (0.62 spaces), so aim about 1.34 m or 0.44 spaces left. The stop is also 1.07 m (1.2 yards) shorter.</td></tr>
 </table>
 <ul>
-<li>These aims are for where the ball STOPS. Louise's super backspin shot goes past the pin to 121.36 yards and spins back to 118.42. It can be at a different sideways position each time it passes the cup, so the best aim for a chip-in can be different. compare_hole1.py doesn't include the cup or flagstick. The other session also found the wind blowing left that makes the ball stop level with the pin when aimed at the lines on the right: 1.57 m/s for line 1 and 2.62 m/s for line 2, slope included.
+<li>These aims are for where the ball STOPS. Louise's super backspin shot goes past the pin to 121.36 yards and spins back to 118.42. It can be at a different sideways position each time it passes the cup, so the best aim for a chip-in can be different. compare_hole1.py doesn't include the cup or flagstick. Another test found the wind blowing left that makes the ball stop level with the pin when aimed at the lines on the right: 1.57 m/s for line 1 and 2.62 m/s for line 2, slope included.
 </li>
 <li>THE PLAYER'S SOUTHWEST AIM: A POSSIBLE EXPLANATION, not proof (<b class="mark maybe">Untested</b> in play). The player aims at the first line to the RIGHT (1.524 m) with 1 m/s of southwest wind, using super backspin. The 0.44 spaces left above is for where a 49/56 shot stops, with no cup or flagstick. It isn't a chip-in aim.
 <ul>
-<li>xb-tools\cup_hole1.py (by the shot physics session) adds the cup and flagstick. With Louise, the 9I, 50/56 and 118.5 yards, five of the six aims from 1.50 to 1.55 m right go in (the 1.52 m aim misses). In these shots, the ball lands at about 117.8 yards, bounces once, hits the flagstick about 0.73 m up and drops in. That's almost exactly the first line. This test was rerun here.
+<li>xb-tools\cup_hole1.py adds the cup and flagstick. With Louise, the 9I, 50/56 and 118.5 yards, five of the six aims from 1.50 to 1.55 m right go in (the 1.52 m aim misses). In these shots, the ball lands at about 117.8 yards, bounces once, hits the flagstick about 0.73 m up and drops in. That's almost exactly the first line. This test was rerun here.
 </li>
 <li>With the flagstick removed, none of the 45 aims from 1.30 to 1.74 m go in. With it, 4 to 6 of them go in for each of three random seeds, three other flagstick surface codes and one other cup wall code, changed one at a time. All of them are between 1.50 and 1.55 m.
 </li>
@@ -166,10 +166,10 @@ about 6 percentage points. That only covers random variation, not mistakes in th
 <tr><td>1 m right</td><td>super backspin</td><td>49</td><td>-1.86</td><td>17%</td><td>63%</td><td></td></tr>
 </table>
 <ul>
-<li>From 1,680 new shots of each kind by the shot physics session. The first 280 here gave 3% and 16%.
+<li>From 1,680 new shots of each kind. The first 280 here gave 3% and 16%.
 </li></ul>
 <ul>
-<li>That session also retested all 11 aims with its own test code and new seeds. 20 of the 22 chances agreed within 2 standard errors, and the other two were the line 1 aim above. It's the same simulation, so this only checks the sampling and scoring, not whether the simulation matches the game.
+<li>That test also covered all 11 aims with its own test code and new seeds. 20 of the 22 chances agreed within 2 standard errors, and the other two were the line 1 aim above. It's the same simulation, so this only checks the sampling and scoring, not whether the simulation matches the game.
 </li>
 <li>WIND RULE: with super backspin at 49/56, 1 m/s of crosswind moves the best double note or G clef aim 0.93 to 0.96 spaces. A player's rule (line 1 = 0.5 m, line 2 = 1.5 m) is 1 space per 1 m/s, so it fits these side winds closely. The slope is separate: with no wind, the best aim is already 0.93 spaces left. So for this shot, line 1 on the right fits about 1.5 m/s blowing left, not 0.5.
 </li>
@@ -209,7 +209,7 @@ about 6 percentage points. That only covers random variation, not mistakes in th
 <ul>
 <li>So the simulation's landing distance and sideways movement both fit this shot. Its random spread isn't known (up to about 0.05 spaces for this exact impact), and the aim and landing were measured from images. It's one no-spin shot in one wind, so it doesn't test backspin.
 </li>
-<li>The other session's no-spin 9I check gives 121.03 yards in total for the recorded 100% lie shot, compared with 120.29. Its first bounce wasn't compared in detail.
+<li>Another no-spin 9I check gives 121.03 yards in total for the recorded 100% lie shot, compared with 120.29. Its first bounce wasn't compared in detail.
 </li>
 <li>This shot showed a single music note, with SpinType 0 and a 98% lie. That fits the icon rules below: an exact impact with a 96-100% lie rolls 98-100%.
 </li></ul>
@@ -254,7 +254,7 @@ about 6 percentage points. That only covers random variation, not mistakes in th
 <ul>
 <li>Examples of the single note's lie roll: 96-100% becomes 98-100%, and 98-100% becomes 99-100%.
 </li>
-<li>A 100% lie doesn't prove a double note or G clef. A single note can roll it too, and the bonus club gives the maximum with an exact or inner-zone impact. It also halves the spread (see <a href="../../../guides/shot-system/">shot system.txt</a>).
+<li>A 100% lie doesn't prove a double note or G clef. A single note can roll it too, and the bonus club gives the maximum with an exact or inner-zone impact. It also halves the spread (see <a href="../../../guides/shot-system/">Shot System</a>).
 </li>
 <li>The player says a single note doesn't influence the random part. The icon itself wasn't found to change anything, but the EXACT IMPACT that shows it does: it gives the x 0.5 spread and the better lie roll above. Compared with a double note or G clef, it doesn't guarantee the maximum lie.
 </li>
@@ -271,5 +271,5 @@ about 6 percentage points. That only covers random variation, not mistakes in th
 </li>
 <li>Each frame moves the ball (0x54C558-0x54FE04) before drag (0x5514B0-0x551694). With that order, the standard 9I in wind_drift.py carries 107.2 yards of its 115-yard range at launch power 1, with no spin or wind.
 </li>
-<li>The launch-power search measures where the ball STOPS on flat ground. The shot physics session found that the ground is green (code 4), unless the pin is at least 20 yards past the Power mode range. Then it's fairway (code 1). This wasn't rechecked here.
+<li>The launch-power search measures where the ball STOPS on flat ground. The ground is green (code 4), unless the pin is at least 20 yards past the Power mode range. Then it's fairway (code 1). This wasn't rechecked here.
 </li></ul>

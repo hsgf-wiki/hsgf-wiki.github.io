@@ -7,9 +7,9 @@
 <ul>
 <li>You start with Mt. Sakura, Northern Fox, Fujizakura and Samurai. New-game setup (SYSTEM.BIN, 0x2E4CE8 onward) gives them the same state (5) as the starting clubs, ball and caddies.
 </li>
-<li>A player's new save (2026-11-29) had those four courses and Mini Golf 1. Its golfers were Phoebe, Mike, Mel and Tiffany (the four that don't count in section <a href="../../../guides/discoveries/special-rewards/">3</a>), and its caddies were Amy, Bertha and Greg.
+<li>A player's new save (2026-11-29) had those four courses and Mini Golf 1. Its golfers were Phoebe, Mike, Mel and Tiffany (the four that don't count in <a href="../../../guides/discoveries/special-rewards/">Special Rewards, Mochi and Capsules</a>), and its caddies were Amy, Bertha and Greg.
 </li>
-<li>Kawana: 10 rounds that count, on any course (see section <a href="../../../guides/discoveries/special-rewards/">3</a>). <b class="mark sure">Tested in play</b> (the user's report, 2026-12-02).
+<li>Kawana: 10 rounds that count, on any course (see <a href="../../../guides/discoveries/special-rewards/">Special Rewards, Mochi and Capsules</a>). <b class="mark sure">Tested in play</b> (2026-12-02).
 </li></ul>
 
 ## How the Shop Works
@@ -18,16 +18,16 @@
 <ul>
 <li>Item states: 1 = the setting most items start with, 2 = in stock (set by shop passwords and by the rules below), 4 = owned, 5 = owned from the start. The shop code changes 2 to 3, <b class="mark maybe">Likely</b> once an item has been shown.
 </li>
-<li>If the byte at 0x51BAB0 is 1, prices are 80%. This is the shop sale: the MKJEFQ password sets it (OFFMN.BIN 0x58F4FC), and the shop reads it (0x5A8830). <b class="mark sure">Tested in play</b> (the user's report, 2026-12-02). A player says Stacey's voice gets lower during the sale. During a sale, two shop calls use different numbers (0x5A5420, 0x5A7668), <b class="mark maybe">Likely</b> different voice clips. The sound data wasn't checked.
+<li>If the byte at 0x51BAB0 is 1, prices are 80%. This is the shop sale: the MKJEFQ password sets it (OFFMN.BIN 0x58F4FC), and the shop reads it (0x5A8830). <b class="mark sure">Tested in play</b> (2026-12-02). A player says Stacey's voice gets lower during the sale. During a sale, two shop calls use different numbers (0x5A5420, 0x5A7668), <b class="mark maybe">Likely</b> different voice clips. The sound data wasn't checked.
 </li>
 <li>The Pinch-hit Coupon is in stock from the start (SYSTEM.BIN 0x2E4D14). In the shop table (OFFMN.BIN 0x5BC1B0), row 138 is shop id 99, item 58 (the coupon), and costs 1,000 points. <a href="../../../game/items/#all-shop-prices">shop prices.csv</a> called this slot "Erika" by mistake, so Erika isn't a shop item.
 </li>
-<li>The shot physics session matched every row by its kind and item number, and fixed three more names: id 14 is the Straight Ball, 15 the Sidespin Ball and 28 Mini-golf 2. A second check for this file found that all 84 priced rows match the fixed CSV. Samurai isn't sold. Ids 74, 97 and 98 have no priced row.
+<li>Every row was matched by its kind and item number, which fixed three more names: id 14 is the Straight Ball, 15 the Sidespin Ball and 28 Mini-golf 2. A second check found that all 84 priced rows match the fixed CSV. Samurai isn't sold. Ids 74, 97 and 98 have no priced row.
 </li></ul>
 
 ## Normal Shop Stock
 
-<p><b class="mark sure">Confirmed in code</b>, except where marked. <b class="mark sure">Tested in play</b> (the user's report, 2026-12-02). The Rookie stock and the four items checked at Student rank were also confirmed in recorded tests.</p>
+<p><b class="mark sure">Confirmed in code</b>, except where marked. <b class="mark sure">Tested in play</b> (2026-12-02). The Rookie stock and the four items checked at Student rank were also confirmed in recorded tests.</p>
 <p class="line">"Stage 3" means stage 3 or higher, using the same stage byte (0x51BE9C) as the prizes. The stages are the ranks. The numbers are from the code, and a player confirmed the names of 1-9:</p>
 <p class="line" style="margin-left:1em">0 Rookie, 1 Student, 2 National Amateur, 3 World Amateur, 4 Pro, 5 Seeded Pro, 6 National Champion, 7 Major, 8 World Star, 9 King</p>
 
@@ -48,14 +48,14 @@
 <tr><td>Costumes</td><td>By stage: Mel 2, Lin 3, Phoebe 4, Mike 8<br>Full loyalty (10 uses of that golfer): all the others, except Ratchet and Jak. They have no known costumes. Their slots have no rule and aren't sold. 0x2E41D0 gives level 1 at 5 uses and level 2 at 10.</td></tr>
 </table>
 
-<p class="line" style="margin-left:1em">Courses (Stage Trials also give these eight): each needs rounds on the one before it. Kawana uses the counter rule in section <a href="../../../guides/discoveries/special-rewards/">3</a>.</p>
+<p class="line" style="margin-left:1em">Courses (Stage Trials also give these eight): each needs rounds on the one before it. Kawana uses the counter rule in <a href="../../../guides/discoveries/special-rewards/">Special Rewards, Mochi and Capsules</a>.</p>
 <table>
 <tr><td>5 rounds each:</td><td>Kawana &gt; Aloha Beach &gt; Silk Road &gt; Western Valley &gt; Blue Lagoon</td></tr>
 <tr><td>10 rounds each:</td><td>Blue Lagoon &gt; Bagpipe Classic &gt; Wild Green &gt; United Forest &gt; Day Dream</td></tr>
 </table>
 <p class="line" style="margin-left:1em">Course passwords put a course in stock without its rounds rule.</p>
 
-<p class="line" style="margin-left:1em">Capsules also come into stock after enough rounds (separate from the score rewards in section <a href="../../../guides/discoveries/special-rewards/">3</a>):</p>
+<p class="line" style="margin-left:1em">Capsules also come into stock after enough rounds (separate from the score rewards in <a href="../../../guides/discoveries/special-rewards/">Special Rewards, Mochi and Capsules</a>):</p>
 <table>
 <tr><td>5 rounds:</td><td>01 Blue Lagoon, 06 Wild Green, 11 Day Dream</td></tr>
 <tr><td>10 rounds:</td><td>02 Western Valley, 05 Silk Road, 08 United Forest, 09 Aloha Beach</td></tr>
@@ -63,7 +63,7 @@
 </table>
 
 <ul>
-<li>Some items can also come from the prize draw or special rewards (sections <a href="../../../guides/tournament-prizes/">2</a> and <a href="../../../guides/discoveries/special-rewards/">3</a>) or a password.
+<li>Some items can also come from the prize draw or special rewards (<a href="../../../guides/tournament-prizes/">Tournament Prizes</a> and <a href="../../../guides/discoveries/special-rewards/">Special Rewards, Mochi and Capsules</a>) or a password.
 </li>
 <li>In play (2026-11-29): as a Rookie, the shop had the Turbo Spin Club (B-class), Straight Ball, Wallpaper Set 1, Hot Tip 1 and Pinch-hit Coupon. After trial 1, it had the Big Air Club (B-class), Beginners Ball, HSG Rules and Menu Character Phoebe.
 </li>
@@ -74,8 +74,8 @@
 
 ## Stage Trials Give You Courses
 
-<p><b class="mark sure">Confirmed in code</b>, except where marked. Trial 1 is also <b class="mark sure">Confirmed in play</b> (2026-11-29): passing it gave Aloha Beach and Student rank. The other trials were <b class="mark sure">Tested in play</b> (the user's report, 2026-12-02).</p>
-<p>The first eight trials each give you a course for free, unless you already own it. Each pass also moves you up one rank. "Limit" is the highest score that passes, <b class="mark maybe">Likely</b> against par.</p>
+<p><b class="mark sure">Confirmed in code</b>, except where marked. Trial 1 is also <b class="mark sure">Confirmed in play</b> (2026-11-29): passing it gave Aloha Beach and Student rank. The other trials were <b class="mark sure">Tested in play</b> (2026-12-02).</p>
+<p>The first eight trials each give you a course for free, unless you already own it. Each pass also moves you up one rank. You need stage progress of 100 to open one, and trials 5-9 use the back tees. Kawana isn't used for any of them. "Limit" is the highest score that passes, <b class="mark maybe">Likely</b> against par.</p>
 
 <table>
 <tr><td></td><td>Trial</td><td>Played on</td><td>Tees</td><td>Limit</td><td>Course you get</td><td>Rule</td></tr>
@@ -91,16 +91,16 @@
 </table>
 
 <ul>
-<li>TRIAL 6 needs 2,800 points in total (0x5127D8). TRIAL 9 needs 1 hole under par with flag +36 set, so a chip-in for eagle or better should count too. Mochi's reward (section <a href="../../../guides/discoveries/special-rewards/">3</a>) makes the same check on 2 holes.
+<li>TRIAL 6 needs 2,800 points in total (0x5127D8). TRIAL 9 needs 1 hole under par with flag +36 set, so a chip-in for eagle or better should count too. Mochi's reward (see <a href="../../../guides/discoveries/special-rewards/">Special Rewards, Mochi and Capsules</a>) makes the same check on 2 holes.
 </li>
 <li>The rank names, the special rules, and what the 2,800 and trial 9's check mean (a points total and a chip-in birdie) are from a player who knows the trials. The other numbers and the checks are from the code. The code that sets the points value and the flag hasn't been traced.
 </li>
 <li>The rule values fit the player's list. The tree, sand, rough and backspin rules each have their own bit. Both one-golfer trials use 0x20. The top byte of each value is the golfer's number in the game's list (0 = Phoebe, 12 = Mel). The code for the +2 rules and the golfer limit hasn't been traced.
 </li>
-<li>NO BACKSPIN is <b class="mark sure">Confirmed in code</b> (0x648978-0x6489A0, found by the shot physics session and checked for this file). If rule 0x10 is on and the shot has the backspin flag (0x2), the game clears 0x2, 0x20 and 0x40. 0x588080 returns 1 when backspin is allowed. 0x20 is super backspin or super topspin, and 0x40 is the extra spin from a hard press (see SpinType in section <a href="../../../guides/discoveries/developer-menu/">7</a>).
+<li>NO BACKSPIN is <b class="mark sure">Confirmed in code</b> (0x648978-0x6489A0). If rule 0x10 is on and the shot has the backspin flag (0x2), the game clears 0x2, 0x20 and 0x40. 0x588080 returns 1 when backspin is allowed. 0x20 is super backspin or super topspin, and 0x40 is the extra spin from a hard press (see SpinType in <a href="../../../guides/discoveries/developer-menu/">Reset Buttons and Developer Menu</a>).
 </li></ul>
 
-<p>In the code (the course rewards were found by the shot physics session, then checked for this file):</p>
+<p>In the code:</p>
 <ul>
 <li>The trials are at SYSTEM.BIN 0x364E90 (20 bytes each).
 </li>
@@ -117,7 +117,7 @@
 
 ## Course Awards
 
-<p><b class="mark sure">Confirmed in code</b>, except where marked. The mirrored course rule (10 holes) is also <b class="mark sure">Confirmed in play</b> (2026-11-29). Samurai's numbers and the other awards were <b class="mark sure">Tested in play</b> (the user's report, 2026-12-02).</p>
+<p><b class="mark sure">Confirmed in code</b>, except where marked. The mirrored course rule (10 holes) is also <b class="mark sure">Confirmed in play</b> (2026-11-29). Samurai's numbers and the other awards were <b class="mark sure">Tested in play</b> (2026-12-02).</p>
 <p class="line">After a game, 0x67DD10 checks for these on a course you own (Samurai's lower number is in brackets):</p>
 <table>
 <tr><td>Mirrored course</td><td>front tees, 10 holes (5)</td></tr>
@@ -127,9 +127,9 @@
 <ul>
 <li><b class="mark maybe">Likely</b> a hole counts if you finish it under par this round, or if its saved best for those tees is under par, so you don't need all the holes in one round.
 </li>
-<li>Each set of tees has two records: Normal Mode and Advanced Mode. (An earlier version said normal and mirrored, which was wrong. The menu saves them using the Advanced Mode setting, 0x8, at OFFMN.BIN 0x582934-0x582A14.)
+<li>Each set of tees has two records: Normal Mode and Advanced Mode. (The menu saves them using the Advanced Mode setting, 0x8, at OFFMN.BIN 0x582934-0x582A14.)
 </li>
-<li>HSG Man uses the same records and needs every hole from both sets of tees. See <a href="../../../guides/hsg-rank/">hsg rank.txt</a>.
+<li>HSG Man uses the same records and needs every hole from both sets of tees. See <a href="../../../guides/hsg-rank/">HSG Rank</a>.
 </li>
 <li>The text for each award is at 0x66A4E0.
 </li></ul>

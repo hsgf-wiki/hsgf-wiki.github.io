@@ -29,7 +29,7 @@
 <ul>
 <li>The code keeps raising that character's loyalty until it reaches level 2. The game calls 5 uses level 1 and 10 uses level 2, so this is full loyalty.
 </li>
-<li>WHY NOT CLANK OR DAXTER? A new game sets both to 10 uses, the number needed for full loyalty. LIKELY they don't have passwords because they'd have nothing to gain. See <a href="../../guides/save-file-format/">save file format.txt</a>.
+<li>WHY NOT CLANK OR DAXTER? A new game sets both to 10 uses, the number needed for full loyalty. LIKELY they don't have passwords because they'd have nothing to gain. See <a href="../../guides/save-file-format/">Save File Format</a>.
 </li></ul>
 
 <p>ARE THEY A NEW FIND? As far as we can tell, these 32 North American passwords weren't documented before.</p>

@@ -15,7 +15,7 @@
 </li>
 <li>If fewer than 9 prizes are left, one Pinch-hit Coupon is added.
 </li>
-<li>All of this was read from the code. A project co-owner reports that these rules work in the game (2026-12-02).
+<li>All of this was read from the code. These rules were tested in play (2026-12-02).
 </li></ul>
 
 ## All 38 Prizes
@@ -51,12 +51,7 @@
 
 ## Two Special Rewards
 
-<p>These come from meeting a goal, not from the prize draw. Both can also come into stock in the shop: Mini-golf 2 at Major and Replay Cam C at World Star.</p>
-<ul>
-<li>MINI-GOLF 2: score 120 or more in one mini-golf round. On Mini-golf 1, the rating cutoffs are 200, 161, 120, 81 and 41, so 120 is the third-highest. (Mini-golf 2 uses 250, 201, 151, 101 and 51.)
-</li>
-<li>REPLAY CAM C: chip in for par or better this round, and have a saved chip-in (par or better) on at least 4 other courses. They can be from different rounds. Any hole-out without the putter should count. This round can't be in VS Mode or mini-golf. Which modes save the chip-ins from other courses wasn't fully traced.
-</li></ul>
+<p>Mini-golf 2 and Replay Cam C come from meeting a goal, not from the prize draw. Both can also come into stock in the shop: Mini-golf 2 at Major and Replay Cam C at World Star. The goals are with the other <a href="../../guides/discoveries/special-rewards/">special rewards</a>.</p>
 
 ## In the Code
 

@@ -2,7 +2,7 @@
 
 
 <p class="in-short"><strong>In short:</strong> 25 rewards each have their own rule. You own them straight away.</p>
-<p class="line"><b class="mark sure">Confirmed in code</b>, except where marked. All of these rules were <b class="mark sure">Tested in play</b> (the user's report, 2026-12-02). Mochi and Menu Character Phoebe were also confirmed in recorded tests.</p>
+<p class="line"><b class="mark sure">Confirmed in code</b>, except where marked. All of these rules were <b class="mark sure">Tested in play</b> (2026-12-02). Mochi and Menu Character Phoebe were also confirmed in recorded tests.</p>
 <p>After a game, 0x67CE40 checks them using a list at 0x6BBD90.</p>
 
 <table>
@@ -36,20 +36,37 @@
 </li></ul>
 
 <table>
-<tr><td>Kawana Hotel G.C.</td><td>10 rounds that count, on any course (<b class="mark sure">Tested in play</b>). In the code, a counter (0x51BEA4) must be at least 9 when the round's rewards are checked (0x67CF64, GAME.BIN). <b class="mark maybe">Likely</b> this round is only added afterwards, back at the menu, so the 10th round is the first one checked at 9. A menu routine (OFFMN.BIN 0x5827F0) adds 1 to it for game types 0, 1, 2 and 4-7 (OFFMN.BIN 0x5BEF70): Tournament, Stage Trial, VS, the par 3 game (Samurai), mini-golf (5 and 6) and type 7 (<b class="mark open">Open</b>). Training and multiplayer don't count. <b class="mark maybe">Likely</b> it's the "games played" record.</td></tr>
-<tr><td>Mini-golf 2</td><td>score 120 or more in one mini-golf round. Mode 7 is mini-golf (0x662190 saves its hole scores and best totals), and 0x512502 is the round's total. On Mini-golf 1, the rating cutoffs are 200, 161, 120, 81 and 41 (SYSTEM.BIN 0x32B190).</td></tr>
+<tr><td>Kawana Hotel G.C.</td><td>10 rounds that count, on any course (<b class="mark sure">Tested in play</b>). Training and multiplayer don't count.</td></tr>
+<tr><td>Mini-golf 2</td><td>score 120 or more in one mini-golf round. On Mini-golf 1, the rating cutoffs are 200, 161, 120, 81 and 41, so 120 is the third-highest. Mini-golf 2 uses 250, 201, 151, 101 and 51 (SYSTEM.BIN 0x32B190). The game mode number is 7.</td></tr>
 <tr><td>Mochi</td><td>2 chip-ins for birdie or better in one round (see below)</td></tr>
-<tr><td>Replay Cam C</td><td>chip in for par or better this round (not VS or mini-golf), with a saved chip-in on at least 4 other courses. +772 in each course record is the longest chip-in (0x5643A8- 0x5644B8: holed without the putter, par or better, longer than before; 0x67D8B0).</td></tr>
+<tr><td>Replay Cam C</td><td>chip in for par or better this round (not VS or mini-golf), with a saved chip-in (par or better) on at least 4 other courses. They can be from different rounds. Any hole-out without the putter should count. Which modes save the chip-ins from other courses wasn't fully traced.</td></tr>
 </table>
 
-<p>MOCHI (not in mode 4 or 7) needs at least 2 holes under par that also have the flag at +36 set. Going by Stage Trial 9 (section <a href="../../../guides/discoveries/shop-and-stage-trials/">4</a>), the flag marks a chip-in.</p>
+## Kawana in the Code
+
+<ul>
+<li>If you don't own Kawana, a games counter (0x51BEA4) needs to be at least 9 when the round's rewards are checked (GAME.BIN 0x67CF38-0x67CF74).
+</li>
+<li><b class="mark maybe">Likely</b> each round is only added afterwards, back at the menu, so the 10th round is the first one checked at 9. The only +1 found is in the menu code (OFFMN.BIN 0x5827F0-0x58284C). What calls it wasn't traced.
+</li>
+<li>Game types 0, 1, 2 and 4-7 add 1 (OFFMN.BIN 0x5BEF70): Tournament, Stage Trial, VS, the par 3 game (Samurai), mini-golf (types 5 and 6) and type 7 (<b class="mark open">Open</b>). Game types and game modes are numbered separately, so type 7 isn't mode 7, which is mini-golf. The names come from the menu order and help text.
+</li>
+<li>In a save checked before and after one VS win, the counter went from 4 to 5.
+</li>
+<li><b class="mark maybe">Likely</b> it's the "Total number of Tournament/VS/Mini-golf games played" record. It fits, but wasn't traced.
+</li></ul>
+
+## Mochi
+
+<p>MOCHI (not in mode 4 or 7) needs at least 2 holes under par that also have the flag at +36 set. Going by Stage Trial 9 (<a href="../../../guides/discoveries/shop-and-stage-trials/">Shop, Stage Trials and Course Awards</a>), the flag marks a chip-in.</p>
 <ul>
 <li><b class="mark sure">Confirmed in play</b> (2026-11-29): one chip-in birdie didn't unlock Mochi, but two did.
 </li>
 <li>A player who has seen this reward thinks it's called a chip-in award. They say the game never says how many you need.
 </li></ul>
 
-<p>What the rules mean</p>
+## What the Rules Mean
+
 <ul>
 <li>These are <b class="mark maybe">Likely</b>, not confirmed: "score" is your total against par, mode 4 is VS Mode, "a VS win" means the result value is 0, "beaten" means the golfer's VS record is 2, and the course number in memory starts at 1. There are two sets of VS records; which is Normal and which is Hard is also <b class="mark maybe">Likely</b>.
 </li>

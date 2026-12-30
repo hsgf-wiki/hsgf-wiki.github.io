@@ -38,7 +38,7 @@
 
 <p>Can players turn it on? <b class="mark maybe">Likely</b> not in the normal game.</p>
 <ul>
-<li>The only code found that turns bets on is the developer setup (0x56BCFC-0x56BD48), which <b class="mark maybe">Likely</b> never runs (section <a href="../../../guides/discoveries/developer-menu/">7</a>). It turns on all five, with an amount of 1,000 each. Nothing that turns bets on was found in the offline or online menus.
+<li>The only code found that turns bets on is the developer setup (0x56BCFC-0x56BD48), which <b class="mark maybe">Likely</b> never runs (<a href="../../../guides/discoveries/developer-menu/">Reset Buttons and Developer Menu</a>). It turns on all five, with an amount of 1,000 each. Nothing that turns bets on was found in the offline or online menus.
 </li>
 <li>The other code found that changes these settings only clears them: SYSTEM.BIN 0x2E19C8, 0x2E1F58, 0x2E2B74, 0x36B4D0, 0x36B51C and 0x36B700, and GAME.BIN 0x559AF0. SYSTEM.BIN 0x2E182C and 0x36B564, and MENU.BIN 0x53F920, clear a block that includes most of them.
 </li>

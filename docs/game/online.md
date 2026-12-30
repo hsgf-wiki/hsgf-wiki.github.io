@@ -8,12 +8,12 @@ The North American and European versions could be played online. The servers are
 
 | Version | Online play | Closed |
 | --- | --- | --- |
-| North America | Yes | Not known |
+| North America | Yes | Around May 2008, according to players |
 | Europe | Yes | June 30, 2008, announced by Sony Europe |
 | Japan | No. It has a [National Tournament](../guides/discoveries/japanese-national-tournament.md) with passwords instead. | |
 | Korea | No | |
 
-Many sites give June 30, 2008 for North America too, but we [couldn't confirm it](../history/timeline.md).
+Many sites give June 30, 2008 for North America too, but players [couldn't connect by May 17](../history/timeline.md#when-north-americas-online-play-ended).
 
 ## Getting Online
 
