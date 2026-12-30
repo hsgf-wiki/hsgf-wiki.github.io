@@ -1,0 +1,60 @@
+# The North American game's loading messages, typed from its pictures (menu/bmp/wall/lNN). Spelling as in the game.
+## Welcome
+1 Welcome to HOT SHOTS GOLF FORE! The game now has 13 fun courses, new characters, as well as your favorite old characters! Also, Mini-golf is back by popular demand! Enjoy HOT SHOTS GOLF FORE! to the fullest!
+11 Graphics and effects have improved tremendously in HOT SHOTS GOLF FORE!. The effects of your swings, your trajectories and Backspins are all out of this world! These effects will definitely liven up your game.
+12 The number of animations for golf players and caddies have increased more than ever. In time you might get attached to the movements or behaviors that your characters or caddies display!
+15 The trees in HSG FORE! are so true to life that now the trees sway according to the strength of the wind. When you want to know how strong the winds are, check out the nearby trees. Observing the environments is just as important as observing the screen displays.
+9 A new function has been added to the camera controls. Moving the right analog stick before your swing allows you to zoom-in/out on the ball. You can also hit the shot using that view, so look for your favorite camera angles.
+8 In the Video feature for HOT SHOTS GOLF FORE! you can record your favorite shots any way you want. Record all your "memorable shots" regardless of it being a high score or a low score!
+22 Enter a secret password in the "Password" section of the Options Menu. What happens when you enter the password is a surprise.
+## Shots
+2 The newly introduced "Everybody's Club" is a super easy club to use. All you have to do is set the power. Even if you forget to select the club on the Character Select Screen, you can select "Easy Mode" on your Confirmation Screen and you will automatically be equipped with the Everybody's Club!
+3 When you want your ball to go the distance, use the Power Mode. Press the □ button, and when you see the burning fire, you are in the Power Mode. If you are hitting with a 1W, you can use the blue flame, Full Power Mode, as well. Be careful when you use the Full Power Mode because it is very unpredictable. Both Power Modes have a limit on the number of use, so plan accordingly.
+17 If you press the ○ button upon impact, you can reduce the power of your hit. On the other hand if you press the △ button, you can slightly increase the power. When you miss hitting the right power spot, don't give up and give this a try.
+28 If you press the X button with a certain strength along with Perfect Impact, you can get a "Super Perfect Impact", which gives stability to the shot. A different symbol will be displayed in the bubble, so try to learn that sound. The point is to hit not too hard, and not too soft.
+25 If you want to put a heavy spin on the shot, press the up directional button during power, and the down directional button during impact. If you are able to get Perfect Impact, you can trigger Super Backspin with blue flames!
+26 Press the down directional button for power and up directional button for impact, in Approach Mode. If you can get Perfect Impact, you can get the Rising Ball, which is a Super Topspin shot where the ball climbs up the pin. This move also lets your ball skip across water better, so try it out.
+39 If the ball directly hits the pin during a Super Backspin move, the ball flicks back and rolls towards the pin. If you perform a Super Topspin, the ball will climb up the pin.
+27 If you press the right or left directional button during impact, you can put a Sidespin on your shot. If you really want to put a curve on your ball, just press the opposite directional button when setting power and you'll get a Super Sidespin. Of course, in order to get this, you have to get Perfect Impact.
+38 To increase your trajectory, press the down directional button during power, and down during impact. To decrease your trajectory, use the up directional buttons. In both cases, you have to have Max Power and Perfect Impact.
+16 In Approach Mode, the power range (%) displayed under the ball condition widens. If you need a high trajectory, get a steadier distance by using a higher number club or using no spin.
+29 The characters who are not good at the Approach Mode cannot select the "Ultra Approach Mode". Check the advantages and disadvantages of each character beforehand and choose the one that has the right playing style.
+37 The number displayed above the ball condition indicates the front and back inclination of your ball. The number gets displayed when the angle is more than one degree. Blue means the ball is facing forward and down, and red means the ball is facing up.
+## Putting
+10 When the ball rolls on the green, it leaves a faint white line. Use this line as a guidance to your putting strategy!
+23 The putting grid allows you to read the slopes of the green before putting. The higher areas are displayed in red and the lower areas in blue, while the white dots show the direction to which the ball will roll. Use these guides to imagine the layout of the green.
+40 When choosing the power of your putt, press the X button with a certain strength. You might be able to get a "Spiral Putt", a shot where the ball spins around the cup and goes in the cup even if your target was a little off.
+20 The "Putter Mode" has been added in your training. The rule is very easy, simply sink-in the randomly placed ball on the first putt. How many putts can you make out of ten chances? You can also change the distance from middle to long.
+## Characters and Items
+30 Once the Loyalty Level goes up on your character, you can get additional outfit colors or the number of Power Modes will increase. If you find the character you like, use him/her many times.
+36 Using the same golf player or the same caddie time and time again increases the Loyalty Level of that character. Keep using your favorite character to see all the fun things that will happen!
+31 You can get additional outfit colors for your caddies by reaching a higher loyalty level. Find your favorite colors by unlocking all the outfits.
+21 The same club can have a difference in its performance, depending on the class of club displayed on screen. You can check this on the class displayed for your club. The higher the class, the better the club, so try to get a higher class club.
+24 The better shot you have, the higher your score. All the points acquired during game play can be used to purchase items at the shop. Sometimes the earned points can determine a win or a loss, so always try to aim for a higher score.
+34 Once you acquire the Landing Grid, move the camera angle towards the "Landing Point Cursor". This will let you see the course details that were once difficult to understand, making it a very useful item.
+35 The "Pinch-hit Coupon" makes the pinch hitter stronger depending on how many coupons you use. How many Pinch-hit coupons to use or not use is all up to you.
+## Tournament
+4 The Tournament is one big competition where you play your rounds against other golfers. Your Tourney Stage goes up when you pass the "Stage Trial". This test becomes available when you get a good score during a regular tournament game. What Tourney Stage can you get up to?
+5 When your Tourney Stage goes up, you can acquire new courses or bonus items. You can take the Stage Trial as many times as you want, so keep on challenging.
+6 Sometimes various "HSG Rules" such as "Sand Trap +2" or "HSG Rules" will appear in the Stage Trial or VS Modes. Think about your game strategy before you play with these rules.
+56 Welcome to the HOT SHOTS GOLF FORE! Tournament! Start as a Challenger and get the feel of the tournament. You can advance to the next Stage by collecting EXP points and passing the Stage Trial. Once you graduate Challenger status, the Expert status awaits you.
+57 Your battles as an Expert now begin! The level of your opponents as well as the Stage Trials will get harder and harder. Can you prevail in this world of hard competition?
+58 The time has now come to challenge the world as a Hall of Famer! The difficulty level is as high as it gets, but carry on your battles with confidence!
+## Other Modes
+13 In order to be able to play the Hard Mode, you have to beat you opponent in the Normal Mode with at least 2UP or more. Once you get a win with the Hard Mode, you can unlock new costumes for your character.
+41 In VS Mode, the first player to be up by four holes gets an automatic win. VS Mode now only has 9 holes to play, making the game much more speedy than before. Your opponent might use course limitations or special rules, but those will go away if you play them three times.
+14 In Points Match of a Match Play, the winner is determined by who has the highest points achieved in that hole, even if the hole score is the same. Pay attention to each and every shot, not just the score!
+32 In any Single-Play Mode, if you get a Birdie or better on any hole, except in VS Mode, your courses experience level ★ increases. This will also enable you to unlock back-tee courses, mirrored courses, and Advanced Mode.
+33 In the Advanced Mode, the displays you were once used to all disappear, making the gameplay extremely difficult. You can now simulate real life golf, but it will be quite difficult to master unless you have the courses memorized.
+55 Short courses are all Par 3, so you can aim for a hole-in-one on every hole. Your nearest-to-pin gets recorded in each hole. The best score you can get is a hole-in-one (0 ft), but if you don't make it on the green in one shot, your shot gets recorded at 50 ft.
+## Mini Golf
+18 Your wait is finally over... "Mini-golf" is back!! We have prepared two original courses this time. With all the thrills and excitements in this game, it is sure to brighten up any party!
+19 The object of Mini-golf is to get the highest number of points. The longer the distance the ball travels before going in the hole, the higher the score. If you sink your ball in on the first try, you can get up to 50 points. However, the highest score you can get on a second shot is 5 points! Find the longest route that will give you the highest score on the first shot.
+7 To unlock the advanced Mini-golf course, you must master Mini-golf 1 with a high score. Aim for the best!
+## Online
+59 If you have a network adapter, play the Online Mode. As long as you have HOT SHOTS GOLF FORE! and play data, you can play for free! A whole new world awaits you there.
+60 Go online with a network adapter, and you can play the two player "Rival Mode" or a "Tournament" where you can play simultaneously with many players. If you play 18 holes on the Tournament, you can even be nominated to the rankings.
+61 The Rival Mode is a serious battle mode where you play head-to-head against your opponent. You can chat with your opponents during your round or even learn their strategies while playing together. Enjoy an honest and fun golf match.
+62 The Tournament is a ground breaking mode that allows many players to play rounds simultaneously and compete for high scores. If you don't complete the hole within the given time, you will get kicked out of the game so don't waste any time! You will be able to chat with others in between holes, so you can give that person with a high score a compliment!
+63 If you play 18-holes and score high in Tournament, you will be nominated into the online rankings. Rankings are submitted Monday through Sunday, with a new ranking starting every week. You can submit and renew your scores as many times as you want, so keep on trying to get the best score.
+64 Every Week, the tallied rankings get posted on the "Weekly Ranking Best 100" list. Other rankings like "Current Top 100 Ranking" give you more chances to be listed on the Best 100, so keep checking the ranking scores.

@@ -141,7 +141,7 @@ def ground(number, hole):
                 shares += [("other", other)] if other > 0 else []
                 bar = "".join(f'<i class="{kind}" style="flex:{share}"></i>' for kind, share in shares if share)
                 words = "<br>".join(f"{kind.capitalize()} {share}%" for kind, share in shares if share and kind != "green")
-                return f'<br>Green {r["green length"]} × {r["green width"]} yards</p><div class="ground" aria-hidden="true">{bar}</div><p class="shares">{words}'
+                return f'<br>Green {r["green length (ft)"]} × {r["green width (ft)"]} ft</p><div class="ground" aria-hidden="true">{bar}</div><p class="shares">{words}'
     return ""
 
 
@@ -166,7 +166,7 @@ def course_page(number, name, group, keys, boards, wind, near):
         yards = "" if mini else f"<td>{r[regular]}</td><td>{r[back]}</td>"
         table.append(f'<tr><td><a href="#hole-{hole}">{hole}</a></td><td><span class="par p{par}">{par}</span></td>{yards}'
                      f'<td>{r["handicap (stroke index)"]}</td>' + ("" if mini else f"<td>{sign}</td>") + "</tr>")
-        about = f"Par {par}" + ("" if mini else f", {r[regular]} yards<br>{r[back]} from the back" + ground(number, hole))
+        about = f"Par {par}" + ("" if mini else f", {r[regular]} yards<br>{r[back]} from the back tee" + ground(number, hole))
         maps.append(f'<div class="card map" id="hole-{hole}"><p class="flag p{par}"><strong>Hole {hole}</strong></p>'
                     f'{img("../../../", f"maps/{number:02}-{hole:02}.webp", f"Map of hole {hole}, green at the top")}<p>{about}</p></div>')
         if hole == 9 and len(group) == 18:

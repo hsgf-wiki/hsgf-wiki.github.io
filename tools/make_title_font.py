@@ -17,7 +17,7 @@ images, kit, work = sys.argv[1:4]
 sys.path.insert(0, kit)
 from fontkit import build  # noqa: E402
 from shapely.affinity import scale, translate  # noqa: E402
-from shapely.geometry import Polygon  # noqa: E402
+from shapely.geometry import Polygon, box  # noqa: E402
 
 FONTS = Path(__file__).parents[1] / "docs/assets/fonts"
 LEFT = "Mt. Sakura C.C.|Aloha Beach Resort|Western Valley C.C.|Bagpipe Classic|United Forest G.C.|Northern Fox C.C.".split("|")
@@ -48,6 +48,8 @@ class Outline(BasePen):
 
 
 def shape(char):
+    if char == "l":   # the course names have a straight l, without the label's curled foot
+        return box(0, 0, 120, 700).buffer(-25).buffer(25)
     pen = Outline()
     table[names[ord(char)]].draw(pen)
     out = Polygon()

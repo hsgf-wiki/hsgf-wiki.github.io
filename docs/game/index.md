@@ -19,6 +19,7 @@
 <a class="card button pick" href="items/"><img src="../assets/img/items/club-100t-hammer.webp" alt="" loading="lazy" class="cut"><strong>Items</strong><span>Every club, ball and capsule</span></a>
 <a class="card button pick" href="music/"><img src="../assets/img/items/hsg-cd-music.webp" alt="" loading="lazy" class="cut"><strong>Music</strong><span>How the songs are made</span></a>
 <a class="card button pick" href="typefaces/"><img src="../assets/img/typefaces/score-calls-game.webp" alt="" loading="lazy" class="sign"><strong>Typefaces</strong><span>Eleven fonts based on the game&#x27;s lettering</span></a>
+<a class="card button pick" href="wallpapers/"><img src="../assets/img/walls/04.webp" alt="" loading="lazy" class="photo"><strong>Wallpapers</strong><span>All 28, plus loading messages and typos</span></a>
 <a class="card button pick" href="online/"><img src="../assets/img/shots/mngo-lobby.webp" alt="" loading="lazy" class="photo"><strong>Online Play</strong><span>Cups, rooms and heckling</span></a>
 <a class="card button pick" href="cutscenes/"><img src="../assets/img/shots/hole-in-one.webp" alt="" loading="lazy" class="photo"><strong>Cutscenes</strong><span>The movies, and how each region&#x27;s is different</span></a>
 </div>

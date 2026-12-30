@@ -3,7 +3,7 @@
 Usage: python tools/hole_ground.py "<archive folder>"   (needs numpy and scipy; the result is committed)
 
 A map is a grid of 1.28 m squares with a surface code each, and the front tee is at 0, 0. The shares are of the ground within 20 yards of the fairway and the green,
-and on par 3s also of the straight line from the tee. The green's length is along the line from the tee, and its width across it.
+and on par 3s also of the straight line from the tee. The green's length is along the line from the tee, and its width across it, both in feet.
 """
 import csv
 import re
@@ -43,9 +43,9 @@ for course in range(1, 14):
         near = ground[(ndimage.distance_transform_edt(~area) * CELL <= 20 * YARD) & (ground > 0)]
         shares = [round(np.isin(near, codes).mean() * 100) for codes in GROUPS.values()]
         off.append((round(abs(away / YARD - int(holes[course, hole][5]))), course, hole, holes[course, hole][5]))
-        rows.append([course, hole, *shares, *(round((np.ptp(p) + CELL) / YARD) for p in (along, across))])
+        rows.append([course, hole, *shares, *(round((np.ptp(p) + CELL) / YARD * 3) for p in (along, across))])
 with (ROOT / "data/hole-ground.csv").open("w", newline="", encoding="utf-8") as file:
     writer = csv.writer(file, lineterminator="\n")
-    writer.writerow(["course", "hole", *GROUPS, "green length", "green width"])
+    writer.writerow(["course", "hole", *GROUPS, "green length (ft)", "green width (ft)"])
     writer.writerows(rows)
 print(len(rows), "holes. The middle of the green against the game's distance to the pin, the biggest differences in yards:", sorted(off, reverse=True)[:12])

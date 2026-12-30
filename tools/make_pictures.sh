@@ -22,6 +22,16 @@ mkdir -p "$out/walls"
 for n in $(seq -w 1 15); do
   job magick "$walls/$n.png" -alpha off -resize 640x480! -quality 78 "$out/walls/$n.webp"
 done
+mkdir -p "$out/loading"
+job magick "$walls/l03.png" -alpha off -resize 640x480! -quality 78 "$out/loading/tip.webp"
+job magick "$walls/l56.png" -alpha off -resize 640x480! -quality 78 "$out/loading/tournament.webp"
+job magick "$walls/l42.png" -alpha off -resize 640x480! -quality 78 "$out/loading/course.webp"
+wait
+# Small copies for the Wallpapers page
+for folder in walls courses loading; do
+  mkdir -p "$out/$folder/small"
+  for f in "$out/$folder"/*.webp; do case $f in *courses/1[45].webp) continue ;; esac; job magick "$f" -resize 320x240! -quality 75 "$out/$folder/small/$(basename "$f")"; done
+done
 
 job magick "$archive/13-info/early builds/early allan.png" -resize 1100x -quality 82 "$out/misc/early-allan.webp"
 job magick "$archive/13-info/early builds/jak 2 outfit.png" -resize 1000x -quality 82 "$out/misc/jak-2-outfit.webp"

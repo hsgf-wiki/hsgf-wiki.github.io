@@ -23,9 +23,10 @@ SECTIONS = {
             ("items/", "Items", "Every club, ball and capsule", "items/club-100t-hammer"),
             ("music/", "Music", "How the songs are made", "items/hsg-cd-music"),
             ("typefaces/", "Typefaces", "Eleven fonts based on the game's lettering", "typefaces/score-calls-game"),
+            ("wallpapers/", "Wallpapers", "All 28, plus loading messages and typos", "walls/04"),
             ("online/", "Online Play", "Cups, rooms and heckling", "shots/mngo-lobby"),
             ("cutscenes/", "Cutscenes", "The movies, and how each region's is different", "shots/hole-in-one")])]),
-    "guides/index.md": ("08", "caddies/us-greg", "Learn to play, unlock everything, or look inside the game.", [
+    "guides/index.md": ("07", "caddies/us-greg", "Learn to play, unlock everything, or look inside the game.", [
         ("Playing", [
             ("getting-started/", "Getting Started", "The controls, your first swing and every game mode", "misc/game-screen"),
             ("shot-system/", "Shot System", "The swing meter, impact, spin, ball flight and putting", "shots/swing-note"),
@@ -60,7 +61,7 @@ SECTIONS = {
             ("../history/credits/#voice-cast", "Voice Cast", "Who voices who", "items/hsg-cd-voice"),
             ("../history/credits/#full-staff-list", "Staff", "Everyone who made the game", "shots/credits-sakura"),
             ("../history/box-art/#serials-and-barcodes", "Serials and Barcodes", "Every edition of the game", "misc/cover-usa-greatest-hits")])]),
-    "codes.md": ("07", "golfers/us-louise", "Cheat codes and fixes for the PCSX2 emulator.", [
+    "codes.md": ("08", "golfers/us-louise", "Cheat codes and fixes for the PCSX2 emulator.", [
         ("", [
             ("#gallery-freeze-fix", "Gallery Freeze Fix", "Stops rounds freezing on Now Loading", "shots/gallery"),
             ("#hardware-renderer-dark-bar-fix", "Dark Bar Fix", "Fixes the dark shot meter", "shots/meter"),
@@ -96,7 +97,7 @@ SECTIONS = {
             ("../game/typefaces/", "Typefaces", "See all the fonts", "typefaces/score-calls-game"),
             ("../game/cutscenes/", "Cutscenes", "The movies in folder 07", "shots/clap-hanz")])]),
 }
-PHOTOS = ("courses/", "shots/", "misc/game", "misc/won")   # these fill the card; the rest are cut-outs
+PHOTOS = ("courses/", "walls/", "shots/", "misc/game", "misc/won")   # these fill the card; the rest are cut-outs
 
 
 def block(page):

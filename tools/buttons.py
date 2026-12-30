@@ -7,7 +7,7 @@ import re
 
 from mkdocs.utils import get_relative_url
 
-WORDS = ("guides/getting-started", "guides/beta-differences", "guides/version-differences", "guides/shot-system", "guides/passwords", "guides/discoveries/", "codes", "game/items")
+WORDS = ("guides/getting-started", "guides/beta-differences", "guides/version-differences", "guides/shot-system", "guides/passwords", "guides/discoveries/", "codes", "game/items", "game/wallpapers")
 SYMBOLS = {"□": "square", "✕": "cross", "△": "triangle", "○": "circle", "←": "left", "→": "right", "↑": "up", "↓": "down"}
 NAMES = {"dpad": "D-pad"}
 SHAPE = r"\b(Circle|Square|Triangle|Cross)\b(?: [Bb]utton\b)?(?! Lead)"
@@ -43,6 +43,6 @@ def on_post_page(output, page, config):
             skip.pop() if tag[1] and skip else skip.append(tag[2])
         elif i % 2 == 0 and part.strip() and not skip:
             following = parts[i + 1] if i + 1 < len(parts) and parts[i + 1] == "</td>" else ""
-            done = replace(part + following, base, "getting-started" in page.url)
+            done = replace(part + following, base, "getting-started" in page.url or "wallpapers" in page.url)
             parts[i] = done[:len(done) - len(following)]
     return output[:start] + "".join(parts) + output[end:]

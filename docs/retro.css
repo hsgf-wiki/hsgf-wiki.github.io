@@ -300,3 +300,5 @@ img.button-88 { width: 88px; height: 31px; margin: 0 .2rem 0 0; padding: 0; bord
 }
 /* Phones: the longest course name still fits next to its tee, and the four buttons go two by two */
 @media (max-width: 30em) { .md-typeset .ranking:not(.picker) .bar { --u: .04rem; gap: .25rem; padding-inline: .35rem; } .md-typeset .picker > .more { grid-template: auto / repeat(2, minmax(0, 1fr)); } }
+.md-typeset .typos table:not([class]) { display: table; width: 100%; } .md-typeset .typos td:first-child { width: 60%; } .md-typeset .typos mark { padding: 0 .1em; border-bottom: 2px solid #e0332c; background: #ffe27a; color: #222; }
+@media (max-width: 40em) { .md-typeset .gallery.walls { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); } .md-typeset .gallery.walls::after { content: none; } .md-typeset .gallery.walls figure { max-width: none; } }
