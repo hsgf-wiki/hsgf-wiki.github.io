@@ -102,3 +102,65 @@ document$.subscribe(() => document.querySelectorAll(".md-typeset__scrollwrap").f
   if (wrap.firstElementChild) watch.observe(wrap.firstElementChild);
   fit();
 }));
+
+// The Leaderboards: the scroll bar of the game's ranking screen. The game shows the handle only if there's more to see, and always has at least 7 rows.
+document$.subscribe(() => document.querySelectorAll(".ranking:not(.picker) .md-typeset__scrollwrap").forEach((wrap) => {
+  if (wrap.dataset.rail) return;
+  wrap.dataset.rail = "1";
+  const table = wrap.querySelector("table"), body = table.tBodies[0];
+  while (body.rows.length < 7) {
+    const blank = body.rows[0].cloneNode(true);
+    [...blank.cells].forEach((cell) => cell.replaceChildren());
+    blank.setAttribute("aria-hidden", "true");
+    body.append(blank);
+  }
+  const rail = document.createElement("div"), handle = document.createElement("i");
+  rail.className = "rail";
+  rail.setAttribute("aria-hidden", "true");
+  rail.append(handle);
+  wrap.after(rail);
+  wrap.setAttribute("role", "region");
+  wrap.setAttribute("aria-label", "Rankings");
+  const room = () => wrap.scrollHeight - wrap.clientHeight;
+  const show = () => {
+    // The headings stay put while the rows scroll, so each one shows its own part of the picture behind the board.
+    const board = wrap.closest(".ranking").getBoundingClientRect(), scale = Math.max(board.width / 640, board.height / 448);
+    for (const head of table.tHead.rows[0].cells) {
+      const box = head.getBoundingClientRect();
+      head.style.backgroundSize = `${640 * scale}px ${448 * scale}px`;
+      head.style.backgroundPosition = `${(board.width - 640 * scale) / 2 - box.left + board.left}px ${(board.height - 448 * scale) / 2 - box.top + board.top}px`;
+    }
+    const travel = rail.clientHeight + 4 - handle.offsetHeight;
+    handle.style.top = `${travel * (room() > 0 ? wrap.scrollTop / room() : 0) - 2}px`;
+  };
+  const fit = () => {
+    const head = table.tHead.offsetHeight;
+    if (!head) return;
+    const row = body.rows[0].offsetHeight;
+    rail.style.top = `${wrap.offsetTop + head}px`;
+    rail.style.height = `${wrap.clientHeight - head - row / 8}px`;
+    handle.hidden = room() <= 1;
+    wrap.tabIndex = handle.hidden ? -1 : 0;
+    handle.style.height = `${Math.max(24, (rail.offsetHeight * (wrap.clientHeight - head)) / (wrap.scrollHeight - head))}px`;
+    show();
+  };
+  wrap.addEventListener("scroll", show, {passive: true});
+  rail.addEventListener("pointerdown", (event) => {
+    if (handle.hidden) return;
+    event.preventDefault();
+    const box = handle.getBoundingClientRect();
+    const grip = event.target === handle ? event.clientY - box.top : box.height / 2;
+    const move = (e) => {
+      const track = rail.getBoundingClientRect();
+      wrap.scrollTop = (room() * (e.clientY - grip - track.top)) / (track.height - box.height);
+    };
+    rail.setPointerCapture(event.pointerId);
+    wrap.style.scrollSnapType = "none";
+    move(event);
+    rail.addEventListener("pointermove", move);
+    rail.addEventListener("lostpointercapture", () => { rail.removeEventListener("pointermove", move); wrap.style.scrollSnapType = ""; }, {once: true});
+  });
+  const watch = new ResizeObserver(fit);
+  watch.observe(wrap);
+  watch.observe(table);
+}));

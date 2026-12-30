@@ -55,7 +55,7 @@ Par 72. [About this course](../game/courses/blue-lagoon.md). [How to read the bo
 
 === "Back Tee"
 
-    <div class="ranking green"><p class="bar"><strong>Blue Lagoon C.C.</strong><b class="tee back">Back Tee</b></p>
+    <div class="ranking"><p class="bar"><strong>Blue Lagoon C.C.</strong><b class="tee back">Back Tee</b></p>
     <table><thead><tr><th></th><th class="p"><i>Player</i></th><th class="s"><i>Score</i></th><th class="t"><i>Points</i></th><th></th><th class="u"><i>Status</i></th><th><i>Date</i></th><th><i>Proof</i></th></tr></thead><tbody>
     <tr><td class="n">1</td><td class="p">HY3</td><td class="n s">-25</td><td class="n t"></td><td class="h"><i class="head" title="Vader" role="img" aria-label="Vader" style="--x:1;--y:2"></i></td><td class="u"></td><td class="d">2026-07-03</td><td><a href="https://x.com/HY3JOJOJO/status/2073137982983618798">Record screen</a></td></tr>
     <tr><td class="n">2</td><td class="p">森のポン太</td><td class="n s">-24</td><td class="n t">5721</td><td class="h"><i class="head" title="Bronson" role="img" aria-label="Bronson" style="--x:6;--y:0"></i></td><td class="u">40th national tournament, mirrored course</td><td class="d">2005-04</td><td><a href="https://web.archive.org/web/20060210195544/http://www.mingol.net/mg4/rank/index.php?S=&amp;event_id=55">Sony's ranking</a></td></tr>
@@ -124,7 +124,7 @@ Par 72. [About this course](../game/courses/blue-lagoon.md). [How to read the bo
     <tr><td class="n">5</td><td class="p">ひろうち９２ｔ (Hiro)</td><td class="n s">-6</td><td class="n t"></td><td class="h"><i class="head" title="Purin" role="img" aria-label="Purin" style="--x:2;--y:0"></i></td><td class="u"></td><td class="d"></td><td><a href="https://hiro-games.digick.jp/mingol/mg4_Record_260614.htm">Hiro's leaderboard</a></td></tr>
     </tbody></table></div>
 
-    <div class="ranking green"><p class="bar"><strong>Blue Lagoon C.C.</strong><b class="tee back">Back Tee</b></p>
+    <div class="ranking"><p class="bar"><strong>Blue Lagoon C.C.</strong><b class="tee back">Back Tee</b></p>
     <table><thead><tr><th></th><th class="p"><i>Player</i></th><th class="s"><i>Score</i></th><th class="t"><i>Points</i></th><th></th><th class="u"><i>Status</i></th><th><i>Date</i></th><th><i>Proof</i></th></tr></thead><tbody>
     <tr><td class="n">1</td><td class="p">ラセツ (Rasetsu)</td><td class="n s">-23</td><td class="n t"></td><td class="h"><i class="head" title="Leila" role="img" aria-label="Leila" style="--x:7;--y:1"></i></td><td class="u"></td><td class="d">2025-04-04</td><td><a href="https://x.com/rasetsu6300/status/1908196692270473437">Record screen</a></td></tr>
     <tr><td class="n">2</td><td class="p">HY3</td><td class="n s">-22</td><td class="n t"></td><td class="h"><i class="head" title="Vader" role="img" aria-label="Vader" style="--x:1;--y:2"></i></td><td class="u"></td><td class="d">2026-12-05</td><td><a href="https://x.com/HY3JOJOJO/status/2129192040659558730">Record screen</a></td></tr>

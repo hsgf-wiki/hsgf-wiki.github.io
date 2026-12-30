@@ -151,7 +151,7 @@ def table(rows, course, tee, mode=""):
     """One board as HTML, laid out like the game's online ranking screen."""
     par = course in COURSES
     right = f'<b class="tee {tee.lower()}">{TEE_NAMES[tee]}</b>' if tee else ""
-    out = [f'<div class="ranking{" green" if tee == "Back" else ""}"><p class="bar"><strong>{COURSES[course][3] if par else course}</strong>{right}</p>',
+    out = [f'<div class="ranking"><p class="bar"><strong>{COURSES[course][3] if par else course}</strong>{right}</p>',
            '<table><thead><tr><th></th><th class="p"><i>Player</i></th>' + ('<th class="s"><i>Score</i></th>' if par else "")
            + '<th class="t"><i>Points</i></th><th></th><th class="u"><i>Status</i></th><th><i>Date</i></th><th><i>Proof</i></th></tr></thead><tbody>']
     for place, row, video in ranking(rows, course, tee, mode):

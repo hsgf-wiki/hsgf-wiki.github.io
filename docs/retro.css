@@ -184,50 +184,58 @@ body { background: var(--back) repeating-linear-gradient(135deg, var(--stripe) 0
   .table-search input { font-size: 16px; }
 }
 
-/* Leaderboards: the game's online ranking screens (WNRankingChip). Label Text for names of things, Help Text for players, and the screens' own numbers. */
+/* Leaderboards: the game's online ranking screens (WNRankingChip). --u is one pixel of the game's screen, so the sizes are the game's own:
+   a row is 24 high with a line of 2 above and below, 4 apart, and its numbers are 18 high. */
 @font-face { font-family: Label; src: url(assets/fonts/label.woff2) format("woff2"); font-weight: 700; font-display: swap; }
+@font-face { font-family: Titles; src: url(assets/fonts/titles.woff2) format("woff2"); font-display: swap; }
 @font-face { font-family: Help; src: url(assets/fonts/help.woff2) format("woff2"); font-display: swap; }
 @font-face { font-family: Ranking; src: url(assets/fonts/ranking.woff2) format("woff2"); font-display: swap; }
-.md-typeset .ranking { --a: #5b67a4; --b: #8c9dc0; --r1: #d3cecb; --r2: #a99b92; --ink: #24242c; margin: 1em 0; background: var(--b); border: 2px solid #e4e8f2; border-radius: .45rem; box-shadow: 0 0 0 1px #2c3355, 0 2px 5px #0005; overflow: hidden; color: #17171c; }
-.md-typeset .ranking.green { --a: #5f9a50; --b: #74b291; --r1: #ced4c2; --r2: #a3a48c; }
+.md-typeset .ranking { --u: .065rem; --ink: #24242c; position: relative; --panel-art: linear-gradient(#8c9dc0c4, #8c9dc0c4), url(assets/img/misc/ranking-course.webp); margin: 1em 0; background: var(--panel-art) center / cover; border: 2px solid #e4e8f2; border-radius: .45rem; box-shadow: 0 0 0 1px #2c3355, 0 2px 5px #0005; overflow: hidden; color: #17171c; }
 /* White lettering with a dark outline */
-.md-typeset .ranking :is(.bar strong, .n), .md-typeset .picker a b { color: #fff; -webkit-text-stroke: .17em var(--ink); paint-order: stroke fill; }
-.md-typeset .ranking .bar { display: flex; align-items: center; gap: .5rem; margin: 0; padding: .3rem .6rem; background: var(--a); border-bottom: 2px solid #e4e8f2; }
-.md-typeset .ranking .bar strong { font: 700 1.05rem/1.3 Label, var(--head); }
-.md-typeset .ranking .bar b { margin-left: auto; padding: .1rem 1rem; font: 700 .8rem/1.5 Label, var(--head); white-space: nowrap; color: #fff; background: #323a63; border-radius: 1rem; box-shadow: inset 0 0 .3rem #aeb6d8; text-shadow: 0 1px #000; }
-.md-typeset .ranking.green .bar b { background: #2f5126; box-shadow: inset 0 0 .3rem #b5d8ab; }
-.md-typeset .ranking .bar .front { color: #ff9a94; } .md-typeset .ranking .bar .back { color: #8fd4ff; }
-.md-typeset .ranking .md-typeset__scrollwrap { margin: 0; } .md-typeset .ranking .md-typeset__table { display: block; margin: 0; padding: 0 .4rem .3rem; }
-.md-typeset .ranking table:not([class]) { display: table; width: 100%; margin: 0; background: none; border: 0; box-shadow: none; border-collapse: separate; border-spacing: 0 .2rem; overflow: visible; }
-.md-typeset .ranking table:not([class]) th { min-width: 0; padding: .3rem .2rem 0; background: none; border: 0; text-align: center; box-shadow: none; }
-.md-typeset .ranking th i { display: inline-block; padding: 0 .7rem; font: 700 .72rem/1.6 Label, var(--head); color: #cfd6ea; background: #20243aa8; border-radius: 1rem; -webkit-text-stroke: .2em #1c1c24; paint-order: stroke fill; }
-.md-typeset .ranking.green th i { background: #1c3023b0; }
-.md-typeset .ranking th.p i { color: #7cc4ff; } .md-typeset .ranking th.s i { color: #a5e052; } .md-typeset .ranking th.t i { color: #ffb066; } .md-typeset .ranking th.u i { color: #ffb0c0; }
-.md-typeset .ranking table:not([class]) tbody tr, .md-typeset .ranking table:not([class]) tbody tr:hover { background: none; box-shadow: none; }
-.md-typeset .ranking table:not([class]) tbody tr:nth-child(n) td { min-width: 0; height: 1.75rem; padding: 0 .5rem; font: 700 .72rem/1.3 Label, var(--md-text-font); background: linear-gradient(var(--r1), var(--r2)); border: solid #3a3a42; border-width: 1px 0 1px 1px; vertical-align: middle; white-space: nowrap; }
-.md-typeset .ranking table:not([class]) tbody tr:nth-child(n) td:first-child { width: 2.4rem; text-align: center; border-radius: .4rem 0 0 .4rem; }
-.md-typeset .ranking table:not([class]) tbody tr:nth-child(n) td:last-child { border-right-width: 1px; border-radius: 0 .4rem .4rem 0; }
-.md-typeset .ranking table:not([class]) tbody tr:nth-child(n) td.n { font: 1rem/1 Ranking, var(--head); }
-.md-typeset .ranking table:not([class]) tbody tr:nth-child(n) td:is(.s, .t) { text-align: right; }
-.md-typeset .ranking table:not([class]) tbody tr:nth-child(n) td.p { font: .92rem/1.15 Help, var(--md-text-font); color: #3c3a40; }
+.md-typeset .ranking :is(.bar strong, .n), .md-typeset .picker a b { color: #fff; -webkit-text-stroke: calc(4 * var(--u)) var(--ink); paint-order: stroke fill; }
+.md-typeset .ranking .bar { display: flex; align-items: center; gap: .5rem; min-height: calc(32 * var(--u)); margin: 0; padding: 0 .6rem; background: #5b67a4; border-bottom: 2px solid #e4e8f2; }
+.md-typeset .ranking .bar strong { font: calc(24.3 * var(--u)) / 1.2 Titles, var(--head); white-space: nowrap; }
+.md-typeset .ranking .bar b { min-width: calc(126 * var(--u)); box-sizing: border-box; margin-left: auto; padding: 0 calc(10 * var(--u)); font: 700 calc(20 * var(--u)) / 1.25 Label, var(--head); letter-spacing: -.045em; text-align: center; white-space: nowrap; color: #fff; background: #434d7a; border-radius: 1rem; box-shadow: inset 0 0 calc(5 * var(--u)) #aeb6d8; -webkit-text-stroke: calc(3 * var(--u)) var(--ink); paint-order: stroke fill; }
+.md-typeset .ranking .bar .front { color: #ff8d86; } .md-typeset .ranking .bar .back { color: #6cc3ff; }
+/* 15 rows at a time, or fewer on a small screen, with the game's scroll bar beside them (assets/tables.js) */
+.md-typeset .ranking:not(.picker) .md-typeset__scrollwrap { --top: calc(26 * var(--u)); --pitch: calc(32 * var(--u)); box-sizing: border-box; max-height: calc(var(--top) + 15 * var(--pitch)); max-height: calc(var(--top) + clamp(7 * var(--pitch), round(down, 100vh - 13rem, var(--pitch)), 15 * var(--pitch))); margin: 0 calc(24 * var(--u)) .3rem calc(6 * var(--u)); overflow: auto; scrollbar-width: none; scroll-snap-type: y proximity; scroll-padding-top: var(--top); }
+.md-typeset .ranking .md-typeset__scrollwrap::-webkit-scrollbar { display: none; }
+.md-typeset .ranking .md-typeset__scrollwrap::before, .md-typeset .ranking .scroll-top { display: none; }
+.md-typeset .ranking .md-typeset__scrollwrap:focus-visible { outline: 2px solid #ffd23d; }
+.md-typeset .ranking .rail { position: absolute; right: calc(5 * var(--u)); box-sizing: border-box; width: calc(16 * var(--u)); background: #626f88; border: calc(2 * var(--u)) solid #1c1c20; border-radius: calc(8 * var(--u)); touch-action: none; }
+.md-typeset .ranking .rail i { position: absolute; left: calc(-2 * var(--u)); width: calc(16 * var(--u)); box-sizing: border-box; border: solid transparent; border-width: calc(7 * var(--u)) 0; border-image: url(assets/img/misc/ranking-handle.png) 7 0 7 0 fill stretch; cursor: grab; } .md-typeset .ranking .rail i:active { cursor: grabbing; } .md-typeset .ranking .rail i[hidden] { display: none; }
+.md-typeset .ranking .md-typeset__table { display: block; margin: 0; padding: 0; }
+.md-typeset .ranking table:not([class]) { display: table; width: 100%; margin: 0; background: none; border: 0; box-shadow: none; border-collapse: separate; border-spacing: 0; overflow: visible; }
+.md-typeset .ranking table:not([class]) th { position: sticky; top: 0; z-index: 2; min-width: 0; height: calc(26 * var(--u)); padding: 0; background: var(--panel-art) #8c9dc0; border: 0; text-align: center; vertical-align: middle; box-shadow: none; }
+.md-typeset .ranking th i { display: inline-block; padding: 0 calc(8 * var(--u)); font: 700 calc(18.6 * var(--u)) / 1.1 Label, var(--head); letter-spacing: -.05em; color: #dfe4f2; background: #5f6c87; border-radius: 1rem; -webkit-text-stroke: calc(4 * var(--u)) #111116; paint-order: stroke fill; }
+.md-typeset .ranking th.p i { color: #5cb2ff; } .md-typeset .ranking th.s i { color: #86c81e; } .md-typeset .ranking th.t i { color: #ffa04a; } .md-typeset .ranking th.u i { color: #f3a6b8; }
+.md-typeset .ranking table:not([class]) tbody tr, .md-typeset .ranking table:not([class]) tbody tr:hover { background: none; box-shadow: none; scroll-snap-align: start; }
+/* The game's greys. A row is brighter there only when it's the player's own, and it flashes. The gap below a row is a see-through border. */
+.md-typeset .ranking table:not([class]) tbody tr:nth-child(n) td { --g: #a0968f; min-width: 0; box-sizing: border-box; height: calc(32 * var(--u)); padding: 0 calc(5 * var(--u)); font: 700 .66rem/1.1 Label, var(--md-text-font); background: var(--g) padding-box; border: 0; border-bottom: calc(4 * var(--u)) solid transparent; box-shadow: inset calc(2 * var(--u)) 0 #3f3c3b, inset 0 calc(2 * var(--u)) #3f3c3b, inset 0 calc(-2 * var(--u)) #3f3c3b; vertical-align: middle; white-space: nowrap; }
+.md-typeset .ranking table:not([class]) tbody tr:nth-child(n) td:first-child { --g: #bab5b1; width: calc(42 * var(--u)); text-align: center; border-radius: calc(6 * var(--u)) 0 0 calc(6 * var(--u)) / calc(6 * var(--u)) 0 0 calc(10 * var(--u)); }
+.md-typeset .ranking table:not([class]) tbody tr:nth-child(n) td:last-child { border-radius: 0 calc(6 * var(--u)) calc(6 * var(--u)) 0 / 0 calc(6 * var(--u)) calc(10 * var(--u)) 0; box-shadow: inset calc(2 * var(--u)) 0 #3f3c3b, inset calc(-2 * var(--u)) 0 #3f3c3b, inset 0 calc(2 * var(--u)) #3f3c3b, inset 0 calc(-2 * var(--u)) #3f3c3b; }
+.md-typeset .ranking table:not([class]) tbody tr:nth-child(n) td.n { font: calc(25.7 * var(--u)) / 1 Ranking, var(--head); }
+.md-typeset .ranking table:not([class]) tbody tr:nth-child(n) td:is(.s, .t) { --g: #a9a29c; width: 1%; text-align: right; }
+.md-typeset .ranking table:not([class]) tbody tr:nth-child(n) td.p { --g: #b3aea9; font: calc(17 * var(--u)) / calc(11.5 * var(--u)) Help, var(--md-text-font); color: #37322d; white-space: normal; }
 .md-typeset .ranking table:not([class]) tbody tr:nth-child(n) td.u { white-space: normal; }
-.md-typeset .ranking table:not([class]) tbody tr:nth-child(n) td.h { width: 2rem; padding: 0 .1rem; }
-.md-typeset .ranking .head { display: block; width: 1.7rem; height: 1.7rem; margin: auto; background: url(assets/img/misc/heads.webp) calc(var(--x) * 100% / 7) calc(var(--y) * 100% / 5) / 800% 600%; }
-.md-typeset .ranking td a, .md-typeset .ranking td a:hover { color: #0c3f7c; }
+.md-typeset .ranking table:not([class]) tbody tr:nth-child(n) td.h { width: calc(30 * var(--u)); padding: 0 calc(1 * var(--u)) 0 calc(3 * var(--u)); }
+.md-typeset .ranking .head { display: block; width: calc(24 * var(--u)); height: calc(24 * var(--u)); margin: auto; background: url(assets/img/misc/heads.webp) calc(var(--x) * 100% / 7) calc(var(--y) * 100% / 5) / 800% 600%; }
+.md-typeset .ranking td a, .md-typeset .ranking td a:hover { color: #06264f; }
 /* The course list */
-.md-typeset .picker .top { margin: 0; padding: .35rem .6rem .1rem; font: 700 1.2rem/1.3 Label, var(--head); text-align: center; color: #fff; background: var(--a); -webkit-text-stroke: .17em #26449c; paint-order: stroke fill; }
-.md-typeset .picker .bar { justify-content: center; } .md-typeset .picker .bar b { margin: 0; padding-inline: 2.5rem; color: #ff9a94; }
+.md-typeset .picker .top { margin: 0; padding: .35rem .6rem .1rem; font: calc(26 * var(--u)) / 1.3 Titles, var(--head); text-align: center; color: #fff; background: #5b67a4; -webkit-text-stroke: calc(4 * var(--u)) #26449c; paint-order: stroke fill; }
+.md-typeset .picker .bar { justify-content: center; padding-bottom: .3rem; } .md-typeset .picker .bar b { margin: 0; min-width: calc(270 * var(--u)); color: #ff6f6a; }
 .md-typeset .picker > div { display: grid; grid-template: repeat(6, auto) / 1fr 1fr; grid-auto-flow: column; gap: .5rem .8rem; padding: .7rem; }
 .md-typeset .picker > .more { grid-template: auto / 1fr 1fr; padding-top: 0; }
-.md-typeset .picker a { display: flex; align-items: center; justify-content: space-between; gap: .4rem; min-height: 1.9rem; padding: .22rem .5rem; text-decoration: none; text-align: right; background: linear-gradient(90deg, #c4cbd7 25%, #6986bc 75%); border: 1px solid #33333b; border-radius: .4rem; box-shadow: 0 0 0 1px #4a4a55; }
+.md-typeset .picker a { display: flex; align-items: center; justify-content: space-between; gap: .4rem; min-height: calc(28 * var(--u)); box-sizing: border-box; padding: .15rem .5rem; text-decoration: none; text-align: right; background: linear-gradient(90deg, #c4cbd7 25%, #6986bc 75%); border: 1px solid #33333b; border-radius: .4rem; box-shadow: 0 0 0 1px #4a4a55; }
 .md-typeset .picker .more a { justify-content: center; }
-.md-typeset .picker a b { font: 700 1rem/1.2 Label, var(--head); }
+.md-typeset .picker a b { font: calc(24.3 * var(--u)) / 1.1 Titles, var(--head); }
 .md-typeset .picker a:is(:hover, :focus-visible) { box-shadow: 0 0 0 2px #ffd23d; }
 .md-typeset .picker img { display: block; flex: none; width: 2rem; height: 1.4rem; margin: 0; }
 @media (max-width: 44.9em) {
-  .md-typeset .picker > div { gap: .4rem; padding: .4rem; } .md-typeset .picker a { padding: .3rem; } .md-typeset .picker a b { font-size: .72rem; } .md-typeset .picker img { width: 1.6rem; height: 1.12rem; }
-  .md-typeset .ranking .bar strong { font-size: .95rem; } .md-typeset .ranking .bar b { padding-inline: .7rem; font-size: .72rem; }
-  .md-typeset .ranking table:not([class]) tbody tr:nth-child(n) td.u { white-space: nowrap; }
-  .md-typeset .ranking table[data-slides]:not([class]) :is(td, th):first-child { position: sticky; left: 0; z-index: 1; min-width: 2rem; width: 2rem; padding-inline: .2rem; border-right: 0; }
-  .md-typeset .ranking table[data-slides]:not([class]) tbody tr:nth-child(n) td.p { position: sticky; left: 2rem; z-index: 1; max-width: 8.2rem; white-space: normal; }
+  .md-typeset .ranking { --u: .05rem; } .md-typeset .ranking .bar strong { font-size: calc(19 * var(--u)); } .md-typeset .ranking .bar b { min-width: 0; font-size: calc(17 * var(--u)); }
+  .md-typeset .picker .top { font-size: calc(21 * var(--u)); } .md-typeset .picker > div { gap: .4rem; padding: .4rem; } .md-typeset .picker a { padding: .3rem; } .md-typeset .picker a b { font-size: .74rem; } .md-typeset .picker img { width: 1.6rem; height: 1.12rem; }
+  .md-typeset .ranking table:not([class]) tbody tr:nth-child(n) td { font-size: .62rem; } .md-typeset .ranking table:not([class]) tbody tr:nth-child(n) td.u { white-space: nowrap; }
+  .md-typeset .ranking table:not([class]) tbody tr:nth-child(n) td { padding-inline: calc(3 * var(--u)); } .md-typeset .ranking table:not([class]) tbody tr:nth-child(n) td:first-child { width: calc(35 * var(--u)); min-width: calc(35 * var(--u)); padding-inline: 0; } .md-typeset .ranking table:not([class]) tbody tr:nth-child(n) td.p { min-width: 6rem; font-size: calc(14 * var(--u)); }
+  .md-typeset .ranking table[data-slides]:not([class]) :is(td, th):first-child { position: sticky; left: 0; z-index: 1; } .md-typeset .ranking table[data-slides]:not([class]) th:first-child { z-index: 3; }
+  .md-typeset .ranking table[data-slides]:not([class]) tbody tr:nth-child(n) td.p { position: sticky; left: calc(35 * var(--u)); z-index: 1; }
 }

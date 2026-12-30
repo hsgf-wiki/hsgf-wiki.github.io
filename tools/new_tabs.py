@@ -1,4 +1,4 @@
-"""mkdocs hook: links to other sites open in a new tab."""
+"""mkdocs hook: links to other sites open in a new tab, and translators leave codes alone."""
 import re
 
 
@@ -13,4 +13,6 @@ def on_post_page(output, page, config):
         else:
             tag = tag[:-1] + ' rel="noopener">'
         return tag[:-1] + ' target="_blank">'
+    # Cheat codes look like Estonian to some browsers.
+    output = re.sub(r'<(pre|code)\b(?![^>]*translate=)', r'<\1 translate="no"', output)
     return re.sub(r'<a\b[^>]*?\bhref="?(https?://[^"\s>]+)[^>]*>', external, output)

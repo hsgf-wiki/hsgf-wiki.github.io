@@ -57,7 +57,7 @@ Par 72. [About this course](../game/courses/aloha-beach-resort.md). [How to read
 
 === "Back Tee"
 
-    <div class="ranking green"><p class="bar"><strong>Aloha Beach Resort</strong><b class="tee back">Back Tee</b></p>
+    <div class="ranking"><p class="bar"><strong>Aloha Beach Resort</strong><b class="tee back">Back Tee</b></p>
     <table><thead><tr><th></th><th class="p"><i>Player</i></th><th class="s"><i>Score</i></th><th class="t"><i>Points</i></th><th></th><th class="u"><i>Status</i></th><th><i>Date</i></th><th><i>Proof</i></th></tr></thead><tbody>
     <tr><td class="n">1</td><td class="p">るーにー (Runi)</td><td class="n s">-26</td><td class="n t">5870</td><td class="h"><i class="head" title="Cougar" role="img" aria-label="Cougar" style="--x:0;--y:2"></i></td><td class="u">39th national tournament</td><td class="d">2005-04</td><td><a href="https://web.archive.org/web/20070621171943/http://www.mingol.net/mg4/rank/index.php?S=&amp;event_id=54">Sony's ranking</a></td></tr>
     <tr><td class="n">2</td><td class="p">ハイペリオン</td><td class="n s">-25</td><td class="n t">5723</td><td class="h"><i class="head" title="Sylvia" role="img" aria-label="Sylvia" style="--x:6;--y:1"></i></td><td class="u">54th national tournament</td><td class="d">2005-10</td><td><a href="https://web.archive.org/web/20070621171026/http://www.mingol.net/mg4/rank/index.php?S=&amp;event_id=76">Sony's ranking</a></td></tr>
@@ -118,7 +118,7 @@ Par 72. [About this course](../game/courses/aloha-beach-resort.md). [How to read
     <tr><td class="n">5</td><td class="p">ひろうち９２ｔ (Hiro)</td><td class="n s">-12</td><td class="n t"></td><td class="h"><i class="head" title="Purin" role="img" aria-label="Purin" style="--x:2;--y:0"></i></td><td class="u"></td><td class="d"></td><td><a href="https://hiro-games.digick.jp/mingol/mg4_Record_260614.htm">Hiro's leaderboard</a></td></tr>
     </tbody></table></div>
 
-    <div class="ranking green"><p class="bar"><strong>Aloha Beach Resort</strong><b class="tee back">Back Tee</b></p>
+    <div class="ranking"><p class="bar"><strong>Aloha Beach Resort</strong><b class="tee back">Back Tee</b></p>
     <table><thead><tr><th></th><th class="p"><i>Player</i></th><th class="s"><i>Score</i></th><th class="t"><i>Points</i></th><th></th><th class="u"><i>Status</i></th><th><i>Date</i></th><th><i>Proof</i></th></tr></thead><tbody>
     <tr><td class="n">1</td><td class="p">HY3</td><td class="n s">-24</td><td class="n t"></td><td class="h"><i class="head" title="Vader" role="img" aria-label="Vader" style="--x:1;--y:2"></i></td><td class="u"></td><td class="d">2026-12-05</td><td><a href="https://x.com/HY3JOJOJO/status/2129192040659558730">Record screen</a></td></tr>
     <tr><td class="n">2</td><td class="p">ラセツ (Rasetsu)</td><td class="n s">-23</td><td class="n t"></td><td class="h"><i class="head" title="Gloria" role="img" aria-label="Gloria" style="--x:5;--y:2"></i></td><td class="u">Console</td><td class="d">2025-06-23</td><td><a href="https://www.speedrun.com/hot_shots_golf_fore/runs/y248419z">Video</a></td></tr>

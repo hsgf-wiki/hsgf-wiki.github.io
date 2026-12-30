@@ -70,7 +70,7 @@ Par 72. [About this course](../game/courses/united-forest.md). [How to read the 
 
 === "Back Tee"
 
-    <div class="ranking green"><p class="bar"><strong>United Forest G.C.</strong><b class="tee back">Back Tee</b></p>
+    <div class="ranking"><p class="bar"><strong>United Forest G.C.</strong><b class="tee back">Back Tee</b></p>
     <table><thead><tr><th></th><th class="p"><i>Player</i></th><th class="s"><i>Score</i></th><th class="t"><i>Points</i></th><th></th><th class="u"><i>Status</i></th><th><i>Date</i></th><th><i>Proof</i></th></tr></thead><tbody>
     <tr><td class="n">1</td><td class="p">に～に (Ni-ni)</td><td class="n s">-24</td><td class="n t">5707</td><td class="h"><i class="head" title="Rose" role="img" aria-label="Rose" style="--x:7;--y:2"></i></td><td class="u">97th national tournament, rain on every hole</td><td class="d">2007-06</td><td><a href="http://www7b.biglobe.ne.jp/~min40up/07H.html">40UP</a></td></tr>
     <tr><td class="n">2</td><td class="p">ＫＥＮＴ２ (KENT2)</td><td class="n s">-24</td><td class="n t">5608</td><td class="h"><i class="head" title="Vader" role="img" aria-label="Vader" style="--x:1;--y:2"></i></td><td class="u">35th national tournament, mirrored course</td><td class="d">2005-03</td><td><a href="https://web.archive.org/web/20060117072343/http://www.mingol.net/mg4/rank/index.php?S=&amp;event_id=49">Sony's ranking</a></td></tr>
@@ -131,7 +131,7 @@ Par 72. [About this course](../game/courses/united-forest.md). [How to read the 
     <tr><td class="n">5</td><td class="p">ひろうち９２ｔ (Hiro)</td><td class="n s">-8</td><td class="n t"></td><td class="h"><i class="head" title="Purin" role="img" aria-label="Purin" style="--x:2;--y:0"></i></td><td class="u"></td><td class="d"></td><td><a href="https://hiro-games.digick.jp/mingol/mg4_Record_260614.htm">Hiro's leaderboard</a></td></tr>
     </tbody></table></div>
 
-    <div class="ranking green"><p class="bar"><strong>United Forest G.C.</strong><b class="tee back">Back Tee</b></p>
+    <div class="ranking"><p class="bar"><strong>United Forest G.C.</strong><b class="tee back">Back Tee</b></p>
     <table><thead><tr><th></th><th class="p"><i>Player</i></th><th class="s"><i>Score</i></th><th class="t"><i>Points</i></th><th></th><th class="u"><i>Status</i></th><th><i>Date</i></th><th><i>Proof</i></th></tr></thead><tbody>
     <tr><td class="n">1</td><td class="p">ラセツ (Rasetsu)</td><td class="n s">-23</td><td class="n t"></td><td class="h"><i class="head" title="Leila" role="img" aria-label="Leila" style="--x:7;--y:1"></i></td><td class="u"></td><td class="d">2025-04-04</td><td><a href="https://x.com/rasetsu6300/status/1908196692270473437">Record screen</a></td></tr>
     <tr><td class="n">2</td><td class="p">HY3</td><td class="n s">-21</td><td class="n t"></td><td class="h"><i class="head" title="Vader" role="img" aria-label="Vader" style="--x:1;--y:2"></i></td><td class="u"></td><td class="d">2026-12-05</td><td><a href="https://x.com/HY3JOJOJO/status/2129192040659558730">Record screen</a></td></tr>

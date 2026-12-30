@@ -14,7 +14,7 @@ The best scores on every course, from both tees. They come from speedrun.com, So
 - Players with the same score are ranked by points. If we don't know a player's points, they're listed after the ones we do, and they share a place.
 - **Points** are from the same round. They're empty if the source doesn't list them.
 - National tournaments ran for two to four weeks, and we don't know the day of each round. The date is the month when most of the tournament took place, like 2007-07.
-- The boards are drawn like the game's own online rankings, which closed with its servers.
+- The boards are drawn like the game's own online rankings, which closed with its servers. Scroll inside a board, or drag the green handle, to see every player.
 - The places are for the scores we have. Sony's lists have many more players, so follow the link under **Proof** for the full one.
 - **Advanced Mode** has its own tab, because it hides most of the numbers on the screen.
 - The picture is the character from that round. If we don't know it, it's the one the player usually picks, or the one on their entry on Hiro's page.

@@ -14,7 +14,7 @@ Par 27 for 9 holes. [About this course](../game/courses/samurai-golf-club.md). [
 
 === "Back Tee"
 
-    <div class="ranking green"><p class="bar"><strong>Samurai G.C.</strong><b class="tee back">Back Tee</b></p>
+    <div class="ranking"><p class="bar"><strong>Samurai G.C.</strong><b class="tee back">Back Tee</b></p>
     <table><thead><tr><th></th><th class="p"><i>Player</i></th><th class="s"><i>Score</i></th><th class="t"><i>Points</i></th><th></th><th class="u"><i>Status</i></th><th><i>Date</i></th><th><i>Proof</i></th></tr></thead><tbody>
     <tr><td class="n">1</td><td class="p">NawidNation</td><td class="n s">-11</td><td class="n t">2510</td><td class="h"><i class="head" title="Phoebe" role="img" aria-label="Phoebe" style="--x:0;--y:3"></i></td><td class="u">Console</td><td class="d">2020-07-01</td><td><a href="https://www.speedrun.com/hot_shots_golf_fore/runs/yvl0wqoz">Video</a></td></tr>
     </tbody></table></div>

@@ -64,7 +64,7 @@ Par 71. [About this course](../game/courses/kawana-hotel.md). [How to read the b
 
 === "Back Tee"
 
-    <div class="ranking green"><p class="bar"><strong>Kawana Hotel G.C.</strong><b class="tee back">Back Tee</b></p>
+    <div class="ranking"><p class="bar"><strong>Kawana Hotel G.C.</strong><b class="tee back">Back Tee</b></p>
     <table><thead><tr><th></th><th class="p"><i>Player</i></th><th class="s"><i>Score</i></th><th class="t"><i>Points</i></th><th></th><th class="u"><i>Status</i></th><th><i>Date</i></th><th><i>Proof</i></th></tr></thead><tbody>
     <tr><td class="n">1</td><td class="p">るーにー (Runi)</td><td class="n s">-26</td><td class="n t">6225</td><td class="h"><i class="head" title="Gloria" role="img" aria-label="Gloria" style="--x:5;--y:2"></i></td><td class="u">42nd national tournament</td><td class="d">2005-05</td><td><a href="https://web.archive.org/web/20060202175449/http://www.mingol.net/mg4/rank/index.php?S=&amp;event_id=58">Sony's ranking</a></td></tr>
     <tr><td class="n">2</td><td class="p">ラセツ (Rasetsu)</td><td class="n s">-26</td><td class="n t"></td><td class="h"><i class="head" title="Leila" role="img" aria-label="Leila" style="--x:7;--y:1"></i></td><td class="u"></td><td class="d">2025-02-14</td><td><a href="https://x.com/rasetsu6300/status/1890541587467235577">Record screen</a></td></tr>
@@ -125,7 +125,7 @@ Par 71. [About this course](../game/courses/kawana-hotel.md). [How to read the b
     <tr><td class="n">5</td><td class="p">ひろうち９２ｔ (Hiro)</td><td class="n s">-15</td><td class="n t"></td><td class="h"><i class="head" title="Purin" role="img" aria-label="Purin" style="--x:2;--y:0"></i></td><td class="u"></td><td class="d"></td><td><a href="https://hiro-games.digick.jp/mingol/mg4_Record_260614.htm">Hiro's leaderboard</a></td></tr>
     </tbody></table></div>
 
-    <div class="ranking green"><p class="bar"><strong>Kawana Hotel G.C.</strong><b class="tee back">Back Tee</b></p>
+    <div class="ranking"><p class="bar"><strong>Kawana Hotel G.C.</strong><b class="tee back">Back Tee</b></p>
     <table><thead><tr><th></th><th class="p"><i>Player</i></th><th class="s"><i>Score</i></th><th class="t"><i>Points</i></th><th></th><th class="u"><i>Status</i></th><th><i>Date</i></th><th><i>Proof</i></th></tr></thead><tbody>
     <tr><td class="n">1</td><td class="p">ラセツ (Rasetsu)</td><td class="n s">-23</td><td class="n t"></td><td class="h"><i class="head" title="Rose" role="img" aria-label="Rose" style="--x:7;--y:2"></i></td><td class="u">Console</td><td class="d">2025-04-11</td><td><a href="https://www.speedrun.com/hot_shots_golf_fore/runs/y248666z">Video</a></td></tr>
     <tr><td class="n">1</td><td class="p">HY3</td><td class="n s">-23</td><td class="n t"></td><td class="h"><i class="head" title="Vader" role="img" aria-label="Vader" style="--x:1;--y:2"></i></td><td class="u"></td><td class="d">2026-12-05</td><td><a href="https://x.com/HY3JOJOJO/status/2129192040659558730">Record screen</a></td></tr>
