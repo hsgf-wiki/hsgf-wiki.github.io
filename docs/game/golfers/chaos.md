@@ -13,8 +13,8 @@ hide: [toc]
 All rounds on the [Leaderboards](../../leaderboards/index.md) that we know were played with Chaos.
 
 <div class="ranking golfer"><p class="bar"><strong>Chaos</strong></p>
-<table><thead><tr><th class="s"><i>Score</i></th><th class="t"><i>Points</i></th><th class="p"><i>Player</i></th><th><i>Course</i></th><th><i>Tee</i></th><th><i>Date</i></th><th><i>Proof</i></th></tr></thead><tbody>
-<tr><td class="n s">+2</td><td class="n t">2046</td><td class="p">T-_-B Gaming</td><td class="c"><a href="../../../leaderboards/kawana-hotel/">Kawana Hotel G.C.</a></td><td>Regular</td><td class="d">2024-08-14</td><td><a href="https://www.youtube.com/watch?v=mMMtxxD7-0Q">Video</a></td></tr>
+<table><thead><tr><th class="s"><i>Score</i></th><th class="t x"><i>Points</i></th><th class="p"><i>Player</i></th><th><i>Course</i></th><th><i>Tee</i></th><th class="x"><i>Date</i></th><th class="x"><i>Proof</i></th></tr></thead><tbody>
+<tr><td class="n s"><a href="https://www.youtube.com/watch?v=mMMtxxD7-0Q" title="Video">+2</a></td><td class="n t x">2046</td><td class="p">T-_-B Gaming</td><td class="c"><a href="../../../leaderboards/kawana-hotel/">Kawana Hotel<span class="x"> G.C.</span></a></td><td class="z">Regular</td><td class="d x">2024-08-14</td><td class="x"><a href="https://www.youtube.com/watch?v=mMMtxxD7-0Q">Video</a></td></tr>
 </tbody></table></div>
 
 ## Exact Numbers

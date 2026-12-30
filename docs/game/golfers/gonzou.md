@@ -11,8 +11,8 @@ hide: [toc]
 All rounds on the [Leaderboards](../../leaderboards/index.md) that we know were played with Gonzou.
 
 <div class="ranking golfer"><p class="bar"><strong>Gonzou</strong></p>
-<table><thead><tr><th class="s"><i>Score</i></th><th class="t"><i>Points</i></th><th class="p"><i>Player</i></th><th><i>Course</i></th><th><i>Tee</i></th><th><i>Date</i></th><th><i>Proof</i></th></tr></thead><tbody>
-<tr><td class="n s">-23</td><td class="n t">5268</td><td class="p"><a href="../../../leaderboards/players/satori1707/">satori1707</a></td><td class="c"><a href="../../../leaderboards/blue-lagoon/">Blue Lagoon C.C.</a></td><td>Regular</td><td class="d">2017-09-01</td><td><a href="https://www.nicovideo.jp/watch/sm31947111">Video</a></td></tr>
+<table><thead><tr><th class="s"><i>Score</i></th><th class="t x"><i>Points</i></th><th class="p"><i>Player</i></th><th><i>Course</i></th><th><i>Tee</i></th><th class="x"><i>Date</i></th><th class="x"><i>Proof</i></th></tr></thead><tbody>
+<tr><td class="n s"><a href="https://www.nicovideo.jp/watch/sm31947111" title="Video">-23</a></td><td class="n t x">5268</td><td class="p"><a href="../../../leaderboards/players/satori1707/">satori1707</a></td><td class="c"><a href="../../../leaderboards/blue-lagoon/">Blue Lagoon<span class="x"> C.C.</span></a></td><td class="z">Regular</td><td class="d x">2017-09-01</td><td class="x"><a href="https://www.nicovideo.jp/watch/sm31947111">Video</a></td></tr>
 </tbody></table></div>
 
 ## Exact Numbers

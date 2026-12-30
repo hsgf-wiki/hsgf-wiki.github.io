@@ -6,7 +6,7 @@ hide: [toc]
 
 <div class="scenery" style="background-image:url(../../../assets/img/courses/05.webp)"></div>
 
-<div class="course-top"><img src="../../../assets/img/courses/05.webp" alt="United Forest G.C." loading="lazy"><table class="facts"><tr><th>Holes</th><td>18</td></tr><tr><th>Par</th><td>72</td></tr><tr><th>Regular tees</th><td>6,740 yards</td></tr><tr><th>Back tees</th><td>6,971 yards</td></tr><tr><th>How to get it</th><td>Pass the Major Stage Trial, or play 10 rounds on Wild Green to put it in the shop.</td></tr><tr><th><a href="../../../guides/wind-guide/">Wind</a>, m/s (average)</th><td>Spring 3-9 (5.5), summer 3-9 (5.5), fall 3-9 (5.5), winter 3-9 (5.7)</td></tr></table></div>
+<div class="course-top"><img src="../../../assets/img/courses/05.webp" alt="United Forest G.C." loading="lazy"><table class="facts"><tr><th>Holes</th><td>18</td></tr><tr><th>Par</th><td>72</td></tr><tr><th>Regular tees</th><td>6,740 yards</td></tr><tr><th>Back tees</th><td>6,971 yards</td></tr><tr><th>Average hole</th><td><div class="ground" aria-hidden="true"><i class="fairway" style="flex:29.9"></i><i class="rough" style="flex:58.1"></i><i class="sand" style="flex:2.6"></i><i class="water" style="flex:3.6"></i><i class="green" style="flex:2.7"></i><i class="other" style="flex:3.1"></i></div>Fairway 30%, rough 58%, sand 3%, water 4%, green 3%, other 3%</td></tr><tr><th>Average green</th><td>94 × 102 ft</td></tr><tr><th>How to get it</th><td>Pass the Major Stage Trial, or play 10 rounds on Wild Green to put it in the shop.</td></tr><tr><th><a href="../../../guides/wind-guide/">Wind</a>, m/s (average)</th><td>Spring 3-9 (5.5), summer 3-9 (5.5), fall 3-9 (5.5), winter 3-9 (5.7)</td></tr></table></div>
 
 ## Holes
 

@@ -146,6 +146,45 @@ def ground(number, hole):
     return ""
 
 
+KINDS = ("fairway", "rough", "sand", "water", "green")
+
+
+def average_ground(number):
+    """The average of a course's holes: {kind: %} with "other", and the green's length and width in feet. None if we didn't measure it."""
+    with (Path(__file__).resolve().parent.parent / "data/hole-ground.csv").open(encoding="utf-8") as file:
+        holes = [r for r in csv.DictReader(file) if int(r["course"]) == number]
+    if not holes:
+        return None
+    mean = lambda key: sum(int(r[key]) for r in holes) / len(holes)
+    shares = {kind: round(mean(kind), 1) for kind in KINDS}
+    return shares | {"other": round(max(0, 100 - sum(shares.values())), 1)}, round(mean("green length (ft)")), round(mean("green width (ft)"))
+
+
+def average_row(number):
+    """The average hole, for the facts at the top of a course's page"""
+    shares, length, width = average_ground(number)
+    bar = "".join(f'<i class="{kind}" style="flex:{share}"></i>' for kind, share in shares.items() if share)
+    words = ", ".join(f"{kind} {share:.0f}%" if share >= .5 else f"{kind} under 1%" for kind, share in shares.items() if share).capitalize()
+    return "Average hole", f'<div class="ground" aria-hidden="true">{bar}</div>{words}'
+
+
+def average_green(number):
+    _, length, width = average_ground(number)
+    return "Average green", f"{length} × {width} ft"
+
+
+def compare_courses(names):
+    """A table of every measured course's average hole. names: {number: name}"""
+    lines = ["| Course | Fairway | Rough | Sand | Water | Green | Other | Green length | Green width |", "| --- " * 9 + "|"]
+    for number, name in names.items():
+        if found := average_ground(number):
+            shares, length, width = found
+            lines.append(f"| [{name}]({course_slug(name)}.md) | " + " | ".join(f"{x:.1f}%" for x in shares.values()) + f" | {length} ft | {width} ft |")
+    return ("## Compare the Courses\n\nThe average hole of each course. Click a heading to sort by it.\n\n" + "\n".join(lines) + "\n\n"
+            "The percentages are the ground within 20 yards of the fairway and the green, and of the straight line to the pin on par 3s, so water and woods farther away don't count. "
+            "**Other** is mostly paths, tees and rock. A green's length is how deep it is from the tee. We didn't measure the minigolf holes.\n\n")
+
+
 def add_ground(page, table):
     """The Hole Info page and its CSV, with the ground of every hole. The minigolf holes weren't measured, so they stay blank."""
     with (Path(__file__).resolve().parent.parent / "data/hole-ground.csv").open(encoding="utf-8") as file:
@@ -207,6 +246,8 @@ def course_page(number, name, group, keys, boards, wind, near):
     facts = [("Holes", str(len(group))), ("Par", str(sum(number_of(r, "par") for r in group)))]
     if not mini:
         facts += [(label, f"{sum(number_of(r, k) for r in group):,} yards") for label, k in (("Regular tees", regular), ("Back tees", back))]
+    if average_ground(number):
+        facts += [average_row(number), average_green(number)]
     facts.append(("How to get it", how_to_get(number)))
     if wind:
         facts.append(('<a href="../../../guides/wind-guide/">Wind</a>, m/s (average)', ", ".join(f"{s} {w}" for s, w in zip(("spring", "summer", "fall", "winter"), wind)).capitalize()))
@@ -250,7 +291,7 @@ def courses(source, wind_text):
         "---\nhide: [toc]\n---\n\n# Courses\n\nPick a course to see every hole: maps, par, distances, handicaps and signs.\n\n"
         '<div class="cards">' + "\n".join(cards) + "</div>\n\n"
         "Every full version has the same 15 courses. Japan has its own names for five of them. The names and numbers here are from the North American game. "
-        "The [hole table](../../tables/hole-info.md) has all the holes in one list.\n\n" + NOTE)
+        "The [hole table](../../tables/hole-info.md) has all the holes in one list.\n\n" + compare_courses({n: name for n, name in order}) + NOTE)
     return pages
 
 

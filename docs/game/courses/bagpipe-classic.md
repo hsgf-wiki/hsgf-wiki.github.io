@@ -6,7 +6,7 @@ hide: [toc]
 
 <div class="scenery" style="background-image:url(../../../assets/img/courses/04.webp)"></div>
 
-<div class="course-top"><img src="../../../assets/img/courses/04.webp" alt="Bagpipe Classic" loading="lazy"><table class="facts"><tr><th>Holes</th><td>18</td></tr><tr><th>Par</th><td>72</td></tr><tr><th>Regular tees</th><td>6,584 yards</td></tr><tr><th>Back tees</th><td>6,816 yards</td></tr><tr><th>How to get it</th><td>Pass the Seeded Pro Stage Trial, or play 10 rounds on Blue Lagoon to put it in the shop.</td></tr><tr><th><a href="../../../guides/wind-guide/">Wind</a>, m/s (average)</th><td>Spring 0-8 (4.2), summer 0-8 (4.2), fall 0-8 (4.2), winter 0-8 (4.4)</td></tr></table></div>
+<div class="course-top"><img src="../../../assets/img/courses/04.webp" alt="Bagpipe Classic" loading="lazy"><table class="facts"><tr><th>Holes</th><td>18</td></tr><tr><th>Par</th><td>72</td></tr><tr><th>Regular tees</th><td>6,584 yards</td></tr><tr><th>Back tees</th><td>6,816 yards</td></tr><tr><th>Average hole</th><td><div class="ground" aria-hidden="true"><i class="fairway" style="flex:32.3"></i><i class="rough" style="flex:59.8"></i><i class="sand" style="flex:1.4"></i><i class="water" style="flex:2.3"></i><i class="green" style="flex:2.6"></i><i class="other" style="flex:1.6"></i></div>Fairway 32%, rough 60%, sand 1%, water 2%, green 3%, other 2%</td></tr><tr><th>Average green</th><td>98 × 105 ft</td></tr><tr><th>How to get it</th><td>Pass the Seeded Pro Stage Trial, or play 10 rounds on Blue Lagoon to put it in the shop.</td></tr><tr><th><a href="../../../guides/wind-guide/">Wind</a>, m/s (average)</th><td>Spring 0-8 (4.2), summer 0-8 (4.2), fall 0-8 (4.2), winter 0-8 (4.4)</td></tr></table></div>
 
 ## Holes
 

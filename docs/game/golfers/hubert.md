@@ -13,8 +13,8 @@ hide: [toc]
 All rounds on the [Leaderboards](../../leaderboards/index.md) that we know were played with Hubert.
 
 <div class="ranking golfer"><p class="bar"><strong>Hubert</strong></p>
-<table><thead><tr><th class="s"><i>Score</i></th><th class="t"><i>Points</i></th><th class="p"><i>Player</i></th><th><i>Course</i></th><th><i>Tee</i></th><th><i>Date</i></th><th><i>Proof</i></th></tr></thead><tbody>
-<tr><td class="n s">-24</td><td class="n t">5673</td><td class="p"><a href="../../../leaderboards/players/26steps/">26Steps</a></td><td class="c"><a href="../../../leaderboards/mt-sakura/">Mt. Sakura C.C.</a></td><td>Back</td><td class="d">2025-03-28</td><td><a href="../../../assets/img/proof/26steps-mt-sakura-back.webp" target="_blank">Scorecard</a></td></tr>
+<table><thead><tr><th class="s"><i>Score</i></th><th class="t x"><i>Points</i></th><th class="p"><i>Player</i></th><th><i>Course</i></th><th><i>Tee</i></th><th class="x"><i>Date</i></th><th class="x"><i>Proof</i></th></tr></thead><tbody>
+<tr><td class="n s"><a href="../../../assets/img/proof/26steps-mt-sakura-back.webp" target="_blank" title="Scorecard">-24</a></td><td class="n t x">5673</td><td class="p"><a href="../../../leaderboards/players/26steps/">26Steps</a></td><td class="c"><a href="../../../leaderboards/mt-sakura/">Mt. Sakura<span class="x"> C.C.</span></a></td><td class="z">Back</td><td class="d x">2025-03-28</td><td class="x"><a href="../../../assets/img/proof/26steps-mt-sakura-back.webp" target="_blank">Scorecard</a></td></tr>
 </tbody></table></div>
 
 ## Exact Numbers

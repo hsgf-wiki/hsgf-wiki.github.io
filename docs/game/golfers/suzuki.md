@@ -11,8 +11,8 @@ hide: [toc]
 All rounds on the [Leaderboards](../../leaderboards/index.md) that we know were played with Suzuki.
 
 <div class="ranking golfer"><p class="bar"><strong>Suzuki</strong></p>
-<table><thead><tr><th class="s"><i>Score</i></th><th class="t"><i>Points</i></th><th class="p"><i>Player</i></th><th><i>Course</i></th><th><i>Tee</i></th><th><i>Date</i></th><th><i>Proof</i></th></tr></thead><tbody>
-<tr><td class="n s">-15</td><td class="n t">4130</td><td class="p">Triple</td><td class="c"><a href="../../../leaderboards/kawana-hotel/">Kawana Hotel G.C.</a></td><td>Regular</td><td class="d">2026-04-15</td><td><a href="../../../assets/img/proof/triple-kawana-hotel-front.webp" target="_blank">Scorecard</a></td></tr>
+<table><thead><tr><th class="s"><i>Score</i></th><th class="t x"><i>Points</i></th><th class="p"><i>Player</i></th><th><i>Course</i></th><th><i>Tee</i></th><th class="x"><i>Date</i></th><th class="x"><i>Proof</i></th></tr></thead><tbody>
+<tr><td class="n s"><a href="../../../assets/img/proof/triple-kawana-hotel-front.webp" target="_blank" title="Scorecard">-15</a></td><td class="n t x">4130</td><td class="p">Triple</td><td class="c"><a href="../../../leaderboards/kawana-hotel/">Kawana Hotel<span class="x"> G.C.</span></a></td><td class="z">Regular</td><td class="d x">2026-04-15</td><td class="x"><a href="../../../assets/img/proof/triple-kawana-hotel-front.webp" target="_blank">Scorecard</a></td></tr>
 </tbody></table></div>
 
 ## Exact Numbers

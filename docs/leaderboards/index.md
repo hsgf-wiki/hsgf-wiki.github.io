@@ -12,10 +12,11 @@ The best scores on every course, from both tees. They come from speedrun.com, So
 
 - Each player is listed once per board, with their best score. If that isn't on video, their best video is under **Status**.
 - Players with the same score are ranked by points. If we don't know a player's points, they're listed after the ones we do, and they share a place.
+- **On a phone** the boards only show the main columns. Tap a score to see its proof, or turn the phone sideways for the status and date.
 - **Points** are from the same round. They're empty if the source doesn't list them. For a few videos that stop before the final total, we added the last hole's points ourselves.
 - **NT25** under **Status** means the 25th [national tournament](../history/national-tournaments.md), and a special rule like rain comes after it. **NT25 replay** means the tournament's password was used years later. Some tournaments also ranked players by a handicap score, but these boards always use the real one.
 - National tournaments ran for two to four weeks, and we don't know the day of each round. The date is the month when most of the tournament took place, like 2007-07.
-- **by 2025-03** means the score was made in that month or earlier. Pictures of record screens show many scores at once, not when each was made. HY3's dates are from the days HY3 posted most of the scores, and the others are from the first list or picture we know that has them. Many of these scores are much older.
+- **by 2025-03** means the score was made in that month or earlier. Pictures of record screens show many scores at once, not when each was made. Most are from the first list or picture we know that has them. HY3's points and dates are from the scorecards and lists on [HY3's blog](https://furikiriforjojob7.hatenablog.com/). Many of these scores are much older.
 - If a game save and an upload disagree on a round's date, we use the save's date for console rounds.
 - Japanese names have a reading in brackets. We wrote most of them ourselves, so [tell us](../contact.md) if yours is wrong.
 - Each course's page also has a **Record History** that shows who held the record and when.

@@ -242,11 +242,11 @@ def records(rows, course, tee, mode=""):
 def history(rows, course, tee, mode="", has_page=()):
     """The records of one board as HTML"""
     par = course in COURSES
-    lines = [f'<tr><td class="d">{day(r)}</td><td class="p">{named(r["player"], has_page)}</td>' + (f'<td class="n s">{minus(r["score"])}</td>' if par else "")
-             + f'<td class="n t">{r["points"] if par else r["score"]}</td><td class="h">{head(r["character"])}</td><td class="u">{status_of(r, None)}</td><td>{proof_of(r)}</td></tr>' for r in records(rows, course, tee, mode)]
+    lines = [f'<tr><td class="d">{day(r)}</td><td class="p">{named(r["player"], has_page)}</td>' + (f'<td class="n s z">{linked(r, minus(r["score"]))}</td>' if par else "")
+             + f'<td class="n t {"x" if par else "z"}">{r["points"] if par else linked(r, r["score"])}</td><td class="h x">{head(r["character"])}</td><td class="u x">{status_of(r, None)}</td><td class="x">{proof_of(r)}</td></tr>' for r in records(rows, course, tee, mode)]
     title = f"{TEE_NAMES[tee]}{', Advanced Mode' if mode else ''}" if tee else course
     return (f'<div class="ranking history"><p class="bar"><strong>{title}</strong></p>\n<table><thead><tr><th><i>Date</i></th><th class="p"><i class="art">Player</i></th>' + ('<th class="s"><i class="art">Score</i></th>' if par else "")
-            + '<th class="t"><i class="art">Points</i></th><th></th><th class="u"><i class="art">Status</i></th><th><i>Proof</i></th></tr></thead><tbody>\n' + "\n".join(lines) + "\n</tbody></table></div>")
+            + f'<th class="t{" x" if par else ""}"><i class="art">Points</i></th><th class="x"></th><th class="u x"><i class="art">Status</i></th><th class="x"><i>Proof</i></th></tr></thead><tbody>\n' + "\n".join(lines) + "\n</tbody></table></div>")
 
 
 HISTORY = "## Record History\n\nEach score that beat every earlier one we have a date for, newest first. Many old scores were never saved, so there may have been others in between.\n\n"
@@ -268,12 +268,12 @@ def table(rows, course, tee, mode="", has_page=(), label=""):
     art = f' class="art" style="--x:{i // 6};--y:{i % 6};--w:{NAME_WIDTHS[i]}"' if i < 12 else ""
     out = [f'<div class="ranking"><p class="bar"><strong{art}>{COURSES[course][3] if par else course}</strong>{right}</p>',
            '<table><thead><tr><th></th><th class="p"><i class="art">Player</i></th>' + ('<th class="s"><i class="art">Score</i></th>' if par else "")
-           + '<th class="t"><i class="art">Points</i></th><th></th><th class="u"><i class="art">Status</i></th><th><i>Date</i></th><th><i>Proof</i></th></tr></thead><tbody>']
+           + '<th class="t"><i class="art">Points</i></th><th></th><th class="u x"><i class="art">Status</i></th><th class="x"><i>Date</i></th><th class="x"><i>Proof</i></th></tr></thead><tbody>']
     for place, row, video in ranking(rows, course, tee, mode):
-        score = f'<td class="n s">{minus(row["score"])}</td>' if par else ""
-        out.append(f'<tr><td class="n">{place}</td><td class="p">{named(row["player"], has_page)}</td>{score}<td class="n t">{row["points"] if par else row["score"]}</td>'
-                   f'<td class="h">{head(row["character"])}</td><td class="u">{status_of(row, video)}</td><td class="d">{day(row)}</td>'
-                   f'<td>{proof_of(row)}</td></tr>')
+        score = f'<td class="n s">{linked(row, minus(row["score"]))}</td>' if par else ""
+        out.append(f'<tr><td class="n">{place}</td><td class="p">{named(row["player"], has_page)}</td>{score}<td class="n t">{row["points"] if par else linked(row, row["score"])}</td>'
+                   f'<td class="h z">{head(row["character"])}</td><td class="u x">{status_of(row, video)}</td><td class="d x">{day(row)}</td>'
+                   f'<td class="x">{proof_of(row)}</td></tr>')
     return "\n".join([*out, "</tbody></table></div>"])
 
 
@@ -301,6 +301,18 @@ def proof_of(row, up="../../"):
     return f'<a href="{html.escape(row["link"])}">{row["proof"]}</a>' if row["link"] else row["proof"]
 
 
+def short(name):
+    """A course's name, without its C.C. on phones"""
+    return re.sub(r" ([CG]\.C\.|Resort|Classic)$", r'<span class="x"> \1</span>', name)
+
+
+def linked(row, text, up="../../"):
+    """A score that links to its proof, because phones don't show the Proof column"""
+    link = up + "assets/img/" + row["link"] if row["link"].startswith("proof/") else html.escape(row["link"])
+    return f'<a href="{link}"{' target="_blank"' if row["link"].startswith("proof/") else ""} title="{row["proof"]}">{text}</a>' if link and text else text
+
+
+# Phones leave out the cells marked x, and z is the last cell they show (retro.css)
 def player_pages(rows, found, has_page):
     about = {name: (text, links) for name, text, links in read("players.csv")[1:]}
     out, listed = {}, []
@@ -325,20 +337,20 @@ def player_pages(rows, found, has_page):
                 continue
             title = "Advanced Mode" if mode else "Normal Mode"
             lines = [f'<div class="ranking"><p class="bar"><strong>{title}</strong></p>\n<table><thead><tr><th></th><th class="p"><i>Course</i></th><th><i>Tee</i></th><th class="s"><i class="art">Score</i></th>'
-                     '<th class="t"><i class="art">Points</i></th><th></th><th class="u"><i class="art">Status</i></th><th><i>Date</i></th><th><i>Proof</i></th></tr></thead><tbody>']
+                     '<th class="t"><i class="art">Points</i></th><th class="x"></th><th class="u x"><i class="art">Status</i></th><th class="x"><i>Date</i></th><th class="x"><i>Proof</i></th></tr></thead><tbody>']
             for course, tee, _, place, row, video in mine:
                 par = course in COURSES
                 link = f"{COURSES[course][2]}/" if par else "mini-golf/"
-                lines.append(f'<tr><td class="n">{place}</td><td class="c"><a href="../../{link}">{COURSES[course][3] if par else course}</a></td><td>{TEE_NAMES.get(tee, "").replace(" Tee", "")}</td>'
-                             f'<td class="n s">{minus(row["score"]) if par else ""}</td><td class="n t">{row["points"] if par else row["score"]}</td><td class="h">{head(row["character"], "../../../")}</td>'
-                             f'<td class="u">{status_of(row, video)}</td><td class="d">{day(row)}</td><td>{proof_of(row, "../../../")}</td></tr>')
+                lines.append(f'<tr><td class="n">{place}</td><td class="c"><a href="../../{link}">{short(COURSES[course][3]) if par else course}</a></td><td>{TEE_NAMES.get(tee, "").replace(" Tee", "")}</td>'
+                             f'<td class="n s">{linked(row, minus(row["score"]), "../../../") if par else ""}</td><td class="n t z">{row["points"] if par else linked(row, row["score"], "../../../")}</td><td class="h x">{head(row["character"], "../../../")}</td>'
+                             f'<td class="u x">{status_of(row, video)}</td><td class="d x">{day(row)}</td><td class="x">{proof_of(row, "../../../")}</td></tr>')
             parts.append("\n".join([*lines, "</tbody></table></div>"]))
         parts.append("[All players](index.md). [How to read the boards](../index.md#how-to-read-them).")
         out[f"players/{address(player)}.md"] = "\n\n".join(parts) + "\n"
     lines = ['<div class="ranking" data-search="players"><p class="bar"><strong>Players</strong></p>\n<table><thead><tr><th class="p"><i class="art">Player</i></th><th></th><th><i>1sts</i></th><th><i>Top&nbsp;10s</i></th>'
-             "<th><i>Boards</i></th><th><i>Best</i></th><th><i>Total</i></th><th><i>Advanced</i></th></tr></thead><tbody>"]
+             '<th class="x"><i>Boards</i></th><th class="x"><i>Best</i></th><th><i>Total</i></th><th class="x"><i>Advanced</i></th></tr></thead><tbody>']
     for firsts, tens, boards, best, player, face, sums in sorted(listed):
-        lines.append(f'<tr><td class="p">{named(player, has_page, "")}</td><td class="h">{head(face, "../../")}</td><td class="n k">{-firsts}</td><td class="n k">{-tens}</td><td class="n k">{-boards}</td><td class="n k">{best}</td>' + "".join(f'<td class="n k">{"" if x is None else minus(x)}</td>' for x in sums) + "</tr>")
+        lines.append(f'<tr><td class="p">{named(player, has_page, "")}</td><td class="h">{head(face, "../../")}</td><td class="n k">{-firsts}</td><td class="n k">{-tens}</td><td class="n k x">{-boards}</td><td class="n k x">{best}</td>' + "".join(f'<td class="n k {last}">{"" if x is None else minus(x)}</td>' for x, last in zip(sums, "zx")) + "</tr>")
     out["players/index.md"] = (f"# Players\n\nAll {len(listed)} players on the [Leaderboards](../index.md), sorted by first places, then top 10s. Players on {PAGE} boards or more have their own page. **Best** is a player's best place on any board. **Total** and **Advanced** add up a player's best scores on all 12 courses from both tees, for players who have all 24.\n\n"
                                + "\n".join([*lines, "</tbody></table></div>"]).replace('href="players/', 'href="') + "\n")
     return out
