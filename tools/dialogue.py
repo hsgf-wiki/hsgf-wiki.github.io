@@ -53,7 +53,7 @@ FLYING = {42, 43, 44, 54, 55, 49, 56, 58}
 
 # From play (the owner, 2026-12-30). Slot 75 has no caller that we found, but these lines from it are heard after the swing,
 # and the NOT_HEARD ones never are, though slot 40 has them in one or two sets.
-HEARD = {("Amy", "Nice shot!"), ("Bertha", "Tofu Freak!"), ("Kayla", "Yummy hamburger!"), ("Kayla", "I'm in a beauty pageant!"), ("Kayla", "Good one, Captain!"),
+HEARD = {("Amy", "Nice shot!"), ("Kayla", "Yummy hamburger!"), ("Kayla", "I'm in a beauty pageant!"), ("Kayla", "Good one, Captain!"),
          ("Kayla", "All thanks to me!"), ("Sophie", "I am so proud of you!"), ("Sophie", "There's nothing you can't do")}
 NOT_HEARD = {("Sophie", "Stop staring and start playing!"), ("Amy", "You have poorly connected freckles")}
 
