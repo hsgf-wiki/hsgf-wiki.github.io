@@ -7,8 +7,8 @@
   --shiny: linear-gradient(#ffffff73, #ffffff26 49%, #0000 50%, #0000002e);
   --gold: linear-gradient(#fff3c4, #ffd768 49%, #ffc53a 50%, #f2ae1c);
 }
-/* Light mode is a gray like the windows of 2000, because white was too bright */
-[data-md-color-scheme="default"] { --page: #d9d9d3; --frame: #86a593; --panel: linear-gradient(#e8e9e3, #c3cfc6); --soft: #cdd3cb; --shine: #f4f4ef; --back: #b9cdbf; --stripe: #afc5b6; --ring: #ffffff59; --md-default-bg-color: #d9d9d3; --md-code-bg-color: #cbcec7; --md-default-fg-color--light: #000000b0; --md-default-fg-color--lighter: #00000073; }
+/* Light mode is a sage gray, because white was too bright. It starts a little lighter at the top of the page */
+[data-md-color-scheme="default"] { --page: #d3dad1; --top: #e3e8e0; --frame: #82a18f; --panel: linear-gradient(#e6ebe3, #bfcdc2); --soft: #c7d1c6; --shine: #f4f4ef; --back: #b9cdbf; --stripe: #afc5b6; --ring: #ffffff59; --md-default-bg-color: #d3dad1; --md-code-bg-color: #c5cdc3; --md-default-fg-color--light: #000000b0; --md-default-fg-color--lighter: #00000073; }
 [data-md-color-scheme="slate"] { --page: #13211a; --frame: #34604a; --panel: linear-gradient(#264a38, #1a3427); --soft: #1a2c22; --shine: #3f7259; --back: #0b1510; --stripe: #0e1b14; --ring: #ffffff0f; --md-default-bg-color: #13211a; }
 body { background: var(--back) repeating-linear-gradient(135deg, var(--stripe) 0 2px, transparent 2px 6px); font-size: .5rem; }
 .md-typeset { font-size: .74rem; line-height: 1.65; }
@@ -34,7 +34,7 @@ body { background: var(--back) repeating-linear-gradient(135deg, var(--stripe) 0
 .md-search__form { border: 1px solid #0a3820; border-radius: .2rem; box-shadow: inset 1px 1px 2px #0005; }
 
 /* The page is a framed box on the striped background */
-.md-main__inner { background: var(--page); border: 1px solid var(--frame); box-shadow: 0 0 0 3px var(--ring), 0 2px 8px #0003; margin-top: .8rem; margin-bottom: .8rem; }
+.md-main__inner { background: linear-gradient(var(--top, var(--page)), var(--page) 300px); border: 1px solid var(--frame); box-shadow: 0 0 0 3px var(--ring), 0 2px 8px #0003; margin-top: .8rem; margin-bottom: .8rem; }
 .md-sidebar { padding: .7rem .5rem; }
 .md-content__inner { padding-top: .3rem; }
 
