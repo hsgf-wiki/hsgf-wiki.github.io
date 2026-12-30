@@ -215,6 +215,6 @@ SOURCES = """## How we know
 
 - The moments, groups and conditions come from the North American game's code (GAME.BIN: voice table 0x6911F0, reactions 0x691590, group choice 0x5C9BE0).
 - The moment names are the developers' own, translated from Japanese.
-- The lines come from the North American voices. Speech recognition typed them out, two models and up to five tries were compared, and what the line is for settled some of the rest. (?) marks the ones that are still a guess. If you can make one out, please tell us in #hsgf-archive.
+- The lines come from the North American voices. Speech recognition typed them out, then NawidNation listened to the recordings and corrected them. (?) marks one that's still a guess. If you can make it out, please tell us in #hsgf-archive.
 - This is for normal golf. Minigolf has its own group of lines.
 """

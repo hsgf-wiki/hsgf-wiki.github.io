@@ -1,5 +1,5 @@
-"""mkdocs hook: player and golfer pages aren't in the menu, so they show the menu of the page that lists them."""
-LISTS = {"leaderboards/players/": "leaderboards/players/index.md", "game/golfers/": "game/golfers.md"}
+"""mkdocs hook: player, golfer and caddie pages aren't in the menu, so they show the menu of the page that lists them."""
+LISTS = {"leaderboards/players/": "leaderboards/players/index.md", "game/golfers/": "game/golfers.md", "game/caddies/": "game/caddies.md"}
 marked = []
 
 

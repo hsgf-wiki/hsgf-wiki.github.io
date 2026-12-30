@@ -11,6 +11,7 @@ import json
 import re
 from pathlib import Path
 
+import caddies
 import leaderboard as boards
 
 ROOT = Path(__file__).parents[1]
@@ -121,6 +122,7 @@ def main():
     text = re.sub(r'(<div class="card person"><img [^>]*?golfers/\w\w-([\w-]+)\.webp[^>]*><p><strong>)(?:<a [^>]*>)?([^<]+)(?:</a>)?(</strong>)', lambda m: f'{m[1]}<a href="{link(m)}/">{m[3]}</a>{m[4]}', text)
     page.write_text(text, encoding="utf-8")
     print(len(cards), "golfers")
+    caddies.main()
 
 
 if __name__ == "__main__":
