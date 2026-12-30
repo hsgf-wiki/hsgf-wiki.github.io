@@ -57,8 +57,10 @@ def board(url):
     for place in data["runs"]:
         run = place["run"]
         who = run["players"][0]
+        video = ((run["videos"] or {}).get("links") or [{"uri": ""}])[0]["uri"]
+        video = re.sub(r"\?&", "?", re.sub(r"(?<=[?&])(si|is|feature)=[^&]*", "", video)).rstrip("?&")   # without YouTube's share codes
         yield {"score": round(run["times"]["primary_t"] * 1000), "player": who.get("name") or names[who["id"]], "date": run["date"],
-               "proof": "Video", "note": "", "platform": "Emulator" if run["system"]["emulated"] else "Console", "link": run["weblink"]}
+               "proof": "Video", "note": "", "platform": "Emulator" if run["system"]["emulated"] else "Console", "link": run["weblink"], "video": video}
 
 
 def fetch():
@@ -104,6 +106,7 @@ def load(paths=tuple(FILES[x] for x in ("speedrun", "other"))):
         number = re.match(r"(\d+)\w\w national tournament", row["note"])
         if number and not row["character"] and golfer.get(number[1]) in HEADS:
             row["character"] = golfer[number[1]]
+        row["link"] = row.get("video") or row["link"]
         if row["character"] and row["proof"] == "Video":
             played[row["player"]][row["character"]] += 1
     for row in rows:

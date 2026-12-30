@@ -14,8 +14,8 @@ All rounds on the [Leaderboards](../../leaderboards/index.md) that we know were 
 
 <div class="ranking golfer"><p class="bar"><strong>Lin</strong></p>
 <table><thead><tr><th class="s"><i>Score</i></th><th class="t"><i>Points</i></th><th class="p"><i>Player</i></th><th><i>Course</i></th><th><i>Tee</i></th><th><i>Date</i></th><th><i>Proof</i></th></tr></thead><tbody>
-<tr><td class="n s">-18</td><td class="n t">4440</td><td class="p">DrummerDom650</td><td class="c"><a href="../../../leaderboards/aloha-beach-resort/">Aloha Beach Resort</a></td><td>Regular</td><td class="d">2014-06-15</td><td><a href="https://www.speedrun.com/hot_shots_golf_fore/runs/y24rx47z">Video</a></td></tr>
-<tr><td class="n s">-18</td><td class="n t">4390</td><td class="p">DrummerDom650</td><td class="c"><a href="../../../leaderboards/mt-sakura/">Mt. Sakura C.C.</a></td><td>Regular</td><td class="d">2014-06-13</td><td><a href="https://www.speedrun.com/hot_shots_golf_fore/runs/y648d40m">Video</a></td></tr>
+<tr><td class="n s">-18</td><td class="n t">4440</td><td class="p">DrummerDom650</td><td class="c"><a href="../../../leaderboards/aloha-beach-resort/">Aloha Beach Resort</a></td><td>Regular</td><td class="d">2014-06-15</td><td><a href="https://youtu.be/2xKFBqWIeJM">Video</a></td></tr>
+<tr><td class="n s">-18</td><td class="n t">4390</td><td class="p">DrummerDom650</td><td class="c"><a href="../../../leaderboards/mt-sakura/">Mt. Sakura C.C.</a></td><td>Regular</td><td class="d">2014-06-13</td><td><a href="https://youtu.be/3wq_ahOiOfQ">Video</a></td></tr>
 </tbody></table></div>
 
 ## Exact Numbers
