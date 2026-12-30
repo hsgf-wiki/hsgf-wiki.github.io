@@ -1,6 +1,6 @@
 # Samurai G.C. {: .on-board }
 
-Par 27 for 9 holes. [About this course](../game/courses/samurai-golf-club.md). [How to read the boards](index.md#how-to-read-them).
+Par 27 for 9 holes. In Japan: <span lang="ja">松風ゴルフクラブ</span>. [About this course](../game/courses/samurai-golf-club.md). [How to read the boards](index.md#how-to-read-them).
 
 === "Regular Tee"
 

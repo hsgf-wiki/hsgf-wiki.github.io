@@ -177,6 +177,10 @@ def named(player, has_page, up="../"):
     return f'<a href="{up}players/{address(player)}/">{html.escape(player)}</a>' if player in has_page else html.escape(player)
 
 
+# What Japan calls the two courses that have another name in the American game
+JAPAN = {"Day Dream": "ワンダーランドＣ．Ｃ．", "Samurai Golf Club": "松風ゴルフクラブ"}
+
+
 def head(name, up="../../"):
     if not name:
         return ""
@@ -208,7 +212,7 @@ def table(rows, course, tee, mode="", has_page=()):
         score = f'<td class="n s">{minus(row["score"])}</td>' if par else ""
         out.append(f'<tr><td class="n">{place}</td><td class="p">{named(row["player"], has_page)}</td>{score}<td class="n t">{row["points"] if par else row["score"]}</td>'
                    f'<td class="h">{head(row["character"])}</td><td class="u">{status_of(row, video)}</td><td class="d">{row["date"]}</td>'
-                   f'<td><a href="{html.escape(row["link"])}">{row["proof"]}</a></td></tr>')
+                   f'<td>{proof_of(row)}</td></tr>')
     return "\n".join([*out, "</tbody></table></div>"])
 
 
@@ -225,6 +229,11 @@ def total(boards, mode):
     """A player's best scores added up, if they have one on all 24 boards"""
     scores = [b[4]["score"] for b in boards if b[2] == mode and b[0] in list(COURSES)[:12]]
     return sum(scores) if len(scores) == 24 else None
+
+
+def proof_of(row):
+    """Pictures from the speedrunning Discord have no link, because only its members can open them."""
+    return f'<a href="{html.escape(row["link"])}">{row["proof"]}</a>' if row["link"] else row["proof"]
 
 
 def player_pages(rows, found, has_page):
@@ -257,7 +266,7 @@ def player_pages(rows, found, has_page):
                 link = f"{COURSES[course][2]}/" if par else "mini-golf/"
                 lines.append(f'<tr><td class="n">{place}</td><td class="c"><a href="../../{link}">{COURSES[course][3] if par else course}</a></td><td>{TEE_NAMES.get(tee, "").replace(" Tee", "")}</td>'
                              f'<td class="n s">{minus(row["score"]) if par else ""}</td><td class="n t">{row["points"] if par else row["score"]}</td><td class="h">{head(row["character"], "../../../")}</td>'
-                             f'<td class="u">{status_of(row, video)}</td><td class="d">{row["date"]}</td><td><a href="{html.escape(row["link"])}">{row["proof"]}</a></td></tr>')
+                             f'<td class="u">{status_of(row, video)}</td><td class="d">{row["date"]}</td><td>{proof_of(row)}</td></tr>')
             parts.append("\n".join([*lines, "</tbody></table></div>"]))
         parts.append("[All players](index.md). [How to read the boards](../index.md#how-to-read-them).")
         out[f"players/{address(player)}.md"] = "\n\n".join(parts) + "\n"
@@ -286,7 +295,7 @@ def pages(rows):
         tabs = [tab(TEE_NAMES[tee], table(rows, course, tee, "", has_page)) for tee in TEES]
         if any(r["course"] == course and r["mode"] for r in rows):
             tabs.append(tab("Advanced Mode", *(table(rows, course, tee, "Advanced", has_page) for tee in TEES if ranking(rows, course, tee, "Advanced"))))
-        out[f"{link}.md"] = (f"# {name} {{: .on-board }}\n\nPar {par}{' for 9 holes' if par == 27 else ''}. [About this course](../game/courses/{link}.md). [How to read the boards](index.md#how-to-read-them).\n\n"
+        out[f"{link}.md"] = (f"# {name} {{: .on-board }}\n\nPar {par}{' for 9 holes' if par == 27 else ''}. {f'In Japan: <span lang="ja">{JAPAN[course]}</span>. ' if course in JAPAN else ''}[About this course](../game/courses/{link}.md). [How to read the boards](index.md#how-to-read-them).\n\n"
                              + "\n\n".join(tabs) + "\n")
     out["mini-golf.md"] = ("# Mini Golf\n\nHigher is better here. [How to read the boards](index.md#how-to-read-them).\n\n" + "\n\n".join(
         f"## {course}\n\n[About this course](../game/courses/{course.lower().replace(' ', '-')}.md).\n\n{table(rows, course, '', '', has_page)}" for course in MINIGOLF) + "\n")

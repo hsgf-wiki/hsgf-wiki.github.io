@@ -19,13 +19,13 @@ The best scores on every course, from both tees. They come from speedrun.com, So
 - The places are for the scores we have. Sony's lists have many more players, so follow the link under **Proof** for the full one.
 - **Advanced Mode** has its own tab, because it hides most of the numbers on the screen.
 - The picture is the character from that round. If we don't know it, it's the one the player usually picks, or the one on their entry on Hiro's page.
-- Hot Shots Golf Fore! and *Minna no Golf 4* share the boards, because the courses are the same.
+- Hot Shots Golf Fore! and *Minna no Golf 4* share the boards, because the courses are the same. Two have other names in Japan: Day Dream is <span lang="ja">ワンダーランドＣ．Ｃ．</span> and Samurai is <span lang="ja">松風ゴルフクラブ</span>.
 
 | Proof | What it is |
 | --- | --- |
 | Video | A full round you can watch. Most were checked by the moderators of [speedrun.com](https://www.speedrun.com/hot_shots_golf_fore), and the rest by us. The score, points and character are what the video shows. |
-| Scorecard | A picture of the scorecard, posted by the player on X |
-| Record screen | A picture of the game's own list of a player's best scores, posted on X |
+| Scorecard | A picture of the scorecard, posted by the player on X or in the speedrunning Discord. Discord pictures have no link, because only members can open them. |
+| Record screen | A picture of the game's own list of a player's best scores, posted on X or Discord |
 | Sony's ranking | A page from Sony's site, saved by the Internet Archive. Players sent in a code from the game, not a picture. |
 | 40UP | Text on a [Japanese players' site](../history/national-tournaments.md#how-to-read-40up). Sony's page for that tournament wasn't saved. |
 | Hiro's leaderboard | A number on [Hiro's page](https://hiro-games.digick.jp/mingol/mg4_Record.htm), where players send in their record screens. It has all 24 boards, and it doesn't say when a score was made. |
@@ -44,7 +44,7 @@ Speedrun.com accepts both. **EMU** under **Status** means the run was played on 
 
 These add up a player's best score on all 12 courses from both tees, so 24 scores.
 
-- **On video:** NawidNation has **-583**, and is the only player with a video on all 24 speedrun.com boards.
+- **On video:** NawidNation has **-584**, and is the only player with a video on all 24 speedrun.com boards.
 - **From record screens:** HY3 posted a total of [-601](https://x.com/HY3JOJOJO/status/2073137982983618798) on July 3, 2026.
 
 <div class="ranking"><p class="bar"><strong>Hiro's Leaderboard</strong><b>June 14, 2026</b></p>

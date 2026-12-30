@@ -14,7 +14,10 @@ All rounds on the [Leaderboards](../../leaderboards/index.md) that we know were 
 
 <div class="ranking golfer"><p class="bar"><strong>T-Bone</strong></p>
 <table><thead><tr><th class="s"><i>Score</i></th><th class="t"><i>Points</i></th><th class="p"><i>Player</i></th><th><i>Course</i></th><th><i>Tee</i></th><th><i>Date</i></th><th><i>Proof</i></th></tr></thead><tbody>
+<tr><td class="n s">-22</td><td class="n t">5214</td><td class="p">elijah_blue</td><td class="c"><a href="../../../leaderboards/mt-sakura/">Mt. Sakura C.C.</a></td><td>Back</td><td class="d">2026-04-15</td><td>Scorecard</td></tr>
+<tr><td class="n s">-22</td><td class="n t">5055</td><td class="p"><a href="../../../leaderboards/players/jonanaman/">Jonanaman</a></td><td class="c"><a href="../../../leaderboards/aloha-beach-resort/">Aloha Beach Resort</a></td><td>Regular</td><td class="d">2025-03-22</td><td>Scorecard</td></tr>
 <tr><td class="n s">-20</td><td class="n t">4750</td><td class="p"><a href="../../../leaderboards/players/team-latinite/">Team Latinite</a></td><td class="c"><a href="../../../leaderboards/kawana-hotel/">Kawana Hotel G.C.</a></td><td>Regular, Advanced</td><td class="d">2014-07-15</td><td><a href="https://www.youtube.com/watch?v=FRvevPDgk5o">Video</a></td></tr>
+<tr><td class="n s">-19</td><td class="n t">4704</td><td class="p"><a href="../../../leaderboards/players/jonanaman/">Jonanaman</a></td><td class="c"><a href="../../../leaderboards/bagpipe-classic/">Bagpipe Classic</a></td><td>Regular</td><td class="d">2025-03-21</td><td>Scorecard</td></tr>
 </tbody></table></div>
 
 ## Exact Numbers

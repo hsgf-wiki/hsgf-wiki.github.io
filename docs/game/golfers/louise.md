@@ -10,7 +10,7 @@ hide: [toc]
 
 ## Best Rounds
 
-The best 10 of 18 rounds on the [Leaderboards](../../leaderboards/index.md) that we know were played with Louise.
+The best 10 of 26 rounds on the [Leaderboards](../../leaderboards/index.md) that we know were played with Louise.
 
 <div class="ranking golfer"><p class="bar"><strong>Louise</strong></p>
 <table><thead><tr><th class="s"><i>Score</i></th><th class="t"><i>Points</i></th><th class="p"><i>Player</i></th><th><i>Course</i></th><th><i>Tee</i></th><th><i>Date</i></th><th><i>Proof</i></th></tr></thead><tbody>
@@ -19,11 +19,11 @@ The best 10 of 18 rounds on the [Leaderboards](../../leaderboards/index.md) that
 <tr><td class="n s">-26</td><td class="n t">5730</td><td class="p"><a href="../../../leaderboards/players/nawidnation/">NawidNation</a></td><td class="c"><a href="../../../leaderboards/fujizakura/">Fujizakura C.C.</a></td><td>Regular</td><td class="d">2026-10-12</td><td><a href="https://www.speedrun.com/hot_shots_golf_fore/runs/ylw5v1nz">Video</a></td></tr>
 <tr><td class="n s">-26</td><td class="n t">5723</td><td class="p"><a href="../../../leaderboards/players/nawidnation/">NawidNation</a></td><td class="c"><a href="../../../leaderboards/aloha-beach-resort/">Aloha Beach Resort</a></td><td>Regular</td><td class="d">2024-04-22</td><td><a href="https://www.speedrun.com/hot_shots_golf_fore/runs/y46o072z">Video</a></td></tr>
 <tr><td class="n s">-25</td><td class="n t">5702</td><td class="p"><a href="../../../leaderboards/players/team-latinite/">Team Latinite</a></td><td class="c"><a href="../../../leaderboards/aloha-beach-resort/">Aloha Beach Resort</a></td><td>Regular</td><td class="d">2015-08-02</td><td><a href="https://www.speedrun.com/hot_shots_golf_fore/runs/z19gwx7m">Video</a></td></tr>
+<tr><td class="n s">-24</td><td class="n t">5754</td><td class="p"><a href="../../../leaderboards/players/26steps/">26Steps</a></td><td class="c"><a href="../../../leaderboards/kawana-hotel/">Kawana Hotel G.C.</a></td><td>Regular</td><td class="d">2024-12-15</td><td>Scorecard</td></tr>
 <tr><td class="n s">-24</td><td class="n t">5659</td><td class="p"><a href="../../../leaderboards/players/nawidnation/">NawidNation</a></td><td class="c"><a href="../../../leaderboards/western-valley/">Western Valley C.C.</a></td><td>Back</td><td class="d">2026-10-23</td><td><a href="https://www.speedrun.com/hot_shots_golf_fore/runs/ylw2wn2z">Video</a></td></tr>
 <tr><td class="n s">-24</td><td class="n t">5610</td><td class="p"><a href="../../../leaderboards/players/nawidnation/">NawidNation</a></td><td class="c"><a href="../../../leaderboards/fujizakura/">Fujizakura C.C.</a></td><td>Back</td><td class="d">2024-10-07</td><td><a href="https://www.speedrun.com/hot_shots_golf_fore/runs/y64jw11m">Video</a></td></tr>
+<tr><td class="n s">-24</td><td class="n t">5528</td><td class="p"><a href="../../../leaderboards/players/nawidnation/">NawidNation</a></td><td class="c"><a href="../../../leaderboards/northern-fox/">Northern Fox C.C.</a></td><td>Regular, Advanced</td><td class="d">2026-11-17</td><td>Scorecard</td></tr>
 <tr><td class="n s">-24</td><td class="n t">5475</td><td class="p"><a href="../../../leaderboards/players/nawidnation/">NawidNation</a></td><td class="c"><a href="../../../leaderboards/wild-green/">Wild Green C.C.</a></td><td>Back</td><td class="d">2026-10-30</td><td><a href="https://www.speedrun.com/hot_shots_golf_fore/runs/y244ll9z">Video</a></td></tr>
-<tr><td class="n s">-24</td><td class="n t">5475</td><td class="p"><a href="../../../leaderboards/players/nawidnation/">NawidNation</a></td><td class="c"><a href="../../../leaderboards/blue-lagoon/">Blue Lagoon C.C.</a></td><td>Back</td><td class="d">2026-10-23</td><td><a href="https://www.speedrun.com/hot_shots_golf_fore/runs/y246nw6z">Video</a></td></tr>
-<tr><td class="n s">-24</td><td class="n t">5411</td><td class="p"><a href="../../../leaderboards/players/nawidnation/">NawidNation</a></td><td class="c"><a href="../../../leaderboards/day-dream/">Day Dream G.C.</a></td><td>Regular</td><td class="d">2026-10-30</td><td><a href="https://www.speedrun.com/hot_shots_golf_fore/runs/m34445dz">Video</a></td></tr>
 </tbody></table></div>
 
 ## Exact Numbers

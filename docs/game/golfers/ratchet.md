@@ -17,6 +17,8 @@ All rounds on the [Leaderboards](../../leaderboards/index.md) that we know were 
 <tr><td class="n s">-25</td><td class="n t">5949</td><td class="p"><a href="../../../leaderboards/players/nawidnation/">NawidNation</a></td><td class="c"><a href="../../../leaderboards/mt-sakura/">Mt. Sakura C.C.</a></td><td>Back</td><td class="d">2024-10-12</td><td><a href="https://www.speedrun.com/hot_shots_golf_fore/runs/y248646z">Video</a></td></tr>
 <tr><td class="n s">-25</td><td class="n t">5581</td><td class="p"><a href="../../../leaderboards/players/nawidnation/">NawidNation</a></td><td class="c"><a href="../../../leaderboards/aloha-beach-resort/">Aloha Beach Resort</a></td><td>Back</td><td class="d">2024-10-12</td><td><a href="https://www.speedrun.com/hot_shots_golf_fore/runs/yw72o9pz">Video</a></td></tr>
 <tr><td class="n s">-24</td><td class="n t">5446</td><td class="p"><a href="../../../leaderboards/players/nawidnation/">NawidNation</a></td><td class="c"><a href="../../../leaderboards/silk-road-classic/">Silk Road Classic</a></td><td>Regular</td><td class="d">2024-04-21</td><td><a href="https://www.speedrun.com/hot_shots_golf_fore/runs/y46o0jnz">Video</a></td></tr>
+<tr><td class="n s">-19</td><td class="n t">4630</td><td class="p">CrickURZ=D</td><td class="c"><a href="../../../leaderboards/mt-sakura/">Mt. Sakura C.C.</a></td><td>Regular</td><td class="d">2026-10-22</td><td>Scorecard</td></tr>
+<tr><td class="n s">-18</td><td class="n t">4430</td><td class="p">elijah_blue</td><td class="c"><a href="../../../leaderboards/silk-road-classic/">Silk Road Classic</a></td><td>Back</td><td class="d">2024-04-02</td><td>Scorecard</td></tr>
 </tbody></table></div>
 
 ## Exact Numbers
