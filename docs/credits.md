@@ -1,9 +1,12 @@
 # Wiki Credits
 
-**NawidNation** and **GreatSymphonia** are co-owners of the HSGF decompilation
-project.
+**NawidNation** made this wiki, the fan archive and its extraction tools.
 
-NawidNation also made the fan archive and its extraction tools.
+**GreatSymphonia** helped with the decompilation that much of this wiki is based
+on. He set up its repository, got NawidNation started with Ghidra and the other
+tools, and got the game running at 60 fps on Vulkan.
+
+They're co-owners of the HSGF decompilation project.
 
 Guides name other contributors where their work is used. For the people who
 made the game, see the [game credits](history/credits.md).

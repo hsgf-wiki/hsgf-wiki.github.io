@@ -8,6 +8,8 @@ hide: [navigation, toc]
 
 How the 2004 PlayStation 2 golf game works, with codes, records and history. It's *Minna no Golf 4* in Japan and *Everybody's Golf* in Europe.
 
+<span class="new">NEW</span> <!-- latest -->[Archive 1.5, Dec 25, 2026](changelog.md)<!-- /latest -->
+
 <div class="cast"></div>
 <script src="assets/cast.js"></script>
 <script>cast(document.querySelector(".hero .cast"));</script>
@@ -47,7 +49,7 @@ How the 2004 PlayStation 2 golf game works, with codes, records and history. It'
 
 -   **[The Archive](archive.md)**
 
-    What's in the fan archive of music, models and courses. The latest is <!-- latest -->[Archive 1.5, Dec 25, 2026](changelog.md)<!-- /latest -->.
+    What's in the fan archive of music, models and courses. See [what each version added](changelog.md).
 
 -   **[Contact Us](contact.md)**
 
@@ -55,6 +57,6 @@ How the 2004 PlayStation 2 golf game works, with codes, records and history. It'
 
 </div>
 
-Made by NawidNation and GreatSymphonia. See the [wiki credits](credits.md).
+Made by NawidNation. See the [wiki credits](credits.md).
 
 This is a fan project, not affiliated with Sony or Clap Hanz. It doesn't include the game.
