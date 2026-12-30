@@ -1,3 +1,17 @@
+// Player names in Japanese make Firefox and Chrome take English pages for Japanese ones and offer to translate them.
+// Browsers judge by the text at the top of the page, so for the first seconds it starts with the menu's English titles, out of sight.
+{
+  const names = [...new Set([...document.querySelectorAll(".md-nav .md-ellipsis")].map((e) => e.textContent.trim()))].filter((n) => /^[ -~]+$/.test(n));
+  const box = document.createElement("div");
+  box.ariaHidden = "true";
+  box.style.cssText = "position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);pointer-events:none";
+  box.textContent = "This page is in English. The names of some players are in Japanese, and they are written the way those players wrote them. " + [...names, ...names.reverse()].join(". ") + ".";
+  if (/[\u3040-\u30ff\u4e00-\u9fff]/.test(document.querySelector("article")?.textContent)) {
+    document.body.prepend(box);
+    addEventListener("load", () => setTimeout(() => box.remove(), 8000));
+  }
+}
+
 // Sorting for every data table (the Tables pages, and tables in a "data" box on other pages), and a search box on long ones.
 document$.subscribe(() => {
   document.querySelectorAll(/\/tables\/./.test(location.pathname) ? ".md-typeset table" : ".md-typeset .data table").forEach((table) => {

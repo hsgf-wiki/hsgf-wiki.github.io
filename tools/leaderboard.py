@@ -200,10 +200,10 @@ def status_of(row, video):
     return ", ".join(parts)
 
 
-def table(rows, course, tee, mode="", has_page=()):
+def table(rows, course, tee, mode="", has_page=(), label=""):
     """One board as HTML, laid out like the game's online ranking screen."""
     par = course in COURSES
-    right = f'<b class="tee {tee.lower()}"><span class="art">{TEE_NAMES[tee]}</span></b>' if tee else ""
+    right = f'<b class="tee {tee.lower()}"><span class="art">{TEE_NAMES[tee]}</span></b>' if tee else f"<b>{label}</b>" if label else ""
     i = list(COURSES).index(course) if par else 12
     art = f' class="art" style="--x:{i // 6};--y:{i % 6};--w:{NAME_WIDTHS[i]}"' if i < 12 else ""
     out = [f'<div class="ranking"><p class="bar"><strong{art}>{COURSES[course][3] if par else course}</strong>{right}</p>',
@@ -294,24 +294,24 @@ def tab(name, *boards):
     return f'=== "{name}"\n\n' + "\n\n".join("\n".join(f"    {line}" for line in board.split("\n")) for board in boards)
 
 
-# The unofficial tournament each Big Cup board comes from, and who could play
-UNOFFICIAL = {"Mt. Sakura": ("19th", "any golfer"), "Bagpipe": ("6th", "Vader only"), "Northern Fox": ("14th", "women only"), "Wild Green": ("9th", "Rose only"), "Fujizakura": ("1st", "women only")}
+# The tournament each course's Big Cup rounds from Sony come from: its name, when it was held and who could play
+BIG_CUPS = {"Mt. Sakura": ("Mingol Beginners' Cup", "October 2005", "any golfer"), "Bagpipe": ("Bon Dance Tournament", "August 2004", "only Vader"),
+            "Northern Fox": ("Carnation Cup", "April 2005", "any woman"), "Wild Green": ("Kannazuki Classic", "October 2004", "only Rose"), "Fujizakura": ("Mother's Day Ladies", "May 2004", "any woman")}
 
 
 def big_cup(has_page):
+    """One board per course. Both tees share it, so the tee is under Status."""
     rows, tabs = load([BIG_CUP]), []
     for row in rows:
-        if row["tee"] == "Back" and not row["sure"] and UNOFFICIAL[row["course"]][1] == "women only":   # the usual pick may be a man
+        if row["tee"] == "Back" and not row["sure"] and BIG_CUPS[row["course"]][2] == "any woman":   # the usual pick may be a man
             row["character"] = ""
+        row["note"], row["tee"] = TEE_NAMES[row["tee"]], ""
     for course in COURSES:
-        boards = []
-        for tee in TEES:
-            if any((r["course"], r["tee"]) == (course, tee) for r in rows):
-                if tee == "Back":
-                    number, who = UNOFFICIAL[course]
-                    boards.append(f"From the {number} unofficial tournament, {who}.")
-                boards.append(table(rows, course, tee, "", has_page))
-        if boards:
+        if any(r["course"] == course for r in rows):
+            boards = [table(rows, course, "", "", has_page, "Big Cup")]
+            if course in BIG_CUPS:
+                name, when, who = BIG_CUPS[course]
+                boards.append(f"The back tee rounds from Sony's rankings are from the {name} in {when}. It allowed {who}.")
             tabs.append(tab(course, *boards))
     return "\n\n".join(tabs)
 
