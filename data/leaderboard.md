@@ -6,13 +6,14 @@ The best scores on every course, from both tees. They come from speedrun.com, So
 
 {{PICKER}}
 
-[Download as CSV](../downloads/leaderboards.csv). For the best shots and rounds, see [Records](../history/records.md).
+[Download as CSV](../downloads/leaderboards.csv). For the best shots and rounds, see [Records](../history/records.md). To follow one player, see [Players](players/index.md).
 
 ## How to Read Them
 
 - Each player is listed once per board, with their best score. If that isn't on video, their best video is under **Status**.
 - Players with the same score are ranked by points. If we don't know a player's points, they're listed after the ones we do, and they share a place.
 - **Points** are from the same round. They're empty if the source doesn't list them.
+- **NT25** under **Status** means the 25th [national tournament](../history/national-tournaments.md), and a special rule like rain comes after it.
 - National tournaments ran for two to four weeks, and we don't know the day of each round. The date is the month when most of the tournament took place, like 2007-07.
 - The boards are drawn like the game's own online rankings, which closed with its servers. Scroll inside a board, or drag the green handle, to see every player.
 - The places are for the scores we have. Sony's lists have many more players, so follow the link under **Proof** for the full one.
@@ -35,7 +36,7 @@ Only [official national tournaments](../history/national-tournaments.md) count h
 
 ### Console or Emulator?
 
-Speedrun.com accepts both, so **Status** shows which one was used. Other sources don't say. Hiro's page doesn't count emulator scores, so some players have a lower total there.
+Speedrun.com accepts both. **EMU** under **Status** means the run was played on an emulator instead of a PS2. Speedrun.com runs without it were played on a PS2. Sony's rankings and Hiro's leaderboard only have PS2 scores, so some players have a lower total on Hiro's page. Pictures posted on X don't always say.
 
 ## Best Totals
 

@@ -1,4 +1,4 @@
-"""The Leaderboards: a menu page and one page per course, from speedrun.com and the scores in data/leaderboard.csv.
+"""The Leaderboards: a menu page, one page per course and one per player, from speedrun.com and the scores in data/leaderboard.csv.
 
 Usage: python tools/leaderboard.py [--fetch]
 
@@ -8,11 +8,13 @@ Speedrun.com doesn't list points, characters or Advanced Mode: what its videos s
 """
 import collections
 import csv
+import hashlib
 import html
 import json
 import re
 import sys
 import time
+import unicodedata
 import urllib.request
 from pathlib import Path
 
@@ -91,9 +93,13 @@ def load():
     for row in rows:
         if row["proof"] not in PROOF:
             raise SystemExit(f"unknown proof: {row}")
+        if row["proof"] in ("Sony's ranking", "40UP", "Hiro's leaderboard"):   # Both only have console scores
+            row["platform"] = "Console"
         row["player"] = SAME.get(row["player"], row["player"])
         for key, value in zip(("points", "character", "mode"), details.get(row["link"], ())):
             row[key] = row[key] or value
+        if details.get(row["link"], ("",))[-1]:   # the video shows another score than speedrun.com
+            row["score"] = int(details[row["link"]][-1])
         number = re.match(r"(\d+)\w\w national tournament", row["note"])
         if number and not row["character"] and golfer.get(number[1]) in HEADS:
             row["character"] = golfer[number[1]]
@@ -132,12 +138,42 @@ def emblem(course, up):
     return f'<img src="{up}assets/img/emblems/{COURSES[course][2]}.webp" alt="" width="40" height="28">' if course in list(COURSES)[:12] else ""
 
 
+# How wide each course's name is in ranking-names.webp, the game's own lettering
+NAME_WIDTHS = 185, 233, 233, 187, 216, 215, 188, 185, 203, 201, 181, 224
+
+
 def picker():
-    """The course list from the game's online rankings."""
-    menu = "".join(f'<a href="{COURSES[c][2]}/">{emblem(c, "../")}<b>{COURSES[c][3]}</b></a>' for c in list(COURSES)[:12])
-    more = "".join(f'<a href="{link}/"><b>{name}</b></a>' for link, name in (("samurai-golf-club", "Samurai G.C."), ("mini-golf", "Mini Golf")))
+    """The course list from the game's online rankings (ranking-courses.webp has the game's own boxes)."""
+    menu = "".join(f'<a class="art" style="--x:{i // 6};--y:{i % 6}" href="{COURSES[c][2]}/">{COURSES[c][3]}</a>' for i, c in enumerate(list(COURSES)[:12]))
+    more = "".join(f'<a href="{link}/"><b>{name}</b></a>' for link, name in (("samurai-golf-club", "Samurai G.C."), ("mini-golf", "Mini Golf"), ("players", "Players")))
     return ('<div class="ranking picker"><p class="top">HSGF! Rankings Top 100</p><p class="bar"><b>Current Rankings</b></p>'
             f"<div>{menu}</div><div class=\"more\">{more}</div></div>")
+
+
+PAGE = 3   # boards a player needs for their own page
+
+
+def places(rows):
+    """{player: [(course, tee, mode, place, row, video)]}"""
+    out = collections.defaultdict(list)
+    for mode in ("", "Advanced"):
+        for course in [*COURSES, *MINIGOLF]:
+            for tee in TEES if course in COURSES else [""]:
+                for place, row, video in ranking(rows, course, tee, mode):
+                    out[row["player"]].append((course, tee, mode, place, row, video))
+    return out
+
+
+def address(player):
+    """The name in brackets, or a name without Japanese letters, or a code made from it"""
+    plain = re.search(r"\(([ -~]+)\)$", player)
+    plain = plain[1] if plain else unicodedata.normalize("NFKC", player)
+    name = re.sub(r"[^a-z0-9]+", "-", plain.lower()).strip("-")
+    return name if name and plain.isascii() else "player-" + hashlib.sha1(player.encode()).hexdigest()[:6]
+
+
+def named(player, has_page, up="../"):
+    return f'<a href="{up}players/{address(player)}/">{html.escape(player)}</a>' if player in has_page else html.escape(player)
 
 
 def head(name):
@@ -147,21 +183,30 @@ def head(name):
     return f'<i class="head" title="{name}" role="img" aria-label="{name}" style="--x:{i % 8};--y:{i // 8}"></i>'
 
 
-def table(rows, course, tee, mode=""):
+def status_of(row, video):
+    """What's special about the round. Playing on a PS2 isn't, so the notes on the page say it once."""
+    par = row["course"] in COURSES
+    note = html.escape(row["note"][:1].upper() + row["note"][1:])
+    note = re.sub(r"^(\d+)(\w\w) national tournament", lambda m: f'<abbr title="{m[0]}">NT{m[1]}</abbr>', note)
+    parts = [x for x in ('<abbr title="Played on an emulator">EMU</abbr>' if row["platform"] == "Emulator" else "", note) if x]
+    if video:
+        parts.append(f"{'player' if parts else 'Player'} has {minus(video['score']) if par else video['score']} on video")
+    return ", ".join(parts)
+
+
+def table(rows, course, tee, mode="", has_page=()):
     """One board as HTML, laid out like the game's online ranking screen."""
     par = course in COURSES
-    right = f'<b class="tee {tee.lower()}">{TEE_NAMES[tee]}</b>' if tee else ""
-    out = [f'<div class="ranking"><p class="bar"><strong>{COURSES[course][3] if par else course}</strong>{right}</p>',
+    right = f'<b class="tee {tee.lower()}"><span class="art">{TEE_NAMES[tee]}</span></b>' if tee else ""
+    i = list(COURSES).index(course) if par else 12
+    art = f' class="art" style="--x:{i // 6};--y:{i % 6};--w:{NAME_WIDTHS[i]}"' if i < 12 else ""
+    out = [f'<div class="ranking"><p class="bar"><strong{art}>{COURSES[course][3] if par else course}</strong>{right}</p>',
            '<table><thead><tr><th></th><th class="p"><i>Player</i></th>' + ('<th class="s"><i>Score</i></th>' if par else "")
            + '<th class="t"><i>Points</i></th><th></th><th class="u"><i>Status</i></th><th><i>Date</i></th><th><i>Proof</i></th></tr></thead><tbody>']
     for place, row, video in ranking(rows, course, tee, mode):
-        status = [html.escape(x) for x in (row["platform"], row["note"][:1].upper() + row["note"][1:]) if x]
-        if video:
-            status.append(f"player has {minus(video['score']) if par else video['score']} on video")
-        text = ", ".join(status)
         score = f'<td class="n s">{minus(row["score"])}</td>' if par else ""
-        out.append(f'<tr><td class="n">{place}</td><td class="p">{html.escape(row["player"])}</td>{score}<td class="n t">{row["points"] if par else row["score"]}</td>'
-                   f'<td class="h">{head(row["character"])}</td><td class="u">{text[:1].upper() + text[1:]}</td><td class="d">{row["date"]}</td>'
+        out.append(f'<tr><td class="n">{place}</td><td class="p">{named(row["player"], has_page)}</td>{score}<td class="n t">{row["points"] if par else row["score"]}</td>'
+                   f'<td class="h">{head(row["character"])}</td><td class="u">{status_of(row, video)}</td><td class="d">{row["date"]}</td>'
                    f'<td><a href="{html.escape(row["link"])}">{row["proof"]}</a></td></tr>')
     return "\n".join([*out, "</tbody></table></div>"])
 
@@ -175,21 +220,71 @@ def totals():
             f'<th class="s"><i>Total</i></th><th></th></tr></thead><tbody>{lines}</tbody></table></div>')
 
 
+def player_pages(rows, found, has_page):
+    about = {name: (text, links) for name, text, links in read("players.csv")[1:]}
+    out, listed = {}, []
+    for player, boards in found.items():
+        firsts, tens = sum(b[3] == 1 for b in boards), sum(b[3] <= 10 for b in boards)
+        faces = collections.Counter(b[4]["character"] for b in boards if b[4]["character"])
+        face = faces.most_common(1)[0][0] if faces else ""
+        listed.append((-firsts, -tens, -len(boards), min(b[3] for b in boards), player, face))
+        if player not in has_page:
+            continue
+        text, links = about.get(player, ("", ""))
+        facts = [("Boards", len(boards)), ("Best place", min(b[3] for b in boards)), ("First places", firsts), ("Top 10s", tens)]
+        for mode, label in (("", "Total"), ("Advanced", "Advanced total")):
+            scores = [b[4]["score"] for b in boards if b[2] == mode and b[0] in list(COURSES)[:12]]
+            if len(scores) == 24:
+                facts.append((label, minus(sum(scores))))
+        parts = [f"# {html.escape(player)}", '<div class="player">' + head(face) + "<div>" + (f"<p>{html.escape(text)}</p>" if text else "")
+                 + '<dl>' + "".join(f"<div><dt>{a}</dt><dd>{b}</dd></div>" for a, b in facts) + "</dl></div></div>"]
+        if links:
+            parts.append(" · ".join(f"[{name.replace(chr(45), chr(32))}]({link})" for name, link in (x.split(" ") for x in links.split("|"))))
+        for mode in ("", "Advanced"):
+            mine = [b for b in boards if b[2] == mode]
+            if not mine:
+                continue
+            title = "Advanced Mode" if mode else "Normal Mode"
+            lines = [f'<div class="ranking"><p class="bar"><strong>{title}</strong></p>\n<table><thead><tr><th></th><th class="p"><i>Course</i></th><th><i>Tee</i></th><th class="s"><i>Score</i></th>'
+                     '<th class="t"><i>Points</i></th><th></th><th class="u"><i>Status</i></th><th><i>Date</i></th><th><i>Proof</i></th></tr></thead><tbody>']
+            for course, tee, _, place, row, video in mine:
+                par = course in COURSES
+                link = f"{COURSES[course][2]}/" if par else "mini-golf/"
+                lines.append(f'<tr><td class="n">{place}</td><td class="c"><a href="../../{link}">{COURSES[course][3] if par else course}</a></td><td>{TEE_NAMES.get(tee, "").replace(" Tee", "")}</td>'
+                             f'<td class="n s">{minus(row["score"]) if par else ""}</td><td class="n t">{row["points"] if par else row["score"]}</td><td class="h">{head(row["character"])}</td>'
+                             f'<td class="u">{status_of(row, video)}</td><td class="d">{row["date"]}</td><td><a href="{html.escape(row["link"])}">{row["proof"]}</a></td></tr>')
+            parts.append("\n".join([*lines, "</tbody></table></div>"]))
+        parts.append("[All players](index.md). [How to read the boards](../index.md#how-to-read-them).")
+        out[f"players/{address(player)}.md"] = "\n\n".join(parts) + "\n"
+    lines = ['<div class="ranking"><p class="bar"><strong>Players</strong></p>\n<table><thead><tr><th class="p"><i>Player</i></th><th></th><th><i>1st Places</i></th><th><i>Top 10s</i></th>'
+             "<th><i>Boards</i></th><th><i>Best Place</i></th></tr></thead><tbody>"]
+    for firsts, tens, boards, best, player, face in sorted(listed):
+        lines.append(f'<tr><td class="p">{named(player, has_page, "")}</td><td class="h">{head(face)}</td><td class="n k">{-firsts}</td><td class="n k">{-tens}</td><td class="n k">{-boards}</td><td class="n k">{best}</td></tr>')
+    out["players/index.md"] = (f"# Players\n\nAll {len(listed)} players on the [Leaderboards](../index.md), sorted by first places, then top 10s. Players on {PAGE} boards or more have their own page.\n\n"
+                               + "\n".join([*lines, "</tbody></table></div>"]).replace('href="players/', 'href="') + "\n")
+    return out
+
+
 def tab(name, *boards):
     return f'=== "{name}"\n\n' + "\n\n".join("\n".join(f"    {line}" for line in board.split("\n")) for board in boards)
 
 
 def pages(rows):
     """{file name: text}"""
-    out = {}
+    found = places(rows)
+    has_page = {player for player, boards in found.items() if len(boards) >= PAGE}
+    addresses = collections.Counter(map(address, has_page))
+    if max(addresses.values()) > 1:
+        raise SystemExit(f"two players share an address: {addresses.most_common(3)}")
+    out = player_pages(rows, found, has_page)
     for course, (_, par, link, name) in COURSES.items():
-        tabs = [tab(TEE_NAMES[tee], table(rows, course, tee)) for tee in TEES]
+        tabs = [tab(TEE_NAMES[tee], table(rows, course, tee, "", has_page)) for tee in TEES]
         if any(r["course"] == course and r["mode"] for r in rows):
-            tabs.append(tab("Advanced Mode", *(table(rows, course, tee, "Advanced") for tee in TEES)))
-        out[f"{link}.md"] = (f"# {name}\n\nPar {par}{' for 9 holes' if par == 27 else ''}. [About this course](../game/courses/{link}.md). [How to read the boards](index.md#how-to-read-them).\n\n"
+            tabs.append(tab("Advanced Mode", *(table(rows, course, tee, "Advanced", has_page) for tee in TEES)))
+        out[f"{link}.md"] = (f"# {name} {{: .on-board }}\n\nPar {par}{' for 9 holes' if par == 27 else ''}. [About this course](../game/courses/{link}.md). [How to read the boards](index.md#how-to-read-them).\n\n"
                              + "\n\n".join(tabs) + "\n")
     out["mini-golf.md"] = ("# Mini Golf\n\nHigher is better here. [How to read the boards](index.md#how-to-read-them).\n\n" + "\n\n".join(
-        f"## {course}\n\n[About this course](../game/courses/{course.lower().replace(' ', '-')}.md).\n\n{table(rows, course, '')}" for course in MINIGOLF) + "\n")
+        f"## {course}\n\n[About this course](../game/courses/{course.lower().replace(' ', '-')}.md).\n\n{table(rows, course, '', '', has_page)}" for course in MINIGOLF) + "\n")
     text = (ROOT / "data/leaderboard.md").read_text(encoding="utf-8")
     for mark, value in {"PICKER": picker(), "TOTALS": totals(), "TOTAL": video_total(rows, "NawidNation")}.items():
         text = text.replace("{{" + mark + "}}", value)
@@ -206,7 +301,9 @@ def main():
     if "--fetch" in sys.argv:
         fetch()
     rows = load()
-    OUT.mkdir(exist_ok=True)
+    (OUT / "players").mkdir(parents=True, exist_ok=True)
+    for old in (OUT / "players").glob("*.md"):
+        old.unlink()
     for name, text in pages(rows).items():
         (OUT / name).write_text(text, encoding="utf-8")
     with (ROOT / "docs/downloads/leaderboards.csv").open("w", newline="", encoding="utf-8") as file:

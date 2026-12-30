@@ -4,15 +4,16 @@ The best scores on every course, from both tees. They come from speedrun.com, So
 
 **Thanks to Hiro (ひろうち９２ｔ).** Many of these scores come from [Hiro's leaderboard](https://hiro-games.digick.jp/mingol/mg4_Record.htm), which Hiro has kept since 2021, with help from [HY3](https://x.com/HY3JOJOJO). Hiro also has a [Minna no Golf blog](https://hiro-games.digick.jp/mingol/), a [YouTube channel](https://www.youtube.com/channel/UCWMH_p9dW8kCm2eRvZYCXww) and an [X account](https://x.com/Hiro92t).
 
-<div class="ranking picker"><p class="top">HSGF! Rankings Top 100</p><p class="bar"><b>Current Rankings</b></p><div><a href="mt-sakura/"><img src="../assets/img/emblems/mt-sakura.webp" alt="" width="40" height="28"><b>Mt. Sakura C.C.</b></a><a href="aloha-beach-resort/"><img src="../assets/img/emblems/aloha-beach-resort.webp" alt="" width="40" height="28"><b>Aloha Beach Resort</b></a><a href="western-valley/"><img src="../assets/img/emblems/western-valley.webp" alt="" width="40" height="28"><b>Western Valley C.C.</b></a><a href="bagpipe-classic/"><img src="../assets/img/emblems/bagpipe-classic.webp" alt="" width="40" height="28"><b>Bagpipe Classic</b></a><a href="united-forest/"><img src="../assets/img/emblems/united-forest.webp" alt="" width="40" height="28"><b>United Forest G.C.</b></a><a href="northern-fox/"><img src="../assets/img/emblems/northern-fox.webp" alt="" width="40" height="28"><b>Northern Fox C.C.</b></a><a href="day-dream/"><img src="../assets/img/emblems/day-dream.webp" alt="" width="40" height="28"><b>Day Dream G.C.</b></a><a href="wild-green/"><img src="../assets/img/emblems/wild-green.webp" alt="" width="40" height="28"><b>Wild Green C.C.</b></a><a href="silk-road-classic/"><img src="../assets/img/emblems/silk-road-classic.webp" alt="" width="40" height="28"><b>Silk Road Classic</b></a><a href="blue-lagoon/"><img src="../assets/img/emblems/blue-lagoon.webp" alt="" width="40" height="28"><b>Blue Lagoon C.C.</b></a><a href="fujizakura/"><img src="../assets/img/emblems/fujizakura.webp" alt="" width="40" height="28"><b>Fujizakura C.C.</b></a><a href="kawana-hotel/"><img src="../assets/img/emblems/kawana-hotel.webp" alt="" width="40" height="28"><b>Kawana Hotel G.C.</b></a></div><div class="more"><a href="samurai-golf-club/"><b>Samurai G.C.</b></a><a href="mini-golf/"><b>Mini Golf</b></a></div></div>
+<div class="ranking picker"><p class="top">HSGF! Rankings Top 100</p><p class="bar"><b>Current Rankings</b></p><div><a class="art" style="--x:0;--y:0" href="mt-sakura/">Mt. Sakura C.C.</a><a class="art" style="--x:0;--y:1" href="aloha-beach-resort/">Aloha Beach Resort</a><a class="art" style="--x:0;--y:2" href="western-valley/">Western Valley C.C.</a><a class="art" style="--x:0;--y:3" href="bagpipe-classic/">Bagpipe Classic</a><a class="art" style="--x:0;--y:4" href="united-forest/">United Forest G.C.</a><a class="art" style="--x:0;--y:5" href="northern-fox/">Northern Fox C.C.</a><a class="art" style="--x:1;--y:0" href="day-dream/">Day Dream G.C.</a><a class="art" style="--x:1;--y:1" href="wild-green/">Wild Green C.C.</a><a class="art" style="--x:1;--y:2" href="silk-road-classic/">Silk Road Classic</a><a class="art" style="--x:1;--y:3" href="blue-lagoon/">Blue Lagoon C.C.</a><a class="art" style="--x:1;--y:4" href="fujizakura/">Fujizakura C.C.</a><a class="art" style="--x:1;--y:5" href="kawana-hotel/">Kawana Hotel G.C.</a></div><div class="more"><a href="samurai-golf-club/"><b>Samurai G.C.</b></a><a href="mini-golf/"><b>Mini Golf</b></a><a href="players/"><b>Players</b></a></div></div>
 
-[Download as CSV](../downloads/leaderboards.csv). For the best shots and rounds, see [Records](../history/records.md).
+[Download as CSV](../downloads/leaderboards.csv). For the best shots and rounds, see [Records](../history/records.md). To follow one player, see [Players](players/index.md).
 
 ## How to Read Them
 
 - Each player is listed once per board, with their best score. If that isn't on video, their best video is under **Status**.
 - Players with the same score are ranked by points. If we don't know a player's points, they're listed after the ones we do, and they share a place.
 - **Points** are from the same round. They're empty if the source doesn't list them.
+- **NT25** under **Status** means the 25th [national tournament](../history/national-tournaments.md), and a special rule like rain comes after it.
 - National tournaments ran for two to four weeks, and we don't know the day of each round. The date is the month when most of the tournament took place, like 2007-07.
 - The boards are drawn like the game's own online rankings, which closed with its servers. Scroll inside a board, or drag the green handle, to see every player.
 - The places are for the scores we have. Sony's lists have many more players, so follow the link under **Proof** for the full one.
@@ -35,7 +36,7 @@ Only [official national tournaments](../history/national-tournaments.md) count h
 
 ### Console or Emulator?
 
-Speedrun.com accepts both, so **Status** shows which one was used. Other sources don't say. Hiro's page doesn't count emulator scores, so some players have a lower total there.
+Speedrun.com accepts both. **EMU** under **Status** means the run was played on an emulator instead of a PS2. Speedrun.com runs without it were played on a PS2. Sony's rankings and Hiro's leaderboard only have PS2 scores, so some players have a lower total on Hiro's page. Pictures posted on X don't always say.
 
 ## Best Totals
 

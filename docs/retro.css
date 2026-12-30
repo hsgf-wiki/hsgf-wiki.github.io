@@ -185,7 +185,7 @@ body { background: var(--back) repeating-linear-gradient(135deg, var(--stripe) 0
 }
 
 /* Leaderboards: the game's online ranking screens (WNRankingChip). --u is one pixel of the game's screen, so the sizes are the game's own:
-   a row is 24 high with a line of 2 above and below, 4 apart, and its numbers are 18 high. */
+   a row is 24 high with a line of 2 above and below, 4 apart. The game's numbers are 18 high; these are 14, so they don't drown out the other columns. */
 @font-face { font-family: Label; src: url(assets/fonts/label.woff2) format("woff2"); font-weight: 700; font-display: swap; }
 @font-face { font-family: Titles; src: url(assets/fonts/titles.woff2) format("woff2"); font-display: swap; }
 @font-face { font-family: Help; src: url(assets/fonts/help.woff2) format("woff2"); font-display: swap; }
@@ -214,20 +214,32 @@ body { background: var(--back) repeating-linear-gradient(135deg, var(--stripe) 0
 .md-typeset .ranking table:not([class]) tbody tr:nth-child(n) td { --g: #a0968f; min-width: 0; box-sizing: border-box; height: calc(32 * var(--u)); padding: 0 calc(5 * var(--u)); font: 700 .66rem/1.1 Label, var(--md-text-font); background: var(--g) padding-box; border: 0; border-bottom: calc(4 * var(--u)) solid transparent; box-shadow: inset calc(2 * var(--u)) 0 #3f3c3b, inset 0 calc(2 * var(--u)) #3f3c3b, inset 0 calc(-2 * var(--u)) #3f3c3b; vertical-align: middle; white-space: nowrap; }
 .md-typeset .ranking table:not([class]) tbody tr:nth-child(n) td:first-child { --g: #bab5b1; width: calc(42 * var(--u)); text-align: center; border-radius: calc(6 * var(--u)) 0 0 calc(6 * var(--u)) / calc(6 * var(--u)) 0 0 calc(10 * var(--u)); }
 .md-typeset .ranking table:not([class]) tbody tr:nth-child(n) td:last-child { border-radius: 0 calc(6 * var(--u)) calc(6 * var(--u)) 0 / 0 calc(6 * var(--u)) calc(10 * var(--u)) 0; box-shadow: inset calc(2 * var(--u)) 0 #3f3c3b, inset calc(-2 * var(--u)) 0 #3f3c3b, inset 0 calc(2 * var(--u)) #3f3c3b, inset 0 calc(-2 * var(--u)) #3f3c3b; }
-.md-typeset .ranking table:not([class]) tbody tr:nth-child(n) td.n { font: calc(25.7 * var(--u)) / 1 Ranking, var(--head); }
+.md-typeset .ranking table:not([class]) tbody tr:nth-child(n) td.n { font: calc(20 * var(--u)) / 1 Ranking, var(--head); -webkit-text-stroke-width: calc(3 * var(--u)); }
 .md-typeset .ranking table:not([class]) tbody tr:nth-child(n) td:is(.s, .t) { --g: #a9a29c; width: 1%; text-align: right; }
 .md-typeset .ranking table:not([class]) tbody tr:nth-child(n) td.p { --g: #b3aea9; font: calc(17 * var(--u)) / calc(11.5 * var(--u)) Help, var(--md-text-font); color: #37322d; white-space: normal; }
 .md-typeset .ranking table:not([class]) tbody tr:nth-child(n) td.u { white-space: normal; }
 .md-typeset .ranking table:not([class]) tbody tr:nth-child(n) td.h { width: calc(30 * var(--u)); padding: 0 calc(1 * var(--u)) 0 calc(3 * var(--u)); }
 .md-typeset .ranking .head { display: block; width: calc(24 * var(--u)); height: calc(24 * var(--u)); margin: auto; background: url(assets/img/misc/heads.webp) calc(var(--x) * 100% / 7) calc(var(--y) * 100% / 5) / 800% 600%; }
 .md-typeset .ranking td a, .md-typeset .ranking td a:hover { color: #06264f; }
+/* The game's own lettering: names in two columns of 244 by 32, then the tees */
+.md-typeset .ranking .bar :is(strong, .tee) .art, .md-typeset .ranking .bar strong.art { display: block; overflow: hidden; width: calc(var(--w) * var(--u)); height: calc(30 * var(--u)); color: transparent; font-size: 1px; -webkit-text-stroke: 0; background: url(assets/img/misc/ranking-names.webp) calc(var(--x) * -244 * var(--u)) calc(var(--y) * -32 * var(--u)) / calc(488 * var(--u)) calc(220 * var(--u)) no-repeat; }
+.md-typeset .ranking .bar .tee .art { --w: 110; --x: 0; --y: 6; height: calc(26 * var(--u)); margin: auto; } .md-typeset .ranking .bar .back .art { --w: 86; --x: .512; }
+/* The board already has the course's name */
+.md-typeset h1.on-board { position: absolute; width: 1px; height: 1px; margin: 0; padding: 0; border: 0; overflow: hidden; clip-path: inset(50%); }
+/* Player pages */
+.md-typeset .ranking table:not([class]) tbody tr:nth-child(n) td.p:first-child { width: auto; min-width: 0; padding-left: calc(8 * var(--u)); text-align: left; } .md-typeset .ranking table:not([class]) tbody tr:nth-child(n) td.k { text-align: center; }
+.md-typeset .ranking table:not([class]) tbody tr:nth-child(n) td.c { --g: #b3aea9; font-size: .74rem; } .md-typeset .ranking table:not([class]) tbody tr:nth-child(n) td.p a { color: inherit; text-decoration-color: #37322d66; }
+.md-typeset .player { display: flex; align-items: center; gap: 1rem; margin: 1em 0; padding: .7rem 1rem; background: var(--panel); border: 1px solid var(--frame); border-radius: .45rem; }
+.md-typeset .player .head { flex: none; width: 4.2rem; height: 4.2rem; background: url(assets/img/misc/heads.webp) calc(var(--x) * 100% / 7) calc(var(--y) * 100% / 5) / 800% 600%; }
+.md-typeset .player p { margin: 0 0 .4rem; } .md-typeset .player dl { display: flex; flex-wrap: wrap; gap: .3rem 1.4rem; margin: 0; } .md-typeset .player dt { font-size: .62rem; } .md-typeset .player dd { margin: 0; font: 700 1rem/1.2 Label, var(--head); }
 /* The course list */
 .md-typeset .picker .top { margin: 0; padding: .35rem .6rem .1rem; font: calc(26 * var(--u)) / 1.3 Titles, var(--head); text-align: center; color: #fff; background: #5b67a4; -webkit-text-stroke: calc(4 * var(--u)) #26449c; paint-order: stroke fill; }
 .md-typeset .picker .bar { justify-content: center; padding-bottom: .3rem; } .md-typeset .picker .bar b { margin: 0; min-width: calc(270 * var(--u)); color: #ff6f6a; }
-.md-typeset .picker > div { display: grid; grid-template: repeat(6, auto) / 1fr 1fr; grid-auto-flow: column; gap: .5rem .8rem; padding: .7rem; }
-.md-typeset .picker > .more { grid-template: auto / 1fr 1fr; padding-top: 0; }
-.md-typeset .picker a { display: flex; align-items: center; justify-content: space-between; gap: .4rem; min-height: calc(28 * var(--u)); box-sizing: border-box; padding: .15rem .5rem; text-decoration: none; text-align: right; background: linear-gradient(90deg, #c4cbd7 25%, #6986bc 75%); border: 1px solid #33333b; border-radius: .4rem; box-shadow: 0 0 0 1px #4a4a55; }
-.md-typeset .picker .more a { justify-content: center; }
+.md-typeset .picker > div { display: grid; grid-template: repeat(6, auto) / repeat(2, minmax(0, calc(276 * var(--u)))); justify-content: center; grid-auto-flow: column; gap: calc(12 * var(--u)) calc(20 * var(--u)); padding: .7rem; }
+.md-typeset .picker > .more { grid-template: auto / repeat(3, minmax(0, calc(184 * var(--u)))); padding-top: 0; }
+.md-typeset .picker .more a { display: flex; align-items: center; justify-content: space-between; gap: .4rem; min-height: calc(28 * var(--u)); box-sizing: border-box; padding: .15rem .5rem; text-decoration: none; text-align: right; background: linear-gradient(90deg, #c4cbd7 25%, #6986bc 75%); border: 1px solid #33333b; border-radius: .4rem; box-shadow: 0 0 0 1px #4a4a55; }
+.md-typeset .picker a.art { display: block; overflow: hidden; aspect-ratio: 276 / 36; border-radius: .4rem; color: transparent; font-size: 1px; background: url(assets/img/misc/ranking-courses.webp) calc(var(--x) * 100%) calc(var(--y) * 20%) / 200% 600%; }
+.md-typeset .picker .more a { justify-content: center; white-space: nowrap; }
 .md-typeset .picker a b { font: calc(24.3 * var(--u)) / 1.1 Titles, var(--head); }
 .md-typeset .picker a:is(:hover, :focus-visible) { box-shadow: 0 0 0 2px #ffd23d; }
 .md-typeset .picker img { display: block; flex: none; width: 2rem; height: 1.4rem; margin: 0; }
