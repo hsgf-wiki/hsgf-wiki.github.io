@@ -2,7 +2,7 @@
   --md-primary-fg-color: #17683f; --md-primary-fg-color--light: #2b8a58; --md-primary-fg-color--dark: #0e4a2c;
   --md-primary-bg-color: #fff; --md-primary-bg-color--light: #ffffffb3;
 }
-[data-md-color-scheme="default"] { --md-typeset-a-color: #11693b; --md-accent-fg-color: #b45309; }
+[data-md-color-scheme="default"] { --md-typeset-a-color: #0d5c32; --md-accent-fg-color: #984406; }
 [data-md-color-scheme="slate"] { --md-hue: 155; --md-typeset-a-color: #7fd6a4; --md-accent-fg-color: #ffc857; }
 .md-grid { max-width: 68rem; }
 .md-typeset h1 { font-weight: 700; color: var(--md-default-fg-color); }

@@ -7,7 +7,8 @@
   --shiny: linear-gradient(#ffffff73, #ffffff26 49%, #0000 50%, #0000002e);
   --gold: linear-gradient(#fff3c4, #ffd768 49%, #ffc53a 50%, #f2ae1c);
 }
-[data-md-color-scheme="default"] { --page: #fff; --frame: #9cc4ad; --panel: linear-gradient(#fafdfb, #dfeee5); --soft: #f1f8f4; --shine: #fff; --back: #d3e7da; --stripe: #c9e0d2; --ring: #ffffff80; }
+/* Light mode is a gray like the windows of 2000, because white was too bright */
+[data-md-color-scheme="default"] { --page: #d9d9d3; --frame: #86a593; --panel: linear-gradient(#e8e9e3, #c3cfc6); --soft: #cdd3cb; --shine: #f4f4ef; --back: #b9cdbf; --stripe: #afc5b6; --ring: #ffffff59; --md-default-bg-color: #d9d9d3; --md-code-bg-color: #cbcec7; --md-default-fg-color--light: #000000b0; --md-default-fg-color--lighter: #00000073; }
 [data-md-color-scheme="slate"] { --page: #13211a; --frame: #34604a; --panel: linear-gradient(#264a38, #1a3427); --soft: #1a2c22; --shine: #3f7259; --back: #0b1510; --stripe: #0e1b14; --ring: #ffffff0f; --md-default-bg-color: #13211a; }
 body { background: var(--back) repeating-linear-gradient(135deg, var(--stripe) 0 2px, transparent 2px 6px); font-size: .5rem; }
 .md-typeset { font-size: .74rem; line-height: 1.65; }
@@ -122,12 +123,12 @@ body { background: var(--back) repeating-linear-gradient(135deg, var(--stripe) 0
 .md-typeset .course-top .md-typeset__scrollwrap, .md-typeset .course-top .md-typeset__table { margin: 0; padding: 0; }
 .md-typeset table.facts, .md-typeset table.holes, .md-typeset table.answers { width: 100%; border-collapse: collapse; border: 1px solid var(--frame); font-size: .68rem; background: var(--page); }
 .md-typeset table:is(.facts, .holes, .answers) :is(td, th) { padding: .4em .7em; text-align: left; vertical-align: top; border-top: 1px solid color-mix(in srgb, var(--frame) 45%, transparent); }
-.md-typeset table.facts th { width: 7.5rem; color: #5a3510; background: #fdf0d0; }
+.md-typeset table.facts th { width: 7.5rem; color: #5a3510; background: #e3d6b4; }
 [data-md-color-scheme="slate"] .md-typeset table.facts th { color: #ffe3ae; background: #3b2a17; }
 .md-typeset table:is(.holes, .answers) th { color: #fff; background: var(--gloss); text-shadow: 1px 1px #0007; }
 .md-typeset table:is(.holes, .answers) tr:nth-child(odd) td { background: var(--soft); }
 .md-typeset table.holes td { vertical-align: middle; }
-.md-typeset table.holes tr.sum td { font-weight: 700; color: #5a3510; background: #fdf0d0; }
+.md-typeset table.holes tr.sum td { font-weight: 700; color: #5a3510; background: #e3d6b4; }
 [data-md-color-scheme="slate"] .md-typeset table.holes tr.sum td { color: #ffe3ae; background: #3b2a17; }
 .md-typeset table.answers td:first-child { width: 32%; font-weight: 700; } .md-typeset table.answers td:last-child { width: 8.5rem; }
 .md-typeset .par { display: inline-block; min-width: 1.5em; text-align: center; font-weight: 700; color: #fff; border-radius: .2rem; }
@@ -300,5 +301,5 @@ img.button-88 { width: 88px; height: 31px; margin: 0 .2rem 0 0; padding: 0; bord
 }
 /* Phones: the longest course name still fits next to its tee, and the four buttons go two by two */
 @media (max-width: 30em) { .md-typeset .ranking:not(.picker) .bar { --u: .04rem; gap: .25rem; padding-inline: .35rem; } .md-typeset .picker > .more { grid-template: auto / repeat(2, minmax(0, 1fr)); } }
-.md-typeset .typos table:not([class]) { display: table; width: 100%; } .md-typeset .typos td:first-child { width: 60%; } .md-typeset .typos mark { padding: 0 .1em; border-bottom: 2px solid #e0332c; background: #ffe27a; color: #222; }
+.md-typeset .typos table:not([class]) { display: table; width: 100%; } .md-typeset .typos td { width: 38%; } .md-typeset .typos td:last-child { width: 24%; } .md-typeset .typos mark { padding: 0 .1em; border-bottom: 2px solid #e0332c; background: #ffe27a; color: #222; }
 @media (max-width: 40em) { .md-typeset .gallery.walls { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); } .md-typeset .gallery.walls::after { content: none; } .md-typeset .gallery.walls figure { max-width: none; } }

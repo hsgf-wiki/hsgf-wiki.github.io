@@ -13,38 +13,38 @@ COURSES = ["Mt. Sakura", "Aloha Beach Resort", "Western Valley", "Bagpipe Classi
            "Kawana Hotel", "Samurai Golf Club"]
 NUMBER = {"Wild Green": 8, "Day Dream": 7}   # the wallpapers have these two the other way round
 
-# What the game says, with the typo in [ ], and what's wrong with it
+# What the game says, with the typo in [ ], what it should say, and a note
 TYPOS = [
     ("On the Loading Screens", [
-        ("you have to beat [you] opponent", "your"),
-        ("number of points[.T]he longer the distance", "No space"),
-        ("Full Power Mode, as[  ]well.", "Two spaces"),
-        ("making[  ]the game much more speedy than before", "Two spaces"),
-        ("that allows many[   ]players to play rounds", "Three spaces"),
-        ("you will[   ]get kicked out of the game", "Three more, in the same message"),
-        ("improved tremendously in HOT SHOTS GOLF FORE[ ! .]", "One mark is plenty"),
-        ("The effects of your swings[ , ]your trajectories", "The space goes after the comma"),
-        ("various \"HSG Rules\" such as \"Sand Trap +2\" or \"[HSG Rules]\"", "HSG Rules, such as HSG Rules"),
-        ("a limit on the number of [use]", "uses"),
-        ("your [courses] experience level", "course's"),
-        ("all the thrills and [excitements]", "excitement")]),
+        ("you have to beat [you] opponent", "you have to beat your opponent", ""),
+        ("number of points[.T]he longer the distance", "number of points. The longer the distance", "No space"),
+        ("Full Power Mode, as[  ]well.", "Full Power Mode, as well.", "Two spaces"),
+        ("making[  ]the game much more speedy than before", "making the game much speedier than before", "Two spaces"),
+        ("that allows many[   ]players to play rounds", "that allows many players to play rounds", "Three spaces"),
+        ("you will[   ]get kicked out of the game", "you will get kicked out of the game", "Three more, in the same message"),
+        ("improved tremendously in HOT SHOTS GOLF FORE[ ! .]", "improved tremendously in HOT SHOTS GOLF FORE!", "One mark is plenty"),
+        ("The effects of your swings[ , ]your trajectories", "The effects of your swings, your trajectories", "The space goes after the comma"),
+        ("various \"HSG Rules\" such as \"Sand Trap +2\" or \"[HSG Rules]\"", "various \"HSG Rules\" such as \"Sand Trap +2\"", "HSG Rules, such as HSG Rules"),
+        ("a limit on the number of [use]", "a limit on the number of uses", ""),
+        ("your [courses] experience level", "your course's experience level", ""),
+        ("all the thrills and [excitements]", "all the thrills and excitement", "")]),
     ("In the Menus", [
-        ("A [diginified] golfer famous for his power shots.", "dignified. So much for that"),
-        ("The Tourney Stage was [downed].", "Your Tourney Stage went down"),
-        ("The love to (name) [becomes deep].", "Your love for (name) grows deeper. You get this from a loyalty password"),
-        ("It [became possible to confront] all characters.", "You can now play against all characters. No need for a confrontation"),
-        ("Price-reduction sale is [carried out in a store].", "The shop is having a sale. Not just any store, a store"),
-        ("Play data was [unable to save].", "Play data could not be saved. It tried its best"),
-        ("[A upload] error has occurred.", "An upload"),
-        ("Total no. of [hole-in-ones].", "holes-in-one"),
-        ("Louise loves [to Bingo] in her party outfit.", "loves to play Bingo. Not a typo if you believe in yourself")]),
+        ("A [diginified] golfer famous for his power shots.", "A dignified golfer famous for his power shots.", "So much for that"),
+        ("The Tourney Stage was [downed].", "Your Tourney Stage went down.", ""),
+        ("The love to (name) [becomes deep].", "Your love for (name) grows deeper.", "You get this from a loyalty password"),
+        ("It [became possible to confront] all characters.", "You can now play against all characters.", ""),
+        ("Price-reduction sale is [carried out in a store].", "The shop is having a sale.", "Not just any store, a store"),
+        ("Play data was [unable to save].", "Play data could not be saved.", "It tried its best"),
+        ("[A upload] error has occurred.", "An upload error has occurred.", ""),
+        ("Total no. of [hole-in-ones].", "Total no. of holes-in-one.", ""),
+        ("Louise loves [to Bingo] in her party outfit.", "Louise loves to play Bingo in her party outfit.", "Not a typo if you believe in yourself")]),
     ("Where Players Can't See", [
-        ("[defferent] hole no", "different"),
-        ("[Inpact]", "Impact, the most important word in the game"),
-        ("[banker] smooth cancel!", "Probably bunker"),
-        ("[skiped] macroblock in I [picure] is not allowed", "Two in one line, from the movie player"),
-        ("unknown picture [sutructure]", "structure"),
-        ("Invalid [modion] type", "motion")]),
+        ("[defferent] hole no", "different hole no", ""),
+        ("[Inpact]", "Impact", "The most important word in the game"),
+        ("[banker] smooth cancel!", "bunker smooth cancel!", "Probably"),
+        ("[skiped] macroblock in I [picure] is not allowed", "skipped macroblock in I picture is not allowed", "Two in one line, from the movie player"),
+        ("unknown picture [sutructure]", "unknown picture structure", ""),
+        ("Invalid [modion] type", "Invalid motion type", "")]),
 ]
 
 
@@ -52,10 +52,10 @@ def typos():
     out = []
     for title, lines in TYPOS:
         rows = []
-        for text, note in lines:
+        for text, right, note in lines:
             text = re.sub(r"\[(.*?)\]", lambda m: "<mark>" + (m[1].replace(" ", "&nbsp;") if not m[1].strip(" !.,") else m[1]) + "</mark>", html.escape(text, quote=False))
-            rows.append(f"<tr><td>{text}</td><td>{note}</td></tr>")
-        out.append(f'### {title}\n\n<div class="typos"><table><thead><tr><th>In the game</th><th>What happened</th></tr></thead><tbody>{"".join(rows)}</tbody></table></div>\n')
+            rows.append(f"<tr><td>{text}</td><td>{html.escape(right, quote=False)}</td><td>{note}</td></tr>")
+        out.append(f'### {title}\n\n<div class="typos"><table><thead><tr><th>In the game</th><th>Should be</th><th>Notes</th></tr></thead><tbody>{"".join(rows)}</tbody></table></div>\n')
     return "\n".join(out)
 
 
