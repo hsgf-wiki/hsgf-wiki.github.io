@@ -228,6 +228,8 @@ def main():
     for name in TABLES + HISTORY_TABLES:
         source = "15-history" if name in HISTORY_TABLES else "13-info"
         add_table(pages, f"tables/{slug(name)}.md", title(name), archive / source / f"{name}.csv")
+    hole_info = "tables/hole-info.md", "downloads/hole-info.csv"
+    pages.update(zip(hole_info, pictures.add_ground(*(pages[p] for p in hole_info))))
     pages["tables/index.md"] = ("# Tables\n\nClick a column heading to sort. Type in the box above a table to search it.\n\n"
                                 + "\n".join(item(n) for n in TABLES + HISTORY_TABLES if n not in merge.HOMES) + "\n")
 

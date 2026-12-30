@@ -15,7 +15,7 @@
 ## Holes and Unlocks
 
 <div class="cards picks">
-<a class="card button pick" href="hole-info/"><img src="../assets/img/courses/12.webp" alt="" loading="lazy" class="photo"><strong>Hole Info</strong><span>Par and length of every hole</span></a>
+<a class="card button pick" href="hole-info/"><img src="../assets/img/courses/12.webp" alt="" loading="lazy" class="photo"><strong>Hole Info</strong><span>Par, length, greens and hazards of every hole</span></a>
 <a class="card button pick" href="vs-xp-table/"><img src="../assets/img/golfers/us-misaki.webp" alt="" loading="lazy" class="cut"><strong>VS XP Table</strong><span>XP for each VS Mode win</span></a>
 <a class="card button pick" href="../guides/passwords/#all-102-passwords"><img src="../assets/img/misc/key.webp" alt="" loading="lazy" class="cut"><strong>Passwords</strong><span>All 102, with what they give you</span></a>
 <a class="card button pick" href="mng4-national-tournament-passwords/"><img src="../assets/img/golfers/jp-aya.webp" alt="" loading="lazy" class="cut"><strong>Minna no Golf 4 National Tournament Passwords</strong><span>Made passwords for the Japanese version</span></a>

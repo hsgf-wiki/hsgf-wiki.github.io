@@ -52,7 +52,7 @@ SECTIONS = {
             ("../game/items/#all-shop-prices", "Shop Prices", "What everything costs", "items/pinch-hit-coupon"),
             ("impact-windows/", "Impact Windows", "How many frames you get", "shots/icon-note")]),
         ("Holes and Unlocks", [
-            ("hole-info/", "Hole Info", "Par and length of every hole", "courses/12"),
+            ("hole-info/", "Hole Info", "Par, length, greens and hazards of every hole", "courses/12"),
             ("vs-xp-table/", "VS XP Table", "XP for each VS Mode win", "golfers/us-misaki"),
             ("../guides/passwords/#all-102-passwords", "Passwords", "All 102, with what they give you", "misc/key"),
             ("mng4-national-tournament-passwords/", "Minna no Golf 4 National Tournament Passwords", "Made passwords for the Japanese version", "golfers/jp-aya")]),

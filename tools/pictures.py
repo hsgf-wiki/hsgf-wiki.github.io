@@ -4,6 +4,7 @@ The pictures are small copies in docs/assets/img, made by make_pictures.sh.
 """
 import csv
 import html
+import io
 import json
 import re
 from collections import defaultdict
@@ -143,6 +144,35 @@ def ground(number, hole):
                 words = "<br>".join(f"{kind.capitalize()} {share}%" for kind, share in shares if share and kind != "green")
                 return f'<br>Green {r["green length (ft)"]} × {r["green width (ft)"]} ft</p><div class="ground" aria-hidden="true">{bar}</div><p class="shares">{words}'
     return ""
+
+
+def add_ground(page, table):
+    """The Hole Info page and its CSV, with the ground of every hole. The minigolf holes weren't measured, so they stay blank."""
+    with (Path(__file__).resolve().parent.parent / "data/hole-ground.csv").open(encoding="utf-8") as file:
+        found = {(r["course"], r["hole"]): [r["green length (ft)"], r["green width (ft)"], *(r[k] + "%" for k in ("fairway", "rough", "sand", "water", "green")),
+                                            f"{100 - sum(int(r[k]) for k in ('fairway', 'rough', 'sand', 'water', 'green'))}%"] for r in csv.DictReader(file)}
+    heads = ["green length (ft)", "green width (ft)", "fairway", "rough", "sand", "water", "green", "other"]
+    more = lambda course, hole: found.get((course, hole), [""] * len(heads))
+    if heads[0] in page:
+        raise SystemExit("Hole Info already has the ground")
+    lines = []
+    for line in page.splitlines():
+        cells = [c.strip() for c in line.strip("|").split("|")]
+        if line.startswith("| course |"):
+            line = "| course | hole | par | handicap | regular tee (yards) | back tee (yards) | " + " | ".join(heads) + " |"
+        elif line.startswith("| ---"):
+            line = line[6:] + " --- |" * len(heads)
+        elif line.startswith("| "):
+            line = "| " + " | ".join(cells[1:] + more(cells[0], cells[2])) + " |"   # without the course's number
+        lines.append(line)
+        if line.startswith("[Download"):
+            lines += ["", "Click a heading to sort by it. Lengths are in a straight line from tee to pin, and handicap 1 is the hardest hole on its course. "
+                      "The percentages are the ground within 20 yards of the fairway and the green, and of the straight line to the pin on par 3s. "
+                      "**Other** is mostly paths, tees and rock. We didn't measure the minigolf holes. Every hole's map is on its [course's page](../game/courses/index.md)."]
+    rows = list(csv.reader(table.lstrip("\ufeff").splitlines()))
+    out = io.StringIO()
+    csv.writer(out, lineterminator="\n").writerows([rows[0] + [h + " (%)" if "(" not in h else h for h in heads]] + [r + [c.rstrip("%") for c in more(r[0], r[2])] for r in rows[1:]])
+    return "\n".join(lines) + "\n", out.getvalue()
 
 
 GROUND_NOTE = (" The bar and the percentages are the ground within 20 yards of the fairway and the green, and of the straight line to the pin on par 3s. "
