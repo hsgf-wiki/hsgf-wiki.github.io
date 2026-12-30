@@ -1,12 +1,13 @@
 # Wiki Credits
 
-**NawidNation** made this wiki, the fan archive and its extraction tools.
+**NawidNation** made this wiki and the fan archive.
 
 **GreatSymphonia** helped with the decompilation that much of this wiki is based
 on. He set up its repository, got NawidNation started with Ghidra and the other
 tools, and added Linux support.
 
-They're co-owners of the HSGF decompilation project.
+They made the archive's extraction tools together, and they're co-owners of the
+HSGF decompilation project.
 
 Guides name other contributors where their work is used. For the people who
 made the game, see the [game credits](history/credits.md).
