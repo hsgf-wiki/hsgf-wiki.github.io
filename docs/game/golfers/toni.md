@@ -14,7 +14,7 @@ All rounds on the [Leaderboards](../../leaderboards/index.md) that we know were 
 
 <div class="ranking golfer"><p class="bar"><strong>Toni</strong></p>
 <table><thead><tr><th class="s"><i>Score</i></th><th class="t x"><i>Points</i></th><th class="p"><i>Player</i></th><th><i>Course</i></th><th><i>Tee</i></th><th class="x"><i>Date</i></th><th class="x"><i>Proof</i></th></tr></thead><tbody>
-<tr><td class="n s"><a href="https://www.youtube.com/watch?v=m9oM6T3nJvs" title="Video">-4</a></td><td class="n t x">2750</td><td class="p">T-_-B Gaming</td><td class="c"><a href="../../../leaderboards/mt-sakura/">Mt. Sakura<span class="x"> C.C.</span></a></td><td class="z">Regular</td><td class="d x">2024-08-11</td><td class="x"><a href="https://www.youtube.com/watch?v=m9oM6T3nJvs">Video</a></td></tr>
+<tr><td class="n s"><a href="https://www.youtube.com/watch?v=m9oM6T3nJvs" title="Video">-4</a></td><td class="n t x">2750</td><td class="p">T-_-B Gaming</td><td class="c"><a href="../../../leaderboards/mt-sakura/"><span class="x">Mt. </span>Sakura<span class="x"> C.C.</span></a></td><td class="z">Regular</td><td class="d x">2024-08-11</td><td class="x"><a href="https://www.youtube.com/watch?v=m9oM6T3nJvs">Video</a></td></tr>
 </tbody></table></div>
 
 ## Exact Numbers

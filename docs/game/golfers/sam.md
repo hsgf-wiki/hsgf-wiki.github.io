@@ -14,7 +14,7 @@ All rounds on the [Leaderboards](../../leaderboards/index.md) that we know were 
 
 <div class="ranking golfer"><p class="bar"><strong>Sam</strong></p>
 <table><thead><tr><th class="s"><i>Score</i></th><th class="t x"><i>Points</i></th><th class="p"><i>Player</i></th><th><i>Course</i></th><th><i>Tee</i></th><th class="x"><i>Date</i></th><th class="x"><i>Proof</i></th></tr></thead><tbody>
-<tr><td class="n s"><a href="https://www.youtube.com/watch?v=URBiyV2L93E" title="Video">-5</a></td><td class="n t x">2870</td><td class="p"><a href="../../../leaderboards/players/cgd-country-gamer-dude/">CGD: Country Gamer Dude</a></td><td class="c"><a href="../../../leaderboards/aloha-beach-resort/">Aloha Beach<span class="x"> Resort</span></a></td><td class="z">Regular</td><td class="d x">2025-07-23</td><td class="x"><a href="https://www.youtube.com/watch?v=URBiyV2L93E">Video</a></td></tr>
+<tr><td class="n s"><a href="https://www.youtube.com/watch?v=URBiyV2L93E" title="Video">-5</a></td><td class="n t x">2870</td><td class="p"><a href="../../../leaderboards/players/cgd-country-gamer-dude/">CGD: Country Gamer Dude</a></td><td class="c"><a href="../../../leaderboards/aloha-beach-resort/">Aloha<span class="x"> Beach</span><span class="x"> Resort</span></a></td><td class="z">Regular</td><td class="d x">2025-07-23</td><td class="x"><a href="https://www.youtube.com/watch?v=URBiyV2L93E">Video</a></td></tr>
 </tbody></table></div>
 
 ## Exact Numbers

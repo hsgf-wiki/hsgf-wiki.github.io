@@ -179,7 +179,8 @@ document$.subscribe(() => document.querySelectorAll(".ranking:not(.picker) .md-t
   watch.observe(table);
 }));
 
-// The Leaderboards: a name that's too long for one line gets smaller until it fits.
+// The Leaderboards: a name that's too long for one line gets smaller until it fits. On phones, one that would get
+// too small goes on two lines instead, at its reading or a space.
 document$.subscribe(() => document.querySelectorAll(".ranking:not(.picker) table").forEach((table) => {
   if (table.dataset.names) return;
   table.dataset.names = "1";
@@ -187,24 +188,44 @@ document$.subscribe(() => document.querySelectorAll(".ranking:not(.picker) table
     const span = document.createElement("span");
     span.append(...cell.childNodes);
     cell.append(span);
+    const text = document.createTreeWalker(span, NodeFilter.SHOW_TEXT);
+    while (text.nextNode()) {
+      const node = text.currentNode, name = node.data, spaces = [...name].flatMap((letter, i) => (letter === " " && i && i < name.length - 1 ? [i] : []));
+      const reading = name.trimEnd().endsWith(")") ? name.lastIndexOf(" (") : -1;
+      // Without a reading, it's the space closest to the middle.
+      const at = reading > 0 ? reading : spaces.sort((a, b) => Math.abs(a - name.length / 2) - Math.abs(b - name.length / 2))[0];
+      if (!at) continue;
+      const parts = [name.slice(0, at), name.slice(at + 1)].map((part) => Object.assign(document.createElement("span"), { className: "line", textContent: part }));
+      node.replaceWith(parts[0], " ", parts[1]);
+      break;
+    }
     return [cell, span];
   });
+  const phone = matchMedia("(max-width: 44.9em)");
   let last = 0;
   const fit = (again) => {
     const width = names[0]?.[0].clientWidth;
     if (!width || (!again && width === last)) return;
     last = width;
-    names.forEach(([, span]) => { span.style.fontSize = ""; });
+    names.forEach(([, span]) => { span.style.fontSize = ""; span.classList.remove("two"); });
     const style = getComputedStyle(names[0][0]);
     const room = width - parseFloat(style.paddingLeft) - parseFloat(style.paddingRight), sizes = names.map(() => parseFloat(style.fontSize));
-    // Letters don't shrink evenly, so some need a second or third go.
-    for (let go = 0; go < 3; go++) {
+    if (phone.matches) {
+      const long = names.map(([, span]) => span.querySelector(".line") && span.offsetWidth * 0.82 > room);
+      names.forEach(([, span], i) => { if (long[i]) { span.classList.add("two"); span.style.fontSize = `${sizes[i] *= 0.86}px`; } });
+    }
+    // Letters don't shrink evenly, so some need a few goes.
+    for (let go = 0; go < 8; go++) {
       const wide = names.map(([, span]) => span.offsetWidth);
+      if (!wide.some((w) => w > room)) break;
       names.forEach(([, span], i) => { if (wide[i] > room) span.style.fontSize = `${sizes[i] = Math.floor((sizes[i] * (room - 1) * 20) / wide[i]) / 20}px`; });
     }
   };
   new ResizeObserver(() => fit()).observe(table);
   document.fonts.ready.then(() => fit(true));
+  // The Japanese letters load when they're first shown, and that can be later, like on another tab.
+  const again = () => (table.isConnected ? fit(true) : document.fonts.removeEventListener("loadingdone", again));
+  document.fonts.addEventListener("loadingdone", again);
 }));
 
 // The Players page: a search box that takes Japanese names or their readings.

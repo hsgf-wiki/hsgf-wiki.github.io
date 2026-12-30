@@ -50,6 +50,11 @@ def numbers(name, japan, raw):
 ADVANCED = '<span class="x">, Advanced</span><span class="y"> Adv.</span>'   # in full, and for phones
 
 
+def shorter(name):
+    """A course's name, cut to one word on phones when it's a long one, to leave room for the player's name."""
+    return re.sub(r"^(Mt\. )(Sakura)|^(Western|United|Northern|Kawana|Aloha)( \w+)", lambda m: f'<span class="x">{m[1]}</span>{m[2]}' if m[2] else f'{m[3]}<span class="x">{m[4]}</span>', boards.short(name))
+
+
 def rounds(name, scores):
     """The best 18-hole rounds we know were played with this golfer."""
     mine = sorted((b for b in scores if b[4]["character"] == name and b[4]["sure"] and b[0] in list(boards.COURSES)[:12]), key=lambda b: (b[4]["score"], -int(b[4]["points"] or 0)))
@@ -58,7 +63,7 @@ def rounds(name, scores):
     lines = []
     for course, tee, mode, place, row, _ in mine[:ROUNDS]:
         lines.append(f'<tr><td class="n s">{boards.linked(row, boards.minus(row["score"]), "../../../")}</td><td class="n t x">{row["points"]}</td><td class="p">{boards.named(row["player"], HAS_PAGE, "../../../leaderboards/")}</td>'
-                     f'<td class="c"><a href="../../../leaderboards/{boards.COURSES[course][2]}/">{boards.short(boards.COURSES[course][3])}</a></td><td class="z">{boards.TEE_NAMES[tee].replace(" Tee", "")}{ADVANCED if mode else ""}</td>'
+                     f'<td class="c"><a href="../../../leaderboards/{boards.COURSES[course][2]}/">{shorter(boards.COURSES[course][3])}</a></td><td class="z">{boards.TEE_NAMES[tee].replace(" Tee", "")}{ADVANCED if mode else ""}</td>'
                      f'<td class="d x">{row["date"]}</td><td class="x">{boards.proof_of(row, "../../../")}</td></tr>')
     count = f"The best {ROUNDS} of {len(mine)}" if len(mine) > ROUNDS else "All"
     return (f"## Best Rounds\n\n{count} rounds on the [Leaderboards](../../leaderboards/index.md) that we know were played with {name}.\n\n"

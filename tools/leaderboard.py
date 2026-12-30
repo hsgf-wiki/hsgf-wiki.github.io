@@ -164,8 +164,8 @@ NAME_WIDTHS = 185, 233, 233, 187, 216, 215, 188, 185, 203, 201, 181, 224
 
 
 def picker():
-    """The course list from the game's online rankings (ranking-courses.webp has the game's own boxes)."""
-    menu = "".join(f'<a class="art" style="--x:{i // 6};--y:{i % 6}" href="{COURSES[c][2]}/">{COURSES[c][3]}</a>' for i, c in enumerate(list(COURSES)[:12]))
+    """The course list from the game's online rankings (ranking-courses.webp has the game's own boxes, and phones get bigger ones)."""
+    menu = "".join(f'<a class="art" style="--x:{i // 6};--y:{i % 6}" href="{COURSES[c][2]}/">{emblem(c, "../")}<b>{short(COURSES[c][3])}</b></a>' for i, c in enumerate(list(COURSES)[:12]))
     more = "".join(f'<a href="{link}/"><b>{name}</b></a>' for link, name in (("samurai-golf-club", "Samurai G.C."), ("mini-golf", "Mini Golf"), ("big-cup", "Big Cup"), ("players", "Players")))
     return ('<div class="ranking picker"><p class="top">HSGF! Rankings Top 100</p><p class="bar"><b>Current Rankings</b></p>'
             f"<div>{menu}</div><div class=\"more\">{more}</div></div>")
