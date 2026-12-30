@@ -233,4 +233,4 @@ The best score is the lowest one on Sony's saved [ranking page](https://web.arch
 
 "Not known" means the details page wasn't saved and Sony's news didn't say. Some of the rules for later tournaments come from [40UP](http://www7b.biglobe.ne.jp/~min40up/king.html).
 
-The best scores, next to the ones from speedrun.com, are on the [Leaderboards](leaderboards.md). See also [how the codes work](../guides/discoveries/japanese-national-tournament.md).
+The best scores, next to the ones from speedrun.com, are on the [Leaderboards](../leaderboards/index.md). See also [how the codes work](../guides/discoveries/japanese-national-tournament.md).

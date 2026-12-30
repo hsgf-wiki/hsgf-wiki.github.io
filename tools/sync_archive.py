@@ -50,11 +50,10 @@ ABOUT = {
 GUIDES = """shot system|discoveries|wind guide|unlock conditions|hsg rank|passwords
 tournament prizes|caddie dialogue trees|save file format|unused content
 version differences|beta differences|early builds""".replace("\n", "|").split("|")
-# Hand-written pages (guides/getting-started.md, history/making-of.md, history/what-players-said.md, history/leaderboards.md from tools/leaderboard.py, history/national-tournaments.md, and game/items.md from tools/items.py) aren't in the archive.
+# Hand-written pages (guides/getting-started.md, history/making-of.md, history/what-players-said.md, leaderboards/ from tools/leaderboard.py, history/national-tournaments.md, and game/items.md from tools/items.py) aren't in the archive.
 FIRST = {"guides": "- [Getting Started](getting-started.md): The controls, your first swing and every game mode\n",
          "history": "- [Making Of](making-of.md): How the voices and the American version were made\n"
                     "- [What Players Said](what-players-said.md): Forum posts about the beta, online play and Japan's tournaments\n"
-                    "- [Leaderboards](leaderboards.md): The top players on every course\n"
                     "- [National Tournaments](national-tournaments.md): All 135 official and unofficial ones, with their rules\n"}
 TABLES = """golfer names|caddie names|golfer stats|golfer stats (raw)|club and ball stats
 impact windows|hole info|shop prices|vs xp table|passwords

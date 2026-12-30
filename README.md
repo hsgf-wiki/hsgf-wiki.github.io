@@ -32,8 +32,8 @@ The small pictures in `docs/assets/img` come from the archive. To remake them:
 `docs/assets/icon.png` is the Mel icon from the Windows version.
 
 `tools/pictures.py` says which page each one goes on.
-`tools/leaderboard.py --fetch` rebuilds the Leaderboards page with the newest speedrun.com scores.
-Scores from anywhere else go in `data/leaderboard.csv`, one per line.
+`tools/leaderboard.py --fetch` rebuilds the Leaderboards pages with the newest speedrun.com scores.
+Scores from anywhere else go in `data/leaderboard.csv`, one per line. Points and characters for speedrun.com runs go in `data/run-details.csv`.
 Hiro's totals and Advanced Mode scores are in `data/hiro-totals.csv` and `data/advanced-mode.csv`.
 Speedrun.com has no points, so the ones shown in videos go in `data/video-points.csv`.
 `tools/discoveries.py` splits discoveries.txt into pages and holds the quick answers.

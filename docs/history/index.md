@@ -8,7 +8,7 @@
 <a class="card button pick" href="making-of/"><img src="../assets/img/golfers/us-t-bone.webp" alt="" loading="lazy" class="cut"><strong>Making Of</strong><span>How the voices and the American version were made</span></a>
 <a class="card button pick" href="what-players-said/"><img src="../assets/img/shots/online-meter.webp" alt="" loading="lazy" class="photo"><strong>What Players Said</strong><span>Forum posts about the beta, online play and Japan&#x27;s tournaments</span></a>
 <a class="card button pick" href="records/"><img src="../assets/img/shots/hole-in-one.webp" alt="" loading="lazy" class="photo"><strong>Records</strong><span>The best scores and rarest shots</span></a>
-<a class="card button pick" href="leaderboards/"><img src="../assets/img/golfers/us-hubert.webp" alt="" loading="lazy" class="cut"><strong>Leaderboards</strong><span>The top players on every course</span></a>
+<a class="card button pick" href="../leaderboards/"><img src="../assets/img/golfers/us-hubert.webp" alt="" loading="lazy" class="cut"><strong>Leaderboards</strong><span>The top players on every course</span></a>
 <a class="card button pick" href="national-tournaments/"><img src="../assets/img/golfers/jp-aya.webp" alt="" loading="lazy" class="cut"><strong>National Tournaments</strong><span>All 135 official and unofficial ones, with their rules</span></a>
 <a class="card button pick" href="critic-reviews/"><img src="../assets/img/golfers/us-emma.webp" alt="" loading="lazy" class="cut"><strong>Critic Reviews</strong><span>Scores and summaries of 59 reviews</span></a>
 <a class="card button pick" href="videos/"><img src="../assets/img/items/extra-video.webp" alt="" loading="lazy" class="cut"><strong>Videos</strong><span>Commercials, trailers and promo videos</span></a>

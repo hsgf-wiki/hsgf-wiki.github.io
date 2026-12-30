@@ -94,6 +94,22 @@ nav:
       - Hole Info: tables/hole-info.md
       - VS XP Table: tables/vs-xp-table.md
       - Minna no Golf 4 National Tournament Passwords: tables/mng4-national-tournament-passwords.md
+  - Leaderboards:
+      - leaderboards/index.md
+      - Mt. Sakura C.C.: leaderboards/mt-sakura.md
+      - Aloha Beach Resort: leaderboards/aloha-beach-resort.md
+      - Western Valley C.C.: leaderboards/western-valley.md
+      - Bagpipe Classic: leaderboards/bagpipe-classic.md
+      - United Forest G.C.: leaderboards/united-forest.md
+      - Northern Fox C.C.: leaderboards/northern-fox.md
+      - Day Dream G.C.: leaderboards/day-dream.md
+      - Wild Green C.C.: leaderboards/wild-green.md
+      - Silk Road Classic: leaderboards/silk-road-classic.md
+      - Blue Lagoon C.C.: leaderboards/blue-lagoon.md
+      - Fujizakura C.C.: leaderboards/fujizakura.md
+      - Kawana Hotel G.C.: leaderboards/kawana-hotel.md
+      - Samurai G.C.: leaderboards/samurai-golf-club.md
+      - Mini Golf: leaderboards/mini-golf.md
   - Codes: codes.md
   - Mods:
       - mods/index.md
@@ -105,7 +121,6 @@ nav:
       - Making Of: history/making-of.md
       - What Players Said: history/what-players-said.md
       - Records: history/records.md
-      - Leaderboards: history/leaderboards.md
       - National Tournaments: history/national-tournaments.md
       - Critic Reviews: history/critic-reviews.md
       - Videos: history/videos.md

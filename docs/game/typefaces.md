@@ -16,7 +16,7 @@ The small pixel font built into the game. An exact copy.
 
 ### Label Text
 
-The bold label font, with smoothed outlines. The [Leaderboards](../history/leaderboards.md) use it. It has no # &lt; = &gt;.
+The bold label font, with smoothed outlines. The [Leaderboards](../leaderboards/index.md) use it for titles. It has no # &lt; = &gt;.
 
 <div class="face"><img src="../../assets/img/typefaces/label-text-game.webp" width="289" height="63" alt="In the game: bold label letters"><img src="../../assets/img/typefaces/label-text.webp" width="545" height="161" alt="The Label Text typeface: a sample line, the alphabet and the numbers"></div>
 
