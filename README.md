@@ -33,7 +33,7 @@ The small pictures in `docs/assets/img` come from the archive. To remake them:
 
 `tools/pictures.py` says which page each one goes on.
 `tools/leaderboard.py --fetch` rebuilds the Leaderboards pages with the newest speedrun.com scores.
-Scores from anywhere else go in `data/leaderboard.csv`, one per line. Points and characters for speedrun.com runs go in `data/run-details.csv`.
+Sony's top 100 lists of the official national tournaments are in `data/sony-rankings.csv`. Scores from anywhere else go in `data/leaderboard.csv`, one per line. Japanese names need a reading in `data/name-readings.csv`. Points and characters for speedrun.com runs go in `data/run-details.csv`.
 Big Cup scores go in `data/big-cup.csv`, and Hiro's totals are in `data/hiro-totals.csv`.
 Speedrun.com has no points, so the ones shown in videos go in `data/run-details.csv` too.
 `tools/corrections.py` fixes mistakes in the archive's text and shortens what another page tells in full. The sync runs it last. Put a correction to a copied page there, then run it.

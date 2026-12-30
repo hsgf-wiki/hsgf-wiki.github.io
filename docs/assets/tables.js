@@ -117,6 +117,21 @@ document$.subscribe(() => document.querySelectorAll(".md-typeset__scrollwrap").f
   fit();
 }));
 
+// The Leaderboards: a long board only draws its first 100 rows. More appear near the end of the list, and all of them for the browser's own search.
+const showRows = (table, all) => {
+  const parts = [...table.querySelectorAll("tbody[hidden]")];
+  (all ? parts : parts.slice(0, 1)).forEach((part) => { part.hidden = false; });
+};
+document$.subscribe(() => document.querySelectorAll(".ranking .md-typeset__scrollwrap").forEach((wrap) => {
+  if (wrap.dataset.parts || !wrap.querySelector("tbody[hidden]")) return;
+  wrap.dataset.parts = "1";
+  const table = wrap.querySelector("table");
+  wrap.addEventListener("scroll", () => { if (wrap.scrollHeight - wrap.scrollTop - wrap.clientHeight < 1500) showRows(table); }, {passive: true});
+}));
+addEventListener("keydown", (event) => {
+  if ((event.ctrlKey || event.metaKey) && event.key.toLowerCase() === "f") document.querySelectorAll(".ranking table").forEach((table) => showRows(table, true));
+});
+
 // The Leaderboards: the scroll bar of the game's ranking screen. The game shows the handle only if there's more to see, and always has at least 7 rows.
 document$.subscribe(() => document.querySelectorAll(".ranking:not(.picker) .md-typeset__scrollwrap").forEach((wrap) => {
   if (wrap.dataset.rail) return;
@@ -162,6 +177,7 @@ document$.subscribe(() => document.querySelectorAll(".ranking:not(.picker) .md-t
   rail.addEventListener("pointerdown", (event) => {
     if (handle.hidden) return;
     event.preventDefault();
+    showRows(table, true);
     const box = handle.getBoundingClientRect();
     const grip = event.target === handle ? event.clientY - box.top : box.height / 2;
     const move = (e) => {
@@ -184,7 +200,7 @@ document$.subscribe(() => document.querySelectorAll(".ranking:not(.picker) .md-t
 document$.subscribe(() => document.querySelectorAll(".ranking:not(.picker) table").forEach((table) => {
   if (table.dataset.names) return;
   table.dataset.names = "1";
-  const names = [...table.querySelectorAll("tbody td.p")].filter((cell) => cell.textContent.trim()).map((cell) => {
+  const prepare = (part) => [...part.querySelectorAll("td.p")].filter((cell) => cell.textContent.trim()).map((cell) => {
     const span = document.createElement("span");
     span.append(...cell.childNodes);
     cell.append(span);
@@ -201,11 +217,19 @@ document$.subscribe(() => document.querySelectorAll(".ranking:not(.picker) table
     }
     return [cell, span];
   });
+  // Only the rows that are shown, and only once each
+  const done = new Set();
+  let names = [];
   const phone = matchMedia("(max-width: 44.9em)");
   let last = 0;
+  const all = [];
   const fit = (again) => {
-    const width = names[0]?.[0].clientWidth;
-    if (!width || (!again && width === last)) return;
+    if (!table.clientWidth) return;
+    const added = [...table.tBodies].filter((part) => !part.hidden && !done.has(part)).flatMap((part) => { done.add(part); return prepare(part); });
+    all.push(...added);
+    const width = all[0]?.[0].clientWidth;
+    if (!width || (!again && width === last && !added.length)) return;
+    names = again || width !== last ? all : added;
     last = width;
     names.forEach(([, span]) => { span.style.fontSize = ""; span.classList.remove("two"); });
     const style = getComputedStyle(names[0][0]);
@@ -233,7 +257,7 @@ document$.subscribe(() => document.querySelectorAll(".ranking[data-search]").for
   if (board.dataset.ready) return;
   board.dataset.ready = "1";
   const plain = (s) => s.normalize("NFKC").toLowerCase();
-  const rows = [...board.querySelectorAll("tbody tr")].map((row) => [row, plain(row.cells[0].textContent)]);
+  const rows = [...board.querySelectorAll("tbody tr")].map((row) => [row, plain(row.querySelector(".p").textContent)]);
   const bar = document.createElement("div"), box = document.createElement("input"), count = document.createElement("span");
   bar.className = "table-search players";
   box.type = "search";
@@ -242,6 +266,9 @@ document$.subscribe(() => document.querySelectorAll(".ranking[data-search]").for
   count.setAttribute("role", "status");
   const show = () => {
     const words = plain(box.value).split(/\s+/).filter(Boolean);
+    const parts = [...board.querySelectorAll("tbody")];
+    if (words.length) parts.forEach((part) => { part.hidden = false; });
+    else parts.forEach((part, i) => { part.hidden = i > 0; });
     let shown = 0;
     rows.forEach(([row, name]) => { shown += !(row.hidden = !words.every((word) => name.includes(word))); });
     count.textContent = `${shown} of ${rows.length} players`;

@@ -1,0 +1,16 @@
+# 優香＠翔斗 (Yuuka Shouto)
+
+<div class="player"><a class="head" href="../../../game/golfers/hitomi/" title="Hitomi" aria-label="Hitomi" style="--x:5;--y:1"></a><div><dl><div><dt>Overall</dt><dd>563 of 2,319</dd></div><div><dt>Boards</dt><dd>3</dd></div><div><dt>Best place</dt><dd>75</dd></div><div><dt>First places</dt><dd>0</dd></div><div><dt>Top 10s</dt><dd>0</dd></div></dl></div></div>
+
+<div class="ranking" data-search-exclude><p class="bar"><strong>Normal Mode</strong></p>
+<table><thead><tr><th></th><th class="p"><i>Course</i></th><th><i>Tee</i></th><th class="s"><i class="art">Score</i></th><th class="t"><i class="art">Points</i></th><th class="x"></th><th class="u x"><i class="art">Status</i></th><th class="x"><i>Date</i></th><th class="x"><i>Proof</i></th></tr></thead><tbody>
+<tr><td class="n">224</td><td class="c"><a href="../../mt-sakura/">Mt. Sakura<span class="x"> C.C.</span></a></td><td>Regular</td><td class="n s"><a href="https://web.archive.org/web/20070625085029/http://www.mingol.net/mg4/rank/index.php?S=&amp;event_id=24" title="Sony's ranking">-21</a></td><td class="n t z">5002</td><td class="h x"><a class="head" href="../../../game/golfers/hitomi/" title="Hitomi" aria-label="Hitomi" style="--x:5;--y:1"></a></td><td class="u x"><abbr title="17th national tournament">NT17</abbr></td><td class="d x">2004-07</td><td class="x"><a href="https://web.archive.org/web/20070625085029/http://www.mingol.net/mg4/rank/index.php?S=&amp;event_id=24">Sony's ranking</a></td></tr>
+<tr><td class="n">214</td><td class="c"><a href="../../day-dream/">Day Dream<span class="x"> G.C.</span></a></td><td>Back</td><td class="n s"><a href="https://web.archive.org/web/20060130130245/http://www.mingol.net/mg4/rank/index.php?S=&amp;event_id=19" title="Sony's ranking">-17</a></td><td class="n t z">4280</td><td class="h x"></td><td class="u x"><abbr title="15th national tournament">NT15</abbr></td><td class="d x">2004-06</td><td class="x"><a href="https://web.archive.org/web/20060130130245/http://www.mingol.net/mg4/rank/index.php?S=&amp;event_id=19">Sony's ranking</a></td></tr>
+</tbody></table></div>
+
+<div class="ranking" data-search-exclude><p class="bar"><strong>Advanced Mode</strong></p>
+<table><thead><tr><th></th><th class="p"><i>Course</i></th><th><i>Tee</i></th><th class="s"><i class="art">Score</i></th><th class="t"><i class="art">Points</i></th><th class="x"></th><th class="u x"><i class="art">Status</i></th><th class="x"><i>Date</i></th><th class="x"><i>Proof</i></th></tr></thead><tbody>
+<tr><td class="n">75</td><td class="c"><a href="../../blue-lagoon/">Blue Lagoon<span class="x"> C.C.</span></a></td><td>Back</td><td class="n s"><a href="https://web.archive.org/web/20070621171324/http://www.mingol.net/mg4/rank/index.php?S=&amp;event_id=43" title="Sony's ranking">-16</a></td><td class="n t z">4350</td><td class="h x"><a class="head" href="../../../game/golfers/aya/" title="Aya" aria-label="Aya" style="--x:0;--y:0"></a></td><td class="u x"><abbr title="31st national tournament">NT31</abbr></td><td class="d x">2005-01</td><td class="x"><a href="https://web.archive.org/web/20070621171324/http://www.mingol.net/mg4/rank/index.php?S=&amp;event_id=43">Sony's ranking</a></td></tr>
+</tbody></table></div>
+
+[All players](index.md). [How to read the boards](../index.md#how-to-read-them).

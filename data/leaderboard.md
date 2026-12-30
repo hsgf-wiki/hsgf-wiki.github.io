@@ -21,10 +21,11 @@ The best scores on every course, from both tees. They come from speedrun.com, So
 - Japanese names have a reading in brackets. We wrote most of them ourselves, so [tell us](../contact.md) if yours is wrong.
 - Each course's page also has a **Record History** that shows who held the record and when.
 - The boards are drawn like the game's own online rankings, which closed with its servers. Scroll inside a board, or drag the green handle, to see every player.
-- The places are for the scores we have. Sony's lists have many more players, so follow the link under **Proof** for the full one.
+- The places are for the scores we have. Every score from Sony's saved top 100 lists of official national tournaments is here, except the 60th and the 63rd, because we don't know which tee they used. Lower scores weren't saved.
 - **Advanced Mode** has its own tab, because it hides most of the numbers on the screen.
 - The picture is the character from that round. If we don't know it, it's the one the player usually picks, or the one on their entry on Hiro's page.
-- A player's name is a link if they're on three or more boards. That opens their own page. Everyone is on the [Players](players/index.md) list.
+- Every player has a page. Tap a name to open it, or search for one on the [Players](players/index.md) list. **Overall** is their place on that list, which is sorted by first places, then top 10s.
+- Sony's rankings only had names. If two people used the same name, their scores are on one page.
 - Hot Shots Golf Fore! and *Minna no Golf 4* share the boards, because the courses are the same. Three have other names in Japan: Mt. Sakura is <span lang="ja">さくら山温泉Ｃ．Ｃ．</span>, Day Dream is <span lang="ja">ワンダーランドＣ．Ｃ．</span> and Samurai is <span lang="ja">松風ゴルフクラブ</span>.
 
 | Proof | What it is |
@@ -33,7 +34,7 @@ The best scores on every course, from both tees. They come from speedrun.com, So
 | Scorecard | A picture of the scorecard, posted by the player on X or in the speedrunning Discord. We keep a copy of the ones from Discord, because only members can open them there. |
 | Record screen | The game's own best score for a player, from its list of records or the screen before each hole, in a picture or a video |
 | Sony's ranking | A page from Sony's site, saved by the Internet Archive. Players sent in a code from the game, not a picture. |
-| 40UP | Text on a [Japanese players' site](../history/national-tournaments.md#how-to-read-40up). Sony's page for that tournament wasn't saved. |
+| 40UP | A list on a [Japanese players' site](../history/national-tournaments.md#how-to-read-40up) of how its members did in a national tournament. Where Sony's page was saved too, the two match. |
 | Hiro's leaderboard | A number on [Hiro's page](https://hiro-games.digick.jp/mingol/mg4_Record.htm), where players send in their record screens. It has all 24 boards, and it doesn't say when a score was made. Our dates are from the first of five versions of the page, from March 2025 to June 2026, that has the score. |
 
 ### Which Rounds Count

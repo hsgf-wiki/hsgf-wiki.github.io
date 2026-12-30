@@ -87,7 +87,7 @@ def main():
     prices = {r[2]: r[3] for r in rows("shop-prices")[1:]}
     found = boards.places(boards.load())
     global HAS_PAGE
-    HAS_PAGE = {player for player, b in found.items() if len(b) >= boards.PAGE}
+    HAS_PAGE = set(found)
     scores = [b for player in found.values() for b in player]
 
     cards = {}
