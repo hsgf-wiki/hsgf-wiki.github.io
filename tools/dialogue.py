@@ -77,7 +77,9 @@ def tree(banks):
     paths, spelling = {}, {}
     for bank in BANKS:
         for lines in banks[bank]:
-            path = [lines[str(SWING)], lines[str(AIR)], None if bank == "fs" else lines[str(GREEN)]]
+            path = [lines[str(SWING)], lines[str(AIR)], lines[str(GREEN)]]
+            if bank == "fs":  # the other two need the ball to stop near the pin
+                path[1:] = None, None
             for line in path:
                 if line:
                     spelling.setdefault(key(line), line)
@@ -123,8 +125,22 @@ def others(banks):
 
 def mixed_up(banks):
     """Lines that can be the swing line or the air line, so when you hear them matters."""
-    first, second = ({key(s[str(v)]): s[str(v)] for b in banks.values() for s in b} for v in (SWING, AIR))
+    first, second = ({key(s[str(v)]): s[str(v)] for b, sets in banks.items() for s in sets if v == SWING or b != "fs"} for v in (SWING, AIR))
     return [first[k] for k in first if k in second]
+
+
+# Evking22's video of each caddie's lines. tools/videos.py turns the links into players.
+VIDEOS = {
+    "Amy": "yGBjt_foYbA",
+    "Bertha": "I_YZ9v_DyIk",
+    "Kayla": "SoQ20VQLYQ8",
+    "Greg": "CRbPegTjWNE",
+    "Simon": "GTgdCN7mrgY",
+    "Sophie": "SrzuuwhtaEM",
+    "Kaz": "hVcrJc28tZg",
+    "Clank": "XnE7Eebh5LY",
+    "Daxter": "aG2pwCMezkc",
+}
 
 
 def page():
@@ -139,6 +155,8 @@ def page():
         if both:
             out.append(f"<p>{name} can say {' and '.join(map(quote, both))} right after the swing or in the air, so go by when you hear it.</p>\n")
         out.append(f"<details><summary>{name}'s other lines</summary>{others(banks)}</details>\n")
+        link = f"https://www.youtube.com/watch?v={VIDEOS[name]}"
+        out.append(f'<p><a href="{link}">{link}</a></p>\n')
     out.append("## Mochi\n\n<img class=\"caddie\" src=\"../../assets/img/caddies/us-mochi.webp\" alt=\"Mochi\" loading=\"lazy\">\n\n"
                "Mochi is a dog, and only barks, whines and growls. The recordings still come in the same three groups.\n")
     out.append("## When each line plays\n\n<table><tr><th>Moment</th><th>The developers' name</th><th>When</th></tr>"
@@ -167,9 +185,11 @@ When you hit the ball, the game has already worked out where it will stop. The c
 
 - Read from left to right. The **green** line is the one that settles it.
 - **In the hole** means it's going in. **Trouble** is out of bounds, water or anywhere else you can't play from. **Safe** is everything else.
-- Any line can be skipped. You only hear the first after a good swing, and the second on a long shot that will stop within about 16 ft of the pin. Trouble shots never get an on-the-green line.
+- Any line can be skipped. You only hear the first after a good swing, and the second on a long shot that will stop within about 16 ft of the pin. So a trouble shot only gets the first one, and any line in the air means it isn't trouble.
 - Each group has three sets of lines, and the caddie goes through them in order: 1, 2, 3, then 1 again.
 - In the other lines, **bold** ones are only said when the ball is going in.
+
+Evking22 recorded every line of the nine caddies who talk. Each video is under that caddie's tables.
 
 [Download every line as CSV](../downloads/caddie-lines.csv)
 """
