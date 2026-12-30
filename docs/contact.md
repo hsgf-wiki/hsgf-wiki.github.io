@@ -2,6 +2,8 @@
 
 Have a question, spotted a mistake, or want something changed or added? Post it in **#hsgf-archive** in the HSG Discord. There's an invite on the [Hot Shots Golf Fore! page on speedrun.com](https://www.speedrun.com/hot_shots_golf_fore).
 
+Not on Discord? Message NawidNation on X at [@nawidyt_](https://x.com/nawidyt_).
+
 Please say which page you mean, and where the right information comes from if you know.
 
 ## Link to Us
