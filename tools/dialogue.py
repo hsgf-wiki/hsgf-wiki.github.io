@@ -51,6 +51,23 @@ MOMENTS = {
 }
 FLYING = {42, 43, 44, 54, 55, 49, 56, 58}
 
+# From play (the owner, 2026-12-30). Slot 75 has no caller that we found, but these lines from it are heard after the swing,
+# and the NOT_HEARD ones never are, though slot 40 has them in one or two sets.
+HEARD = {("Amy", "Nice shot!"), ("Bertha", "Tofu Freak!"), ("Kayla", "Yummy hamburger!"), ("Kayla", "I'm in a beauty pageant!"), ("Kayla", "Good one, Captain!"),
+         ("Kayla", "All thanks to me!"), ("Sophie", "I am so proud of you!"), ("Sophie", "There's nothing you can't do")}
+NOT_HEARD = {("Sophie", "Stop staring and start playing!"), ("Amy", "You have poorly connected freckles")}
+
+
+def swings(name, lines):
+    """The lines a set can say right after the swing."""
+    return [l for l in [lines[str(SWING)]] if (name, l) not in NOT_HEARD] + [l for l in [lines.get(str(UNUSED))] if (name, l) in HEARD] or [None]
+
+
+def moment(name, voice, line):
+    if voice == SWING and (name, line) in NOT_HEARD or voice == UNUSED and (name, line) not in HEARD:
+        return "Never played"
+    return MOMENTS[SWING if voice == UNUSED else voice][0]
+
 
 def key(line):
     return re.sub(r"[^a-z0-9 ]", "", line.lower()).strip()
@@ -72,18 +89,18 @@ def badge(outcomes):
     return " or ".join(f'<span class="out {b}">{BANKS[b].lower() if i else BANKS[b]}</span>' for i, b in enumerate(order))
 
 
-def tree(banks):
+def tree(name, banks):
     """Rows of (swing line, air line, green line or None) -> the results they can mean."""
     paths, spelling = {}, {}
     for bank in BANKS:
         for lines in banks[bank]:
-            path = [lines[str(SWING)], lines[str(AIR)], lines[str(GREEN)]]
-            if bank == "fs":  # the other two need the ball to stop near the pin
-                path[1:] = None, None
-            for line in path:
-                if line:
-                    spelling.setdefault(key(line), line)
-            paths.setdefault(tuple(key(l) if l else "" for l in path), set()).add(bank)
+            for swing in swings(name, lines):
+                # In trouble, only the swing line can play: the other two need the ball to stop near the pin.
+                path = [swing, None, None] if bank == "fs" else [swing, lines[str(AIR)], lines[str(GREEN)]]
+                for line in path:
+                    if line:
+                        spelling.setdefault(key(line), line)
+                paths.setdefault(tuple(key(l) if l else "" for l in path), set()).add(bank)
     # Shots that end up in the hole first, keeping equal first lines together.
     def meaning(prefix):
         return set().union(*(o for p, o in paths.items() if p[:len(prefix)] == prefix))
@@ -123,9 +140,10 @@ def others(banks):
     return "".join(out) + "</table>"
 
 
-def mixed_up(banks):
+def mixed_up(name, banks):
     """Lines that can be the swing line or the air line, so when you hear them matters."""
-    first, second = ({key(s[str(v)]): s[str(v)] for b, sets in banks.items() for s in sets if v == SWING or b != "fs"} for v in (SWING, AIR))
+    first = {key(l): l for b in banks.values() for s in b for l in swings(name, s) if l}
+    second = {key(s[str(AIR)]) for b, sets in banks.items() for s in sets if b != "fs"}
     return [first[k] for k in first if k in second]
 
 
@@ -150,8 +168,8 @@ def page():
     for name in CADDIES:
         banks = lines[name]
         out.append(f"## {name}\n\n<img class=\"caddie\" src=\"../../assets/img/caddies/us-{name.lower()}.webp\" alt=\"{name}\" loading=\"lazy\">\n\n"
-                   + tree(banks) + "\n")
-        both = mixed_up(banks)
+                   + tree(name, banks) + "\n")
+        both = mixed_up(name, banks)
         if both:
             out.append(f"<p>{name} can say {' and '.join(map(quote, both))} right after the swing or in the air, so go by when you hear it.</p>\n")
         out.append(f"<details><summary>{name}'s other lines</summary>{others(banks)}</details>\n")
@@ -162,8 +180,8 @@ def page():
     out.append("## When each line plays\n\n<table><tr><th>Moment</th><th>The developers' name</th><th>When</th></tr>"
                + "".join(f"<tr><td>{a}</td><td>{html.escape(b)}</td><td>{html.escape(c)}</td></tr>" for a, b, c in MOMENTS.values()) + "</table>\n")
     out.append("## Recorded but never played\n\nEvery caddie also has lines for a moment the developers called ダメですね (That's no good). "
-               "Nothing we found in the final game's code plays them.\n\n<table><tr><th>Caddie</th><th>Lines</th></tr>"
-               + "".join(f"<tr><td>{n}</td><td>{'<br>'.join(quote(l) for l in unique(s[str(UNUSED)] for b in lines[n].values() for s in b))}</td></tr>" for n in CADDIES)
+               "We found nothing in the final game's code that plays them. A few are still heard right after the swing, so those are in the tables above. These are the rest.\n\n<table><tr><th>Caddie</th><th>Lines</th></tr>"
+               + "".join(f"<tr><td>{n}</td><td>{'<br>'.join(quote(l) for l in unique(l for b in lines[n].values() for s in b for l in [s[str(UNUSED)]] if (n, l) not in HEARD))}</td></tr>" for n in CADDIES)
                + "</table>\n")
     out.append(SOURCES)
     table = io.StringIO()
@@ -173,7 +191,7 @@ def page():
         for bank, label in BANKS.items():
             for number, group in enumerate(lines[name][bank], 1):
                 for voice, line in group.items():
-                    write.writerow([name, label, number, "Never played" if int(voice) == UNUSED else MOMENTS[int(voice)][0], line])
+                    write.writerow([name, label, number, moment(name, int(voice), line), line])
     return "\n".join(out), table.getvalue()
 
 

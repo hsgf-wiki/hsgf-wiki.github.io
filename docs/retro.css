@@ -328,3 +328,5 @@ img.button-88 { width: 88px; height: 31px; margin: 0 .2rem 0 0; padding: 0; bord
 .md-typeset .video .screen:hover::after { filter: brightness(1.2); }
 .md-typeset .video .name { padding: .35rem .2rem .1rem; font-size: .7rem; line-height: 1.35; } .md-typeset .video:hover .name { text-decoration: underline; }
 .md-typeset .video .year { white-space: nowrap; }
+/* Codes off the screen aren't drawn, or Firefox takes the page for Estonian. The height is a line's height times the lines, plus the padding and border. */
+.md-typeset pre[style*="--lines"] { content-visibility: auto; contain-intrinsic-height: calc(var(--lines) * .8806rem + .9713rem + 2px); }

@@ -134,7 +134,7 @@ Amy,Safe,3,New record,I hope you're an organ donor!
 Amy,Safe,3,On the green,You're stat!
 Amy,Safe,3,Yes!,Look into the light!
 Amy,Safe,3,Never played,You have poorly connected freckles
-Amy,Trouble,1,Right after the swing,You have poorly connected freckles
+Amy,Trouble,1,Never played,You have poorly connected freckles
 Amy,Trouble,1,In the air,That's a healthy shot
 Amy,Trouble,1,Fore!,911!
 Amy,Trouble,1,Oh!,Oh my!
@@ -153,7 +153,7 @@ Amy,Trouble,1,In the water,You're on your own here
 Amy,Trouble,1,Unplayable,Time for a sponge bath
 Amy,Trouble,1,On the green,You're stat!
 Amy,Trouble,1,Yes!,Look into the light!
-Amy,Trouble,1,Never played,Nice shot!
+Amy,Trouble,1,Right after the swing,Nice shot!
 Amy,Trouble,2,Right after the swing,You get a lollipop
 Amy,Trouble,2,In the air,Please go in
 Amy,Trouble,2,Fore!,For everyone!
@@ -215,7 +215,7 @@ Bertha,In the hole,1,Par,A par's just fine!
 Bertha,In the hole,1,Holed out,Don't you start crying now!
 Bertha,In the hole,1,On the green,Unstoppable!
 Bertha,In the hole,1,Yes!,Make some noise!
-Bertha,In the hole,1,Never played,Tofu Freak!
+Bertha,In the hole,1,Right after the swing,Tofu Freak!
 Bertha,In the hole,2,Right after the swing,You're too cute!
 Bertha,In the hole,2,In the air,It's gonna hit that pin!
 Bertha,In the hole,2,Fore!,You must be starving!
@@ -259,7 +259,7 @@ Bertha,In the hole,3,Par,Just stay focused!
 Bertha,In the hole,3,Holed out,You're up to no good today!
 Bertha,In the hole,3,On the green,Unstoppable!
 Bertha,In the hole,3,Yes!,"Oh, joy!"
-Bertha,In the hole,3,Never played,Tofu Freak!
+Bertha,In the hole,3,Right after the swing,Tofu Freak!
 Bertha,Safe,1,Right after the swing,You're too cute!
 Bertha,Safe,1,In the air,It's gonna hit that pin!
 Bertha,Safe,1,Fore!,You must be starving!
@@ -282,7 +282,7 @@ Bertha,Safe,1,Safe,Oh thank goodness
 Bertha,Safe,1,New record,That is so fabulous!
 Bertha,Safe,1,On the green,Unstoppable!
 Bertha,Safe,1,Yes!,Make some noise!
-Bertha,Safe,1,Never played,Tofu Freak!
+Bertha,Safe,1,Right after the swing,Tofu Freak!
 Bertha,Safe,2,Right after the swing,I'll cook you sausages!
 Bertha,Safe,2,In the air,Don't overshoot it!
 Bertha,Safe,2,Fore!,Ha!
@@ -328,7 +328,7 @@ Bertha,Safe,3,Safe,Don't be teasing Bertha!
 Bertha,Safe,3,New record,You a special child!
 Bertha,Safe,3,On the green,Unstoppable!
 Bertha,Safe,3,Yes!,"Oh, joy!"
-Bertha,Safe,3,Never played,Tofu Freak!
+Bertha,Safe,3,Right after the swing,Tofu Freak!
 Bertha,Trouble,1,Right after the swing,You're too cute!
 Bertha,Trouble,1,In the air,It's gonna hit that pin!
 Bertha,Trouble,1,Fore!,You must be starving!
@@ -348,7 +348,7 @@ Bertha,Trouble,1,In the water,You crazy?
 Bertha,Trouble,1,Unplayable,"Oh honey, this looks like trouble"
 Bertha,Trouble,1,On the green,Unstoppable!
 Bertha,Trouble,1,Yes!,Make some noise!
-Bertha,Trouble,1,Never played,Tofu Freak!
+Bertha,Trouble,1,Right after the swing,Tofu Freak!
 Bertha,Trouble,2,Right after the swing,I'll cook you sausages!
 Bertha,Trouble,2,In the air,Don't overshoot it!
 Bertha,Trouble,2,Fore!,Ha!
@@ -388,7 +388,7 @@ Bertha,Trouble,3,In the water,I don't float!
 Bertha,Trouble,3,Unplayable,That's unplayable
 Bertha,Trouble,3,On the green,Unstoppable!
 Bertha,Trouble,3,Yes!,"Oh, joy!"
-Bertha,Trouble,3,Never played,Tofu Freak!
+Bertha,Trouble,3,Right after the swing,Tofu Freak!
 Kayla,In the hole,1,Right after the swing,Hit that pin!
 Kayla,In the hole,1,In the air,Is that a prank?
 Kayla,In the hole,1,Fore!,Wow!
@@ -410,7 +410,7 @@ Kayla,In the hole,1,Par,That's okay
 Kayla,In the hole,1,Holed out,Buggy!
 Kayla,In the hole,1,On the green,You're better than the zoo!
 Kayla,In the hole,1,Yes!,You're chubby!
-Kayla,In the hole,1,Never played,Yummy hamburger!
+Kayla,In the hole,1,Right after the swing,Yummy hamburger!
 Kayla,In the hole,2,Right after the swing,"Good one, Captain!"
 Kayla,In the hole,2,In the air,Are you trying to ditch me?
 Kayla,In the hole,2,Fore!,Oh my!
@@ -454,7 +454,7 @@ Kayla,In the hole,3,Par,I'm a zombie
 Kayla,In the hole,3,Holed out,You're like my brother!
 Kayla,In the hole,3,On the green,You dress like a Martian!
 Kayla,In the hole,3,Yes!,You're a child!
-Kayla,In the hole,3,Never played,I'm in a beauty pageant!
+Kayla,In the hole,3,Right after the swing,I'm in a beauty pageant!
 Kayla,Safe,1,Right after the swing,Hit that pin!
 Kayla,Safe,1,In the air,Is that a prank?
 Kayla,Safe,1,Fore!,Wow!
@@ -477,7 +477,7 @@ Kayla,Safe,1,Safe,You're lucky!
 Kayla,Safe,1,New record,What's a record?
 Kayla,Safe,1,On the green,You're better than the zoo!
 Kayla,Safe,1,Yes!,You're chubby!
-Kayla,Safe,1,Never played,Yummy hamburger!
+Kayla,Safe,1,Right after the swing,Yummy hamburger!
 Kayla,Safe,2,Right after the swing,Are you trying to ditch me?
 Kayla,Safe,2,In the air,You're a sourpuss!
 Kayla,Safe,2,Fore!,Oh my!
@@ -500,7 +500,7 @@ Kayla,Safe,2,Safe,Too close for comfort!
 Kayla,Safe,2,New record,No school tomorrow!
 Kayla,Safe,2,On the green,I like your style!
 Kayla,Safe,2,Yes!,I golf better than you
-Kayla,Safe,2,Never played,"Good one, Captain!"
+Kayla,Safe,2,Right after the swing,"Good one, Captain!"
 Kayla,Safe,3,Right after the swing,"Go, golf ball!"
 Kayla,Safe,3,In the air,Are you a vegetarian?
 Kayla,Safe,3,Fore!,Wow!
@@ -523,7 +523,7 @@ Kayla,Safe,3,Safe,"Oh, brother!"
 Kayla,Safe,3,New record,"Good job, muffin!"
 Kayla,Safe,3,On the green,I like your style!
 Kayla,Safe,3,Yes!,I golf better than you
-Kayla,Safe,3,Never played,All thanks to me!
+Kayla,Safe,3,Right after the swing,All thanks to me!
 Kayla,Trouble,1,Right after the swing,Hit that pin!
 Kayla,Trouble,1,In the air,Is that a prank?
 Kayla,Trouble,1,Fore!,Wow!
@@ -543,7 +543,7 @@ Kayla,Trouble,1,In the water,Rubber Ducky!
 Kayla,Trouble,1,Unplayable,You're in trouble!
 Kayla,Trouble,1,On the green,You're better than the zoo!
 Kayla,Trouble,1,Yes!,You're chubby!
-Kayla,Trouble,1,Never played,Yummy hamburger!
+Kayla,Trouble,1,Right after the swing,Yummy hamburger!
 Kayla,Trouble,2,Right after the swing,Are you trying to ditch me?
 Kayla,Trouble,2,In the air,Baaah! (?)
 Kayla,Trouble,2,Fore!,Oh my!
@@ -563,7 +563,7 @@ Kayla,Trouble,2,In the water,That's real bad!
 Kayla,Trouble,2,Unplayable,You're in trouble!
 Kayla,Trouble,2,On the green,I like your style!
 Kayla,Trouble,2,Yes!,I golf better than you
-Kayla,Trouble,2,Never played,"Good one, Captain!"
+Kayla,Trouble,2,Right after the swing,"Good one, Captain!"
 Kayla,Trouble,3,Right after the swing,"Go, golf ball!"
 Kayla,Trouble,3,In the air,Are you a vegetarian?
 Kayla,Trouble,3,Fore!,Wow!
@@ -583,7 +583,7 @@ Kayla,Trouble,3,In the water,No surrender!
 Kayla,Trouble,3,Unplayable,You're in trouble!
 Kayla,Trouble,3,On the green,You dress like a Martian!
 Kayla,Trouble,3,Yes!,You're a child!
-Kayla,Trouble,3,Never played,I'm in a beauty pageant!
+Kayla,Trouble,3,Right after the swing,I'm in a beauty pageant!
 Greg,In the hole,1,Right after the swing,Nice shot!
 Greg,In the hole,1,In the air,Will it in!
 Greg,In the hole,1,Fore!,Fore!
@@ -974,7 +974,7 @@ Simon,Trouble,3,Unplayable,You're in a heap of trouble
 Simon,Trouble,3,On the green,Cheerio!
 Simon,Trouble,3,Yes!,Fantastic!
 Simon,Trouble,3,Never played,You are uncouth
-Sophie,In the hole,1,Right after the swing,Stop staring and start playing!
+Sophie,In the hole,1,Never played,Stop staring and start playing!
 Sophie,In the hole,1,In the air,The pin awaits
 Sophie,In the hole,1,Fore!,Yikes!
 Sophie,In the hole,1,Oh!,Wow!
@@ -995,7 +995,7 @@ Sophie,In the hole,1,Par,I love cleaning windows!
 Sophie,In the hole,1,Holed out,A bogey is not for me
 Sophie,In the hole,1,On the green,I'll go shopping for you!
 Sophie,In the hole,1,Yes!,I'm standing on my toes!
-Sophie,In the hole,1,Never played,I am so proud of you!
+Sophie,In the hole,1,Right after the swing,I am so proud of you!
 Sophie,In the hole,2,Right after the swing,There's nothing you can't do
 Sophie,In the hole,2,In the air,I know where it's going!
 Sophie,In the hole,2,Fore!,Fore!
@@ -1040,7 +1040,7 @@ Sophie,In the hole,3,Holed out,You must get better!
 Sophie,In the hole,3,On the green,I'm so proud!
 Sophie,In the hole,3,Yes!,Mon Dieu!
 Sophie,In the hole,3,Never played,Eyes on the course
-Sophie,Safe,1,Right after the swing,Stop staring and start playing!
+Sophie,Safe,1,Never played,Stop staring and start playing!
 Sophie,Safe,1,In the air,The pin awaits
 Sophie,Safe,1,Fore!,Yikes!
 Sophie,Safe,1,Oh!,Wow!
@@ -1062,7 +1062,7 @@ Sophie,Safe,1,Safe,Oh thank you!
 Sophie,Safe,1,New record,You break so many records!
 Sophie,Safe,1,On the green,I'll go shopping for you!
 Sophie,Safe,1,Yes!,I'm standing on my toes!
-Sophie,Safe,1,Never played,There's nothing you can't do
+Sophie,Safe,1,Right after the swing,There's nothing you can't do
 Sophie,Safe,2,Right after the swing,Good shot!
 Sophie,Safe,2,In the air,I know where it's going!
 Sophie,Safe,2,Fore!,Fore!
