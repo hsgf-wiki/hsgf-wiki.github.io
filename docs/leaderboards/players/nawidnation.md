@@ -36,7 +36,7 @@
 
 <div class="ranking"><p class="bar"><strong>Advanced Mode</strong></p>
 <table><thead><tr><th></th><th class="p"><i>Course</i></th><th><i>Tee</i></th><th class="s"><i>Score</i></th><th class="t"><i>Points</i></th><th></th><th class="u"><i>Status</i></th><th><i>Date</i></th><th><i>Proof</i></th></tr></thead><tbody>
-<tr><td class="n">2</td><td class="c"><a href="../../mt-sakura/">Mt. Sakura C.C.</a></td><td>Regular</td><td class="n s">-24</td><td class="n t">5720</td><td class="h"><a class="head" href="../../../game/golfers/louise/" title="Louise" aria-label="Louise" style="--x:3;--y:5"></a></td><td class="u"></td><td class="d">2019-10</td><td><a href="https://youtu.be/FYRKXNEicms">Video</a></td></tr>
+<tr><td class="n">2</td><td class="c"><a href="../../mt-sakura/">Mt. Sakura C.C.</a></td><td>Regular</td><td class="n s">-24</td><td class="n t">5720</td><td class="h"><a class="head" href="../../../game/golfers/jak/" title="Jak" aria-label="Jak" style="--x:7;--y:5"></a></td><td class="u"></td><td class="d">2019-10</td><td><a href="https://youtu.be/FYRKXNEicms">Video</a></td></tr>
 </tbody></table></div>
 
 [All players](index.md). [How to read the boards](../index.md#how-to-read-them).

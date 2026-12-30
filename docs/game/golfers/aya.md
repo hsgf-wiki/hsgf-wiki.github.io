@@ -8,7 +8,7 @@ hide: [toc]
 
 ## Best Rounds
 
-The best 10 of 29 rounds on the [Leaderboards](../../leaderboards/index.md) that we know were played with Aya.
+The best 10 of 30 rounds on the [Leaderboards](../../leaderboards/index.md) that we know were played with Aya.
 
 <div class="ranking golfer"><p class="bar"><strong>Aya</strong></p>
 <table><thead><tr><th class="s"><i>Score</i></th><th class="t"><i>Points</i></th><th class="p"><i>Player</i></th><th><i>Course</i></th><th><i>Tee</i></th><th><i>Date</i></th><th><i>Proof</i></th></tr></thead><tbody>
@@ -16,12 +16,12 @@ The best 10 of 29 rounds on the [Leaderboards](../../leaderboards/index.md) that
 <tr><td class="n s">-25</td><td class="n t">6560</td><td class="p">バレット</td><td class="c"><a href="../../../leaderboards/fujizakura/">Fujizakura C.C.</a></td><td>Regular</td><td class="d">2003-12</td><td><a href="https://web.archive.org/web/20050214110435/http://www.mingol.net/mg4/rank/index.php?S=&amp;event_id=1">Sony's ranking</a></td></tr>
 <tr><td class="n s">-25</td><td class="n t">6403</td><td class="p">クリアテール</td><td class="c"><a href="../../../leaderboards/fujizakura/">Fujizakura C.C.</a></td><td>Regular</td><td class="d">2003-12</td><td><a href="https://web.archive.org/web/20050214110435/http://www.mingol.net/mg4/rank/index.php?S=&amp;event_id=1">Sony's ranking</a></td></tr>
 <tr><td class="n s">-24</td><td class="n t">6920</td><td class="p">タカナオ (Takanao)</td><td class="c"><a href="../../../leaderboards/fujizakura/">Fujizakura C.C.</a></td><td>Regular</td><td class="d">2003-12</td><td><a href="https://web.archive.org/web/20050214110435/http://www.mingol.net/mg4/rank/index.php?S=&amp;event_id=1">Sony's ranking</a></td></tr>
+<tr><td class="n s">-24</td><td class="n t">5639</td><td class="p"><a href="../../../leaderboards/players/yuki/">ゆき (Yuki)</a></td><td class="c"><a href="../../../leaderboards/aloha-beach-resort/">Aloha Beach Resort</a></td><td>Regular</td><td class="d">2026-12-02</td><td><a href="https://www.youtube.com/watch?v=M_LO7_FciCY">Video</a></td></tr>
 <tr><td class="n s">-23</td><td class="n t">5291</td><td class="p">鹿庭</td><td class="c"><a href="../../../leaderboards/fujizakura/">Fujizakura C.C.</a></td><td>Regular</td><td class="d">2003-12</td><td><a href="https://web.archive.org/web/20050214110435/http://www.mingol.net/mg4/rank/index.php?S=&amp;event_id=1">Sony's ranking</a></td></tr>
 <tr><td class="n s">-22</td><td class="n t"></td><td class="p"><a href="../../../leaderboards/players/aozukin/">あおずきん (Aozukin)</a></td><td class="c"><a href="../../../leaderboards/northern-fox/">Northern Fox C.C.</a></td><td>Regular, Advanced</td><td class="d"></td><td><a href="https://hiro-games.digick.jp/mingol/mg4_Record_260614.htm">Hiro's leaderboard</a></td></tr>
 <tr><td class="n s">-21</td><td class="n t"></td><td class="p"><a href="../../../leaderboards/players/aozukin/">あおずきん (Aozukin)</a></td><td class="c"><a href="../../../leaderboards/mt-sakura/">Mt. Sakura C.C.</a></td><td>Regular, Advanced</td><td class="d"></td><td><a href="https://hiro-games.digick.jp/mingol/mg4_Record_260614.htm">Hiro's leaderboard</a></td></tr>
 <tr><td class="n s">-21</td><td class="n t"></td><td class="p"><a href="../../../leaderboards/players/aozukin/">あおずきん (Aozukin)</a></td><td class="c"><a href="../../../leaderboards/aloha-beach-resort/">Aloha Beach Resort</a></td><td>Back, Advanced</td><td class="d"></td><td><a href="https://hiro-games.digick.jp/mingol/mg4_Record_260614.htm">Hiro's leaderboard</a></td></tr>
 <tr><td class="n s">-20</td><td class="n t"></td><td class="p"><a href="../../../leaderboards/players/aozukin/">あおずきん (Aozukin)</a></td><td class="c"><a href="../../../leaderboards/mt-sakura/">Mt. Sakura C.C.</a></td><td>Back, Advanced</td><td class="d"></td><td><a href="https://hiro-games.digick.jp/mingol/mg4_Record_260614.htm">Hiro's leaderboard</a></td></tr>
-<tr><td class="n s">-20</td><td class="n t"></td><td class="p"><a href="../../../leaderboards/players/aozukin/">あおずきん (Aozukin)</a></td><td class="c"><a href="../../../leaderboards/aloha-beach-resort/">Aloha Beach Resort</a></td><td>Regular, Advanced</td><td class="d"></td><td><a href="https://hiro-games.digick.jp/mingol/mg4_Record_260614.htm">Hiro's leaderboard</a></td></tr>
 </tbody></table></div>
 
 ## Exact Numbers

@@ -13,7 +13,7 @@ The best scores on every course, from both tees. They come from speedrun.com, So
 - Each player is listed once per board, with their best score. If that isn't on video, their best video is under **Status**.
 - Players with the same score are ranked by points. If we don't know a player's points, they're listed after the ones we do, and they share a place.
 - **Points** are from the same round. They're empty if the source doesn't list them.
-- **NT25** under **Status** means the 25th [national tournament](../history/national-tournaments.md), and a special rule like rain comes after it.
+- **NT25** under **Status** means the 25th [national tournament](../history/national-tournaments.md), and a special rule like rain comes after it. **NT25 replay** means the tournament's password was used years later.
 - National tournaments ran for two to four weeks, and we don't know the day of each round. The date is the month when most of the tournament took place, like 2007-07.
 - The boards are drawn like the game's own online rankings, which closed with its servers. Scroll inside a board, or drag the green handle, to see every player.
 - The places are for the scores we have. Sony's lists have many more players, so follow the link under **Proof** for the full one.
@@ -23,14 +23,16 @@ The best scores on every course, from both tees. They come from speedrun.com, So
 
 | Proof | What it is |
 | --- | --- |
-| Video | A full round you can watch. Most were checked by the moderators of [speedrun.com](https://www.speedrun.com/hot_shots_golf_fore). |
+| Video | A full round you can watch. Most were checked by the moderators of [speedrun.com](https://www.speedrun.com/hot_shots_golf_fore), and the rest by us. The score, points and character are what the video shows. |
 | Scorecard | A picture of the scorecard, posted by the player on X |
 | Record screen | A picture of the game's own list of a player's best scores, posted on X |
 | Sony's ranking | A page from Sony's site, saved by the Internet Archive. Players sent in a code from the game, not a picture. |
 | 40UP | Text on a [Japanese players' site](../history/national-tournaments.md#how-to-read-40up). Sony's page for that tournament wasn't saved. |
 | Hiro's leaderboard | A number on [Hiro's page](https://hiro-games.digick.jp/mingol/mg4_Record.htm), where players send in their record screens. It has all 24 boards, and it doesn't say when a score was made. |
 
-### Tournaments
+### Which Rounds Count
+
+Only rounds with the game's normal rules or an official national tournament's. Rounds with the Big Cup, other special rules or cheats aren't on these boards.
 
 Only [official national tournaments](../history/national-tournaments.md) count here. None of them used the Big Cup, and **Status** says if one had a special rule like rain or strong wind. Unofficial ones aren't listed.
 

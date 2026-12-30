@@ -10,20 +10,20 @@ hide: [toc]
 
 ## Best Rounds
 
-All rounds on the [Leaderboards](../../leaderboards/index.md) that we know were played with Jak.
+The best 10 of 11 rounds on the [Leaderboards](../../leaderboards/index.md) that we know were played with Jak.
 
 <div class="ranking golfer"><p class="bar"><strong>Jak</strong></p>
 <table><thead><tr><th class="s"><i>Score</i></th><th class="t"><i>Points</i></th><th class="p"><i>Player</i></th><th><i>Course</i></th><th><i>Tee</i></th><th><i>Date</i></th><th><i>Proof</i></th></tr></thead><tbody>
 <tr><td class="n s">-25</td><td class="n t">5692</td><td class="p"><a href="../../../leaderboards/players/nawidnation/">NawidNation</a></td><td class="c"><a href="../../../leaderboards/western-valley/">Western Valley C.C.</a></td><td>Regular</td><td class="d">2024-04-11</td><td><a href="https://www.speedrun.com/hot_shots_golf_fore/runs/z58290nz">Video</a></td></tr>
 <tr><td class="n s">-25</td><td class="n t">5683</td><td class="p"><a href="../../../leaderboards/players/nawidnation/">NawidNation</a></td><td class="c"><a href="../../../leaderboards/wild-green/">Wild Green C.C.</a></td><td>Regular</td><td class="d">2024-04-20</td><td><a href="https://www.speedrun.com/hot_shots_golf_fore/runs/mkpdjexy">Video</a></td></tr>
 <tr><td class="n s">-25</td><td class="n t">5529</td><td class="p"><a href="../../../leaderboards/players/nawidnation/">NawidNation</a></td><td class="c"><a href="../../../leaderboards/northern-fox/">Northern Fox C.C.</a></td><td>Regular</td><td class="d">2024-03-29</td><td><a href="https://www.speedrun.com/hot_shots_golf_fore/runs/zp6894vm">Video</a></td></tr>
+<tr><td class="n s">-24</td><td class="n t">5720</td><td class="p"><a href="../../../leaderboards/players/nawidnation/">NawidNation</a></td><td class="c"><a href="../../../leaderboards/mt-sakura/">Mt. Sakura C.C.</a></td><td>Regular, Advanced</td><td class="d">2019-10</td><td><a href="https://youtu.be/FYRKXNEicms">Video</a></td></tr>
 <tr><td class="n s">-24</td><td class="n t">5455</td><td class="p"><a href="../../../leaderboards/players/nawidnation/">NawidNation</a></td><td class="c"><a href="../../../leaderboards/blue-lagoon/">Blue Lagoon C.C.</a></td><td>Regular</td><td class="d">2024-04-01</td><td><a href="https://www.speedrun.com/hot_shots_golf_fore/runs/yjox90gz">Video</a></td></tr>
 <tr><td class="n s">-23</td><td class="n t">5705</td><td class="p"><a href="../../../leaderboards/players/nawidnation/">NawidNation</a></td><td class="c"><a href="../../../leaderboards/northern-fox/">Northern Fox C.C.</a></td><td>Back</td><td class="d">2024-09-05</td><td><a href="https://www.speedrun.com/hot_shots_golf_fore/runs/mknwx6vm">Video</a></td></tr>
 <tr><td class="n s">-23</td><td class="n t">5521</td><td class="p">BabyMario1130</td><td class="c"><a href="../../../leaderboards/mt-sakura/">Mt. Sakura C.C.</a></td><td>Regular</td><td class="d">2026-11-18</td><td><a href="https://www.speedrun.com/hot_shots_golf_fore/runs/yowjr70z">Video</a></td></tr>
 <tr><td class="n s">-23</td><td class="n t">5491</td><td class="p"><a href="../../../leaderboards/players/nawidnation/">NawidNation</a></td><td class="c"><a href="../../../leaderboards/united-forest/">United Forest G.C.</a></td><td>Regular</td><td class="d">2024-04-21</td><td><a href="https://www.speedrun.com/hot_shots_golf_fore/runs/m30q2wwm">Video</a></td></tr>
 <tr><td class="n s">-23</td><td class="n t">5450</td><td class="p"><a href="../../../leaderboards/players/nawidnation/">NawidNation</a></td><td class="c"><a href="../../../leaderboards/kawana-hotel/">Kawana Hotel G.C.</a></td><td>Back</td><td class="d">2024-09-14</td><td><a href="https://www.speedrun.com/hot_shots_golf_fore/runs/z0402vey">Video</a></td></tr>
 <tr><td class="n s">-22</td><td class="n t">5010</td><td class="p">TarzanTheGreat</td><td class="c"><a href="../../../leaderboards/aloha-beach-resort/">Aloha Beach Resort</a></td><td>Regular</td><td class="d">2024-03-08</td><td><a href="https://www.speedrun.com/hot_shots_golf_fore/runs/y2250ewy">Video</a></td></tr>
-<tr><td class="n s">-20</td><td class="n t">4979</td><td class="p">Peachfanclub</td><td class="c"><a href="../../../leaderboards/mt-sakura/">Mt. Sakura C.C.</a></td><td>Regular, Advanced</td><td class="d">2018-06-15</td><td><a href="https://www.speedrun.com/hot_shots_golf_fore/runs/me5p75qm">Video</a></td></tr>
 </tbody></table></div>
 
 ## Exact Numbers

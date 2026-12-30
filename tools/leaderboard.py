@@ -93,7 +93,7 @@ def load():
     for row in rows:
         if row["proof"] not in PROOF:
             raise SystemExit(f"unknown proof: {row}")
-        if row["proof"] in ("Sony's ranking", "40UP", "Hiro's leaderboard"):   # Both only have console scores
+        if row["proof"] in ("Sony's ranking", "40UP", "Hiro's leaderboard"):   # These only have console scores
             row["platform"] = "Console"
         row["player"] = SAME.get(row["player"], row["player"])
         for key, value in zip(("points", "character", "mode"), details.get(row["link"], ())):
@@ -281,7 +281,7 @@ def pages(rows):
     for course, (_, par, link, name) in COURSES.items():
         tabs = [tab(TEE_NAMES[tee], table(rows, course, tee, "", has_page)) for tee in TEES]
         if any(r["course"] == course and r["mode"] for r in rows):
-            tabs.append(tab("Advanced Mode", *(table(rows, course, tee, "Advanced", has_page) for tee in TEES)))
+            tabs.append(tab("Advanced Mode", *(table(rows, course, tee, "Advanced", has_page) for tee in TEES if ranking(rows, course, tee, "Advanced"))))
         out[f"{link}.md"] = (f"# {name} {{: .on-board }}\n\nPar {par}{' for 9 holes' if par == 27 else ''}. [About this course](../game/courses/{link}.md). [How to read the boards](index.md#how-to-read-them).\n\n"
                              + "\n\n".join(tabs) + "\n")
     out["mini-golf.md"] = ("# Mini Golf\n\nHigher is better here. [How to read the boards](index.md#how-to-read-them).\n\n" + "\n\n".join(
