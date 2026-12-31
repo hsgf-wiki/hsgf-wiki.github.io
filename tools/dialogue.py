@@ -16,13 +16,13 @@ from pathlib import Path
 DATA = Path(__file__).resolve().parent.parent / "data/caddie-lines.json"
 CADDIES = ["Amy", "Bertha", "Kayla", "Greg", "Simon", "Sophie", "Kaz", "Clank", "Daxter"]
 BANKS = {"cu": "In the hole", "ns": "Safe", "fs": "Trouble"}
-SWING, AIR, GREEN, UNUSED = 40, 41, 73, 75
+SWING, AIR, FORE, GREEN, UNUSED = 40, 41, 42, 73, 75
 # Voice number: (short name, developers' name, when it plays). Only the moments shown in the tables.
 MOMENTS = {
     40: ("Right after the swing", "ﾅｲｽｼｮｯﾄ！ (Nice shot!)", "You hit it well (perfect or near-perfect impact) and it goes at least 80% of the club's distance. About 1 second in"),
     41: ("In the air", "いいですねー (Looking good)", "The ball will stop within 16.4 ft (5 m) of the pin, and the shot covers at least 100 yards and 80% of the club's distance. Even then it plays 70% of the time, about 2.5 seconds in"),
     73: ("On the green", "うまい (Nice one)", "You reached the green with at least two shots left for par, from over 33 yards (30 m), and the ball stops within 16.4 ft (5 m) of the pin. Even then it plays half the time"),
-    42: ("Fore!", "ﾌｧｰ！ (Fore!)", "Likely when the ball heads for people"),
+    42: ("Fore!", "ﾌｧｰ！ (Fore!)", "Instead of the line after the swing, when the ball first comes down out of bounds or within 10 ft (3 m) of it, at least 44 yards (40 m) away, or flies more than 40° off line. Never with the putter"),
     43: ("Oh!", "あっ！ (Oh!)", "Likely when something sudden happens, such as a bad bounce"),
     44: ("Big surprise", "おお〜 / うわ〜っ (Whoa!)", "Hitting the flag, and likely spinning around the cup"),
     54: ("Oh no!", "ああっ！！ (Oh no!)", "A mis-hit, and likely when it heads for trouble"),
@@ -77,23 +77,30 @@ def badge(outcomes):
     return " or ".join(f'<span class="out {b}">{BANKS[b].lower() if i else BANKS[b]}</span>' for i, b in enumerate(order))
 
 
-def tree(banks):
-    """Rows of (swing line, air line, green line or None) -> the results they can mean."""
+def rows(banks, first):
+    """Rows of (first line, air line, green line) -> the results they can mean. first is SWING or FORE."""
     paths, spelling = {}, {}
     for bank in BANKS:
         for lines in banks[bank]:
-            # In trouble, only the swing line can play: the other two need the ball to stop near the pin.
-            path = [lines[str(SWING)], None, None] if bank == "fs" else [lines[str(v)] for v in (SWING, AIR, GREEN)]
+            # In trouble, only the first line can play: the other two need the ball to stop near the pin.
+            path = [lines[str(first)], None, None] if bank == "fs" else [lines[str(v)] for v in (first, AIR, GREEN)]
             for line in path:
                 if line:
                     spelling.setdefault(key(line), line)
             paths.setdefault(tuple(key(l) if l else "" for l in path), set()).add(bank)
-    # Shots that end up in the hole first, keeping equal first lines together.
+
     def meaning(prefix):
         return set().union(*(o for p, o in paths.items() if p[:len(prefix)] == prefix))
+
+    def tells(prefix):
+        # A line that safe shots never get. After a normal swing you can see for yourself if it's in trouble, but not after "Fore!".
+        # Silence proves nothing, because any line can be skipped.
+        return "cu" in meaning(prefix) and "ns" not in meaning(prefix) and (first == SWING or "fs" not in meaning(prefix))
+
+    # Shots that end up in the hole first, keeping equal first lines together.
     rank = lambda prefix: sorted(list(BANKS).index(b) for b in meaning(prefix))
     ordered = sorted(paths, key=lambda p: [x for n in (1, 2, 3) for x in (rank(p[:n]), p[n - 1])])
-    out = ['<div class="tree"><table><tr><th>Right after the swing</th><th>In the air</th><th>On the green</th><th>Where it ends up</th></tr>']
+    out = []
     for i, path in enumerate(ordered):
         cells = []
         for n in (1, 2, 3):
@@ -101,12 +108,17 @@ def tree(banks):
             if i and ordered[i - 1][:n] == prefix:
                 continue
             span = sum(p[:n] == prefix for p in ordered)
-            # Marked when it's the first line that can only mean the ball is going in. Silence proves nothing, because any line can be skipped.
-            tells = path[n - 1] and meaning(prefix) == {"cu"} and (n == 1 or meaning(path[:n - 1]) != {"cu"})
+            # Marked only at the first line that gives it away.
+            mark = path[n - 1] and tells(prefix) and (n == 1 or not tells(path[:n - 1]))
             line = quote(spelling[path[n - 1]]) if path[n - 1] else "–"
-            cells.append(f"<td{f' rowspan={span}' if span > 1 else ''}{' class=tell' if tells else ''}>{line}</td>")
+            cells.append(f"<td{f' rowspan={span}' if span > 1 else ''}{' class=tell' if mark else ''}>{line}</td>")
         out.append(f"<tr>{''.join(cells)}<td>{badge(paths[path])}</td></tr>")
-    return "".join(out) + "</table></div>"
+    return "".join(out)
+
+
+def tree(banks):
+    return ('<div class="tree"><table><tr><th>Right after the swing</th><th>In the air</th><th>On the green</th><th>Where it ends up</th></tr>'
+            + rows(banks, SWING) + '<tr><th colspan=4>When the caddie calls “Fore!” instead</th></tr>' + rows(banks, FORE) + "</table></div>")
 
 
 def others(banks):
@@ -115,7 +127,7 @@ def others(banks):
     elsewhere = {key(l) for b in ("ns", "fs") for lines in banks[b] for v, l in lines.items() if int(v) != UNUSED}
     out = ["<table><tr><th>Moment</th>" + "".join(f"<th>{n}</th>" for n in BANKS.values()) + "</tr>"]
     for voice, (name, _, _) in MOMENTS.items():
-        if voice in (SWING, AIR, GREEN):
+        if voice in (SWING, AIR, FORE, GREEN):
             continue
         cells = []
         for bank in BANKS:
@@ -180,12 +192,15 @@ When you hit the ball, the game has already worked out where it will stop. The c
 
 - Read from left to right. Each column has its own lines: a line for right after the swing is never said in the air or on the green.
 - <strong class="tell">Bold on green</strong> means the ball is going in. In the tables, it marks the first line that gives it away, so it can depend on the lines before it. Under "other lines", it marks the ones only said when the ball goes in.
+- Kayla's “I'm in a beauty pageant!”, Sophie's “I am so proud of you!” and Clank's “That got my circuits buzzing” are green too, but they can also start a trouble shot. Safe shots never get them, so if the ball isn't heading for trouble, it's going in.
 - **In the hole** means it's going in. **Trouble** is out of bounds, water or anywhere else you can't play from. **Safe** is everything else.
 - You won't always hear all three lines, because each has its own rules:
     - **Right after the swing:** a good swing that goes at least 80% of the club's distance.
+    - **"Fore!" instead:** the ball first comes down out of bounds or within 10 ft of it, at least 44 yards away, or flies far off line. It looks bad, but a lucky bounce can still make it safe or even send it in.
     - **In the air:** the same 80%, and the shot must go **at least 100 yards** and stop within 16 ft of the pin. Even then it only plays 70% of the time.
     - **On the green:** the shot must go over 33 yards and stop within 16 ft of the pin, with at least two shots left for par. It plays half the time.
-- So a trouble shot only gets the first line, and any line in the air means it isn't trouble. On a shot under 100 yards, no line in the air tells you nothing.
+- So a trouble shot only gets the first line, and any line in the air means it isn't trouble, even after a "Fore!". That line doesn't always follow, though. On a shot under 100 yards, no line in the air tells you nothing.
+- Bertha's “Ah Yahweh!” is a special one: it's a "Fore!" that she only says when the ball is going in. It can happen on Samurai's hole 1, when the ball lands close to out of bounds.
 - Each group has three sets of lines, and the caddie goes through them in order: 1, 2, 3, then 1 again.
 - Some shots give nothing away, because the same lines are recorded for more than one result.
 
@@ -197,9 +212,12 @@ SOURCES = """## How we know
 
 - The moments, groups and conditions come from the North American game's code (GAME.BIN: voice table 0x6911F0, reactions 0x691590, group choice 0x5C9BE0). Each voice bank's header says which recording goes with which moment.
 - NawidNation's double eagles with every caddie, in the video below, have the same recordings in the same order as the "in the hole" lines here, for all nine caddies who talk.
+- NawidNation's out of bounds video, also below, has the "Fore!" lines in the place of the line after the swing, with the line in the air after most of the ones that came back.
 - The moment names are the developers' own, translated from Japanese.
 - The lines come from the North American voices. Speech recognition typed them out, then NawidNation listened to the recordings and corrected them. (?) marks one that's still a guess. If you can make it out, please tell us in #hsgf-archive.
 - This is for normal golf. Minigolf has its own group of lines.
 
 <p><a href="https://www.youtube.com/watch?v=nWqVnTn-CAU">https://www.youtube.com/watch?v=nWqVnTn-CAU</a></p>
+
+<p><a href="https://www.youtube.com/watch?v=z-syxkMoXII">https://www.youtube.com/watch?v=z-syxkMoXII</a></p>
 """
