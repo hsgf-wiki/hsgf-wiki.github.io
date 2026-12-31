@@ -1,6 +1,6 @@
 # Par 4 Holes-in-One
 
-On some par 4s, you can reach the green with your first shot, and even hole it. That's a double eagle, and one of the rarest shots in the game. We know of **20 holes** where it's been done, and all of them are on video.
+On some par 4s, you can reach the green with your first shot, and even hole it. That's a double eagle, and one of the rarest shots in the game. We know of **20 holes** where it can be done, and all of them are on video. Players have done it on 19, and the AI on one.
 
 ## The Holes
 
@@ -27,7 +27,7 @@ The yards are a straight line from the tee to the main pin, so they're shorter t
 | [Kawana Hotel 13](../game/courses/kawana-hotel.md) | 327 | 350 | Exceedingly Difficult |  |
 | [Northern Fox 2](../game/courses/northern-fox.md) | 328 | 344 | Exceedingly Difficult | Yes |
 | [Northern Fox 8](../game/courses/northern-fox.md) | 350 | 366 | Exceedingly Difficult |  |
-| [Silk Road 3](../game/courses/silk-road-classic.md) | 343 | 359 | Not in the video |  |
+| [Silk Road 3](../game/courses/silk-road-classic.md) | 343 | 359 | AI only |  |
 
 - **Achievable:** you usually need a 281-yard club, and the wind hardly matters.
 - **Difficult:** you need a tailwind and backspin. Golfers with a high shot help.
@@ -45,7 +45,7 @@ The yards are a straight line from the tee to the main pin, so they're shorter t
 
 ## The 20th: Silk Road Hole 3
 
-This one isn't in either video. **NawidNation** showed in December 2026 that it's possible too: 337.77 yards, with a 9 m tailwind and an Infinity Ball. That's more wind than Silk Road gets in a normal round, where [the most is 8](wind-guide.md).
+This one isn't in either video. This video from December 2026 shows that it's possible too. The AI hit the shot, not a player: 337.77 yards, with a 9 m tailwind and an Infinity Ball. That's more wind than Silk Road gets in a normal round, where [the most is 8](wind-guide.md).
 
 <https://youtu.be/inoHJ0Rna84>
 

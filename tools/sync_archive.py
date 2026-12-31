@@ -212,6 +212,8 @@ def main():
             about = [l.split("=", 1)[1] for l in lines if l.startswith("description=")]
             out.append(f"### {name.split(chr(92))[-1]}\n\n{' '.join(about)}\n")
             out.append(fence("\n".join([f"[{name}]"] + lines)))
+        if filename == "SCUS-97401_D7F42600.pnach":  # from archive 1.3, kept on the wiki only
+            out.append(read(DOCS.parent / "data/perfect-ai-v17.md"))
     pages["codes.md"] = "\n".join(out)
 
     links = {}

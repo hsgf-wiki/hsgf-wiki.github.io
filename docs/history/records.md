@@ -68,7 +68,7 @@
 <li>300 HOLES-IN-ONE: Team Latinite went for number 300 in a live stream in September 2017.<br>
 <a href="https://youtu.be/5e_oGwQTE00">https://youtu.be/5e_oGwQTE00</a>
 </li>
-<li>PAR 4 HOLES-IN-ONE: NawidNation had six by December 2024: four on Mt. Sakura in 2019, then one each on Wild Green and Aloha Beach in 2024. In December 2026, NawidNation also made one on <a href="../../guides/par-4-aces/#the-20th-silk-road-hole-3">Silk Road hole 3</a>.<br>
+<li>PAR 4 HOLES-IN-ONE: NawidNation had six by December 2024: four on Mt. Sakura in 2019, then one each on Wild Green and Aloha Beach in 2024. The AI has also made one on <a href="../../guides/par-4-aces/#the-20th-silk-road-hole-3">Silk Road hole 3</a>.<br>
 <a href="https://youtu.be/gJ0xszhGReQ">https://youtu.be/gJ0xszhGReQ</a>
 </li>
 <li>DOUBLE EAGLES: NawidNation's 2019 collection, which includes the first four of those holes-in-one.<br>

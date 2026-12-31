@@ -10,13 +10,14 @@ hide: [toc]
 
 ## Best Rounds
 
-All 3 rounds we know of with Hubert, counting each player's best on each [board](../../leaderboards/index.md).
+All 4 rounds we know of with Hubert, counting each player's best on each [board](../../leaderboards/index.md).
 
 <div class="ranking golfer"><p class="bar"><strong>Hubert</strong></p>
 <table><thead><tr><th class="s"><i>Score</i></th><th class="t x"><i>Points</i></th><th class="p"><i>Player</i></th><th><i>Course</i></th><th><i>Tee</i></th><th class="x"><i>Date</i></th><th class="x"><i>Proof</i></th></tr></thead><tbody>
 <tr><td class="n s"><a href="../../../assets/img/proof/26steps-mt-sakura-back.webp" target="_blank" title="Scorecard">-24</a></td><td class="n t x">5673</td><td class="p"><a href="../../../leaderboards/players/26steps/">26Steps</a></td><td class="c"><a href="../../../leaderboards/mt-sakura/"><span class="x">Mt. </span>Sakura<span class="x"> C.C.</span></a></td><td class="z">Back</td><td class="d x">2025-03-28</td><td class="x"><a href="../../../assets/img/proof/26steps-mt-sakura-back.webp" target="_blank">Scorecard</a></td></tr>
 <tr><td class="n s"><a href="https://www.youtube.com/watch?v=1QABEDFcs4A" title="Video">-22</a></td><td class="n t x">5096</td><td class="p"><a href="../../../leaderboards/players/nawidnation/">NawidNation</a></td><td class="c"><a href="../../../leaderboards/aloha-beach-resort/">Aloha<span class="x"> Beach</span><span class="x"> Resort</span></a></td><td class="z">Back</td><td class="d x">2024-11-20</td><td class="x"><a href="https://www.youtube.com/watch?v=1QABEDFcs4A">Video</a></td></tr>
 <tr><td class="n s"><a href="../../../assets/img/proof/26steps-day-dream-back-2018.webp" target="_blank" title="Scorecard">-18</a></td><td class="n t x">4480</td><td class="p"><a href="../../../leaderboards/players/26steps/">26Steps</a></td><td class="c"><a href="../../../leaderboards/day-dream/">Day Dream<span class="x"> G.C.</span></a></td><td class="z">Back</td><td class="d x">2018-08-15</td><td class="x"><a href="../../../assets/img/proof/26steps-day-dream-back-2018.webp" target="_blank">Scorecard</a></td></tr>
+<tr><td class="n s"><a href="../../../assets/img/proof/26steps-samurai-front.webp" target="_blank" title="Scorecard">-11</a></td><td class="n t x">2530</td><td class="p"><a href="../../../leaderboards/players/26steps/">26Steps</a></td><td class="c"><a href="../../../leaderboards/samurai-golf-club/">Samurai<span class="x"> G.C.</span></a></td><td class="z">Regular</td><td class="d x">2026-12-31</td><td class="x"><a href="../../../assets/img/proof/26steps-samurai-front.webp" target="_blank">Scorecard</a></td></tr>
 </tbody></table></div>
 
 ## Exact Numbers
