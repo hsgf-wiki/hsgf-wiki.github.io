@@ -1,6 +1,6 @@
 # NawidNation
 
-<div class="player"><a class="head" href="../../../game/golfers/louise/" title="Louise" aria-label="Louise" style="--x:3;--y:5"></a><div><p>The only player with a video on all 24 speedrun.com boards.</p><dl><div><dt>Overall</dt><dd>14 of 2,318</dd></div><div><dt>Boards</dt><dd>40</dd></div><div><dt>Best place</dt><dd>2</dd></div><div><dt>First places</dt><dd>0</dd></div><div><dt>Top 10s</dt><dd>32</dd></div><div><dt>Total</dt><dd>-585</dd></div></dl></div></div>
+<div class="player"><a class="head" href="../../../game/golfers/louise/" title="Louise" aria-label="Louise" style="--x:3;--y:5"></a><div><p>The only player with a video on all 24 speedrun.com boards.</p><dl><div><dt>Overall</dt><dd>3 of 2,318</dd></div><div><dt>Rating</dt><dd>2,384</dd></div><div><dt>Boards</dt><dd>40</dd></div><div><dt>Best place</dt><dd>2</dd></div><div><dt>First places</dt><dd>0</dd></div><div><dt>Top 10s</dt><dd>32</dd></div><div><dt>Total</dt><dd>-585</dd></div></dl></div></div>
 
 [YouTube (NawidOnline)](https://www.youtube.com/@NawidOnline) · [YouTube (NawidNation)](https://www.youtube.com/@NawidNation) · [X (Twitter)](https://x.com/nawidyt_)
 

@@ -1,6 +1,6 @@
 # ひろうち９２ｔ (Hiro)
 
-<div class="player"><a class="head" href="../../../game/golfers/purin/" title="Purin" aria-label="Purin" style="--x:2;--y:0"></a><div><p>Runs the Minna no Golf leaderboard that many of these scores come from, and has kept it since 2021.</p><dl><div><dt>Overall</dt><dd>17 of 2,318</dd></div><div><dt>Boards</dt><dd>47</dd></div><div><dt>Best place</dt><dd>4</dd></div><div><dt>First places</dt><dd>0</dd></div><div><dt>Top 10s</dt><dd>23</dd></div><div><dt>Total</dt><dd>-526</dd></div></dl></div></div>
+<div class="player"><a class="head" href="../../../game/golfers/purin/" title="Purin" aria-label="Purin" style="--x:2;--y:0"></a><div><p>Runs the Minna no Golf leaderboard that many of these scores come from, and has kept it since 2021.</p><dl><div><dt>Overall</dt><dd>6 of 2,318</dd></div><div><dt>Rating</dt><dd>1,489</dd></div><div><dt>Boards</dt><dd>47</dd></div><div><dt>Best place</dt><dd>4</dd></div><div><dt>First places</dt><dd>0</dd></div><div><dt>Top 10s</dt><dd>23</dd></div><div><dt>Total</dt><dd>-526</dd></div></dl></div></div>
 
 [Leaderboard](https://hiro-games.digick.jp/mingol/mg4_Record.htm) · [Blog](https://hiro-games.digick.jp/mingol/) · [YouTube](https://www.youtube.com/channel/UCWMH_p9dW8kCm2eRvZYCXww) · [X (Twitter)](https://x.com/Hiro92t)
 

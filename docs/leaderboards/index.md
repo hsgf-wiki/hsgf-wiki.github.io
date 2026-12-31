@@ -24,7 +24,7 @@ The best scores on every course, from both tees. They come from speedrun.com, So
 - The places are for the scores we have. Every score from Sony's saved top 100 lists of official national tournaments is here, except the 60th and the 63rd, because we don't know which tee they used. One more score is left out because its points don't fit the score. Lower scores weren't saved.
 - **Advanced Mode** has its own tab, because it hides most of the numbers on the screen.
 - The picture is the character from that round. If we don't know it, it's the one the player usually picks, or the one on their entry on Hiro's page.
-- Every player has a page. Tap a name to open it, or search for one on the [Players](players/index.md) list. **Overall** is their place on that list, which is sorted by first places, then top 10s. Only the 12 main courses count, because Samurai G.C. and Mini Golf have few players.
+- Every player has a page. Tap a name to open it, or search for one on the [Players](players/index.md) list. **Overall** is their place on that list, which is sorted by rating: 100 points for each 1st place, and 10% less for each place after that. Only the 12 main courses count, because Samurai G.C. and Mini Golf have few players.
 - Sony's rankings only had names. If two people used the same name, their scores are on one page.
 - Hot Shots Golf Fore! and *Minna no Golf 4* share the boards, because the courses are the same. Three have other names in Japan: Mt. Sakura is <span lang="ja">さくら山温泉Ｃ．Ｃ．</span>, Day Dream is <span lang="ja">ワンダーランドＣ．Ｃ．</span> and Samurai is <span lang="ja">松風ゴルフクラブ</span>.
 

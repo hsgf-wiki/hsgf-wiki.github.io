@@ -1,6 +1,6 @@
 # 真紅蠍 (Shinku Sasori)
 
-<div class="player"><a class="head" href="../../../game/golfers/sakura/" title="Sakura" aria-label="Sakura" style="--x:4;--y:0"></a><div><dl><div><dt>Overall</dt><dd>177 of 2,318</dd></div><div><dt>Boards</dt><dd>9</dd></div><div><dt>Best place</dt><dd>26</dd></div><div><dt>First places</dt><dd>0</dd></div><div><dt>Top 10s</dt><dd>0</dd></div></dl></div></div>
+<div class="player"><a class="head" href="../../../game/golfers/sakura/" title="Sakura" aria-label="Sakura" style="--x:4;--y:0"></a><div><dl><div><dt>Overall</dt><dd>161 of 2,318</dd></div><div><dt>Rating</dt><dd>14</dd></div><div><dt>Boards</dt><dd>9</dd></div><div><dt>Best place</dt><dd>26</dd></div><div><dt>First places</dt><dd>0</dd></div><div><dt>Top 10s</dt><dd>0</dd></div></dl></div></div>
 
 <div class="ranking" data-search-exclude><p class="bar"><strong>Normal Mode</strong></p>
 <table><thead><tr><th></th><th class="p"><i>Course</i></th><th><i>Tee</i></th><th class="s"><i class="art">Score</i></th><th class="t"><i class="art">Points</i></th><th class="x"></th><th class="u x"><i class="art">Status</i></th><th class="x"><i>Date</i></th><th class="x"><i>Proof</i></th></tr></thead><tbody>
