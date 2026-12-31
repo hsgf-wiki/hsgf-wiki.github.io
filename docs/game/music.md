@@ -1,6 +1,91 @@
 # Music
 
-The game doesn't stream its songs as recordings. Each one is a list of notes, played live on that song's own set of short instrument samples. Every course has its own instruments, and the 13 full courses each have a second song for fall and winter.
+The game doesn't stream its songs as recordings. Each one is a list of notes, played live on that song's own set of short instrument samples. Every course has its own instruments, and every course except mini golf has a second song for fall and winter.
+
+<!-- tracks -->
+## Tracklist
+
+The game has 40 songs and 18 jingles, all by Shingo Okumura. The names here just describe each one, because we haven't found song titles in the game. The length is one full playthrough. After that, the song repeats.
+
+<div class="tracks" markdown>
+
+### Courses
+
+| # | Course | Season | Length |
+| --- | --- | --- | --- |
+| 1 | [Mt. Sakura C.C.](courses/mt-sakura.md) | Spring-Summer | 0:56 |
+| 2 | [Mt. Sakura C.C.](courses/mt-sakura.md) | Fall-Winter | 1:17 |
+| 3 | [Aloha Beach Resort G.C.](courses/aloha-beach-resort.md) | Spring-Summer | 0:59 |
+| 4 | [Aloha Beach Resort G.C.](courses/aloha-beach-resort.md) | Fall-Winter | 0:55 |
+| 5 | [Western Valley C.C.](courses/western-valley.md) | Spring-Summer | 0:47 |
+| 6 | [Western Valley C.C.](courses/western-valley.md) | Fall-Winter | 0:58 |
+| 7 | [Bagpipe Classic](courses/bagpipe-classic.md) | Spring-Summer | 1:09 |
+| 8 | [Bagpipe Classic](courses/bagpipe-classic.md) | Fall-Winter | 1:00 |
+| 9 | [United Forest G.C.](courses/united-forest.md) | Spring-Summer | 1:02 |
+| 10 | [United Forest G.C.](courses/united-forest.md) | Fall-Winter | 1:11 |
+| 11 | [Northern Fox C.C.](courses/northern-fox.md) | Spring-Summer | 1:08 |
+| 12 | [Northern Fox C.C.](courses/northern-fox.md) | Fall-Winter | 1:29 |
+| 13 | [Day Dream G.C.](courses/day-dream.md) | Spring-Summer | 1:09 |
+| 14 | [Day Dream G.C.](courses/day-dream.md) | Fall-Winter | 1:17 |
+| 15 | [Wild Green C.C.](courses/wild-green.md) | Spring-Summer | 0:52 |
+| 16 | [Wild Green C.C.](courses/wild-green.md) | Fall-Winter | 1:03 |
+| 17 | [Silk Road Classic](courses/silk-road-classic.md) | Spring-Summer | 1:33 |
+| 18 | [Silk Road Classic](courses/silk-road-classic.md) | Fall-Winter | 2:25 |
+| 19 | [Blue Lagoon C.C.](courses/blue-lagoon.md) | Spring-Summer | 1:16 |
+| 20 | [Blue Lagoon C.C.](courses/blue-lagoon.md) | Fall-Winter | 1:22 |
+| 21 | [Fujizakura C.C.](courses/fujizakura.md) | Spring-Summer | 1:16 |
+| 22 | [Fujizakura C.C.](courses/fujizakura.md) | Fall-Winter | 1:49 |
+| 23 | [Kawana Hotel G.C.](courses/kawana-hotel.md) | Spring-Summer | 1:58 |
+| 24 | [Kawana Hotel G.C.](courses/kawana-hotel.md) | Fall-Winter | 1:52 |
+| 25 | [Samurai Golf Club](courses/samurai-golf-club.md) | Spring-Summer | 0:54 |
+| 26 | [Samurai Golf Club](courses/samurai-golf-club.md) | Fall-Winter | 0:58 |
+
+### Menus and Modes
+
+| # | Song | Length |
+| --- | --- | --- |
+| 27 | Mini Golf 1 | 1:15 |
+| 28 | Mini Golf 2 | 1:34 |
+| 29 | Title Screen | 1:59 |
+| 30 | Main Menu | 1:29 |
+| 31 | Select Your Character! (course and character select) | 1:33 |
+| 32 | VS Mode | 1:34 |
+| 33 | Scorecard (also the leaderboard) | 0:52 |
+| 34 | VS Mode Scorecard | 0:45 |
+| 35 | Round Complete (end of a tournament) | 0:52 |
+| 36 | Good Job | 0:31 |
+| 37 | Status | 1:11 |
+| 38 | VTR (saved replays) | 1:15 |
+| 39 | Shop | 1:14 |
+| 40 | Sudden Death | 0:45 |
+
+### Jingles
+
+Most jingles play once.
+
+| # | Jingle | Length |
+| --- | --- | --- |
+| 1 | Hole-in-one or albatross | 0:08 |
+| 2 | Eagle | 0:08 |
+| 3 | Birdie | 0:07 |
+| 4 | Par | 0:07 |
+| 5 | Bogey | 0:07 |
+| 6 | Double bogey or worse | 0:06 |
+| 7 | Dormy Hole or Sudden Death | 0:05 |
+| 8 | Eagle Try (repeats) | 0:15 |
+| 9 | Birdie Try (repeats) | 0:30 |
+| 10 | Par Try (repeats) | 0:32 |
+| 11 | 1st Place | 0:07 |
+| 12 | Good Finish | 0:05 |
+| 13 | Bad Finish | 0:05 |
+| 14 | Leaderboard - Winning! | 0:05 |
+| 15 | Leaderboard - Moving Up! | 0:04 |
+| 16 | Leaderboard - Tied | 0:04 |
+| 17 | Leaderboard - Moving Down! | 0:05 |
+| 18 | Hidden Track (we don't know where it plays) | 0:07 |
+
+</div>
+<!-- /tracks -->
 
 ## Soundfonts
 

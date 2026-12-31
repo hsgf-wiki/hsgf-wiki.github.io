@@ -348,3 +348,10 @@ img.button-88 { width: 88px; height: 31px; margin: 0 .2rem 0 0; padding: 0; bord
 .folders th:first-child { width: 13.5em; }
 .folders td:first-child code { white-space: nowrap; word-break: normal; padding: 0; background: none; box-shadow: none; }
 @media (max-width: 44em) { .folders th:first-child { width: 10.5em; } .folders td:first-child code { font-size: .9em; } }
+
+/* Music page: the three track tables line up */
+.tracks :is(.md-typeset__scrollwrap, .md-typeset__table) { display: block; margin-inline: 0; padding-inline: 0; }
+.tracks table:not([class]) { display: table; width: 100%; table-layout: fixed; }
+.tracks th:first-child { width: 2.8em; }
+.tracks th:last-child { width: 5em; }
+.tracks :is(th, td):is(:first-child, :last-child) { text-align: right; }
