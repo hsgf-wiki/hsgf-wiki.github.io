@@ -2,7 +2,7 @@
 
 <div class="player"><a class="head" href="../../../game/golfers/louise/" title="Louise" aria-label="Louise" style="--x:3;--y:5"></a><div><p>The only player with a video on all 24 speedrun.com boards.</p><dl><div><dt>Overall</dt><dd>4 of 2,318</dd></div><div><dt>Boards</dt><dd>40</dd></div><div><dt>Best place</dt><dd>1</dd></div><div><dt>First places</dt><dd>4</dd></div><div><dt>Top 10s</dt><dd>36</dd></div><div><dt>Total</dt><dd>-585</dd></div></dl></div></div>
 
-[YouTube](https://www.youtube.com/@NawidOnline)
+[YouTube](https://www.youtube.com/@NawidOnline) · [X (Twitter)](https://x.com/nawidyt_)
 
 <div class="ranking" data-search-exclude><p class="bar"><strong>Normal Mode</strong></p>
 <table><thead><tr><th></th><th class="p"><i>Course</i></th><th><i>Tee</i></th><th class="s"><i class="art">Score</i></th><th class="t"><i class="art">Points</i></th><th class="x"></th><th class="u x"><i class="art">Status</i></th><th class="x"><i>Date</i></th><th class="x"><i>Proof</i></th></tr></thead><tbody>
