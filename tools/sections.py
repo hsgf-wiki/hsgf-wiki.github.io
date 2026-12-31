@@ -74,7 +74,7 @@ SECTIONS = {
             ("#unlock-all-menus", "Unlock All Menus", "For the May 2004 alpha", "shots/alpha-main-menu")])]),
     "mods/index.md": ("10", "golfers/us-jak", "Change how the game looks, or play the Japanese version in English.", [
         ("", [
-            ("how-to-install-mods/", "How to Install Mods", "The Sly Cooper mod and the Jak and Ratchet costumes", "golfers/us-ratchet"),
+            ("how-to-install-mods/", "How to Install Mods", "Play as Sly Cooper in place of Hubert", "golfers/us-hubert"),
             ("mng4-english-patch/", "Minna no Golf 4 English Patch", "The Japanese version in English", "shots/opening-japan"),
             ("../codes/", "PCSX2 Codes", "Small changes and fixes you can switch on", "items/hot-tip-1")])]),
     "history/index.md": ("09", "golfers/us-zeus", "Where the game came from, and what people have done with it since.", [

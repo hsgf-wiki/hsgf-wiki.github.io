@@ -252,7 +252,7 @@ def main():
     mods = archive / "14-mods"
     add_text(pages, "mods/how-to-install-mods.md", "How to install mods", read(mods / "how to install mods.txt"))
     pages["mods/index.md"] = ("# Mods\n\n"
-        "- [How to Install Mods](how-to-install-mods.md): The Sly Cooper mod and the Jak and Ratchet costumes\n"
+        "- [How to Install Mods](how-to-install-mods.md): Play as Sly Cooper in place of Hubert\n"
         "- [Minna no Golf 4 English Patch](mng4-english-patch.md): The Japanese version in English\n")
     add_text(pages, "mods/mng4-english-patch.md", "Minna no Golf 4 English patch",
              read(mods / "Minna no Golf 4 English patch (beta)" / "README.txt"))
