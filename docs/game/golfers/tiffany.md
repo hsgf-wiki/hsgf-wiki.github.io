@@ -4,7 +4,7 @@ hide: [toc]
 
 # Tiffany
 
-<div class="course-top golfer-top"><div class="card person"><img src="../../../assets/img/golfers/us-tiffany.webp" alt="Tiffany"><p class="stats"><span>Power <b>D</b></span> <span>Control <b>B</b></span> <span>Impact <b>A</b></span> <span>Spin <b>C</b></span></p></div><table class="facts"><tr><th>Version</th><td>North America</td></tr><tr><th>Voice</th><td>Tara Strong</td></tr><tr><th>Costume</th><td>16,000 points in the shop</td></tr></table></div>
+<div class="course-top golfer-top"><div class="card person"><img src="../../../assets/img/golfers/us-tiffany.webp" alt="Tiffany"><p class="stats"><span>Power <b>D</b></span> <span>Control <b>B</b></span> <span>Impact <b>A</b></span> <span>Spin <b>C</b></span></p></div><table class="facts"><tr><th>Version</th><td>North America</td></tr><tr><th><a href="../../returning/">Returned from</a></th><td>Hot Shots Golf 3</td></tr><tr><th>Voice</th><td>Tara Strong</td></tr><tr><th>Costume</th><td>16,000 points in the shop</td></tr></table></div>
 
 [How to get each golfer](../../guides/unlock-conditions.md#golfers-and-costumes-vs-mode).
 

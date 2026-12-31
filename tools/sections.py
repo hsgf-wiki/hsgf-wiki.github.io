@@ -25,7 +25,8 @@ SECTIONS = {
             ("typefaces/", "Typefaces", "Eleven fonts based on the game's lettering", "typefaces/score-calls-game"),
             ("wallpapers/", "Wallpapers", "All 28, plus loading messages and typos", "walls/04"),
             ("online/", "Online Play", "Cups, rooms and heckling", "shots/mngo-lobby"),
-            ("cutscenes/", "Cutscenes", "The movies, and how each region's is different", "shots/hole-in-one")])]),
+            ("cutscenes/", "Cutscenes", "The movies, and how each region's is different", "shots/hole-in-one"),
+            ("returning/", "Returning from Hot Shots Golf 3", "Golfers, caddies and courses that came back", "golfers/us-tiffany")])]),
     "guides/index.md": ("07", "caddies/us-greg", "Learn to play, unlock everything, or look inside the game.", [
         ("Playing", [
             ("getting-started/", "Getting Started", "The controls, your first swing and every game mode", "misc/game-screen"),

@@ -4,7 +4,7 @@ hide: [toc]
 
 # Cougar
 
-<div class="course-top golfer-top"><div class="card person"><img src="../../../assets/img/golfers/jp-cougar.webp" alt="Cougar"><p class="stats"><span>Power <b>A</b></span> <span>Control <b>B</b></span> <span>Impact <b>D</b></span> <span>Spin <b>D</b></span></p></div><table class="facts"><tr><th>Version</th><td>Japan</td></tr><tr><th>Voice, Japan</th><td>Shuichi Ikeda</td></tr><tr><th>Voice, Europe</th><td>Eric Myers</td></tr></table></div>
+<div class="course-top golfer-top"><div class="card person"><img src="../../../assets/img/golfers/jp-cougar.webp" alt="Cougar"><p class="stats"><span>Power <b>A</b></span> <span>Control <b>B</b></span> <span>Impact <b>D</b></span> <span>Spin <b>D</b></span></p></div><table class="facts"><tr><th>Version</th><td>Japan</td></tr><tr><th><a href="../../returning/">Returned from</a></th><td>Minna no Golf 2. A caddie in Minna no Golf 3</td></tr><tr><th>Voice, Japan</th><td>Shuichi Ikeda</td></tr><tr><th>Voice, Europe</th><td>Eric Myers</td></tr></table></div>
 
 ## Best Rounds
 

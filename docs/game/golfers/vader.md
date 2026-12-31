@@ -4,7 +4,7 @@ hide: [toc]
 
 # Vader
 
-<div class="course-top golfer-top"><div class="card person"><img src="../../../assets/img/golfers/jp-vader.webp" alt="Vader" class="wide" style="object-position: 45% 0"><p class="stats"><span>Power <b>A</b></span> <span>Control <b>B</b></span> <span>Impact <b>E</b></span> <span>Spin <b>A</b></span></p></div><table class="facts"><tr><th>Version</th><td>Japan</td></tr><tr><th>Voice, Japan</th><td>Kenji Utsumi</td></tr><tr><th>Voice, Europe</th><td>Eric Myers</td></tr></table></div>
+<div class="course-top golfer-top"><div class="card person"><img src="../../../assets/img/golfers/jp-vader.webp" alt="Vader" class="wide" style="object-position: 45% 0"><p class="stats"><span>Power <b>A</b></span> <span>Control <b>B</b></span> <span>Impact <b>E</b></span> <span>Spin <b>A</b></span></p></div><table class="facts"><tr><th>Version</th><td>Japan</td></tr><tr><th><a href="../../returning/">Returned from</a></th><td>Minna no Golf 2</td></tr><tr><th>Voice, Japan</th><td>Kenji Utsumi</td></tr><tr><th>Voice, Europe</th><td>Eric Myers</td></tr></table></div>
 
 ## Best Rounds
 

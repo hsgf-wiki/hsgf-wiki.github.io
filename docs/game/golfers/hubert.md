@@ -4,7 +4,7 @@ hide: [toc]
 
 # Hubert
 
-<div class="course-top golfer-top"><div class="card person"><img src="../../../assets/img/golfers/us-hubert.webp" alt="Hubert" class="wide" style="object-position: 0% 0"><p class="stats"><span>Power <b>B</b></span> <span>Control <b>C</b></span> <span>Impact <b>C</b></span> <span>Spin <b>C</b></span></p></div><table class="facts"><tr><th>Version</th><td>North America</td></tr><tr><th>Voice</th><td>Jess Harnell</td></tr><tr><th>Costume</th><td>20,000 points in the shop</td></tr></table></div>
+<div class="course-top golfer-top"><div class="card person"><img src="../../../assets/img/golfers/us-hubert.webp" alt="Hubert" class="wide" style="object-position: 0% 0"><p class="stats"><span>Power <b>B</b></span> <span>Control <b>C</b></span> <span>Impact <b>C</b></span> <span>Spin <b>C</b></span></p></div><table class="facts"><tr><th>Version</th><td>North America</td></tr><tr><th><a href="../../returning/">Returned from</a></th><td>Hot Shots Golf 3, as a caddie</td></tr><tr><th>Voice</th><td>Jess Harnell</td></tr><tr><th>Costume</th><td>20,000 points in the shop</td></tr></table></div>
 
 [How to get each golfer](../../guides/unlock-conditions.md#golfers-and-costumes-vs-mode).
 

@@ -4,7 +4,7 @@ hide: [toc]
 
 # Toni
 
-<div class="course-top golfer-top"><div class="card person"><img src="../../../assets/img/golfers/us-toni.webp" alt="Toni"><p class="stats"><span>Power <b>B</b></span> <span>Control <b>B</b></span> <span>Impact <b>D</b></span> <span>Spin <b>B</b></span></p></div><table class="facts"><tr><th>Version</th><td>North America</td></tr><tr><th>Voice</th><td>John Kassir</td></tr><tr><th>Costume</th><td>21,000 points in the shop</td></tr></table></div>
+<div class="course-top golfer-top"><div class="card person"><img src="../../../assets/img/golfers/us-toni.webp" alt="Toni"><p class="stats"><span>Power <b>B</b></span> <span>Control <b>B</b></span> <span>Impact <b>D</b></span> <span>Spin <b>B</b></span></p></div><table class="facts"><tr><th>Version</th><td>North America</td></tr><tr><th><a href="../../returning/">Returned from</a></th><td>Hot Shots Golf 3</td></tr><tr><th>Voice</th><td>John Kassir</td></tr><tr><th>Costume</th><td>21,000 points in the shop</td></tr></table></div>
 
 [How to get each golfer](../../guides/unlock-conditions.md#golfers-and-costumes-vs-mode).
 

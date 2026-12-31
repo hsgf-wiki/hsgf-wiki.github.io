@@ -13,6 +13,7 @@ from pathlib import Path
 
 import caddies
 import leaderboard as boards
+import returning
 
 ROOT = Path(__file__).parents[1]
 DOCS = ROOT / "docs"
@@ -125,7 +126,7 @@ def main():
         version, picture, rest = versions[0]
         letters = re.search(r'<p class="stats">.*?</p>', rest)[0]
         note = re.search(r'<p class="art">(.*?)</p>', rest)
-        facts = [("Version", " and ".join(v for v, *_ in versions)), ("Other names", note[1] if note else "")]
+        facts = [("Version", " and ".join(v for v, *_ in versions)), ("Other names", note[1] if note else ""), returning.row(returning.GOLFERS, name, "../../returning/")]
         facts += [(f"Voice, {v}" if len(voices[name]) > 1 else "Voice", a) for v, a in voices[name]]
         if prices.get(f"{name}'s costume"):
             price = prices[f"{name}'s costume"]

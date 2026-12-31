@@ -4,7 +4,7 @@ hide: [toc]
 
 # Suzuki
 
-<div class="course-top golfer-top"><div class="card person"><img src="../../../assets/img/golfers/jp-suzuki.webp" alt="Suzuki"><p class="stats"><span>Power <b>D</b></span> <span>Control <b>C</b></span> <span>Impact <b>B</b></span> <span>Spin <b>A</b></span></p></div><table class="facts"><tr><th>Version</th><td>Japan</td></tr><tr><th>Voice, Japan</th><td>Tomomichi Nishimura</td></tr><tr><th>Voice, Europe</th><td>Peter Dickson</td></tr></table></div>
+<div class="course-top golfer-top"><div class="card person"><img src="../../../assets/img/golfers/jp-suzuki.webp" alt="Suzuki"><p class="stats"><span>Power <b>D</b></span> <span>Control <b>C</b></span> <span>Impact <b>B</b></span> <span>Spin <b>A</b></span></p></div><table class="facts"><tr><th>Version</th><td>Japan</td></tr><tr><th><a href="../../returning/">Returned from</a></th><td>Minna no Golf 2. A caddie in Minna no Golf 3</td></tr><tr><th>Voice, Japan</th><td>Tomomichi Nishimura</td></tr><tr><th>Voice, Europe</th><td>Peter Dickson</td></tr></table></div>
 
 ## Best Rounds
 

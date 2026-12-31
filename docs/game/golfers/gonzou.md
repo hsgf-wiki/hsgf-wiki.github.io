@@ -4,7 +4,7 @@ hide: [toc]
 
 # Gonzou
 
-<div class="course-top golfer-top"><div class="card person"><img src="../../../assets/img/golfers/jp-gonzou.webp" alt="Gonzou"><p class="stats"><span>Power <b>D</b></span> <span>Control <b>C</b></span> <span>Impact <b>B</b></span> <span>Spin <b>B</b></span></p></div><table class="facts"><tr><th>Version</th><td>Japan</td></tr><tr><th>Other names</th><td>Gonzo in Europe</td></tr><tr><th>Voice</th><td>Mugihito</td></tr></table></div>
+<div class="course-top golfer-top"><div class="card person"><img src="../../../assets/img/golfers/jp-gonzou.webp" alt="Gonzou"><p class="stats"><span>Power <b>D</b></span> <span>Control <b>C</b></span> <span>Impact <b>B</b></span> <span>Spin <b>B</b></span></p></div><table class="facts"><tr><th>Version</th><td>Japan</td></tr><tr><th>Other names</th><td>Gonzo in Europe</td></tr><tr><th><a href="../../returning/">Returned from</a></th><td>Minna no Golf 3</td></tr><tr><th>Voice</th><td>Mugihito</td></tr></table></div>
 
 ## Best Rounds
 

@@ -214,7 +214,7 @@ SOURCES = """## How we know
 - NawidNation's double eagles with every caddie, in the video below, have the same recordings in the same order as the "in the hole" lines here, for all nine caddies who talk.
 - NawidNation's out of bounds video, also below, has the "Fore!" lines in the place of the line after the swing, with the line in the air after most of the ones that came back.
 - The moment names are the developers' own, translated from Japanese.
-- The lines come from the North American voices. Speech recognition typed them out, then NawidNation listened to the recordings and corrected them. (?) marks one that's still a guess. If you can make it out, please tell us in #hsgf-archive.
+- The lines come from the North American voices. Speech recognition typed them out, then NawidNation listened to the recordings and corrected them. If you hear one differently, please tell us in #hsgf-archive.
 - This is for normal golf. Minigolf has its own group of lines.
 
 <p><a href="https://www.youtube.com/watch?v=nWqVnTn-CAU">https://www.youtube.com/watch?v=nWqVnTn-CAU</a></p>

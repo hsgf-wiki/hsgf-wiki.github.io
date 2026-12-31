@@ -4,7 +4,7 @@ hide: [toc]
 
 # Zeus
 
-<div class="course-top golfer-top"><div class="card person"><img src="../../../assets/img/golfers/us-zeus.webp" alt="Zeus"><p class="stats"><span>Power <b>A</b></span> <span>Control <b>A</b></span> <span>Impact <b>D</b></span> <span>Spin <b>D</b></span></p></div><table class="facts"><tr><th>Version</th><td>North America</td></tr><tr><th>Voice</th><td>Steve Blum</td></tr></table></div>
+<div class="course-top golfer-top"><div class="card person"><img src="../../../assets/img/golfers/us-zeus.webp" alt="Zeus"><p class="stats"><span>Power <b>A</b></span> <span>Control <b>A</b></span> <span>Impact <b>D</b></span> <span>Spin <b>D</b></span></p></div><table class="facts"><tr><th>Version</th><td>North America</td></tr><tr><th><a href="../../returning/">Returned from</a></th><td>Hot Shots Golf 3</td></tr><tr><th>Voice</th><td>Steve Blum</td></tr></table></div>
 
 [How to get each golfer](../../guides/unlock-conditions.md#golfers-and-costumes-vs-mode).
 

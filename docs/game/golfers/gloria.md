@@ -4,7 +4,7 @@ hide: [toc]
 
 # Gloria
 
-<div class="course-top golfer-top"><div class="card person"><img src="../../../assets/img/golfers/jp-gloria.webp" alt="Gloria"><p class="stats"><span>Power <b>B</b></span> <span>Control <b>B</b></span> <span>Impact <b>D</b></span> <span>Spin <b>C</b></span></p></div><table class="facts"><tr><th>Version</th><td>Japan</td></tr><tr><th>Voice, Japan</th><td>Kikuko Inoue</td></tr><tr><th>Voice, Europe</th><td>Maria Darling</td></tr></table></div>
+<div class="course-top golfer-top"><div class="card person"><img src="../../../assets/img/golfers/jp-gloria.webp" alt="Gloria"><p class="stats"><span>Power <b>B</b></span> <span>Control <b>B</b></span> <span>Impact <b>D</b></span> <span>Spin <b>C</b></span></p></div><table class="facts"><tr><th>Version</th><td>Japan</td></tr><tr><th><a href="../../returning/">Returned from</a></th><td>Minna no Golf 3</td></tr><tr><th>Voice, Japan</th><td>Kikuko Inoue</td></tr><tr><th>Voice, Europe</th><td>Maria Darling</td></tr></table></div>
 
 ## Best Rounds
 

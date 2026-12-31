@@ -10,6 +10,8 @@ import re
 from collections import defaultdict
 from pathlib import Path
 
+import returning
+
 DATA = Path(__file__).resolve().parent.parent / "data"
 IMG = Path(__file__).resolve().parent.parent / "docs/assets/img"
 TITLES = {"us": "North America", "jp": "Japan", "eu": "Europe and Korea"}
@@ -249,6 +251,8 @@ def course_page(number, name, group, keys, boards, wind, near):
     if average_ground(number):
         facts += [average_row(number), average_green(number)]
     facts.append(("How to get it", how_to_get(number)))
+    if number in returning.COURSES:
+        facts.append(returning.row(returning.COURSES, number, "../../returning/"))
     if wind:
         facts.append(('<a href="../../../guides/wind-guide/">Wind</a>, m/s (average)', ", ".join(f"{s} {w}" for s, w in zip(("spring", "summer", "fall", "winter"), wind)).capitalize()))
     if number in JAPAN_COURSES:

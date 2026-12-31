@@ -22,6 +22,7 @@
 <a class="card button pick" href="wallpapers/"><img src="../assets/img/walls/04.webp" alt="" loading="lazy" class="photo"><strong>Wallpapers</strong><span>All 28, plus loading messages and typos</span></a>
 <a class="card button pick" href="online/"><img src="../assets/img/shots/mngo-lobby.webp" alt="" loading="lazy" class="photo"><strong>Online Play</strong><span>Cups, rooms and heckling</span></a>
 <a class="card button pick" href="cutscenes/"><img src="../assets/img/shots/hole-in-one.webp" alt="" loading="lazy" class="photo"><strong>Cutscenes</strong><span>The movies, and how each region&#x27;s is different</span></a>
+<a class="card button pick" href="returning/"><img src="../assets/img/golfers/us-tiffany.webp" alt="" loading="lazy" class="cut"><strong>Returning from Hot Shots Golf 3</strong><span>Golfers, caddies and courses that came back</span></a>
 </div>
 <!-- /cards -->
 

@@ -4,7 +4,7 @@ hide: [toc]
 
 # Rose
 
-<div class="course-top golfer-top"><div class="card person"><img src="../../../assets/img/golfers/jp-rose.webp" alt="Rose" class="wide" style="object-position: 60% 0"><p class="stats"><span>Power <b>A</b></span> <span>Control <b>A</b></span> <span>Impact <b>E</b></span> <span>Spin <b>A</b></span></p></div><table class="facts"><tr><th>Version</th><td>Japan</td></tr><tr><th>Voice, Japan</th><td>Ai Orikasa</td></tr><tr><th>Voice, Europe</th><td>Emma Tate</td></tr></table></div>
+<div class="course-top golfer-top"><div class="card person"><img src="../../../assets/img/golfers/jp-rose.webp" alt="Rose" class="wide" style="object-position: 60% 0"><p class="stats"><span>Power <b>A</b></span> <span>Control <b>A</b></span> <span>Impact <b>E</b></span> <span>Spin <b>A</b></span></p></div><table class="facts"><tr><th>Version</th><td>Japan</td></tr><tr><th><a href="../../returning/">Returned from</a></th><td>Minna no Golf 3</td></tr><tr><th>Voice, Japan</th><td>Ai Orikasa</td></tr><tr><th>Voice, Europe</th><td>Emma Tate</td></tr></table></div>
 
 ## Best Rounds
 

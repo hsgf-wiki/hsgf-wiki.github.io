@@ -4,7 +4,7 @@ hide: [toc]
 
 # Sylvia
 
-<div class="course-top golfer-top"><div class="card person"><img src="../../../assets/img/golfers/jp-sylvia.webp" alt="Sylvia"><p class="stats"><span>Power <b>C</b></span> <span>Control <b>B</b></span> <span>Impact <b>C</b></span> <span>Spin <b>C</b></span></p></div><table class="facts"><tr><th>Version</th><td>Japan</td></tr><tr><th>Other names</th><td>Only in Japan</td></tr><tr><th>Voice</th><td>Hiromi Nishida</td></tr></table></div>
+<div class="course-top golfer-top"><div class="card person"><img src="../../../assets/img/golfers/jp-sylvia.webp" alt="Sylvia"><p class="stats"><span>Power <b>C</b></span> <span>Control <b>B</b></span> <span>Impact <b>C</b></span> <span>Spin <b>C</b></span></p></div><table class="facts"><tr><th>Version</th><td>Japan</td></tr><tr><th>Other names</th><td>Only in Japan</td></tr><tr><th><a href="../../returning/">Returned from</a></th><td>Minna no Golf 2</td></tr><tr><th>Voice</th><td>Hiromi Nishida</td></tr></table></div>
 
 ## Best Rounds
 

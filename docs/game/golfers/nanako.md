@@ -4,7 +4,7 @@ hide: [toc]
 
 # Nanako
 
-<div class="course-top golfer-top"><div class="card person"><img src="../../../assets/img/golfers/jp-nanako.webp" alt="Nanako" class="wide" style="object-position: 60% 0"><p class="stats"><span>Power <b>D</b></span> <span>Control <b>B</b></span> <span>Impact <b>A</b></span> <span>Spin <b>C</b></span></p></div><table class="facts"><tr><th>Version</th><td>Japan</td></tr><tr><th>Other names</th><td>Billie in Europe</td></tr><tr><th>Voice</th><td>Mariko Koda</td></tr></table></div>
+<div class="course-top golfer-top"><div class="card person"><img src="../../../assets/img/golfers/jp-nanako.webp" alt="Nanako" class="wide" style="object-position: 60% 0"><p class="stats"><span>Power <b>D</b></span> <span>Control <b>B</b></span> <span>Impact <b>A</b></span> <span>Spin <b>C</b></span></p></div><table class="facts"><tr><th>Version</th><td>Japan</td></tr><tr><th>Other names</th><td>Billie in Europe</td></tr><tr><th><a href="../../returning/">Returned from</a></th><td>Minna no Golf 3</td></tr><tr><th>Voice</th><td>Mariko Koda</td></tr></table></div>
 
 ## Best Rounds
 
