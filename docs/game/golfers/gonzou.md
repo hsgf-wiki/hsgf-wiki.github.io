@@ -8,11 +8,12 @@ hide: [toc]
 
 ## Best Rounds
 
-All rounds on the [Leaderboards](../../leaderboards/index.md) that we know were played with Gonzou.
+All 2 rounds we know of with Gonzou, counting each player's best on each [board](../../leaderboards/index.md).
 
 <div class="ranking golfer"><p class="bar"><strong>Gonzou</strong></p>
 <table><thead><tr><th class="s"><i>Score</i></th><th class="t x"><i>Points</i></th><th class="p"><i>Player</i></th><th><i>Course</i></th><th><i>Tee</i></th><th class="x"><i>Date</i></th><th class="x"><i>Proof</i></th></tr></thead><tbody>
 <tr><td class="n s"><a href="https://www.nicovideo.jp/watch/sm31947111" title="Video">-23</a></td><td class="n t x">5268</td><td class="p"><a href="../../../leaderboards/players/satori1707/">satori1707</a></td><td class="c"><a href="../../../leaderboards/blue-lagoon/">Blue Lagoon<span class="x"> C.C.</span></a></td><td class="z">Regular</td><td class="d x">2017-09-01</td><td class="x"><a href="https://www.nicovideo.jp/watch/sm31947111">Video</a></td></tr>
+<tr><td class="n s"><a href="http://www7b.biglobe.ne.jp/~min40up/2006king.html" title="40UP">-22</a></td><td class="n t x">5257</td><td class="p"><a href="../../../leaderboards/players/gotoppe/">ごとっぺ (Gotoppe)</a></td><td class="c"><a href="../../../leaderboards/silk-road-classic/">Silk Road<span class="x"> Classic</span></a></td><td class="z">Back</td><td class="d x">2006-06</td><td class="x"><a href="http://www7b.biglobe.ne.jp/~min40up/2006king.html">40UP</a></td></tr>
 </tbody></table></div>
 
 ## Exact Numbers

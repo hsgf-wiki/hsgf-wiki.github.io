@@ -71,7 +71,7 @@
 <li>PAR 4 HOLES-IN-ONE: NawidNation's 2019 collection has four, mostly on Mt. Sakura hole 18.<br>
 <a href="https://youtu.be/QZleaQDwTqw">https://youtu.be/QZleaQDwTqw</a>
 </li>
-<li>PAR 4 GREENS YOU CAN REACH IN ONE: Nivek listed them in 2009. <a href="https://youtu.be/lfIEPve1V7c">https://youtu.be/lfIEPve1V7c</a>
+<li>PAR 4 GREENS YOU CAN REACH IN ONE: Nivek listed them in 2009. Four more are known now, see <a href="../../guides/par-4-aces/">Par 4 Holes-in-One</a>. <a href="https://youtu.be/lfIEPve1V7c">https://youtu.be/lfIEPve1V7c</a>
 </li></ul>
 <table>
 <tr><td>Mt. Sakura 6, 15, 18</td><td>Aloha Beach 8, 18</td><td>Western Valley 17</td><td>United Forest 13</td><td>Northern Fox 2</td></tr>

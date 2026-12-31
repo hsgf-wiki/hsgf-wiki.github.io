@@ -49,6 +49,14 @@ Only [official national tournaments](../history/national-tournaments.md) count h
 
 Speedrun.com accepts both. **EMU** under **Status** means the run was played on an emulator instead of a PS2. Speedrun.com runs without it were played on a PS2. Sony's rankings and Hiro's leaderboard only have PS2 scores, so some players have a lower total on Hiro's page. Other videos and pictures don't always say, so a round without **EMU** isn't always from a PS2.
 
+## Score Distribution
+
+How many times each score is on the boards of the 12 main courses, from both tees. It counts each player's best score on each board.
+
+{{SPREAD}}
+
+These are the scores we know of, not everyone who has played. Many come from the top 100 lists of national tournaments, so most people's scores are worse than these.
+
 ## Best Totals
 
 These add up a player's best score on all 12 courses from both tees, so 24 scores.

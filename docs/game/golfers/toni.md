@@ -10,10 +10,11 @@ hide: [toc]
 
 ## Best Rounds
 
-All rounds on the [Leaderboards](../../leaderboards/index.md) that we know were played with Toni.
+All 2 rounds we know of with Toni, counting each player's best on each [board](../../leaderboards/index.md).
 
 <div class="ranking golfer"><p class="bar"><strong>Toni</strong></p>
 <table><thead><tr><th class="s"><i>Score</i></th><th class="t x"><i>Points</i></th><th class="p"><i>Player</i></th><th><i>Course</i></th><th><i>Tee</i></th><th class="x"><i>Date</i></th><th class="x"><i>Proof</i></th></tr></thead><tbody>
+<tr><td class="n s"><a href="https://www.youtube.com/watch?v=hLOkaIuHDPA" title="Video">-22</a></td><td class="n t x">5441</td><td class="p"><a href="../../../leaderboards/players/nawidnation/">NawidNation</a></td><td class="c"><a href="../../../leaderboards/aloha-beach-resort/">Aloha<span class="x"> Beach</span><span class="x"> Resort</span></a></td><td class="z">Back</td><td class="d x">2024-11-10</td><td class="x"><a href="https://www.youtube.com/watch?v=hLOkaIuHDPA">Video</a></td></tr>
 <tr><td class="n s"><a href="https://www.youtube.com/watch?v=m9oM6T3nJvs" title="Video">-4</a></td><td class="n t x">2750</td><td class="p"><a href="../../../leaderboards/players/t-b-gaming/">T-_-B Gaming</a></td><td class="c"><a href="../../../leaderboards/mt-sakura/"><span class="x">Mt. </span>Sakura<span class="x"> C.C.</span></a></td><td class="z">Regular</td><td class="d x">2024-08-11</td><td class="x"><a href="https://www.youtube.com/watch?v=m9oM6T3nJvs">Video</a></td></tr>
 </tbody></table></div>
 

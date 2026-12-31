@@ -56,18 +56,41 @@ def shorter(name):
     return re.sub(r"^(Mt\. )(Sakura)|^(Western|United|Northern|Kawana|Aloha)( \w+)", lambda m: f'<span class="x">{m[1]}</span>{m[2]}' if m[2] else f'{m[3]}<span class="x">{m[4]}</span>', boards.short(name))
 
 
+def every_round():
+    """[(kind, course, tee, mode, row)] for each round with a golfer we're sure of. Each player's best per board with that golfer. Kinds: 0 = the 12 main courses, 1 = Samurai, 2 = Big Cup, 3 = Mini Golf."""
+    best = {}
+    main = list(boards.COURSES)[:12]
+    found = [(3 if r["course"] in boards.MINIGOLF else 0 if r["course"] in main else 1, r["course"], r["tee"], r["mode"], r) for r in boards.load()]
+    found += [(2, course, next(t for t, name in boards.TEE_NAMES.items() if name == r["note"]), "", r) for course, some in boards.big_cups().items() for r in some]
+    for kind, course, tee, mode, row in found:
+        if row["character"] and row["sure"]:
+            key = (kind, course, tee, mode, row["player"], row["character"])
+            if key not in best or order(kind, row) < order(kind, best[key]):
+                best[key] = row
+    return [(*key[:4], row) for key, row in best.items()]
+
+
+def order(kind, row):
+    return -row["score"] if kind == 3 else row["score"], -int(row["points"] or 0), row["date"]
+
+
 def rounds(name, scores):
-    """The best 18-hole rounds we know were played with this golfer."""
-    mine = sorted((b for b in scores if b[4]["character"] == name and b[4]["sure"] and b[0] in list(boards.COURSES)[:12]), key=lambda b: (b[4]["score"], -int(b[4]["points"] or 0)))
+    """The best rounds we know were played with this golfer. The other boards only fill the places the main courses leave."""
+    mine = sorted((b for b in scores if b[4]["character"] == name), key=lambda b: (b[0], *order(b[0], b[4])))
     if not mine:
         return ""
     lines = []
-    for course, tee, mode, place, row, _ in mine[:ROUNDS]:
-        lines.append(f'<tr><td class="n s">{boards.linked(row, boards.minus(row["score"]), "../../../")}</td><td class="n t x">{row["points"]}</td><td class="p">{boards.named(row["player"], HAS_PAGE, "../../../leaderboards/")}</td>'
-                     f'<td class="c"><a href="../../../leaderboards/{boards.COURSES[course][2]}/">{shorter(boards.COURSES[course][3])}</a></td><td class="z">{boards.TEE_NAMES[tee].replace(" Tee", "")}{ADVANCED if mode else ""}</td>'
+    for kind, course, tee, mode, row in mine[:ROUNDS]:
+        score = str(row["score"]) if kind == 3 else boards.minus(row["score"])
+        page, title = ("mini-golf", course) if kind == 3 else (boards.COURSES[course][2], shorter(boards.COURSES[course][3]))
+        if kind == 2:
+            page, title = "big-cup", title + ", Big Cup"
+        tee = boards.TEE_NAMES[tee].replace(" Tee", "") if tee else ""
+        lines.append(f'<tr><td class="n s">{boards.linked(row, score, "../../../")}</td><td class="n t x">{row["points"]}</td><td class="p">{boards.named(row["player"], HAS_PAGE, "../../../leaderboards/")}</td>'
+                     f'<td class="c"><a href="../../../leaderboards/{page}/">{title}</a></td><td class="z">{tee}{ADVANCED if mode else ""}</td>'
                      f'<td class="d x">{row["date"]}</td><td class="x">{boards.proof_of(row, "../../../")}</td></tr>')
-    count = f"The best {ROUNDS} of {len(mine)}" if len(mine) > ROUNDS else "All"
-    return (f"## Best Rounds\n\n{count} rounds on the [Leaderboards](../../leaderboards/index.md) that we know were played with {name}.\n\n"
+    known = f"The best {ROUNDS} of {len(mine)} rounds" if len(mine) > ROUNDS else "The only round" if len(mine) == 1 else f"All {len(mine)} rounds"
+    return (f"## Best Rounds\n\n{known} we know of with {name}, counting each player's best on each [board](../../leaderboards/index.md).\n\n"
             f'<div class="ranking golfer"><p class="bar"><strong>{name}</strong></p>\n<table><thead><tr><th class="s"><i>Score</i></th><th class="t x"><i>Points</i></th><th class="p"><i>Player</i></th><th><i>Course</i></th>'
             '<th><i>Tee</i></th><th class="x"><i>Date</i></th><th class="x"><i>Proof</i></th></tr></thead><tbody>\n' + "\n".join(lines) + "\n</tbody></table></div>\n")
 
@@ -89,7 +112,7 @@ def main():
     found = boards.places(boards.load())
     global HAS_PAGE
     HAS_PAGE = set(found)
-    scores = [b for player in found.values() for b in player]
+    scores = every_round()
 
     cards = {}
     for version, part in re.findall(r'=== "(North America|Japan)"\n(.*?)(?=\n=== |\n## )', text, re.S):

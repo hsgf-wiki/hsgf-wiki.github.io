@@ -10,7 +10,7 @@ hide: [toc]
 
 ## Best Rounds
 
-The best 10 of 29 rounds on the [Leaderboards](../../leaderboards/index.md) that we know were played with Jak.
+The best 10 of 34 rounds we know of with Jak, counting each player's best on each [board](../../leaderboards/index.md).
 
 <div class="ranking golfer"><p class="bar"><strong>Jak</strong></p>
 <table><thead><tr><th class="s"><i>Score</i></th><th class="t x"><i>Points</i></th><th class="p"><i>Player</i></th><th><i>Course</i></th><th><i>Tee</i></th><th class="x"><i>Date</i></th><th class="x"><i>Proof</i></th></tr></thead><tbody>
@@ -23,7 +23,7 @@ The best 10 of 29 rounds on the [Leaderboards](../../leaderboards/index.md) that
 <tr><td class="n s"><a href="../../../assets/img/proof/potty-mt-sakura-front.webp" target="_blank" title="Scorecard">-24</a></td><td class="n t x">5443</td><td class="p"><a href="../../../leaderboards/players/potty/">Potty</a></td><td class="c"><a href="../../../leaderboards/mt-sakura/"><span class="x">Mt. </span>Sakura<span class="x"> C.C.</span></a></td><td class="z">Regular</td><td class="d x">2024-09-06</td><td class="x"><a href="../../../assets/img/proof/potty-mt-sakura-front.webp" target="_blank">Scorecard</a></td></tr>
 <tr><td class="n s"><a href="../../../assets/img/proof/potty-aloha-beach-front.webp" target="_blank" title="Scorecard">-24</a></td><td class="n t x">5428</td><td class="p"><a href="../../../leaderboards/players/potty/">Potty</a></td><td class="c"><a href="../../../leaderboards/aloha-beach-resort/">Aloha<span class="x"> Beach</span><span class="x"> Resort</span></a></td><td class="z">Regular</td><td class="d x">2024-05-02</td><td class="x"><a href="../../../assets/img/proof/potty-aloha-beach-front.webp" target="_blank">Scorecard</a></td></tr>
 <tr><td class="n s"><a href="../../../assets/img/proof/26steps-aloha-beach-front.webp" target="_blank" title="Scorecard">-24</a></td><td class="n t x">5421</td><td class="p"><a href="../../../leaderboards/players/26steps/">26Steps</a></td><td class="c"><a href="../../../leaderboards/aloha-beach-resort/">Aloha<span class="x"> Beach</span><span class="x"> Resort</span></a></td><td class="z">Regular</td><td class="d x">2024-04-22</td><td class="x"><a href="../../../assets/img/proof/26steps-aloha-beach-front.webp" target="_blank">Scorecard</a></td></tr>
-<tr><td class="n s"><a href="../../../assets/img/proof/26steps-northern-fox-back.webp" target="_blank" title="Scorecard">-23</a></td><td class="n t x">5679</td><td class="p"><a href="../../../leaderboards/players/26steps/">26Steps</a></td><td class="c"><a href="../../../leaderboards/northern-fox/">Northern<span class="x"> Fox</span><span class="x"> C.C.</span></a></td><td class="z">Back</td><td class="d x">2024-09-17</td><td class="x"><a href="../../../assets/img/proof/26steps-northern-fox-back.webp" target="_blank">Scorecard</a></td></tr>
+<tr><td class="n s"><a href="https://youtu.be/rNDNUYNo2-k" title="Video">-23</a></td><td class="n t x">5705</td><td class="p"><a href="../../../leaderboards/players/nawidnation/">NawidNation</a></td><td class="c"><a href="../../../leaderboards/northern-fox/">Northern<span class="x"> Fox</span><span class="x"> C.C.</span></a></td><td class="z">Back</td><td class="d x">2024-09-05</td><td class="x"><a href="https://youtu.be/rNDNUYNo2-k">Video</a></td></tr>
 </tbody></table></div>
 
 ## Exact Numbers

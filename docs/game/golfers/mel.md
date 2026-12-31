@@ -10,13 +10,16 @@ hide: [toc]
 
 ## Best Rounds
 
-All rounds on the [Leaderboards](../../leaderboards/index.md) that we know were played with Mel.
+All 6 rounds we know of with Mel, counting each player's best on each [board](../../leaderboards/index.md).
 
 <div class="ranking golfer"><p class="bar"><strong>Mel</strong></p>
 <table><thead><tr><th class="s"><i>Score</i></th><th class="t x"><i>Points</i></th><th class="p"><i>Player</i></th><th><i>Course</i></th><th><i>Tee</i></th><th class="x"><i>Date</i></th><th class="x"><i>Proof</i></th></tr></thead><tbody>
+<tr><td class="n s"><a href="https://www.youtube.com/watch?v=_sL50QhczcU" title="Video">-24</a></td><td class="n t x">5626</td><td class="p"><a href="../../../leaderboards/players/nawidnation/">NawidNation</a></td><td class="c"><a href="../../../leaderboards/mt-sakura/"><span class="x">Mt. </span>Sakura<span class="x"> C.C.</span></a></td><td class="z">Back</td><td class="d x">2024-11-02</td><td class="x"><a href="https://www.youtube.com/watch?v=_sL50QhczcU">Video</a></td></tr>
 <tr><td class="n s"><a href="../../../assets/img/proof/glasscoke-mt-sakura-front.webp" target="_blank" title="Scorecard">-18</a></td><td class="n t x">4400</td><td class="p"><a href="../../../leaderboards/players/glasscoke/">GlassCoke</a></td><td class="c"><a href="../../../leaderboards/mt-sakura/"><span class="x">Mt. </span>Sakura<span class="x"> C.C.</span></a></td><td class="z">Regular</td><td class="d x">2024-04-20</td><td class="x"><a href="../../../assets/img/proof/glasscoke-mt-sakura-front.webp" target="_blank">Scorecard</a></td></tr>
 <tr><td class="n s"><a href="https://www.youtube.com/watch?v=AIeBXt3LVCc" title="Video">-5</a></td><td class="n t x">2880</td><td class="p"><a href="../../../leaderboards/players/c-gv280z/">C:\gv280z\</a></td><td class="c"><a href="../../../leaderboards/blue-lagoon/">Blue Lagoon<span class="x"> C.C.</span></a></td><td class="z">Regular</td><td class="d x">2024-03-30</td><td class="x"><a href="https://www.youtube.com/watch?v=AIeBXt3LVCc">Video</a></td></tr>
 <tr><td class="n s"><a href="https://www.youtube.com/watch?v=EbdZWGRrnbA" title="Video">-4</a></td><td class="n t x">2685</td><td class="p"><a href="../../../leaderboards/players/c-gv280z/">C:\gv280z\</a></td><td class="c"><a href="../../../leaderboards/silk-road-classic/">Silk Road<span class="x"> Classic</span></a></td><td class="z">Regular</td><td class="d x">2024-02-27</td><td class="x"><a href="https://www.youtube.com/watch?v=EbdZWGRrnbA">Video</a></td></tr>
+<tr><td class="n s"><a href="https://www.youtube.com/watch?v=iG5Z0G74dL8" title="Video">-4</a></td><td class="n t x">2590</td><td class="p"><a href="../../../leaderboards/players/c-gv280z/">C:\gv280z\</a></td><td class="c"><a href="../../../leaderboards/kawana-hotel/">Kawana<span class="x"> Hotel</span><span class="x"> G.C.</span></a></td><td class="z">Regular</td><td class="d x">2024-01-12</td><td class="x"><a href="https://www.youtube.com/watch?v=iG5Z0G74dL8">Video</a></td></tr>
+<tr><td class="n s"><a href="https://www.youtube.com/watch?v=F8twcCFfiIo" title="Video">-3</a></td><td class="n t x"></td><td class="p"><a href="../../../leaderboards/players/c-gv280z/">C:\gv280z\</a></td><td class="c"><a href="../../../leaderboards/western-valley/">Western<span class="x"> Valley</span><span class="x"> C.C.</span></a></td><td class="z">Regular</td><td class="d x">2024-03-13</td><td class="x"><a href="https://www.youtube.com/watch?v=F8twcCFfiIo">Video</a></td></tr>
 </tbody></table></div>
 
 ## Exact Numbers

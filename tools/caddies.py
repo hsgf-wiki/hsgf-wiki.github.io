@@ -42,7 +42,7 @@ def main():
         picture, how = re.search(rf'<div class="card person">(<img [^>]*us-{name.lower()}\.webp[^>]*>)<p><strong>.*?</strong></p><p>(.*?)<br>', text).groups()
         picture = picture.replace("../../assets", "../../../assets").replace(' loading="lazy"', "")
         facts = [("How to get", how), ("Price", f"{int(prices[name]):,} points in the shop" if prices[name].isdigit() else ""), ("Other names", ALSO.get(name)), ("Voice", voices.get(name))]
-        parts = [f"---\nhide: [toc]\n---\n\n# {name}\n", f'<div class="course-top golfer-top"><div class="card person">{picture}</div><div>\n<blockquote class="bio"><p>{bio}</p><p class="art">From the Items menu</p></blockquote>\n{table(facts)}</div></div>\n']
+        parts = [f"---\nhide: [toc]\n---\n\n# {name}\n", f'<div class="course-top golfer-top"><div class="card person">{picture}</div><div>\n<blockquote class="bio"><p>{bio}</p><p class="art">— Items menu</p></blockquote>\n{table(facts)}</div></div>\n']
         if name in dialogue.VIDEOS:
             parts.append(f"## Voice Lines\n\n[What {name} says](../../guides/caddie-dialogue-trees.md#{name.lower()}) after a shot can tell you where the ball will stop. Evking22 recorded every line.\n\n"
                          f"<https://www.youtube.com/watch?v={dialogue.VIDEOS[name]}>\n")

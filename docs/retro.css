@@ -232,7 +232,8 @@ body { background: var(--back) repeating-linear-gradient(135deg, var(--stripe) 0
 .md-typeset .ranking table:not([class]) tbody tr:nth-child(n) td.u { white-space: normal; }
 .md-typeset .ranking table:not([class]) tbody tr:nth-child(n) td.h { width: calc(30 * var(--u)); padding: 0 calc(1 * var(--u)) 0 calc(3 * var(--u)); }
 .md-typeset .ranking .head { display: block; width: calc(24 * var(--u)); height: calc(24 * var(--u)); margin: auto; background: url(assets/img/misc/heads.webp) calc(var(--x) * 100% / 7) calc(var(--y) * 100% / 5) / 800% 600%; }
-.md-typeset .ranking td a, .md-typeset .ranking td a:hover { color: #06264f; } .md-typeset .ranking td.n a, .md-typeset .ranking td.n a:hover { color: #fff; text-decoration: none; } .md-typeset .ranking td.n a:is(:hover, :focus-visible) { color: #ffe27a; }
+.md-typeset .ranking td a, .md-typeset .ranking td a:hover { color: #06264f; } /* The outline color is on the link itself, because browsers drop it from the ones you have opened. */
+.md-typeset .ranking td.n a, .md-typeset .ranking td.n a:hover { color: #fff; text-decoration: none; -webkit-text-stroke-color: #24242c; } .md-typeset .ranking td.n a:is(:hover, :focus-visible) { color: #ffe27a; }
 /* The game's own lettering: names in two columns of 244 by 32, then the tees */
 .md-typeset .ranking .bar :is(strong, .tee) .art, .md-typeset .ranking .bar strong.art { display: block; overflow: hidden; width: calc(var(--w) * var(--u)); height: calc(30 * var(--u)); color: transparent; font-size: 1px; -webkit-text-stroke: 0; background: url(assets/img/misc/ranking-names.webp) calc(var(--x) * -244 * var(--u)) calc(var(--y) * -32 * var(--u)) / calc(488 * var(--u)) calc(220 * var(--u)) no-repeat; }
 .md-typeset .ranking .bar .tee .art { --w: 110; --x: 0; --y: 6; height: calc(26 * var(--u)); margin: auto; } .md-typeset .ranking .bar .back .art { --w: 86; --x: .512; }
@@ -332,4 +333,11 @@ img.button-88 { width: 88px; height: 31px; margin: 0 .2rem 0 0; padding: 0; bord
 .md-typeset .video .year { white-space: nowrap; }
 /* Codes off the screen aren't drawn, or Firefox takes the page for Estonian. The height is a line's height times the lines, plus the padding and border. */
 .md-typeset pre[style*="--lines"] { content-visibility: auto; contain-intrinsic-height: calc(var(--lines) * .8806rem + .9713rem + 2px); }
-.md-typeset .bio { margin: 0 0 .8em; } .md-typeset .bio p { margin: 0; }
+.md-typeset .bio { margin: 0 0 .8em; } .md-typeset .bio p { margin: 0; } .md-typeset .bio .art { margin-top: .15rem; font-size: .58rem; opacity: .75; }
+/* How many of each score are on the leaderboards */
+.md-typeset .spread { max-width: 34rem; border: 1px solid var(--frame); }
+.md-typeset .spread :is(.md-typeset__scrollwrap, .md-typeset__table) { display: block; margin: 0; padding: 0; }
+.md-typeset .spread table:not([class]) { display: table; width: 100%; margin: 0; border: 0; } .md-typeset .spread table:not([class]) :is(th, td) { min-width: 0; padding: .16rem .5rem; border: 0; white-space: nowrap; vertical-align: middle; font-variant-numeric: tabular-nums; }
+.md-typeset .spread :is(th, td):nth-child(n+3) { text-align: right; } .md-typeset .spread td:nth-child(2) { width: 100%; } .md-typeset .spread td:first-child { font-weight: 700; }
+.md-typeset .spread i { display: block; min-width: 1px; height: .8rem; background: var(--gold); border: 1px solid #7a5200; box-sizing: border-box; } .md-typeset .spread i[style="width:0%"] { display: none; }
+@media (max-width: 30em) { .md-typeset .spread table:not([class]) :is(th, td) { padding-inline: .3rem; } }

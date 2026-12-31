@@ -481,6 +481,19 @@ def unofficial(has_page):
     return "\n\n".join(tab(course, *tabs[course]) for course in COURSES if course in tabs)
 
 
+def spread(rows, mode):
+    """How many scores of each kind are on the 24 boards of the main courses. Scores past -10 share the last line."""
+    count = collections.Counter(min(row["score"], -9) for course in list(COURSES)[:12] for tee in TEES for _, row, _ in ranking(rows, course, tee, mode))
+    whole, most, sofar, lines = sum(count.values()), max(count.values()), 0, []
+    for score in range(min(count), -8):
+        n = count[score]
+        sofar += n
+        share = 100 * sofar / whole
+        name = "-9 or higher" if score == -9 else minus(score)
+        lines.append(f'<tr><td>{name}</td><td><i style="width:{100 * n / most:.4g}%"></i></td><td>{n:,}</td><td>{share:.{2 if share < 1 else 0}f}%</td></tr>')
+    return ('<div class="spread"><table><thead><tr><th>Score</th><th aria-label="Bar"></th><th>Scores</th><th>This or better</th></tr></thead><tbody>' + "".join(lines) + f"</tbody></table></div>\n\n{whole:,} scores in all.")
+
+
 def pages(rows):
     """{file name: text}"""
     found = places(rows)
@@ -509,7 +522,8 @@ def pages(rows):
     out["big-cup.md"] = (ROOT / "data/big-cup.md").read_text(encoding="utf-8").replace("{{BOARDS}}", big_cup(has_page))
     out["unofficial-tournaments.md"] = (ROOT / "data/unofficial-tournaments.md").read_text(encoding="utf-8").replace("{{BOARDS}}", unofficial(has_page))
     text = (ROOT / "data/leaderboard.md").read_text(encoding="utf-8")
-    for mark, value in {"PICKER": picker(), "TOTALS": totals(), "TOTAL": video_total(rows, "NawidNation")}.items():
+    for mark, value in {"PICKER": picker(), "TOTALS": totals(), "TOTAL": video_total(rows, "NawidNation"),
+                        "SPREAD": "\n\n".join(tab(name, spread(rows, mode)) for name, mode in (("Normal Mode", ""), ("Advanced Mode", "Advanced")))}.items():
         text = text.replace("{{" + mark + "}}", value)
     out["index.md"] = text
     return out

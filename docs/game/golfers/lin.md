@@ -10,10 +10,11 @@ hide: [toc]
 
 ## Best Rounds
 
-All rounds on the [Leaderboards](../../leaderboards/index.md) that we know were played with Lin.
+All 3 rounds we know of with Lin, counting each player's best on each [board](../../leaderboards/index.md).
 
 <div class="ranking golfer"><p class="bar"><strong>Lin</strong></p>
 <table><thead><tr><th class="s"><i>Score</i></th><th class="t x"><i>Points</i></th><th class="p"><i>Player</i></th><th><i>Course</i></th><th><i>Tee</i></th><th class="x"><i>Date</i></th><th class="x"><i>Proof</i></th></tr></thead><tbody>
+<tr><td class="n s"><a href="https://www.youtube.com/watch?v=ruQfP7KM7lY" title="Video">-22</a></td><td class="n t x">5022</td><td class="p"><a href="../../../leaderboards/players/nawidnation/">NawidNation</a></td><td class="c"><a href="../../../leaderboards/aloha-beach-resort/">Aloha<span class="x"> Beach</span><span class="x"> Resort</span></a></td><td class="z">Back</td><td class="d x">2024-11-14</td><td class="x"><a href="https://www.youtube.com/watch?v=ruQfP7KM7lY">Video</a></td></tr>
 <tr><td class="n s"><a href="https://youtu.be/2xKFBqWIeJM" title="Video">-18</a></td><td class="n t x">4440</td><td class="p"><a href="../../../leaderboards/players/drummerdom650/">DrummerDom650</a></td><td class="c"><a href="../../../leaderboards/aloha-beach-resort/">Aloha<span class="x"> Beach</span><span class="x"> Resort</span></a></td><td class="z">Regular</td><td class="d x">2014-06-15</td><td class="x"><a href="https://youtu.be/2xKFBqWIeJM">Video</a></td></tr>
 <tr><td class="n s"><a href="https://youtu.be/3wq_ahOiOfQ" title="Video">-18</a></td><td class="n t x">4390</td><td class="p"><a href="../../../leaderboards/players/drummerdom650/">DrummerDom650</a></td><td class="c"><a href="../../../leaderboards/mt-sakura/"><span class="x">Mt. </span>Sakura<span class="x"> C.C.</span></a></td><td class="z">Regular</td><td class="d x">2014-06-13</td><td class="x"><a href="https://youtu.be/3wq_ahOiOfQ">Video</a></td></tr>
 </tbody></table></div>

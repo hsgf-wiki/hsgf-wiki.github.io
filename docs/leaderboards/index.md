@@ -49,6 +49,24 @@ Only [official national tournaments](../history/national-tournaments.md) count h
 
 Speedrun.com accepts both. **EMU** under **Status** means the run was played on an emulator instead of a PS2. Speedrun.com runs without it were played on a PS2. Sony's rankings and Hiro's leaderboard only have PS2 scores, so some players have a lower total on Hiro's page. Other videos and pictures don't always say, so a round without **EMU** isn't always from a PS2.
 
+## Score Distribution
+
+How many times each score is on the boards of the 12 main courses, from both tees. It counts each player's best score on each board.
+
+=== "Normal Mode"
+
+    <div class="spread"><table><thead><tr><th>Score</th><th aria-label="Bar"></th><th>Scores</th><th>This or better</th></tr></thead><tbody><tr><td>-28</td><td><i style="width:0.5944%"></i></td><td>4</td><td>0.08%</td></tr><tr><td>-27</td><td><i style="width:1.337%"></i></td><td>9</td><td>0.25%</td></tr><tr><td>-26</td><td><i style="width:7.132%"></i></td><td>48</td><td>1%</td></tr><tr><td>-25</td><td><i style="width:17.53%"></i></td><td>118</td><td>3%</td></tr><tr><td>-24</td><td><i style="width:47.99%"></i></td><td>323</td><td>10%</td></tr><tr><td>-23</td><td><i style="width:85.14%"></i></td><td>573</td><td>21%</td></tr><tr><td>-22</td><td><i style="width:96.43%"></i></td><td>649</td><td>33%</td></tr><tr><td>-21</td><td><i style="width:100%"></i></td><td>673</td><td>46%</td></tr><tr><td>-20</td><td><i style="width:95.54%"></i></td><td>643</td><td>58%</td></tr><tr><td>-19</td><td><i style="width:64.49%"></i></td><td>434</td><td>67%</td></tr><tr><td>-18</td><td><i style="width:66.57%"></i></td><td>448</td><td>75%</td></tr><tr><td>-17</td><td><i style="width:53.34%"></i></td><td>359</td><td>82%</td></tr><tr><td>-16</td><td><i style="width:31.2%"></i></td><td>210</td><td>86%</td></tr><tr><td>-15</td><td><i style="width:24.52%"></i></td><td>165</td><td>90%</td></tr><tr><td>-14</td><td><i style="width:21.55%"></i></td><td>145</td><td>92%</td></tr><tr><td>-13</td><td><i style="width:14.26%"></i></td><td>96</td><td>94%</td></tr><tr><td>-12</td><td><i style="width:12.48%"></i></td><td>84</td><td>96%</td></tr><tr><td>-11</td><td><i style="width:6.538%"></i></td><td>44</td><td>97%</td></tr><tr><td>-10</td><td><i style="width:7.578%"></i></td><td>51</td><td>98%</td></tr><tr><td>-9 or higher</td><td><i style="width:18.72%"></i></td><td>126</td><td>100%</td></tr></tbody></table></div>
+    
+    5,202 scores in all.
+
+=== "Advanced Mode"
+
+    <div class="spread"><table><thead><tr><th>Score</th><th aria-label="Bar"></th><th>Scores</th><th>This or better</th></tr></thead><tbody><tr><td>-27</td><td><i style="width:1.429%"></i></td><td>1</td><td>0.20%</td></tr><tr><td>-26</td><td><i style="width:0%"></i></td><td>0</td><td>0.20%</td></tr><tr><td>-25</td><td><i style="width:7.143%"></i></td><td>5</td><td>1%</td></tr><tr><td>-24</td><td><i style="width:20%"></i></td><td>14</td><td>4%</td></tr><tr><td>-23</td><td><i style="width:38.57%"></i></td><td>27</td><td>9%</td></tr><tr><td>-22</td><td><i style="width:15.71%"></i></td><td>11</td><td>11%</td></tr><tr><td>-21</td><td><i style="width:31.43%"></i></td><td>22</td><td>16%</td></tr><tr><td>-20</td><td><i style="width:57.14%"></i></td><td>40</td><td>23%</td></tr><tr><td>-19</td><td><i style="width:40%"></i></td><td>28</td><td>29%</td></tr><tr><td>-18</td><td><i style="width:75.71%"></i></td><td>53</td><td>39%</td></tr><tr><td>-17</td><td><i style="width:68.57%"></i></td><td>48</td><td>49%</td></tr><tr><td>-16</td><td><i style="width:100%"></i></td><td>70</td><td>62%</td></tr><tr><td>-15</td><td><i style="width:88.57%"></i></td><td>62</td><td>74%</td></tr><tr><td>-14</td><td><i style="width:57.14%"></i></td><td>40</td><td>82%</td></tr><tr><td>-13</td><td><i style="width:12.86%"></i></td><td>9</td><td>84%</td></tr><tr><td>-12</td><td><i style="width:25.71%"></i></td><td>18</td><td>88%</td></tr><tr><td>-11</td><td><i style="width:22.86%"></i></td><td>16</td><td>91%</td></tr><tr><td>-10</td><td><i style="width:22.86%"></i></td><td>16</td><td>94%</td></tr><tr><td>-9 or higher</td><td><i style="width:45.71%"></i></td><td>32</td><td>100%</td></tr></tbody></table></div>
+    
+    512 scores in all.
+
+These are the scores we know of, not everyone who has played. Many come from the top 100 lists of national tournaments, so most people's scores are worse than these.
+
 ## Best Totals
 
 These add up a player's best score on all 12 courses from both tees, so 24 scores.

@@ -10,10 +10,11 @@ hide: [toc]
 
 ## Best Rounds
 
-All rounds on the [Leaderboards](../../leaderboards/index.md) that we know were played with Maya.
+All 8 rounds we know of with Maya, counting each player's best on each [board](../../leaderboards/index.md).
 
 <div class="ranking golfer"><p class="bar"><strong>Maya</strong></p>
 <table><thead><tr><th class="s"><i>Score</i></th><th class="t x"><i>Points</i></th><th class="p"><i>Player</i></th><th><i>Course</i></th><th><i>Tee</i></th><th class="x"><i>Date</i></th><th class="x"><i>Proof</i></th></tr></thead><tbody>
+<tr><td class="n s"><a href="https://www.youtube.com/watch?v=aU1PAe5xp0A" title="Video">-23</a></td><td class="n t x">5445</td><td class="p"><a href="../../../leaderboards/players/nawidnation/">NawidNation</a></td><td class="c"><a href="../../../leaderboards/mt-sakura/"><span class="x">Mt. </span>Sakura<span class="x"> C.C.</span></a></td><td class="z">Back</td><td class="d x">2024-10-25</td><td class="x"><a href="https://www.youtube.com/watch?v=aU1PAe5xp0A">Video</a></td></tr>
 <tr><td class="n s"><a href="https://youtu.be/wgbSyvjooFc" title="Video">-16</a></td><td class="n t x">4030</td><td class="p"><a href="../../../leaderboards/players/epicdizzle/">epicdizzle</a></td><td class="c"><a href="../../../leaderboards/kawana-hotel/">Kawana<span class="x"> Hotel</span><span class="x"> G.C.</span></a></td><td class="z">Regular</td><td class="d x">2023-08-27</td><td class="x"><a href="https://youtu.be/wgbSyvjooFc">Video</a></td></tr>
 <tr><td class="n s"><a href="https://www.twitch.tv/videos/645140949" title="Video">-14</a></td><td class="n t x">3836</td><td class="p"><a href="../../../leaderboards/players/stealthninja/">StealthNinja</a></td><td class="c"><a href="../../../leaderboards/fujizakura/">Fujizakura<span class="x"> C.C.</span></a></td><td class="z">Regular</td><td class="d x">2020-06-03</td><td class="x"><a href="https://www.twitch.tv/videos/645140949">Video</a></td></tr>
 <tr><td class="n s"><a href="https://www.twitch.tv/videos/641689996" title="Video">-12</a></td><td class="n t x">3610</td><td class="p"><a href="../../../leaderboards/players/stealthninja/">StealthNinja</a></td><td class="c"><a href="../../../leaderboards/aloha-beach-resort/">Aloha<span class="x"> Beach</span><span class="x"> Resort</span></a></td><td class="z">Regular</td><td class="d x">2020-06-04</td><td class="x"><a href="https://www.twitch.tv/videos/641689996">Video</a></td></tr>
