@@ -19,9 +19,9 @@ BANKS = {"cu": "In the hole", "ns": "Safe", "fs": "Trouble"}
 SWING, AIR, GREEN, UNUSED = 40, 41, 73, 75
 # Voice number: (short name, developers' name, when it plays). Only the moments shown in the tables.
 MOMENTS = {
-    40: ("Right after the swing", "ﾅｲｽｼｮｯﾄ！ (Nice shot!)", "You hit it well (perfect or near-perfect impact), about 1 second in"),
+    40: ("Right after the swing", "ﾅｲｽｼｮｯﾄ！ (Nice shot!)", "You hit it well (perfect or near-perfect impact) and it goes at least 80% of the club's distance. About 1 second in"),
     41: ("In the air", "いいですねー (Looking good)", "The ball will stop within 16.4 ft (5 m) of the pin, and the shot covers at least 100 yards and 80% of the club's distance. Even then it plays 70% of the time, about 2.5 seconds in"),
-    73: ("On the green", "うまい (Nice one)", "You reached the green with two shots left for par, close to the pin. Plays about half the time"),
+    73: ("On the green", "うまい (Nice one)", "You reached the green with at least two shots left for par, from over 33 yards (30 m), and the ball stops within 16.4 ft (5 m) of the pin. Even then it plays half the time"),
     42: ("Fore!", "ﾌｧｰ！ (Fore!)", "Likely when the ball heads for people"),
     43: ("Oh!", "あっ！ (Oh!)", "Likely when something sudden happens, such as a bad bounce"),
     44: ("Big surprise", "おお〜 / うわ〜っ (Whoa!)", "Hitting the flag, and likely spinning around the cup"),
@@ -181,7 +181,11 @@ When you hit the ball, the game has already worked out where it will stop. The c
 - Read from left to right. Each column has its own lines: a line for right after the swing is never said in the air or on the green.
 - <strong class="tell">Bold on green</strong> means the ball is going in. In the tables, it marks the first line that gives it away, so it can depend on the lines before it. Under "other lines", it marks the ones only said when the ball goes in.
 - **In the hole** means it's going in. **Trouble** is out of bounds, water or anywhere else you can't play from. **Safe** is everything else.
-- Any line can be skipped. You only hear the first after a good swing, and the second on a long shot that will stop within about 16 ft of the pin. So a trouble shot only gets the first one, and any line in the air means it isn't trouble.
+- You won't always hear all three lines, because each has its own rules:
+    - **Right after the swing:** a good swing that goes at least 80% of the club's distance.
+    - **In the air:** the same 80%, and the shot must go **at least 100 yards** and stop within 16 ft of the pin. Even then it only plays 70% of the time.
+    - **On the green:** the shot must go over 33 yards and stop within 16 ft of the pin, with at least two shots left for par. It plays half the time.
+- So a trouble shot only gets the first line, and any line in the air means it isn't trouble. On a shot under 100 yards, no line in the air tells you nothing.
 - Each group has three sets of lines, and the caddie goes through them in order: 1, 2, 3, then 1 again.
 - Some shots give nothing away, because the same lines are recorded for more than one result.
 
