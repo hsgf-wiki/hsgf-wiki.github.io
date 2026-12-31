@@ -31,7 +31,8 @@ SECTIONS = {
             ("getting-started/", "Getting Started", "The controls, your first swing and every game mode", "misc/game-screen"),
             ("shot-system/", "Shot System", "The swing meter, impact, spin, ball flight and putting", "shots/swing-note"),
             ("wind-guide/", "Wind Guide", "How windy each course gets, by season", "items/capsule-parasailer"),
-            ("caddie-dialogue-trees/", "Caddie Dialogue Trees", "What each caddie says after a shot, and which lines give the result away", "caddies/us-bertha")]),
+            ("caddie-dialogue-trees/", "Caddie Dialogue Trees", "What each caddie says after a shot, and which lines give the result away", "caddies/us-bertha"),
+            ("par-4-aces/", "Par 4 Holes-in-One", "The 20 par 4s you can reach in one shot, with videos", "shots/par-4-aces")]),
         ("Unlocking", [
             ("unlock-conditions/", "Unlock Conditions", "How to get every golfer, course, costume and item", "golfers/us-ratchet"),
             ("hsg-rank/", "HSG Rank", "Titles, XP and how to become HSG Man", "golfers/us-zeus"),

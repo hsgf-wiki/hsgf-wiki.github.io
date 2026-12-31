@@ -4,7 +4,7 @@ Usage: python3 tools/sync_archive.py "<archive folder>"
 
 Only files and codes listed here are published. An unlisted code stops the
 sync, so a private test code cannot reach the site by accident.
-credits.md is hand-written and never touched. In index.md, only the text between
+credits.md and archive.md are hand-written. archive.md is only checked against the README's folders. In index.md, only the text between
 the "latest" markers changes, and in game/items.md only what follows the "tables" marker.
 """
 import csv
@@ -259,9 +259,12 @@ def main():
     add_text(pages, "mods/mng4-english-patch.md", "Minna no Golf 4 English patch",
              read(mods / "Minna no Golf 4 English patch (beta)" / "README.txt"))
     readme = read(archive / "README.txt").split("VERSION HISTORY\n", 1)[0]
-    # The wiki is more public than the archive, so leave the personal contact out.
-    readme = re.sub(r",? or DM me at \S+?#\d+", "", readme)
-    add_text(pages, "archive.md", "The archive", readme)
+    pages["archive.md"] = (DOCS / "archive.md").read_text(encoding="utf-8")   # hand-written, but it must cover every folder
+    if entries[0][0] not in pages["archive.md"]:
+        raise SystemExit(f"docs/archive.md: update it for {entries[0][0]}")
+    for folder in sorted(set(re.findall(r"^\s*(\d\d-[a-z0-9-]+|xb-tools)\b", readme, re.M))):
+        if f"`{folder}`" not in pages["archive.md"]:
+            raise SystemExit(f"docs/archive.md: {folder} is missing")
 
     home = DOCS / "index.md"
     text, count = re.subn(r"(<!-- latest -->).*?(<!-- /latest -->)",

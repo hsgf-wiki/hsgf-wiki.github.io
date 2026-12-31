@@ -10,7 +10,7 @@
 <a class="card button pick" href="shot-system/"><img src="../assets/img/shots/swing-note.webp" alt="" loading="lazy" class="photo"><strong>Shot System</strong><span>The swing meter, impact, spin, ball flight and putting</span></a>
 <a class="card button pick" href="wind-guide/"><img src="../assets/img/items/capsule-parasailer.webp" alt="" loading="lazy" class="cut"><strong>Wind Guide</strong><span>How windy each course gets, by season</span></a>
 <a class="card button pick" href="caddie-dialogue-trees/"><img src="../assets/img/caddies/us-bertha.webp" alt="" loading="lazy" class="cut"><strong>Caddie Dialogue Trees</strong><span>What each caddie says after a shot, and which lines give the result away</span></a>
-<a class="card button pick" href="par-4-aces/"><img src="../assets/img/shots/hole-in-one.webp" alt="" loading="lazy" class="photo"><strong>Par 4 Holes-in-One</strong><span>The 20 par 4s you can reach in one shot, with videos</span></a>
+<a class="card button pick" href="par-4-aces/"><img src="../assets/img/shots/par-4-aces.webp" alt="" loading="lazy" class="photo"><strong>Par 4 Holes-in-One</strong><span>The 20 par 4s you can reach in one shot, with videos</span></a>
 </div>
 
 ## Unlocking
