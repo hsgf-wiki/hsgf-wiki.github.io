@@ -233,4 +233,4 @@ The best score is the lowest one on Sony's ranking page. Click it to see the ful
 
 "Not known" means the details page wasn't saved and Sony's news didn't say. Some of the rules for later tournaments come from [40UP](http://www7b.biglobe.ne.jp/~min40up/king.html).
 
-The best scores, next to the ones from speedrun.com, are on the [Leaderboards](../leaderboards/index.md). The Big Cup ones are on [their own page](../leaderboards/big-cup.md). See also [how the codes work](../guides/discoveries/japanese-national-tournament.md).
+The best scores, next to the ones from speedrun.com, are on the [Leaderboards](../leaderboards/index.md). The unofficial ones are on the [Big Cup](../leaderboards/big-cup.md) and [Unofficial Tournaments](../leaderboards/unofficial-tournaments.md) pages. See also [how the codes work](../guides/discoveries/japanese-national-tournament.md).

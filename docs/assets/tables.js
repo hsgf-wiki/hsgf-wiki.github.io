@@ -119,7 +119,7 @@ document$.subscribe(() => document.querySelectorAll(".md-typeset__scrollwrap").f
 
 // The Leaderboards: a long board only draws its first 100 rows. More appear near the end of the list, and all of them for the browser's own search.
 const showRows = (table, all) => {
-  const parts = [...table.querySelectorAll("tbody[hidden]")];
+  const parts = [...table.querySelectorAll("tbody[hidden]")].filter((part) => part.querySelector("tr:not([hidden])"));
   (all ? parts : parts.slice(0, 1)).forEach((part) => { part.hidden = false; });
 };
 document$.subscribe(() => document.querySelectorAll(".ranking .md-typeset__scrollwrap").forEach((wrap) => {
@@ -200,7 +200,7 @@ document$.subscribe(() => document.querySelectorAll(".ranking:not(.picker) .md-t
 document$.subscribe(() => document.querySelectorAll(".ranking:not(.picker) table").forEach((table) => {
   if (table.dataset.names) return;
   table.dataset.names = "1";
-  const prepare = (part) => [...part.querySelectorAll("td.p")].filter((cell) => cell.textContent.trim()).map((cell) => {
+  const prepare = (rows) => rows.map((row) => row.querySelector("td.p")).filter((cell) => cell?.textContent.trim()).map((cell) => {
     const span = document.createElement("span");
     span.append(...cell.childNodes);
     cell.append(span);
@@ -221,16 +221,21 @@ document$.subscribe(() => document.querySelectorAll(".ranking:not(.picker) table
   const done = new Set();
   let names = [];
   const phone = matchMedia("(max-width: 44.9em)");
-  let last = 0;
-  const all = [];
+  const all = [], fitted = new Map();
   const fit = (again) => {
     if (!table.clientWidth) return;
-    const added = [...table.tBodies].filter((part) => !part.hidden && !done.has(part)).flatMap((part) => { done.add(part); return prepare(part); });
+    const added = [...table.tBodies].filter((part) => !part.hidden).flatMap((part) => {
+      const rows = [...part.rows].filter((row) => !row.hidden && !done.has(row));
+      rows.forEach((row) => done.add(row));
+      return prepare(rows);
+    });
     all.push(...added);
-    const width = all[0]?.[0].clientWidth;
-    if (!width || (!again && width === last && !added.length)) return;
-    names = again || width !== last ? all : added;
-    last = width;
+    if (again) fitted.clear();
+    const width = all.find(([cell]) => cell.clientWidth)?.[0].clientWidth;   // a search can hide the first ones
+    // Hidden ones have no width yet, so they wait until they're shown.
+    names = all.filter(([cell, span]) => (again || fitted.get(span) !== width) && cell.clientWidth);
+    if (!names.length) return;
+    names.forEach(([, span]) => fitted.set(span, width));
     names.forEach(([, span]) => { span.style.fontSize = ""; span.classList.remove("two"); });
     const style = getComputedStyle(names[0][0]);
     const room = width - parseFloat(style.paddingLeft) - parseFloat(style.paddingRight), sizes = names.map(() => parseFloat(style.fontSize));
@@ -246,6 +251,7 @@ document$.subscribe(() => document.querySelectorAll(".ranking:not(.picker) table
     }
   };
   new ResizeObserver(() => fit()).observe(table);
+  table.addEventListener("rows", () => fit());
   document.fonts.ready.then(() => fit(true));
   // The Japanese letters load when they're first shown, and that can be later, like on another tab.
   const again = () => (table.isConnected ? fit(true) : document.fonts.removeEventListener("loadingdone", again));
@@ -266,11 +272,20 @@ document$.subscribe(() => document.querySelectorAll(".ranking[data-search]").for
   count.setAttribute("role", "status");
   const show = () => {
     const words = plain(box.value).split(/\s+/).filter(Boolean);
-    const parts = [...board.querySelectorAll("tbody")];
-    if (words.length) parts.forEach((part) => { part.hidden = false; });
-    else parts.forEach((part, i) => { part.hidden = i > 0; });
     let shown = 0;
-    rows.forEach(([row, name]) => { shown += !(row.hidden = !words.every((word) => name.includes(word))); });
+    rows.forEach(([row, name]) => {
+      const hit = words.every((word) => name.includes(word));
+      if (row.hidden === hit) row.hidden = !hit;
+      shown += hit;
+    });
+    // Only enough parts for the first 100 players. The rest appear on the way down, like without a search.
+    let drawn = 0;
+    board.querySelectorAll("tbody").forEach((part) => {
+      const hits = drawn < 100 ? part.querySelectorAll("tr:not([hidden])").length : 0;
+      part.hidden = !hits;
+      drawn += hits;
+    });
+    board.querySelector("table").dispatchEvent(new Event("rows"));
     count.textContent = `${shown} of ${rows.length} players`;
     board.querySelector(".md-typeset__scrollwrap").scrollTop = 0;
   };

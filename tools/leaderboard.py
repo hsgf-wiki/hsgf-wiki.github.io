@@ -4,7 +4,7 @@ Usage: python tools/leaderboard.py [--fetch]
 
 --fetch first downloads the current speedrun.com boards into data/speedrun-boards.csv.
 Sony's top 100 of every official national tournament we have is in data/sony-rankings.csv. The rest comes from the table on the National Tournaments page.
-Scores from anywhere else go in data/leaderboard.csv by hand, and Big Cup rounds in data/big-cup.csv. A link like proof/name.webp is a picture in docs/assets/img/proof/. Each player is listed once per board, with their best score.
+Scores from anywhere else go in data/leaderboard.csv by hand, and Big Cup rounds in data/big-cup.csv. The best 10 rounds of Sony's other unofficial tournaments are in data/unofficial-rankings.csv. A link like proof/name.webp is a picture in docs/assets/img/proof/. Each player is listed once per board, with their best score.
 A Japanese name needs its reading in data/name-readings.csv, unless it already has one in brackets.
 A date like "by 2025-03-02" means the score was made on that day or earlier.
 Speedrun.com doesn't list points, characters or Advanced Mode: what its videos show goes in data/run-details.csv.
@@ -192,7 +192,7 @@ NAME_WIDTHS = 185, 233, 233, 187, 216, 215, 188, 185, 203, 201, 181, 224
 def picker():
     """The course list from the game's online rankings (ranking-courses.webp has the game's own boxes, and phones get bigger ones)."""
     menu = "".join(f'<a class="art" style="--x:{i // 6};--y:{i % 6}" href="{COURSES[c][2]}/">{emblem(c, "../")}<b>{short(COURSES[c][3])}</b></a>' for i, c in enumerate(list(COURSES)[:12]))
-    more = "".join(f'<a href="{link}/"><b>{name}</b></a>' for link, name in (("samurai-golf-club", "Samurai G.C."), ("mini-golf", "Mini Golf"), ("big-cup", "Big Cup"), ("players", "Players")))
+    more = "".join(f'<a href="{link}/"><b>{name}</b></a>' for link, name in (("samurai-golf-club", "Samurai G.C."), ("mini-golf", "Mini Golf"), ("big-cup", "Big Cup"), ("unofficial-tournaments", "Unofficial"), ("players", "Players")))
     return ('<div class="ranking picker"><p class="top">HSGF! Rankings Top 100</p><p class="bar"><b>Current Rankings</b></p>'
             f"<div>{menu}</div><div class=\"more\">{more}</div></div>")
 
@@ -461,6 +461,26 @@ def big_cup(has_page):
     return "\n\n".join(tabs)
 
 
+def unofficial(has_page):
+    """The unofficial tournaments with other special rules than the Big Cup, under their courses"""
+    text = (ROOT / "docs/history/national-tournaments.md").read_text(encoding="utf-8")
+    scores, tabs = collections.defaultdict(list), collections.defaultdict(list)
+    for number, *rest in read("unofficial-rankings.csv")[1:]:
+        scores[number].append(rest)
+    for line in re.findall(r"^\| \d+ \|.*", text[text.index("## Unofficial Tournaments"):], re.M):
+        number, name, start, course, tee, golfer, _, rule, best = (x.strip() for x in line.strip("|").split("|"))
+        if number not in scores:
+            continue
+        start, link = start.replace("&nbsp;", " "), re.search(r"\((http\S+)\)", best)[1]
+        middle = datetime.datetime.strptime(start, "%b %d, %Y") + datetime.timedelta(10)
+        rows = [{"course": course, "tee": "", "mode": "", "player": full_name(player), "score": int(score), "points": points, "character": golfer if golfer in HEADS else "", "sure": True,
+                 "date": f"{middle:%Y-%m}", "proof": "Sony's ranking", "note": "", "platform": "Console", "link": link} for player, score, points in scores[number]]
+        rule = {"Not known": "We don't know its special rule"}.get(rule, rule.replace("+2 for", "+2 strokes for"))
+        who = {"Any": "Any golfer", "Any man": "Any man", "Any woman": "Any woman"}.get(golfer, f"Only {golfer}")
+        tabs[course].append(f"**{name}:** {rule}. {who}. {TEE_NAMES.get(tee, 'Tee not known')}. Started {start}. [Sony's top 100]({link}).\n\n" + table(rows, course, "", "", has_page, name))
+    return "\n\n".join(tab(course, *tabs[course]) for course in COURSES if course in tabs)
+
+
 def pages(rows):
     """{file name: text}"""
     found = places(rows)
@@ -487,6 +507,7 @@ def pages(rows):
                            + "\n\n".join(f"## {course}\n\n{table(rows, course, '', '', has_page)}" for course in MINIGOLF)
                            + "\n\n" + HISTORY + "\n\n".join(history(rows, course, "", "", has_page) for course in MINIGOLF) + "\n")
     out["big-cup.md"] = (ROOT / "data/big-cup.md").read_text(encoding="utf-8").replace("{{BOARDS}}", big_cup(has_page))
+    out["unofficial-tournaments.md"] = (ROOT / "data/unofficial-tournaments.md").read_text(encoding="utf-8").replace("{{BOARDS}}", unofficial(has_page))
     text = (ROOT / "data/leaderboard.md").read_text(encoding="utf-8")
     for mark, value in {"PICKER": picker(), "TOTALS": totals(), "TOTAL": video_total(rows, "NawidNation")}.items():
         text = text.replace("{{" + mark + "}}", value)
