@@ -258,42 +258,61 @@ document$.subscribe(() => document.querySelectorAll(".ranking:not(.picker) table
   document.fonts.addEventListener("loadingdone", again);
 }));
 
-// The Players page: a search box that takes Japanese names or their readings.
-document$.subscribe(() => document.querySelectorAll(".ranking[data-search]").forEach((board) => {
-  if (board.dataset.ready) return;
-  board.dataset.ready = "1";
+// The Players page, and the course pages with long boards: a search box that takes Japanese names or their readings.
+// A course page has one box for all its tabs, and players keep their places.
+document$.subscribe(() => {
   const plain = (s) => s.normalize("NFKC").toLowerCase();
-  const rows = [...board.querySelectorAll("tbody tr")].map((row) => [row, plain(row.querySelector(".p").textContent)]);
-  const bar = document.createElement("div"), box = document.createElement("input"), count = document.createElement("span");
-  bar.className = "table-search players";
-  box.type = "search";
-  box.placeholder = "Search players";
-  box.setAttribute("aria-label", "Search players");
-  count.setAttribute("role", "status");
-  const show = () => {
-    const words = plain(box.value).split(/\s+/).filter(Boolean);
-    let shown = 0;
-    rows.forEach(([row, name]) => {
-      const hit = words.every((word) => name.includes(word));
-      if (row.hidden === hit) row.hidden = !hit;
-      shown += hit;
-    });
-    // Only enough parts for the first 100 players. The rest appear on the way down, like without a search.
-    let drawn = 0;
-    board.querySelectorAll("tbody").forEach((part) => {
-      const hits = drawn < 100 ? part.querySelectorAll("tr:not([hidden])").length : 0;
-      part.hidden = !hits;
-      drawn += hits;
-    });
-    board.querySelector("table").dispatchEvent(new Event("rows"));
-    count.textContent = `${shown} of ${rows.length} players`;
-    board.querySelector(".md-typeset__scrollwrap").scrollTop = 0;
+  const add = (place, boards, unit) => {
+    if (place.dataset.ready) return;
+    place.dataset.ready = "1";
+    const lists = boards.map((board) => ({
+      board,
+      rows: [...board.querySelectorAll("tbody tr:not([aria-hidden])")].map((row) => [row, plain(row.querySelector(".p").textContent)]),
+    }));
+    const bar = document.createElement("div"), box = document.createElement("input"), count = document.createElement("span");
+    bar.className = "table-search players";
+    box.type = "search";
+    box.placeholder = "Search players";
+    box.setAttribute("aria-label", "Search players");
+    count.setAttribute("role", "status");
+    const tally = () => {
+      const here = lists.filter(({board}) => board.offsetParent);
+      count.textContent = `${here.reduce((n, list) => n + list.shown, 0)} of ${here.reduce((n, list) => n + list.rows.length, 0)} ${unit}`;
+    };
+    const show = () => {
+      const words = plain(box.value).split(/\s+/).filter(Boolean);
+      lists.forEach((list) => {
+        const {board, rows} = list;
+        list.shown = 0;
+        rows.forEach(([row, name]) => {
+          const hit = words.every((word) => name.includes(word));
+          if (row.hidden === hit) row.hidden = !hit;
+          list.shown += hit;
+        });
+        // Only enough parts for the first 100 players. The rest appear on the way down, like without a search.
+        let drawn = 0;
+        board.querySelectorAll("tbody").forEach((part) => {
+          const hits = drawn < 100 ? part.querySelectorAll("tr:not([hidden])").length : 0;
+          part.hidden = !hits;
+          drawn += hits;
+        });
+        board.querySelector("table").dispatchEvent(new Event("rows"));
+        board.querySelector(".md-typeset__scrollwrap").scrollTop = 0;
+      });
+      tally();
+    };
+    box.addEventListener("input", show);
+    bar.append(box, count);
+    place.before(bar);
+    show();
+    place.addEventListener("change", () => requestAnimationFrame(tally));   // another tab
   };
-  box.addEventListener("input", show);
-  bar.append(box, count);
-  board.before(bar);
-  show();
-}));
+  document.querySelectorAll(".ranking[data-search]").forEach((board) => add(board, [board], "players"));
+  document.querySelectorAll(".tabbed-set").forEach((tabs) => {
+    const boards = [...tabs.querySelectorAll(".ranking")];
+    if (boards.some((board) => board.querySelectorAll("tbody tr").length > 50)) add(tabs, boards, "on this tab");
+  });
+});
 
 // Videos (tools/videos.py): the picture turns into YouTube's player when it's clicked.
 document.addEventListener("click", (event) => {
