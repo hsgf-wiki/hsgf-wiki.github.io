@@ -55,6 +55,7 @@ These add up a player's best score on all 12 courses from both tees, so 24 score
 
 - **On video:** NawidNation has **{{TOTAL}}**, and is the only player with a video on all 24 speedrun.com boards.
 - **From record screens:** HY3 posted a total of [-601](https://x.com/HY3JOJOJO/status/2073137982983618798) on July 3, 2026.
+- **An estimate:** HY3 thinks [Nii-ni](players/nii-ni.md)'s total was -609 or better. That's worked out from Nii-ni's scores in the national tournaments, with a guess for the courses that have none, so it isn't in the rankings.
 
 {{TOTALS}}
 
