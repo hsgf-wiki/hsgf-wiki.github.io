@@ -59,7 +59,8 @@
 .md-typeset .tree table td { vertical-align: middle; border-left: 1px solid var(--md-default-fg-color--lightest); }
 .md-typeset table:not([class]) td { vertical-align: top; }
 .md-typeset td a { overflow-wrap: anywhere; }
-.md-typeset td.tell { background: #2e9d5b2e; font-weight: 700; }
+.md-typeset strong.tell { padding: 0 .25em; }
+.md-typeset :is(td, strong).tell { background: #2e9d5b2e; font-weight: 700; }
 .md-typeset .out { white-space: nowrap; font-weight: 700; }
 .md-typeset .out::before { content: ""; display: inline-block; width: .55em; height: .55em; border-radius: 50%; margin-right: .35em; background: #7a8a99; }
 .md-typeset .out.cu::before { background: #2e9d5b; }

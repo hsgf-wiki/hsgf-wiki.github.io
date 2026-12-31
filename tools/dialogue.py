@@ -3,6 +3,8 @@
 lines[caddie][bank][set][voice number] is the line. Banks: cu = the ball goes
 in, ns = normal, fs = trouble. The voice numbers are the game's own (table at
 GAME.BIN 0x6911F0), and MOMENTS translates the developers' name for each.
+The table there gives an entry in the voice bank, and the bank's own header says
+which recording each entry plays. It isn't always the reverse of the file order.
 """
 import csv
 import html
@@ -43,7 +45,7 @@ MOMENTS = {
     60: ("Safe", "セーフです (It's safe)", "Likely when it nearly went out of bounds"),
     61: ("Another ball", "もう１球お願いします (Another ball, please)", "Likely before a replacement ball"),
     66: ("Hole-in-one", "Hole in one!?", "Hole-in-one"),
-    65: ("Wow, it's in", "うわ、入っちゃった！ (Wow, it went in!)", "Likely an albatross"),
+    65: ("Double eagle", "うわ、入っちゃった！ (Wow, it went in!)", "Double eagle (albatross)"),
     67: ("Eagle", "Nice eagle", "Eagle"), 68: ("Birdie", "Nice birdie", "Birdie"), 69: ("Par", "Nice par", "Par"),
     70: ("Holed out", "Nice in", "Bogey, or holing out in a putting game"),
     74: ("Yes!", "やった (Yes!)", "Celebrating, likely an eagle or better"),
@@ -51,22 +53,8 @@ MOMENTS = {
 }
 FLYING = {42, 43, 44, 54, 55, 49, 56, 58}
 
-# From play (the owner, 2026-12-30). Slot 75 has no caller that we found, but these lines from it are heard after the swing,
-# and the NOT_HEARD ones never are, though slot 40 has them in one or two sets.
-HEARD = {("Amy", "Nice shot!"), ("Kayla", "Yummy hamburger!"), ("Kayla", "I'm in a beauty pageant!"), ("Kayla", "Good one, Captain!"),
-         ("Kayla", "All thanks to me!"), ("Sophie", "I am so proud of you!"), ("Sophie", "There's nothing you can't do")}
-NOT_HEARD = {("Sophie", "Stop staring and start playing!"), ("Amy", "You have poorly connected freckles")}
-
-
-def swings(name, lines):
-    """The lines a set can say right after the swing."""
-    return [l for l in [lines[str(SWING)]] if (name, l) not in NOT_HEARD] + [l for l in [lines.get(str(UNUSED))] if (name, l) in HEARD] or [None]
-
-
-def moment(name, voice, line):
-    if voice == SWING and (name, line) in NOT_HEARD or voice == UNUSED and (name, line) not in HEARD:
-        return "Never played"
-    return MOMENTS[SWING if voice == UNUSED else voice][0]
+def moment(voice):
+    return "Never played" if voice == UNUSED else MOMENTS[voice][0]
 
 
 def key(line):
@@ -89,18 +77,17 @@ def badge(outcomes):
     return " or ".join(f'<span class="out {b}">{BANKS[b].lower() if i else BANKS[b]}</span>' for i, b in enumerate(order))
 
 
-def tree(name, banks):
+def tree(banks):
     """Rows of (swing line, air line, green line or None) -> the results they can mean."""
     paths, spelling = {}, {}
     for bank in BANKS:
         for lines in banks[bank]:
-            for swing in swings(name, lines):
-                # In trouble, only the swing line can play: the other two need the ball to stop near the pin.
-                path = [swing, None, None] if bank == "fs" else [swing, lines[str(AIR)], lines[str(GREEN)]]
-                for line in path:
-                    if line:
-                        spelling.setdefault(key(line), line)
-                paths.setdefault(tuple(key(l) if l else "" for l in path), set()).add(bank)
+            # In trouble, only the swing line can play: the other two need the ball to stop near the pin.
+            path = [lines[str(SWING)], None, None] if bank == "fs" else [lines[str(v)] for v in (SWING, AIR, GREEN)]
+            for line in path:
+                if line:
+                    spelling.setdefault(key(line), line)
+            paths.setdefault(tuple(key(l) if l else "" for l in path), set()).add(bank)
     # Shots that end up in the hole first, keeping equal first lines together.
     def meaning(prefix):
         return set().union(*(o for p, o in paths.items() if p[:len(prefix)] == prefix))
@@ -114,8 +101,8 @@ def tree(name, banks):
             if i and ordered[i - 1][:n] == prefix:
                 continue
             span = sum(p[:n] == prefix for p in ordered)
-            tells = len(meaning(prefix)) == 1 and (n == 1 or len(meaning(path[:n - 1])) > 1)
-            tells = tells and path[n - 1]  # silence proves nothing, because any line can be skipped
+            # Marked when it's the first line that can only mean the ball is going in. Silence proves nothing, because any line can be skipped.
+            tells = path[n - 1] and meaning(prefix) == {"cu"} and (n == 1 or meaning(path[:n - 1]) != {"cu"})
             line = quote(spelling[path[n - 1]]) if path[n - 1] else "–"
             cells.append(f"<td{f' rowspan={span}' if span > 1 else ''}{' class=tell' if tells else ''}>{line}</td>")
         out.append(f"<tr>{''.join(cells)}<td>{badge(paths[path])}</td></tr>")
@@ -132,19 +119,12 @@ def others(banks):
             continue
         cells = []
         for bank in BANKS:
-            lines = [f"<strong>{quote(l)}</strong>" if bank == "cu" and voice in FLYING and key(l) not in elsewhere else quote(l)
+            lines = [f"<strong class=tell>{quote(l)}</strong>" if bank == "cu" and voice in FLYING and key(l) not in elsewhere else quote(l)
                      for l in said(bank, voice)]
             cells.append("<td>" + "<br>".join(lines) + "</td>")
         if any(c != "<td></td>" for c in cells):
             out.append(f"<tr><td>{name}</td>{''.join(cells)}</tr>")
     return "".join(out) + "</table>"
-
-
-def mixed_up(name, banks):
-    """Lines that can be the swing line or the air line, so when you hear them matters."""
-    first = {key(l): l for b in banks.values() for s in b for l in swings(name, s) if l}
-    second = {key(s[str(AIR)]) for b, sets in banks.items() for s in sets if b != "fs"}
-    return [first[k] for k in first if k in second]
 
 
 # Evking22's video of each caddie's lines. tools/videos.py turns the links into players.
@@ -168,10 +148,7 @@ def page():
     for name in CADDIES:
         banks = lines[name]
         out.append(f"## {name}\n\n<img class=\"caddie\" src=\"../../assets/img/caddies/us-{name.lower()}.webp\" alt=\"{name}\" loading=\"lazy\">\n\n"
-                   + tree(name, banks) + "\n")
-        both = mixed_up(name, banks)
-        if both:
-            out.append(f"<p>{name} can say {' and '.join(map(quote, both))} right after the swing or in the air, so go by when you hear it.</p>\n")
+                   + tree(banks) + "\n")
         out.append(f"<details><summary>{name}'s other lines</summary>{others(banks)}</details>\n")
         link = f"https://www.youtube.com/watch?v={VIDEOS[name]}"
         out.append(f'<p><a href="{link}">{link}</a></p>\n')
@@ -180,8 +157,8 @@ def page():
     out.append("## When each line plays\n\n<table><tr><th>Moment</th><th>The developers' name</th><th>When</th></tr>"
                + "".join(f"<tr><td>{a}</td><td>{html.escape(b)}</td><td>{html.escape(c)}</td></tr>" for a, b, c in MOMENTS.values()) + "</table>\n")
     out.append("## Recorded but never played\n\nEvery caddie also has lines for a moment the developers called ダメですね (That's no good). "
-               "We found nothing in the final game's code that plays them. A few are still heard right after the swing, so those are in the tables above. These are the rest.\n\n<table><tr><th>Caddie</th><th>Lines</th></tr>"
-               + "".join(f"<tr><td>{n}</td><td>{'<br>'.join(quote(l) for l in unique(l for b in lines[n].values() for s in b for l in [s[str(UNUSED)]] if (n, l) not in HEARD))}</td></tr>" for n in CADDIES)
+               "Nothing in the final game's code plays them, so you won't hear these.\n\n<table><tr><th>Caddie</th><th>Lines</th></tr>"
+               + "".join(f"<tr><td>{n}</td><td>{'<br>'.join(quote(l) for l in unique(l for b in lines[n].values() for s in b for l in [s[str(UNUSED)]]))}</td></tr>" for n in CADDIES)
                + "</table>\n")
     out.append(SOURCES)
     table = io.StringIO()
@@ -191,7 +168,7 @@ def page():
         for bank, label in BANKS.items():
             for number, group in enumerate(lines[name][bank], 1):
                 for voice, line in group.items():
-                    write.writerow([name, label, number, moment(name, int(voice), line), line])
+                    write.writerow([name, label, number, moment(int(voice)), line])
     return "\n".join(out), table.getvalue()
 
 
@@ -201,11 +178,12 @@ When you hit the ball, the game has already worked out where it will stop. The c
 
 ## How to read the tables
 
-- Read from left to right. The **green** line is the one that settles it.
+- Read from left to right. Each column has its own lines: a line for right after the swing is never said in the air or on the green.
+- <strong class="tell">Bold on green</strong> means the ball is going in. In the tables, it marks the first line that gives it away, so it can depend on the lines before it. Under "other lines", it marks the ones only said when the ball goes in.
 - **In the hole** means it's going in. **Trouble** is out of bounds, water or anywhere else you can't play from. **Safe** is everything else.
 - Any line can be skipped. You only hear the first after a good swing, and the second on a long shot that will stop within about 16 ft of the pin. So a trouble shot only gets the first one, and any line in the air means it isn't trouble.
 - Each group has three sets of lines, and the caddie goes through them in order: 1, 2, 3, then 1 again.
-- In the other lines, **bold** ones are only said when the ball is going in.
+- Some shots give nothing away, because the same lines are recorded for more than one result.
 
 Evking22 recorded every line of the nine caddies who talk. Each video is under that caddie's tables.
 
@@ -213,8 +191,11 @@ Evking22 recorded every line of the nine caddies who talk. Each video is under t
 """
 SOURCES = """## How we know
 
-- The moments, groups and conditions come from the North American game's code (GAME.BIN: voice table 0x6911F0, reactions 0x691590, group choice 0x5C9BE0).
+- The moments, groups and conditions come from the North American game's code (GAME.BIN: voice table 0x6911F0, reactions 0x691590, group choice 0x5C9BE0). Each voice bank's header says which recording goes with which moment.
+- NawidNation's double eagles with every caddie, in the video below, have the same recordings in the same order as the "in the hole" lines here, for all nine caddies who talk.
 - The moment names are the developers' own, translated from Japanese.
 - The lines come from the North American voices. Speech recognition typed them out, then NawidNation listened to the recordings and corrected them. (?) marks one that's still a guess. If you can make it out, please tell us in #hsgf-archive.
 - This is for normal golf. Minigolf has its own group of lines.
+
+<p><a href="https://www.youtube.com/watch?v=nWqVnTn-CAU">https://www.youtube.com/watch?v=nWqVnTn-CAU</a></p>
 """

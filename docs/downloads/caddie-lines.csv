@@ -12,7 +12,7 @@ Amy,In the hole,1,"Oh, good!",Peachy!
 Amy,In the hole,1,Keep going,Keep going!
 Amy,In the hole,1,Yikes!,I'm sorry!
 Amy,In the hole,1,New record,I'll put that on your chart
-Amy,In the hole,1,"Wow, it's in",That's A-Positive!
+Amy,In the hole,1,Double eagle,That's A-Positive!
 Amy,In the hole,1,Hole-in-one,Pinch me!
 Amy,In the hole,1,Eagle,The eagle has landed!
 Amy,In the hole,1,Birdie,Birdies are good for you!
@@ -21,22 +21,22 @@ Amy,In the hole,1,Holed out,I'm gonna tell your doctor
 Amy,In the hole,1,On the green,You're a stat!
 Amy,In the hole,1,Yes!,Look into the light!
 Amy,In the hole,1,Never played,You have poorly connected freckles
-Amy,In the hole,2,Right after the swing,Please go in
-Amy,In the hole,2,In the air,You get a lollipop
-Amy,In the hole,2,Fore!,Goodness!
-Amy,In the hole,2,Oh!,Fore everyone!
+Amy,In the hole,2,Right after the swing,You get a lollipop
+Amy,In the hole,2,In the air,Please go in
+Amy,In the hole,2,Fore!,Fore everyone!
+Amy,In the hole,2,Oh!,Goodness!
 Amy,In the hole,2,Big surprise,Oh my!
 Amy,In the hole,2,Go in!,Go in!
 Amy,In the hole,2,As it drops,In the pocket!
-Amy,In the hole,2,Nice touch,You okay?
-Amy,In the hole,2,Oh no!,The next one's a gimme
+Amy,In the hole,2,Nice touch,The next one's a gimme
+Amy,In the hole,2,Oh no!,You okay?
 Amy,In the hole,2,"Oh, good!",Great Vitals!
 Amy,In the hole,2,Keep going,"Sit, sit, sit!"
 Amy,In the hole,2,Yikes!,You're nuts!
 Amy,In the hole,2,New record,A record has been set
-Amy,In the hole,2,"Wow, it's in",You have awesome DNA!
-Amy,In the hole,2,Hole-in-one,You did it!
-Amy,In the hole,2,Eagle,Never date a doctor
+Amy,In the hole,2,Double eagle,You have awesome DNA!
+Amy,In the hole,2,Hole-in-one,Never date a doctor
+Amy,In the hole,2,Eagle,You did it!
 Amy,In the hole,2,Birdie,Good golfing!
 Amy,In the hole,2,Par,That was sufficient
 Amy,In the hole,2,Holed out,Are you feeling ill?
@@ -56,7 +56,7 @@ Amy,In the hole,3,"Oh, good!",Hooray!
 Amy,In the hole,3,Keep going,Get in that hole!
 Amy,In the hole,3,Yikes!,Head trauma!
 Amy,In the hole,3,New record,I hope you're an organ donor!
-Amy,In the hole,3,"Wow, it's in",Can I clone you?
+Amy,In the hole,3,Double eagle,Can I clone you?
 Amy,In the hole,3,Hole-in-one,I'm stunned!
 Amy,In the hole,3,Eagle,"Way to go, patient!"
 Amy,In the hole,3,Birdie,Master of the Putter
@@ -134,26 +134,26 @@ Amy,Safe,3,New record,I hope you're an organ donor!
 Amy,Safe,3,On the green,You're a stat!
 Amy,Safe,3,Yes!,Look into the light!
 Amy,Safe,3,Never played,You have poorly connected freckles
-Amy,Trouble,1,Never played,You have poorly connected freckles
+Amy,Trouble,1,Right after the swing,Nice shot!
 Amy,Trouble,1,In the air,That's a healthy shot
 Amy,Trouble,1,Fore!,911!
 Amy,Trouble,1,Oh!,Oh my!
 Amy,Trouble,1,Big surprise,Endorphin Power!
 Amy,Trouble,1,Go in!,Code Blue!
-Amy,Trouble,1,Nice touch,Oh no!
-Amy,Trouble,1,No way,Maybe the ball is sick
+Amy,Trouble,1,Nice touch,Maybe the ball is sick
+Amy,Trouble,1,No way,Oh no!
 Amy,Trouble,1,Aww,Lie down
 Amy,Trouble,1,Oh no!,No!
 Amy,Trouble,1,"Oh, good!",Peachy!
 Amy,Trouble,1,Yikes!,I'm sorry!
 Amy,Trouble,1,Out of bounds,"Here, have some rubber gloves"
-Amy,Trouble,1,Safe,Here's another ball
-Amy,Trouble,1,Another ball,Too close!
-Amy,Trouble,1,In the water,You're on your own here
-Amy,Trouble,1,Unplayable,Time for a sponge bath
+Amy,Trouble,1,Safe,Too close!
+Amy,Trouble,1,Another ball,Here's another ball
+Amy,Trouble,1,In the water,Time for a sponge bath
+Amy,Trouble,1,Unplayable,You're on your own here
 Amy,Trouble,1,On the green,You're a stat!
 Amy,Trouble,1,Yes!,Look into the light!
-Amy,Trouble,1,Right after the swing,Nice shot!
+Amy,Trouble,1,Never played,You have poorly connected freckles
 Amy,Trouble,2,Right after the swing,You get a lollipop
 Amy,Trouble,2,In the air,Please go in
 Amy,Trouble,2,Fore!,Fore everyone!
@@ -207,7 +207,7 @@ Bertha,In the hole,1,"Oh, good!","Shake it, honey!"
 Bertha,In the hole,1,Keep going,Get some kick!
 Bertha,In the hole,1,Yikes!,I don't run!
 Bertha,In the hole,1,New record,Dat is so fabulous!
-Bertha,In the hole,1,"Wow, it's in",Everybody stand up and cheer!
+Bertha,In the hole,1,Double eagle,Everybody stand up and cheer!
 Bertha,In the hole,1,Hole-in-one,I dreamt that on the last hole!
 Bertha,In the hole,1,Eagle,This calls for five dozen pastries
 Bertha,In the hole,1,Birdie,I need to go to the store now!
@@ -229,7 +229,7 @@ Bertha,In the hole,2,"Oh, good!",Alright!
 Bertha,In the hole,2,Keep going,"Run, baby, run!"
 Bertha,In the hole,2,Yikes!,Why you hatin'?
 Bertha,In the hole,2,New record,New record!
-Bertha,In the hole,2,"Wow, it's in",You a wild mongoose!
+Bertha,In the hole,2,Double eagle,You a wild mongoose!
 Bertha,In the hole,2,Hole-in-one,"That's the ticket, cricket!"
 Bertha,In the hole,2,Eagle,You barely hit that ball!
 Bertha,In the hole,2,Birdie,I just love birdies
@@ -251,7 +251,7 @@ Bertha,In the hole,3,"Oh, good!",You know it!
 Bertha,In the hole,3,Keep going,Keep it up!
 Bertha,In the hole,3,Yikes!,Help!
 Bertha,In the hole,3,New record,You a special child!
-Bertha,In the hole,3,"Wow, it's in",I'm gonna hose you down!
+Bertha,In the hole,3,Double eagle,I'm gonna hose you down!
 Bertha,In the hole,3,Hole-in-one,I got a grizzly bear in my freezer!
 Bertha,In the hole,3,Eagle,Eagles are like a frozen sandwich!
 Bertha,In the hole,3,Birdie,I just love birdies
@@ -377,9 +377,9 @@ Bertha,Trouble,3,Big surprise,Hotcakes!
 Bertha,Trouble,3,Go in!,It's going!
 Bertha,Trouble,3,Nice touch,You get donuts!
 Bertha,Trouble,3,No way,Need some grease!
-Bertha,Trouble,3,Aww,Fiddlesticks!
-Bertha,Trouble,3,Oh no!,That's the stuff!
-Bertha,Trouble,3,"Oh, good!",Aww!
+Bertha,Trouble,3,Aww,Aww!
+Bertha,Trouble,3,Oh no!,Fiddlesticks!
+Bertha,Trouble,3,"Oh, good!",That's the stuff!
 Bertha,Trouble,3,Yikes!,Help!
 Bertha,Trouble,3,Out of bounds,Why you go and do a thing like that?
 Bertha,Trouble,3,Safe,Heaven's on our side!
@@ -389,10 +389,10 @@ Bertha,Trouble,3,Unplayable,That's unplayable
 Bertha,Trouble,3,On the green,Unstoppable!
 Bertha,Trouble,3,Yes!,"Oh, joy!"
 Bertha,Trouble,3,Never played,Tofu Freak!
-Kayla,In the hole,1,Right after the swing,Hit that pin!
-Kayla,In the hole,1,In the air,Is that a prank?
-Kayla,In the hole,1,Fore!,Woah!
-Kayla,In the hole,1,Oh!,Yay!
+Kayla,In the hole,1,Right after the swing,Yummy hamburger!
+Kayla,In the hole,1,In the air,Hit that pin!
+Kayla,In the hole,1,Fore!,Is that a prank?
+Kayla,In the hole,1,Oh!,Woah!
 Kayla,In the hole,1,Big surprise,You're great!
 Kayla,In the hole,1,Go in!,Go in!
 Kayla,In the hole,1,As it drops,Super!
@@ -402,19 +402,19 @@ Kayla,In the hole,1,"Oh, good!",Candy!
 Kayla,In the hole,1,Keep going,Go go go!
 Kayla,In the hole,1,Yikes!,Holy smokes!
 Kayla,In the hole,1,New record,What's a record?
-Kayla,In the hole,1,"Wow, it's in",Sign my permission slip!
+Kayla,In the hole,1,Double eagle,Sign my permission slip!
 Kayla,In the hole,1,Hole-in-one,I like video games!
 Kayla,In the hole,1,Eagle,That's really special!
 Kayla,In the hole,1,Birdie,You have a hairy nose!
 Kayla,In the hole,1,Par,That's okay
 Kayla,In the hole,1,Holed out,Bogey!
 Kayla,In the hole,1,On the green,You're better than the zoo!
-Kayla,In the hole,1,Yes!,You're chubby!
-Kayla,In the hole,1,Right after the swing,Yummy hamburger!
+Kayla,In the hole,1,Yes!,Yay!
+Kayla,In the hole,1,Never played,You're chubby!
 Kayla,In the hole,2,Right after the swing,"Good one, Captain!"
 Kayla,In the hole,2,In the air,Are you trying to ditch me?
-Kayla,In the hole,2,Fore!,Oh my!
-Kayla,In the hole,2,Oh!,Yay!
+Kayla,In the hole,2,Fore!,FOOORE!
+Kayla,In the hole,2,Oh!,Oh my!
 Kayla,In the hole,2,Big surprise,Awesome!
 Kayla,In the hole,2,Go in!,Luck!
 Kayla,In the hole,2,As it drops,Holy!
@@ -424,19 +424,19 @@ Kayla,In the hole,2,"Oh, good!",Puppy
 Kayla,In the hole,2,Keep going,Get in there!
 Kayla,In the hole,2,Yikes!,I don't like you either!
 Kayla,In the hole,2,New record,No school tomorrow!
-Kayla,In the hole,2,"Wow, it's in",Hip Hop Hooray!
+Kayla,In the hole,2,Double eagle,Hip Hop Hooray!
 Kayla,In the hole,2,Hole-in-one,My turn!
 Kayla,In the hole,2,Eagle,You want some gum?
 Kayla,In the hole,2,Birdie,Keep it up!
 Kayla,In the hole,2,Par,Another day another dollar
 Kayla,In the hole,2,Holed out,You stink!
-Kayla,In the hole,2,On the green,FOOORE!
-Kayla,In the hole,2,Yes!,I like your style!
+Kayla,In the hole,2,On the green,I like your style!
+Kayla,In the hole,2,Yes!,Yay!
 Kayla,In the hole,2,Never played,I golf better than you
-Kayla,In the hole,3,Right after the swing,"Go, golf ball!"
-Kayla,In the hole,3,In the air,Are you a vegetarian?
-Kayla,In the hole,3,Fore!,Woah!
-Kayla,In the hole,3,Oh!,Yay!
+Kayla,In the hole,3,Right after the swing,I'm in a beauty pageant!
+Kayla,In the hole,3,In the air,"Go, golf ball!"
+Kayla,In the hole,3,Fore!,Are you a vegetarian?
+Kayla,In the hole,3,Oh!,Woah!
 Kayla,In the hole,3,Big surprise,I love you!
 Kayla,In the hole,3,Go in!,Come on!
 Kayla,In the hole,3,As it drops,Huh?
@@ -446,19 +446,19 @@ Kayla,In the hole,3,"Oh, good!",It worked!
 Kayla,In the hole,3,Keep going,Go in now!
 Kayla,In the hole,3,Yikes!,I'm telling!
 Kayla,In the hole,3,New record,"Good job, muffin!"
-Kayla,In the hole,3,"Wow, it's in",Will you marry me?
+Kayla,In the hole,3,Double eagle,Will you marry me?
 Kayla,In the hole,3,Hole-in-one,You're the one!
 Kayla,In the hole,3,Eagle,I have an eagle poster!
 Kayla,In the hole,3,Birdie,No more training wheels!
 Kayla,In the hole,3,Par,I'm a zombie
 Kayla,In the hole,3,Holed out,You're like my brother!
 Kayla,In the hole,3,On the green,You dress like a Martian!
-Kayla,In the hole,3,Yes!,You're a child!
-Kayla,In the hole,3,Right after the swing,I'm in a beauty pageant!
-Kayla,Safe,1,Right after the swing,Hit that pin!
-Kayla,Safe,1,In the air,Is that a prank?
-Kayla,Safe,1,Fore!,Woah!
-Kayla,Safe,1,Oh!,Yay!
+Kayla,In the hole,3,Yes!,Yay!
+Kayla,In the hole,3,Never played,You're a child!
+Kayla,Safe,1,Right after the swing,Yummy hamburger!
+Kayla,Safe,1,In the air,Hit that pin!
+Kayla,Safe,1,Fore!,Is that a prank?
+Kayla,Safe,1,Oh!,Woah!
 Kayla,Safe,1,Big surprise,You're great!
 Kayla,Safe,1,Nice approach,Okay
 Kayla,Safe,1,Nice on,Look both ways!
@@ -476,12 +476,12 @@ Kayla,Safe,1,Yikes!,Holy smokes!
 Kayla,Safe,1,Safe,You're lucky!
 Kayla,Safe,1,New record,What's a record?
 Kayla,Safe,1,On the green,You're better than the zoo!
-Kayla,Safe,1,Yes!,You're chubby!
-Kayla,Safe,1,Right after the swing,Yummy hamburger!
-Kayla,Safe,2,Right after the swing,Are you trying to ditch me?
-Kayla,Safe,2,In the air,You're a sourpuss!
-Kayla,Safe,2,Fore!,Oh my!
-Kayla,Safe,2,Oh!,Yay!
+Kayla,Safe,1,Yes!,Yay!
+Kayla,Safe,1,Never played,You're chubby!
+Kayla,Safe,2,Right after the swing,"Good one, Captain!"
+Kayla,Safe,2,In the air,Are you trying to ditch me?
+Kayla,Safe,2,Fore!,You're a sourpuss!
+Kayla,Safe,2,Oh!,Oh my!
 Kayla,Safe,2,Big surprise,Awesome!
 Kayla,Safe,2,Nice approach,That helps!
 Kayla,Safe,2,Nice on,It's putting time!
@@ -499,12 +499,12 @@ Kayla,Safe,2,Yikes!,I don't like you either!
 Kayla,Safe,2,Safe,Too close for comfort!
 Kayla,Safe,2,New record,No school tomorrow!
 Kayla,Safe,2,On the green,I like your style!
-Kayla,Safe,2,Yes!,I golf better than you
-Kayla,Safe,2,Right after the swing,"Good one, Captain!"
-Kayla,Safe,3,Right after the swing,"Go, golf ball!"
-Kayla,Safe,3,In the air,Are you a vegetarian?
-Kayla,Safe,3,Fore!,Woah!
-Kayla,Safe,3,Oh!,Yay!
+Kayla,Safe,2,Yes!,Yay!
+Kayla,Safe,2,Never played,I golf better than you
+Kayla,Safe,3,Right after the swing,All thanks to me!
+Kayla,Safe,3,In the air,"Go, golf ball!"
+Kayla,Safe,3,Fore!,Are you a vegetarian?
+Kayla,Safe,3,Oh!,Woah!
 Kayla,Safe,3,Big surprise,I love you!
 Kayla,Safe,3,Nice approach,Whee!
 Kayla,Safe,3,Nice on,You're in the Putt Palace!
@@ -522,34 +522,34 @@ Kayla,Safe,3,Yikes!,I'm telling!
 Kayla,Safe,3,Safe,"Oh, brother!"
 Kayla,Safe,3,New record,"Good job, muffin!"
 Kayla,Safe,3,On the green,I like your style!
-Kayla,Safe,3,Yes!,I golf better than you
-Kayla,Safe,3,Right after the swing,All thanks to me!
-Kayla,Trouble,1,Right after the swing,Hit that pin!
-Kayla,Trouble,1,In the air,Is that a prank?
-Kayla,Trouble,1,Fore!,Woah!
-Kayla,Trouble,1,Oh!,Yay!
+Kayla,Safe,3,Yes!,Yay!
+Kayla,Safe,3,Never played,I golf better than you
+Kayla,Trouble,1,Right after the swing,Yummy hamburger!
+Kayla,Trouble,1,In the air,Hit that pin!
+Kayla,Trouble,1,Fore!,Is that a prank?
+Kayla,Trouble,1,Oh!,Woah!
 Kayla,Trouble,1,Big surprise,You're great!
 Kayla,Trouble,1,Go in!,Go in!
 Kayla,Trouble,1,Nice touch,Nice touch!
 Kayla,Trouble,1,No way,Oopsie!
 Kayla,Trouble,1,Aww,Chicken!
 Kayla,Trouble,1,Oh no!,Aww no!
-Kayla,Trouble,1,"Oh, good!",Why are you doing that?
-Kayla,Trouble,1,Yikes!,Candy!
-Kayla,Trouble,1,Out of bounds,Holy smokes!
+Kayla,Trouble,1,"Oh, good!",Candy!
+Kayla,Trouble,1,Yikes!,Holy smokes!
+Kayla,Trouble,1,Out of bounds,Why are you doing that?
 Kayla,Trouble,1,Safe,You're lucky!
 Kayla,Trouble,1,Another ball,It's not fair
 Kayla,Trouble,1,In the water,Rubber Ducky!
 Kayla,Trouble,1,Unplayable,You're in trouble!
 Kayla,Trouble,1,On the green,You're better than the zoo!
-Kayla,Trouble,1,Yes!,You're chubby!
-Kayla,Trouble,1,Right after the swing,Yummy hamburger!
-Kayla,Trouble,2,Right after the swing,Are you trying to ditch me?
-Kayla,Trouble,2,In the air,FOOORE!
-Kayla,Trouble,2,Fore!,Oh my!
-Kayla,Trouble,2,Oh!,Awesome!
-Kayla,Trouble,2,Big surprise,Luck!
-Kayla,Trouble,2,Go in!,Yay!
+Kayla,Trouble,1,Yes!,Yay!
+Kayla,Trouble,1,Never played,You're chubby!
+Kayla,Trouble,2,Right after the swing,"Good one, Captain!"
+Kayla,Trouble,2,In the air,Are you trying to ditch me?
+Kayla,Trouble,2,Fore!,FOOORE!
+Kayla,Trouble,2,Oh!,Oh my!
+Kayla,Trouble,2,Big surprise,Awesome!
+Kayla,Trouble,2,Go in!,Luck!
 Kayla,Trouble,2,Nice touch,Good up!
 Kayla,Trouble,2,No way,No!
 Kayla,Trouble,2,Aww,Aww!
@@ -562,14 +562,14 @@ Kayla,Trouble,2,Another ball,Mommy!
 Kayla,Trouble,2,In the water,That's real bad!
 Kayla,Trouble,2,Unplayable,You're in trouble!
 Kayla,Trouble,2,On the green,I like your style!
-Kayla,Trouble,2,Yes!,I golf better than you
-Kayla,Trouble,2,Right after the swing,"Good one, Captain!"
-Kayla,Trouble,3,Right after the swing,"Go, golf ball!"
-Kayla,Trouble,3,In the air,Are you a vegetarian?
-Kayla,Trouble,3,Fore!,Woah!
-Kayla,Trouble,3,Oh!,I love you!
-Kayla,Trouble,3,Big surprise,Come on!
-Kayla,Trouble,3,Go in!,Yay!
+Kayla,Trouble,2,Yes!,Yay!
+Kayla,Trouble,2,Never played,I golf better than you
+Kayla,Trouble,3,Right after the swing,I'm in a beauty pageant!
+Kayla,Trouble,3,In the air,"Go, golf ball!"
+Kayla,Trouble,3,Fore!,Are you a vegetarian?
+Kayla,Trouble,3,Oh!,Woah!
+Kayla,Trouble,3,Big surprise,I love you!
+Kayla,Trouble,3,Go in!,Come on!
 Kayla,Trouble,3,Nice touch,Closer!
 Kayla,Trouble,3,No way,Luck!
 Kayla,Trouble,3,Aww,Bad Player!
@@ -582,8 +582,8 @@ Kayla,Trouble,3,Another ball,Wanna have a thumb war
 Kayla,Trouble,3,In the water,No surrender!
 Kayla,Trouble,3,Unplayable,You're in trouble!
 Kayla,Trouble,3,On the green,You dress like a Martian!
-Kayla,Trouble,3,Yes!,You're a child!
-Kayla,Trouble,3,Right after the swing,I'm in a beauty pageant!
+Kayla,Trouble,3,Yes!,Yay!
+Kayla,Trouble,3,Never played,You're a child!
 Greg,In the hole,1,Right after the swing,Nice shot!
 Greg,In the hole,1,In the air,Will it in!
 Greg,In the hole,1,Fore!,Fore!
@@ -597,7 +597,7 @@ Greg,In the hole,1,"Oh, good!",HUH
 Greg,In the hole,1,Keep going,Keep going!
 Greg,In the hole,1,Yikes!,I'm an only child!
 Greg,In the hole,1,New record,That's one for the ages!
-Greg,In the hole,1,"Wow, it's in",That's impossible!
+Greg,In the hole,1,Double eagle,That's impossible!
 Greg,In the hole,1,Hole-in-one,Holy crank yanker!
 Greg,In the hole,1,Eagle,My favorite bird species!
 Greg,In the hole,1,Birdie,"Tweet, tweet!"
@@ -619,7 +619,7 @@ Greg,In the hole,2,"Oh, good!",Interesting
 Greg,In the hole,2,Keep going,Bring it home!
 Greg,In the hole,2,Yikes!,You're fired!
 Greg,In the hole,2,New record,You had a record?
-Greg,In the hole,2,"Wow, it's in",My middle name's Edwina
+Greg,In the hole,2,Double eagle,My middle name's Edwina
 Greg,In the hole,2,Hole-in-one,Show the crowd your backside!
 Greg,In the hole,2,Eagle,Landed the eagle safely!
 Greg,In the hole,2,Birdie,Keep it up!
@@ -641,7 +641,7 @@ Greg,In the hole,3,"Oh, good!",HUH
 Greg,In the hole,3,Keep going,"Kick up, Alice!"
 Greg,In the hole,3,Yikes!,Watch out!
 Greg,In the hole,3,New record,Do you want respect now?
-Greg,In the hole,3,"Wow, it's in",Take me to the zoo and lock me up!
+Greg,In the hole,3,Double eagle,Take me to the zoo and lock me up!
 Greg,In the hole,3,Hole-in-one,I think you win a new car!
 Greg,In the hole,3,Eagle,Impressive!
 Greg,In the hole,3,Birdie,Good golf!
@@ -725,9 +725,9 @@ Greg,Trouble,1,Fore!,Fore!
 Greg,Trouble,1,Oh!,Whoa!
 Greg,Trouble,1,Big surprise,Holy nachos!
 Greg,Trouble,1,Go in!,Get in!
-Greg,Trouble,1,Nice touch,Ahhh!
-Greg,Trouble,1,No way,Nice touch!
-Greg,Trouble,1,Aww,Ugh!
+Greg,Trouble,1,Nice touch,Nice touch!
+Greg,Trouble,1,No way,Ugh!
+Greg,Trouble,1,Aww,Ahhh!
 Greg,Trouble,1,Oh no!,Balls!
 Greg,Trouble,1,"Oh, good!",HUH
 Greg,Trouble,1,Yikes!,I'm an only child!
@@ -745,9 +745,9 @@ Greg,Trouble,2,Fore!,It's in my report
 Greg,Trouble,2,Oh!,Great Scott!
 Greg,Trouble,2,Big surprise,I can dig that
 Greg,Trouble,2,Go in!,Nice line!
-Greg,Trouble,2,Nice touch,Ahhh!
-Greg,Trouble,2,No way,Easy up!
-Greg,Trouble,2,Aww,Ouch!
+Greg,Trouble,2,Nice touch,Easy up!
+Greg,Trouble,2,No way,Ouch!
+Greg,Trouble,2,Aww,Ahhh!
 Greg,Trouble,2,Oh no!,Why?
 Greg,Trouble,2,"Oh, good!",Interesting
 Greg,Trouble,2,Yikes!,Don't you dare!
@@ -780,8 +780,8 @@ Greg,Trouble,3,On the green,No tip necessary!
 Greg,Trouble,3,Yes!,I'm so proud!
 Greg,Trouble,3,Never played,You couldn't raise a monkey!
 Simon,In the hole,1,Right after the swing,You are quite powerful
-Simon,In the hole,1,In the air,Fore!
-Simon,In the hole,1,Fore!,That ball has eyes
+Simon,In the hole,1,In the air,That ball has eyes
+Simon,In the hole,1,Fore!,Fore!
 Simon,In the hole,1,Oh!,Woah!
 Simon,In the hole,1,Big surprise,Jolly good!
 Simon,In the hole,1,Go in!,Get in there!
@@ -792,7 +792,7 @@ Simon,In the hole,1,"Oh, good!",Woah!
 Simon,In the hole,1,Keep going,You can do it!
 Simon,In the hole,1,Yikes!,Help!
 Simon,In the hole,1,New record,Admirable
-Simon,In the hole,1,"Wow, it's in",You rang?
+Simon,In the hole,1,Double eagle,You rang?
 Simon,In the hole,1,Hole-in-one,Simply brilliant
 Simon,In the hole,1,Eagle,"Lovely day, isn't it?"
 Simon,In the hole,1,Birdie,I'll gladly pick that one up
@@ -814,7 +814,7 @@ Simon,In the hole,2,"Oh, good!",That's new!
 Simon,In the hole,2,Keep going,Keep going!
 Simon,In the hole,2,Yikes!,"Try ""fore""!"
 Simon,In the hole,2,New record,Remember disco?
-Simon,In the hole,2,"Wow, it's in",Shall I pull the cart around?
+Simon,In the hole,2,Double eagle,Shall I pull the cart around?
 Simon,In the hole,2,Hole-in-one,"By George, I think you've got it!"
 Simon,In the hole,2,Eagle,"Hog all the glory, why don't you?"
 Simon,In the hole,2,Birdie,I'm going to pass out for an hour
@@ -836,7 +836,7 @@ Simon,In the hole,3,"Oh, good!",Tally-ho!
 Simon,In the hole,3,Keep going,Go ball go!
 Simon,In the hole,3,Yikes!,"Oh, sweet mother!"
 Simon,In the hole,3,New record,I hate records
-Simon,In the hole,3,"Wow, it's in",They knight people for less
+Simon,In the hole,3,Double eagle,They knight people for less
 Simon,In the hole,3,Hole-in-one,God save the Queen!
 Simon,In the hole,3,Eagle,Don't start kissing everyone just yet
 Simon,In the hole,3,Birdie,Would you like to put on your fur?
@@ -869,8 +869,8 @@ Simon,Safe,1,On the green,You have terrific skin!
 Simon,Safe,1,Yes!,Somebody pinch me!
 Simon,Safe,1,Never played,I break wind in your general direction
 Simon,Safe,2,Right after the swing,This is a cause for celebration
-Simon,Safe,2,In the air,Watch out!
-Simon,Safe,2,Fore!,"By George, I think he's got it!"
+Simon,Safe,2,In the air,"By George, I think he's got it!"
+Simon,Safe,2,Fore!,Watch out!
 Simon,Safe,2,Oh!,Interesting
 Simon,Safe,2,Big surprise,Terrific!
 Simon,Safe,2,Nice approach,That works!
@@ -878,8 +878,8 @@ Simon,Safe,2,Nice on,It landed safely!
 Simon,Safe,2,Nice out,You're the king of the beach!
 Simon,Safe,2,Amazing,Perhaps I'll make a pie
 Simon,Safe,2,Go in!,You got it!
-Simon,Safe,2,Nice touch,Darn mosquitoes!
-Simon,Safe,2,No way,The cup won't come to the ball
+Simon,Safe,2,Nice touch,The cup won't come to the ball
+Simon,Safe,2,No way,Darn mosquitoes!
 Simon,Safe,2,Aww,Drat!
 Simon,Safe,2,Oh no!,"Oh, darn!"
 Simon,Safe,2,"Oh, good!",That's new!
@@ -974,7 +974,7 @@ Simon,Trouble,3,Unplayable,You're in a heap of trouble
 Simon,Trouble,3,On the green,Cheerio!
 Simon,Trouble,3,Yes!,Fantastic!
 Simon,Trouble,3,Never played,You are uncouth
-Sophie,In the hole,1,Never played,Stop staring and start playing!
+Sophie,In the hole,1,Right after the swing,I am so proud of you!
 Sophie,In the hole,1,In the air,The pin awaits
 Sophie,In the hole,1,Fore!,Yikes!
 Sophie,In the hole,1,Oh!,Woah!
@@ -987,7 +987,7 @@ Sophie,In the hole,1,"Oh, good!",Oh!
 Sophie,In the hole,1,Keep going,Come on!
 Sophie,In the hole,1,Yikes!,My perfect face!
 Sophie,In the hole,1,New record,You break so many records!
-Sophie,In the hole,1,"Wow, it's in",Simply amazing!
+Sophie,In the hole,1,Double eagle,Simply amazing!
 Sophie,In the hole,1,Hole-in-one,I love Freedom Fries!
 Sophie,In the hole,1,Eagle,Shall I make a bird joke?
 Sophie,In the hole,1,Birdie,Thank you for giving me the bird
@@ -995,7 +995,7 @@ Sophie,In the hole,1,Par,I love cleaning windows!
 Sophie,In the hole,1,Holed out,A bogey is not for me
 Sophie,In the hole,1,On the green,I'll go shopping for you!
 Sophie,In the hole,1,Yes!,I'm standing on my toes!
-Sophie,In the hole,1,Right after the swing,I am so proud of you!
+Sophie,In the hole,1,Never played,Stop staring and start playing!
 Sophie,In the hole,2,Right after the swing,There's nothing you can't do
 Sophie,In the hole,2,In the air,I know where it's going!
 Sophie,In the hole,2,Fore!,Fore!
@@ -1009,7 +1009,7 @@ Sophie,In the hole,2,"Oh, good!",Lucky!
 Sophie,In the hole,2,Keep going,Kick in there!
 Sophie,In the hole,2,Yikes!,My hat!
 Sophie,In the hole,2,New record,Somebody stop you!
-Sophie,In the hole,2,"Wow, it's in",You'd love my French toast!
+Sophie,In the hole,2,Double eagle,You'd love my French toast!
 Sophie,In the hole,2,Hole-in-one,One and out!
 Sophie,In the hole,2,Eagle,Squawky squawky!
 Sophie,In the hole,2,Birdie,Let's start a revolution!
@@ -1031,7 +1031,7 @@ Sophie,In the hole,3,"Oh, good!",Good for you!
 Sophie,In the hole,3,Keep going,Please!
 Sophie,In the hole,3,Yikes!,I'm a lady!
 Sophie,In the hole,3,New record,My champion
-Sophie,In the hole,3,"Wow, it's in",Unbelievable!
+Sophie,In the hole,3,Double eagle,Unbelievable!
 Sophie,In the hole,3,Hole-in-one,Only one stroke!
 Sophie,In the hole,3,Eagle,Great shot!
 Sophie,In the hole,3,Birdie,Birdie!
@@ -1040,15 +1040,15 @@ Sophie,In the hole,3,Holed out,You must get better!
 Sophie,In the hole,3,On the green,I'm so proud!
 Sophie,In the hole,3,Yes!,Mon Dieu!
 Sophie,In the hole,3,Never played,Eyes on the course
-Sophie,Safe,1,Never played,Stop staring and start playing!
+Sophie,Safe,1,Right after the swing,There's nothing you can't do
 Sophie,Safe,1,In the air,The pin awaits
 Sophie,Safe,1,Fore!,Yikes!
 Sophie,Safe,1,Oh!,Woah!
-Sophie,Safe,1,Big surprise,Now that's more like it!
-Sophie,Safe,1,Nice approach,Woah!
+Sophie,Safe,1,Big surprise,Woah!
+Sophie,Safe,1,Nice approach,Now that's more like it!
 Sophie,Safe,1,Nice on,Right where I like it!
-Sophie,Safe,1,Nice out,Ooh la la!
-Sophie,Safe,1,Amazing,Even sand cannot stop you!
+Sophie,Safe,1,Nice out,Even sand cannot stop you!
+Sophie,Safe,1,Amazing,Ooh la la!
 Sophie,Safe,1,Go in!,"Go, monsieur, go!"
 Sophie,Safe,1,Nice touch,Nice touch!
 Sophie,Safe,1,No way,Naughty Ball!
@@ -1062,7 +1062,7 @@ Sophie,Safe,1,Safe,Oh thank you!
 Sophie,Safe,1,New record,You break so many records!
 Sophie,Safe,1,On the green,I'll go shopping for you!
 Sophie,Safe,1,Yes!,I'm standing on my toes!
-Sophie,Safe,1,Right after the swing,There's nothing you can't do
+Sophie,Safe,1,Never played,Stop staring and start playing!
 Sophie,Safe,2,Right after the swing,Good shot!
 Sophie,Safe,2,In the air,I know where it's going!
 Sophie,Safe,2,Fore!,Fore!
@@ -1092,8 +1092,8 @@ Sophie,Safe,3,Fore!,Careful!
 Sophie,Safe,3,Oh!,Gosh!
 Sophie,Safe,3,Big surprise,Terrific!
 Sophie,Safe,3,Nice approach,You have radar eyes!
-Sophie,Safe,3,Nice on,Nice out!
-Sophie,Safe,3,Nice out,Right where I like it!
+Sophie,Safe,3,Nice on,Right where I like it!
+Sophie,Safe,3,Nice out,Nice out!
 Sophie,Safe,3,Amazing,Spotless!
 Sophie,Safe,3,Go in!,Happy Ball!
 Sophie,Safe,3,Nice touch,That's a gimme!
@@ -1118,12 +1118,12 @@ Sophie,Trouble,1,Go in!,"Go, monsieur, go!"
 Sophie,Trouble,1,Nice touch,Nice touch!
 Sophie,Trouble,1,No way,Naughty Ball!
 Sophie,Trouble,1,Aww,Ugh!
-Sophie,Trouble,1,Oh no!,I still enjoy your company
-Sophie,Trouble,1,"Oh, good!",Blah!
-Sophie,Trouble,1,Yikes!,Oh!
-Sophie,Trouble,1,Out of bounds,My perfect face!
-Sophie,Trouble,1,Safe,"Oh, crummy!"
-Sophie,Trouble,1,Another ball,Oh thank you!
+Sophie,Trouble,1,Oh no!,Blah!
+Sophie,Trouble,1,"Oh, good!",Oh!
+Sophie,Trouble,1,Yikes!,My perfect face!
+Sophie,Trouble,1,Out of bounds,"Oh, crummy!"
+Sophie,Trouble,1,Safe,Oh thank you!
+Sophie,Trouble,1,Another ball,I still enjoy your company
 Sophie,Trouble,1,In the water,Let me get my swimsuit
 Sophie,Trouble,1,Unplayable,I dread the next shot
 Sophie,Trouble,1,On the green,I'll go shopping for you!
@@ -1182,7 +1182,7 @@ Kaz,In the hole,1,"Oh, good!",Lookie!
 Kaz,In the hole,1,Keep going,"Come on, baby!"
 Kaz,In the hole,1,Yikes!,You crazy!
 Kaz,In the hole,1,New record,You broke bank!
-Kaz,In the hole,1,"Wow, it's in",So proud!
+Kaz,In the hole,1,Double eagle,So proud!
 Kaz,In the hole,1,Hole-in-one,No way!
 Kaz,In the hole,1,Eagle,Who the good bird?
 Kaz,In the hole,1,Birdie,Nice job for once!
@@ -1204,7 +1204,7 @@ Kaz,In the hole,2,"Oh, good!",Nice!
 Kaz,In the hole,2,Keep going,Keep on!
 Kaz,In the hole,2,Yikes!,Give me that club!
 Kaz,In the hole,2,New record,Did you hit that?
-Kaz,In the hole,2,"Wow, it's in",I kill many fish with bare hands
+Kaz,In the hole,2,Double eagle,I kill many fish with bare hands
 Kaz,In the hole,2,Hole-in-one,I'm stealing from my restaurant!
 Kaz,In the hole,2,Eagle,Time for fresh sushi!
 Kaz,In the hole,2,Birdie,I don't want to scream anymore!
@@ -1226,7 +1226,7 @@ Kaz,In the hole,3,"Oh, good!",Knock back!
 Kaz,In the hole,3,Keep going,"Get in, ball!"
 Kaz,In the hole,3,Yikes!,I'll kick you!
 Kaz,In the hole,3,New record,Call the newspaper!
-Kaz,In the hole,3,"Wow, it's in",You're a stud boy now!
+Kaz,In the hole,3,Double eagle,You're a stud boy now!
 Kaz,In the hole,3,Hole-in-one,You're at the pin!
 Kaz,In the hole,3,Eagle,Let's go have octopus!
 Kaz,In the hole,3,Birdie,Do you like my hair?
@@ -1284,12 +1284,12 @@ Kaz,Safe,2,Never played,Let's thumb wrestle!
 Kaz,Safe,3,Right after the swing,Why do they scream?
 Kaz,Safe,3,In the air,Good shot!
 Kaz,Safe,3,Fore!,Prepare to fight!
-Kaz,Safe,3,Oh!,No celebrating!
-Kaz,Safe,3,Big surprise,I'm in shock!
-Kaz,Safe,3,Nice approach,You got lucky!
-Kaz,Safe,3,Nice on,Terribly good!
-Kaz,Safe,3,Nice out,This is my boy!
-Kaz,Safe,3,Amazing,Very average!
+Kaz,Safe,3,Oh!,I'm in shock!
+Kaz,Safe,3,Big surprise,Terribly good!
+Kaz,Safe,3,Nice approach,Very average!
+Kaz,Safe,3,Nice on,No celebrating!
+Kaz,Safe,3,Nice out,You got lucky!
+Kaz,Safe,3,Amazing,This is my boy!
 Kaz,Safe,3,Go in!,Keep rolling!
 Kaz,Safe,3,Nice touch,Kick it in!
 Kaz,Safe,3,No way,"Oh, close!"
@@ -1377,7 +1377,7 @@ Clank,In the hole,1,"Oh, good!",Nice!
 Clank,In the hole,1,Keep going,Stay on target!
 Clank,In the hole,1,Yikes!,Hit the deck!
 Clank,In the hole,1,New record,That is one for the record book
-Clank,In the hole,1,"Wow, it's in",That is unbelievable
+Clank,In the hole,1,Double eagle,That is unbelievable
 Clank,In the hole,1,Hole-in-one,I do not believe it
 Clank,In the hole,1,Eagle,The caddie deserves credit for that one
 Clank,In the hole,1,Birdie,Now we are getting somewhere
@@ -1399,7 +1399,7 @@ Clank,In the hole,2,"Oh, good!",Good
 Clank,In the hole,2,Keep going,Come on!
 Clank,In the hole,2,Yikes!,Not the face!
 Clank,In the hole,2,New record,We are famous!
-Clank,In the hole,2,"Wow, it's in",Out of this world!
+Clank,In the hole,2,Double eagle,Out of this world!
 Clank,In the hole,2,Hole-in-one,Hole in one!
 Clank,In the hole,2,Eagle,It is a pleasure to serve you
 Clank,In the hole,2,Birdie,I knew you could do it
@@ -1421,7 +1421,7 @@ Clank,In the hole,3,"Oh, good!",That helps
 Clank,In the hole,3,Keep going,Maintain course
 Clank,In the hole,3,Yikes!,I resign
 Clank,In the hole,3,New record,I wish I had my camera
-Clank,In the hole,3,"Wow, it's in",Out of this world!
+Clank,In the hole,3,Double eagle,Out of this world!
 Clank,In the hole,3,Hole-in-one,That is what I call robotic precision
 Clank,In the hole,3,Eagle,"Two under par, I am impressed"
 Clank,In the hole,3,Birdie,Birdie! Excellent!
@@ -1572,7 +1572,7 @@ Daxter,In the hole,1,"Oh, good!",Cool!
 Daxter,In the hole,1,Keep going,"Let's say we sink it, eh?"
 Daxter,In the hole,1,Yikes!,Don't make me get my own club!
 Daxter,In the hole,1,New record,You shattered that record!
-Daxter,In the hole,1,"Wow, it's in",Nothing but hole!
+Daxter,In the hole,1,Double eagle,Nothing but hole!
 Daxter,In the hole,1,Hole-in-one,Where's the confetti?
 Daxter,In the hole,1,Eagle,"You're a real player, man!"
 Daxter,In the hole,1,Birdie,Is that a birdie I smell?
@@ -1594,7 +1594,7 @@ Daxter,In the hole,2,"Oh, good!",Sweet!
 Daxter,In the hole,2,Keep going,Get in there!
 Daxter,In the hole,2,Yikes!,"Watch it, bub!"
 Daxter,In the hole,2,New record,I could do that
-Daxter,In the hole,2,"Wow, it's in",You dropped it like a bad habit!
+Daxter,In the hole,2,Double eagle,You dropped it like a bad habit!
 Daxter,In the hole,2,Hole-in-one,I got a hole-in-zero once
 Daxter,In the hole,2,Eagle,One more for the books!
 Daxter,In the hole,2,Birdie,Check out the plumage on that birdie!
@@ -1616,7 +1616,7 @@ Daxter,In the hole,3,"Oh, good!",Hinky man!
 Daxter,In the hole,3,Keep going,"Get out of my sight, ball!"
 Daxter,In the hole,3,Yikes!,Incoming!
 Daxter,In the hole,3,New record,Now they want to interview you instead of me!
-Daxter,In the hole,3,"Wow, it's in","Ooh, give me the high paw!"
+Daxter,In the hole,3,Double eagle,"Ooh, give me the high paw!"
 Daxter,In the hole,3,Hole-in-one,You can thank me later
 Daxter,In the hole,3,Eagle,That's how you get the babes!
 Daxter,In the hole,3,Birdie,Winner by a beak!
