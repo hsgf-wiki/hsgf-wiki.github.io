@@ -1,6 +1,6 @@
 # Gnorxon
 
-<div class="player"><a class="head" href="../../../game/golfers/ratchet/" title="Ratchet" aria-label="Ratchet" style="--x:6;--y:5"></a><div><dl><div><dt>Overall</dt><dd>260 of 2,318</dd></div><div><dt>Rating</dt><dd>2</dd></div><div><dt>Boards</dt><dd>8</dd></div><div><dt>Best place</dt><dd>39</dd></div><div><dt>First places</dt><dd>0</dd></div><div><dt>Top 10s</dt><dd>0</dd></div></dl></div></div>
+<div class="player"><a class="head" href="../../../game/golfers/ratchet/" title="Ratchet" aria-label="Ratchet" style="--x:6;--y:5"></a><div><dl><div><dt>Overall</dt><dd>260 of 2,318</dd></div><div><dt>Rating</dt><dd>2</dd></div><div><dt>Boards</dt><dd>8</dd></div><div><dt>Best place</dt><dd>39</dd></div><div><dt>First places</dt><dd>0</dd></div><div><dt>Top 10s</dt><dd>0</dd></div><div><dt>Total</dt><dd>-141 <small>(8 of 24 boards)</small></dd></div></dl></div></div>
 
 <div class="ranking" data-search-exclude><p class="bar"><strong>Normal Mode</strong></p>
 <table><thead><tr><th></th><th class="p"><i>Course</i></th><th><i>Tee</i></th><th class="s"><i class="art">Score</i></th><th class="t"><i class="art">Points</i></th><th class="x"></th><th class="u x"><i class="art">Status</i></th><th class="x"><i>Date</i></th><th class="x"><i>Proof</i></th></tr></thead><tbody>

@@ -224,6 +224,8 @@ body { background: var(--back) repeating-linear-gradient(135deg, var(--stripe) 0
 .md-typeset .ranking table:not([class]) tbody tr:nth-child(n) td:last-child { border-radius: 0 calc(6 * var(--u)) calc(6 * var(--u)) 0 / 0 calc(6 * var(--u)) calc(10 * var(--u)) 0; box-shadow: inset calc(2 * var(--u)) 0 #3f3c3b, inset calc(-2 * var(--u)) 0 #3f3c3b, inset 0 calc(2 * var(--u)) #3f3c3b, inset 0 calc(-2 * var(--u)) #3f3c3b; }
 .md-typeset .ranking table:not([class]) tbody tr:nth-child(n) td.n { font: calc(20 * var(--u)) / 1 Ranking, var(--head); -webkit-text-stroke-width: calc(3 * var(--u)); }
 .md-typeset .ranking table:not([class]) tbody tr:nth-child(n) td:is(.s, .t) { --g: #a9a29c; width: 1%; text-align: right; }
+/* A total that doesn't have every board yet */
+.md-typeset .ranking table:not([class]) tbody tr:nth-child(n) td.part { color: #b4bac8; }
 /* Names stay on one line. assets/tables.js makes the long ones smaller, down to what fits. */
 .md-typeset .ranking table:not([class]) tbody tr:nth-child(n) td.p { --g: #b3aea9; width: 34%; max-width: 0; overflow: hidden; font: calc(17 * var(--u)) / 1.2 Help, var(--md-text-font); color: #37322d; }
 .md-typeset .ranking td.p > span { display: inline-block; vertical-align: middle; } .md-typeset .ranking td.p > .two { position: relative; top: calc(1 * var(--u)); line-height: 1.04; } .md-typeset .ranking td.p > .two .line { display: table; }

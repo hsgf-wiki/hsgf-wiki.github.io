@@ -1,6 +1,6 @@
 # ラセツ (Rasetsu)
 
-<div class="player"><a class="head" href="../../../game/golfers/leila/" title="Leila" aria-label="Leila" style="--x:7;--y:1"></a><div><p>Plays both modes, and records rounds in Advanced Mode, where most of the numbers are hidden.</p><dl><div><dt>Overall</dt><dd>2 of 2,318</dd></div><div><dt>Rating</dt><dd>3,530</dd></div><div><dt>Boards</dt><dd>48</dd></div><div><dt>Best place</dt><dd>1</dd></div><div><dt>First places</dt><dd>8</dd></div><div><dt>Top 10s</dt><dd>43</dd></div><div><dt>Total</dt><dd>-587</dd></div><div><dt>Advanced total</dt><dd>-559</dd></div></dl></div></div>
+<div class="player"><a class="head" href="../../../game/golfers/leila/" title="Leila" aria-label="Leila" style="--x:7;--y:1"></a><div><p>Plays both modes, and records rounds in Advanced Mode, where most of the numbers are hidden.</p><dl><div><dt>Overall</dt><dd>2 of 2,318</dd></div><div><dt>Rating</dt><dd>3530</dd></div><div><dt>Boards</dt><dd>48</dd></div><div><dt>Best place</dt><dd>1</dd></div><div><dt>First places</dt><dd>8</dd></div><div><dt>Top 10s</dt><dd>43</dd></div><div><dt>Total</dt><dd>-587</dd></div><div><dt>Advanced total</dt><dd>-559</dd></div></dl></div></div>
 
 [X (Twitter)](https://x.com/rasetsu6300)
 
