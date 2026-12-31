@@ -1,4 +1,4 @@
-# に～に (Ni-ni)
+# に～に (Nii-ni)
 
 <div class="player"><a class="head" href="../../../game/golfers/rose/" title="Rose" aria-label="Rose" style="--x:7;--y:2"></a><div><dl><div><dt>Overall</dt><dd>16 of 2,318</dd></div><div><dt>Rating</dt><dd>572</dd></div><div><dt>Boards</dt><dd>14</dd></div><div><dt>Best place</dt><dd>1</dd></div><div><dt>First places</dt><dd>3</dd></div><div><dt>Top 10s</dt><dd>7</dd></div><div><dt>Total</dt><dd>-236 <small>(10 of 24 boards)</small></dd></div><div><dt>Advanced total</dt><dd>-81 <small>(4 of 24 boards)</small></dd></div></dl></div></div>
 

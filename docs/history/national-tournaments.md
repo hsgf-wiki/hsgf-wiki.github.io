@@ -55,7 +55,7 @@ These come from Sony's [FAQ](https://web.archive.org/web/20060503090529/http://w
 ## How Good Were Players in the 2000s?
 
 <ul>
-<li>THE LAST TOURNAMENT: Ni-ni's -28 won the group's final contest by three strokes. The next two players had -25, and the site itself calls the -28 "impossible".
+<li>THE LAST TOURNAMENT: Nii-ni's -28 won the group's final contest by three strokes. The next two players had -25, and the site itself calls the -28 "impossible".
 </li>
 <li>FIRST IN JAPAN: Gotoppe's -24 on Bagpipe came 1st out of 1,665 players. The <a href="http://www7b.biglobe.ne.jp/~min40up/07TOP.html">story of the round</a> has a rising chip-in on hole 1, snow from hole 5, and two more chip-ins on holes 14 and 16.
 </li>
