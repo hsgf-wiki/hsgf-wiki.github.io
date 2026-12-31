@@ -352,6 +352,6 @@ img.button-88 { width: 88px; height: 31px; margin: 0 .2rem 0 0; padding: 0; bord
 
 /* Music page: the three track tables line up */
 .tracks :is(.md-typeset__scrollwrap, .md-typeset__table) { display: block; margin-inline: 0; padding-inline: 0; }
-.tracks table:not([class]) { display: table; width: 100%; }
+.tracks table:not([class]) { display: table; width: 27rem; max-width: 100%; }
 .tracks :is(th, td):is(:first-child, :last-child) { width: 1%; min-width: 0; white-space: nowrap; word-break: normal; overflow-wrap: normal; text-align: right; }
 .md-typeset .tracks td:nth-child(2) { white-space: normal !important; min-width: 0 !important; }
