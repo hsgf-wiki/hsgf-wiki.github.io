@@ -350,13 +350,18 @@ def linked(row, text, up="../../"):
     return f'<a href="{link}"{' target="_blank"' if row["link"].startswith("proof/") else ""} title="{row["proof"]}">{text}</a>' if link and text else text
 
 
+def ranked(boards):
+    """The boards that count for first places, top 10s and best places. Samurai has too few players to be fair."""
+    return [b for b in boards if b[0] in list(COURSES)[:12]]
+
+
 # Phones leave out the cells marked x, and z is the last cell they show (retro.css)
 def player_pages(found, cups):
     about = {name: (text, links) for name, text, links in read("players.csv")[1:]}
     out, listed = {}, []
     for player, boards in found.items():
-        firsts, tens = sum(b[3] == 1 for b in boards), sum(b[3] <= 10 for b in boards)
-        listed.append((-firsts, -tens, min(b[3] for b in boards), -len(boards), player))
+        firsts, tens = sum(b[3] == 1 for b in ranked(boards)), sum(b[3] <= 10 for b in ranked(boards))
+        listed.append((-firsts, -tens, min(b[3] for b in ranked(boards) or boards), -len(boards), player))
     listed.sort()
     order = [x[:4] for x in listed]
     overall = {x[4]: order.index(x[:4]) + 1 for x in listed}
@@ -364,17 +369,17 @@ def player_pages(found, cups):
              '<th class="x"><i>Best</i></th><th class="x"><i>Boards</i></th><th class="x"><i>Total</i></th><th class="x"><i>Advanced</i></th></tr></thead><tbody>']
     for player in [*(x[4] for x in listed), *sorted(cups.keys() - found.keys())]:
         boards = found.get(player, [])
-        firsts, tens = sum(b[3] == 1 for b in boards), sum(b[3] <= 10 for b in boards)
+        firsts, tens = sum(b[3] == 1 for b in ranked(boards)), sum(b[3] <= 10 for b in ranked(boards))
         faces = collections.Counter(b[4]["character"] for b in boards or cups[player] if b[4]["character"])
         face = faces.most_common(1)[0][0] if faces else ""
         sums = [total(boards, mode) for mode in ("", "Advanced")]
         if boards:
             listing.append(f'<tr><td class="n">{overall[player]}</td><td class="p">{named(player, found, "")}</td><td class="h">{head(face, "../../")}</td><td class="n k">{firsts}</td><td class="n k z">{tens}</td>'
-                         f'<td class="n k x">{min(b[3] for b in boards)}</td><td class="n k x">{len(boards)}</td>' + "".join(f'<td class="n k x">{"" if x is None else minus(x)}</td>' for x in sums) + "</tr>")
+                         f'<td class="n k x">{min(b[3] for b in ranked(boards) or boards)}</td><td class="n k x">{len(boards)}</td>' + "".join(f'<td class="n k x">{"" if x is None else minus(x)}</td>' for x in sums) + "</tr>")
         else:
             listing.append(f'<tr><td class="n"></td><td class="p">{named(player, cups, "")}</td><td class="h">{head(face, "../../")}</td><td class="n k"></td><td class="n k z"></td>' + '<td class="n k x"></td>' * 4 + "</tr>")
         text, links = about.get(player, ("", ""))
-        facts = [("Overall", f"{overall[player]:,} of {len(listed):,}"), ("Boards", len(boards)), ("Best place", min(b[3] for b in boards)), ("First places", firsts), ("Top 10s", tens)] if boards else []
+        facts = [("Overall", f"{overall[player]:,} of {len(listed):,}"), ("Boards", len(boards)), ("Best place", min(b[3] for b in ranked(boards) or boards)), ("First places", firsts), ("Top 10s", tens)] if boards else []
         facts += [(label, minus(value)) for label, value in zip(("Total", "Advanced total"), sums) if value is not None]
         # The site's search only has the players on many boards. The Players page has a search box for everyone.
         parts = [("" if len(boards) > 2 else "---\nsearch:\n  exclude: true\n---\n\n") + "# " + html.escape(player).replace("\\", "&#92;"), '<div class="player">' + head(face, "../../../") + "<div>" + (f"<p>{html.escape(text)}</p>" if text else "")
@@ -397,7 +402,7 @@ def player_pages(found, cups):
             parts.append("\n".join([*lines, "</tbody></table></div>"]))
         parts.append("[All players](index.md). [How to read the boards](../index.md#how-to-read-them).")
         out[f"players/{address(player)}.md"] = "\n\n".join(parts) + "\n"
-    out["players/index.md"] = (f"# Players\n\nAll {len(listed):,} players on the [Leaderboards](../index.md), sorted by first places, then top 10s, then their best place on any board, then how many boards they're on. That order is a player's **overall** place. The {len(cups.keys() - found.keys())} players who only have [Big Cup](../big-cup.md) rounds are at the end, without a place.\n\nSony's rankings only had names, so two people who used the same name share a page here.\n\n**Total** and **Advanced** add up a player's best scores on all 12 courses from both tees, for players who have all 24.\n\n"
+    out["players/index.md"] = (f"# Players\n\nAll {len(listed):,} players on the [Leaderboards](../index.md), sorted by first places, then top 10s, then their best place on any board, then how many boards they're on. Only the 12 main courses count for places, because Samurai G.C. and Mini Golf have few players. That order is a player's **overall** place. The {len(cups.keys() - found.keys())} players who only have [Big Cup](../big-cup.md) rounds are at the end, without a place.\n\nSony's rankings only had names, so two people who used the same name share a page here.\n\n**Total** and **Advanced** add up a player's best scores on all 12 courses from both tees, for players who have all 24.\n\n"
                                + in_parts(listing).replace('href="players/', 'href="') + "\n")
     return out
 

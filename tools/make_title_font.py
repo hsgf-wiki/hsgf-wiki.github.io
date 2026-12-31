@@ -67,7 +67,7 @@ def heavy(char, by):
 
 
 # Where every letter starts and ends in the names whose letters don't touch
-widths, pairs, ink = defaultdict(list), [], 0
+widths, inks, pairs, ink = defaultdict(list), defaultdict(list), [], 0
 for column, side in ((LEFT, 0), (RIGHT, 256)):
     for i, name in enumerate(column):
         part = white[146 + 32 * i:176 + 32 * i, side:side + (250 if not side else 256)]
@@ -82,6 +82,7 @@ for column, side in ((LEFT, 0), (RIGHT, 256)):
             continue
         for c, (a, b) in zip(letters, runs):
             widths[c].append((b - a) * 700 / CAP)
+            inks[c].append(part[:, max(int(a), 0):int(np.ceil(b))].sum() * (700 / CAP) ** 2)
         spaced = [i for i, c in enumerate(name) if c == " "]
         after = {i - k - 1 for k, i in enumerate(spaced)}
         pairs += [(letters[k], letters[k + 1], k in after, (runs[k + 1][0] - runs[k][1]) * 700 / CAP) for k in range(len(letters) - 1)]
@@ -110,12 +111,25 @@ fit = np.linalg.lstsq(np.array(rows), np.array(goal), rcond=None)[0]
 sides = {c: tuple(float(middle + (fit[index[c, k]] if (c, k) in index else 0)) for k in "lr") for c in chars}
 
 
+def fitted(c, by):
+    s = heavy(c, by)
+    return scale(s, (np.mean(widths[c]) if c in widths else wide(base[c]) * usual) / wide(s), 1, origin=(0, 0))
+
+
 def face(by):
-    out = {}
-    for c in chars:
-        s = heavy(c, by)
-        out[c] = scale(s, (np.mean(widths[c]) if c in widths else wide(base[c]) * usual) / wide(s), 1, origin=(0, 0))
-    return out
+    """Every letter this much thicker, but the ones with many strokes side by side only as much as the game's own ink allows, or they fill in."""
+    return {c: fitted(c, SLIM.get(c, by)) for c in chars}
+
+
+# How much thicker the crowded letters get, found from their ink in the game's names. m isn't in any of the names, so it goes by the w.
+SLIM = {}
+for c in "MWw":
+    if c not in inks:
+        continue
+    options = [(abs(fitted(c, by).area - np.mean(inks[c])), by) for by in np.arange(-20, 30, 1.)]
+    SLIM[c] = float(min(options)[1])
+SLIM["m"] = SLIM["w"]
+print("crowded letters, thicker by", SLIM)
 
 
 low, high = 0, 40
