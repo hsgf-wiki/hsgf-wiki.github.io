@@ -64,7 +64,7 @@ These totals are from [Hiro's list on June 14, 2026](https://hiro-games.digick.j
 
 ### Advanced Mode
 
-The best totals here are Rasetsu's and HY3's, both -559. Most of the scores come from Hiro's page, HY3's [record screens from December 5, 2026](https://x.com/HY3JOJOJO/status/2129192040659558730) and Rasetsu's [from April 4, 2025](https://x.com/rasetsu6300/status/1908196692270473437).
+The best totals here are Rasetsu's -560 and HY3's -559. Most of the scores come from Hiro's page, HY3's [record screens from December 5, 2026](https://x.com/HY3JOJOJO/status/2129192040659558730) and Rasetsu's [from April 4, 2025](https://x.com/rasetsu6300/status/1908196692270473437).
 
 ## Add Your Score
 

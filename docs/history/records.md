@@ -23,7 +23,7 @@
 </li>
 <li>MOST POINTS IN MINIGOLF: 282 on Mini Golf 1 and 365 on Mini Golf 2, both by NawidNation in 2020. <a href="https://youtu.be/fHqKRLu8Z40">Video 1</a>, <a href="https://youtu.be/shY4J42G-kQ">video 2</a>
 </li>
-<li>THE LOWEST ROUND IN ADVANCED MODE: -27, by HY3 on Mt. Sakura, on <a href="https://x.com/HY3JOJOJO/status/2129191404345889013">December 5, 2026</a>. The lowest on video is <a href="https://youtu.be/FYRKXNEicms">NawidNation's -24</a> from October 2019.
+<li>THE LOWEST ROUND IN ADVANCED MODE: -27, by HY3 on Mt. Sakura, on <a href="https://x.com/HY3JOJOJO/status/2129191404345889013">December 5, 2026</a>. The lowest on video is <a href="https://www.youtube.com/watch?v=x5S7777RKXA&t=1503s">Rasetsu's -25</a>, also on Mt. Sakura, from August 2026.
 </li>
 <li>THE LOWEST TOTAL WE'VE SEEN: -601 over all 12 courses from both tees, by HY3 in <a href="https://x.com/HY3JOJOJO/status/2073137982983618798">July 2026</a>. NawidNation has the lowest on video. <a href="../../leaderboards/#best-totals">See the totals</a>.
 </li></ul>
