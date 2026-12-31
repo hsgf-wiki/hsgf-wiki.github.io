@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+
+{# What Discord, X and other sites show for a link to the wiki. The picture is the Leaderboards page for the boards, and the homepage for the rest. #}
+{% block extrahead %}
+  {% set name = page.title ~ " - " ~ config.site_name if page and page.title and not page.is_homepage else config.site_name %}
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="{{ config.site_name }}">
+  <meta property="og:title" content="{{ name | striptags | e }}">
+  <meta property="og:description" content="{{ config.site_description | e }}">
+  {% if page and page.canonical_url %}<meta property="og:url" content="{{ page.canonical_url }}">{% endif %}
+  {% set boards = page and page.file.src_uri.startswith("leaderboards/") %}
+  <meta property="og:image" content="{{ config.site_url }}assets/img/misc/{{ 'preview-leaderboards' if boards else 'preview' }}.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="The wiki's {{ 'Leaderboards page' if boards else 'homepage' }}">
+  <meta name="twitter:card" content="summary_large_image">
+{% endblock %}

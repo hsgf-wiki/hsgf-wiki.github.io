@@ -4,7 +4,7 @@ hide: [toc]
 
 # Jak
 
-<div class="course-top golfer-top"><div class="card person"><img src="../../../assets/img/golfers/us-jak.webp" alt="Jak"><p class="stats"><span>Power <b>A</b></span> <span>Control <b>B</b></span> <span>Impact <b>E</b></span> <span>Spin <b>A</b></span></p></div><table class="facts"><tr><th>Version</th><td>North America</td></tr><tr><th>Voice</th><td>Mike Erwin</td></tr><tr><th>Costume</th><td>Not sold (owned from start or earned in play)</td></tr></table></div>
+<div class="course-top golfer-top"><div class="card person"><img src="../../../assets/img/golfers/us-jak.webp" alt="Jak"><p class="stats"><span>Power <b>A</b></span> <span>Control <b>B</b></span> <span>Impact <b>E</b></span> <span>Spin <b>A</b></span></p></div><table class="facts"><tr><th>Version</th><td>North America</td></tr><tr><th>Voice, North America</th><td>Mike Erwin</td></tr><tr><th>Voice, Europe</th><td>Mike Erwin</td></tr><tr><th>Costume</th><td>Not sold (owned from start or earned in play)</td></tr></table></div>
 
 [How to get each golfer](../../guides/unlock-conditions.md#golfers-and-costumes-vs-mode).
 

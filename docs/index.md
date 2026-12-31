@@ -11,7 +11,7 @@ hide: [navigation, toc]
 
 How the 2004 PlayStation 2 golf game works, with codes, records and history. It's *Minna no Golf 4* in Japan and *Everybody's Golf* in Europe.
 
-<span class="new">NEW</span> <!-- latest -->[Archive 1.5, Dec 25, 2026](changelog.md)<!-- /latest -->
+<span class="new">NEW</span> <!-- latest -->[Archive 1.6, Dec 30, 2026](changelog.md)<!-- /latest -->
 
 <div class="cast"></div>
 <script src="assets/cast.js"></script>

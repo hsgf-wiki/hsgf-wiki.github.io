@@ -4,7 +4,7 @@ The game doesn't stream its songs as recordings. Each one is a list of notes, pl
 
 ## Soundfonts
 
-A soundfont is a set of instruments that a music program can play. The [archive](../archive.md) already has every song as a MIDI file with a matching soundfont. Version 1.6, which isn't out yet, adds two that cover the whole game:
+A soundfont is a set of instruments that a music program can play. The [archive](../archive.md) has every song as a MIDI file with a matching soundfont. Version 1.6 added two that cover the whole game:
 
 | Soundfont | What it's for | Size |
 | --- | --- | --- |

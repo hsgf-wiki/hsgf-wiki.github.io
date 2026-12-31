@@ -4,7 +4,7 @@ hide: [toc]
 
 # Falcon
 
-<div class="course-top golfer-top"><div class="card person"><img src="../../../assets/img/golfers/us-falcon.webp" alt="Falcon"><p class="stats"><span>Power <b>A</b></span> <span>Control <b>B</b></span> <span>Impact <b>D</b></span> <span>Spin <b>C</b></span></p></div><table class="facts"><tr><th>Version</th><td>North America and Japan</td></tr><tr><th>Voice, North America</th><td>Dave Boat</td></tr><tr><th>Voice, Japan</th><td>Hozumi Goda</td></tr><tr><th>Costume</th><td>22,000 points in the shop</td></tr></table></div>
+<div class="course-top golfer-top"><div class="card person"><img src="../../../assets/img/golfers/us-falcon.webp" alt="Falcon"><p class="stats"><span>Power <b>A</b></span> <span>Control <b>B</b></span> <span>Impact <b>D</b></span> <span>Spin <b>C</b></span></p></div><table class="facts"><tr><th>Version</th><td>North America and Japan</td></tr><tr><th>Voice, North America</th><td>Dave Boat</td></tr><tr><th>Voice, Japan</th><td>Hozumi Goda</td></tr><tr><th>Voice, Europe</th><td>Not found</td></tr><tr><th>Costume</th><td>22,000 points in the shop</td></tr></table></div>
 
 [How to get each golfer](../../guides/unlock-conditions.md#golfers-and-costumes-vs-mode).
 

@@ -1,7 +1,7 @@
 # Minna no Golf 4 English Patch
 
 <table>
-<tr><td>MINNA NO GOLF 4 (v2.00) - ENGLISH PATCH</td><td>beta, archive 1.5</td></tr>
+<tr><td>MINNA NO GOLF 4 (v2.00) - ENGLISH PATCH</td><td>beta, archive 1.6</td></tr>
 </table>
 
 <p>Turns your own copy of the Japanese game into an English one. The voices stay in Japanese. You need your own disc image: no game is included.</p>
@@ -20,10 +20,10 @@
 
 <p class="line" style="margin-left:1em">After patching</p>
 <table>
-<tr><td>Size</td><td>3,087,990,784 bytes</td></tr>
-<tr><td>CRC32</td><td>DBDA2F3D</td></tr>
-<tr><td>MD5</td><td>09517afb13206da107a9a22171f4b5ac</td></tr>
-<tr><td>SHA-1</td><td>9e5690f5ab628f57e146973834d7da372d2c9515</td></tr>
+<tr><td>Size</td><td>3,090,153,472 bytes</td></tr>
+<tr><td>CRC32</td><td>7CDE92DB</td></tr>
+<tr><td>MD5</td><td>44cc463e17dff84a4024266f45a7d097</td></tr>
+<tr><td>SHA-1</td><td>1d0754b9ef9ffc7631a8ebd13b7fa82537402f4b</td></tr>
 </table>
 
 ## How to Patch
@@ -55,5 +55,7 @@
 </li>
 <li>Nobody has played a full 18-hole round on this exact build yet.
 </li>
-<li>Translated but not yet seen in the game: online menus.
+<li>Translated but not yet seen in the game: online menus, and the tournament password panel after a round.
+</li>
+<li>PCSX2 save states made on another version of the disc can stop on a black screen. Start the game fresh and load from the memory card instead.
 </li></ul>

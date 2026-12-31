@@ -4,7 +4,7 @@ hide: [toc]
 
 # Marion
 
-<div class="course-top golfer-top"><div class="card person"><img src="../../../assets/img/golfers/jp-marion.webp" alt="Marion"><p class="stats"><span>Power <b>A</b></span> <span>Control <b>C</b></span> <span>Impact <b>C</b></span> <span>Spin <b>D</b></span></p></div><table class="facts"><tr><th>Version</th><td>Japan</td></tr><tr><th>Voice</th><td>Misa Watanabe</td></tr></table></div>
+<div class="course-top golfer-top"><div class="card person"><img src="../../../assets/img/golfers/jp-marion.webp" alt="Marion"><p class="stats"><span>Power <b>A</b></span> <span>Control <b>C</b></span> <span>Impact <b>C</b></span> <span>Spin <b>D</b></span></p></div><table class="facts"><tr><th>Version</th><td>Japan</td></tr><tr><th>Voice, Japan</th><td>Misa Watanabe</td></tr><tr><th>Voice, Europe</th><td>Tara Strong</td></tr></table></div>
 
 ## Best Rounds
 

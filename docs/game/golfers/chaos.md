@@ -4,7 +4,7 @@ hide: [toc]
 
 # Chaos
 
-<div class="course-top golfer-top"><div class="card person"><img src="../../../assets/img/golfers/us-chaos.webp" alt="Chaos" class="wide" style="object-position: 48% 0"><p class="stats"><span>Power <b>A</b></span> <span>Control <b>D</b></span> <span>Impact <b>C</b></span> <span>Spin <b>D</b></span></p></div><table class="facts"><tr><th>Version</th><td>North America</td></tr><tr><th>Voice</th><td>Scott Bullock</td></tr></table></div>
+<div class="course-top golfer-top"><div class="card person"><img src="../../../assets/img/golfers/us-chaos.webp" alt="Chaos" class="wide" style="object-position: 48% 0"><p class="stats"><span>Power <b>A</b></span> <span>Control <b>D</b></span> <span>Impact <b>C</b></span> <span>Spin <b>D</b></span></p></div><table class="facts"><tr><th>Version</th><td>North America</td></tr><tr><th>Voice, North America</th><td>Scott Bullock</td></tr><tr><th>Voice, Europe</th><td>Scott Bullock</td></tr></table></div>
 
 [How to get each golfer](../../guides/unlock-conditions.md#golfers-and-costumes-vs-mode).
 

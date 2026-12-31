@@ -4,7 +4,7 @@ hide: [toc]
 
 # Nina
 
-<div class="course-top golfer-top"><div class="card person"><img src="../../../assets/img/golfers/jp-nina.webp" alt="Nina"><p class="stats"><span>Power <b>B</b></span> <span>Control <b>A</b></span> <span>Impact <b>D</b></span> <span>Spin <b>C</b></span></p></div><table class="facts"><tr><th>Version</th><td>Japan</td></tr><tr><th>Voice</th><td>Masako Katsuki</td></tr></table></div>
+<div class="course-top golfer-top"><div class="card person"><img src="../../../assets/img/golfers/jp-nina.webp" alt="Nina"><p class="stats"><span>Power <b>B</b></span> <span>Control <b>A</b></span> <span>Impact <b>D</b></span> <span>Spin <b>C</b></span></p></div><table class="facts"><tr><th>Version</th><td>Japan</td></tr><tr><th>Voice, Japan</th><td>Masako Katsuki</td></tr><tr><th>Voice, Europe</th><td>Dory Rosenthal</td></tr></table></div>
 
 ## Best Rounds
 

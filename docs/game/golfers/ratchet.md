@@ -4,7 +4,7 @@ hide: [toc]
 
 # Ratchet
 
-<div class="course-top golfer-top"><div class="card person"><img src="../../../assets/img/golfers/us-ratchet.webp" alt="Ratchet" class="wide" style="object-position: 68% 0"><p class="stats"><span>Power <b>A</b></span> <span>Control <b>A</b></span> <span>Impact <b>D</b></span> <span>Spin <b>C</b></span></p></div><table class="facts"><tr><th>Version</th><td>North America</td></tr><tr><th>Voice</th><td>James Arnold Taylor</td></tr><tr><th>Costume</th><td>Not sold (owned from start or earned in play)</td></tr></table></div>
+<div class="course-top golfer-top"><div class="card person"><img src="../../../assets/img/golfers/us-ratchet.webp" alt="Ratchet" class="wide" style="object-position: 68% 0"><p class="stats"><span>Power <b>A</b></span> <span>Control <b>A</b></span> <span>Impact <b>D</b></span> <span>Spin <b>C</b></span></p></div><table class="facts"><tr><th>Version</th><td>North America</td></tr><tr><th>Voice, North America</th><td>James Arnold Taylor</td></tr><tr><th>Voice, Europe</th><td>James Arnold Taylor</td></tr><tr><th>Costume</th><td>Not sold (owned from start or earned in play)</td></tr></table></div>
 
 [How to get each golfer](../../guides/unlock-conditions.md#golfers-and-costumes-vs-mode).
 

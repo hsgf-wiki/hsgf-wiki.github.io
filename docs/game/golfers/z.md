@@ -4,7 +4,7 @@ hide: [toc]
 
 # Z
 
-<div class="course-top golfer-top"><div class="card person"><img src="../../../assets/img/golfers/us-z.webp" alt="Z" class="wide" style="object-position: 48% 0"><p class="stats"><span>Power <b>A</b></span> <span>Control <b>A</b></span> <span>Impact <b>E</b></span> <span>Spin <b>D</b></span></p></div><table class="facts"><tr><th>Version</th><td>North America and Japan</td></tr><tr><th>Voice, North America</th><td>Billy Brown</td></tr><tr><th>Voice, Japan</th><td>Kenji Utsumi</td></tr><tr><th>Costume</th><td>25,000 points in the shop</td></tr></table></div>
+<div class="course-top golfer-top"><div class="card person"><img src="../../../assets/img/golfers/us-z.webp" alt="Z" class="wide" style="object-position: 48% 0"><p class="stats"><span>Power <b>A</b></span> <span>Control <b>A</b></span> <span>Impact <b>E</b></span> <span>Spin <b>D</b></span></p></div><table class="facts"><tr><th>Version</th><td>North America and Japan</td></tr><tr><th>Voice, North America</th><td>Billy Brown</td></tr><tr><th>Voice, Japan</th><td>Kenji Utsumi</td></tr><tr><th>Voice, Europe</th><td>Billy Brown</td></tr><tr><th>Costume</th><td>25,000 points in the shop</td></tr></table></div>
 
 [How to get each golfer](../../guides/unlock-conditions.md#golfers-and-costumes-vs-mode).
 

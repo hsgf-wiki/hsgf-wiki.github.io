@@ -4,7 +4,7 @@ hide: [toc]
 
 # Sakura
 
-<div class="course-top golfer-top"><div class="card person"><img src="../../../assets/img/golfers/jp-sakura.webp" alt="Sakura"><p class="stats"><span>Power <b>C</b></span> <span>Control <b>B</b></span> <span>Impact <b>C</b></span> <span>Spin <b>B</b></span></p></div><table class="facts"><tr><th>Version</th><td>Japan</td></tr><tr><th>Other names</th><td>Misaki in North America</td></tr><tr><th>Voice</th><td>Mariko Suzuki</td></tr></table></div>
+<div class="course-top golfer-top"><div class="card person"><img src="../../../assets/img/golfers/jp-sakura.webp" alt="Sakura"><p class="stats"><span>Power <b>C</b></span> <span>Control <b>B</b></span> <span>Impact <b>C</b></span> <span>Spin <b>B</b></span></p></div><table class="facts"><tr><th>Version</th><td>Japan</td></tr><tr><th>Other names</th><td>Misaki in North America</td></tr><tr><th>Voice, Japan</th><td>Mariko Suzuki</td></tr><tr><th>Voice, Europe</th><td>Kim Mai Guest</td></tr></table></div>
 
 ## Best Rounds
 

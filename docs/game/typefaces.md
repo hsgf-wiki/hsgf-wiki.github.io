@@ -1,6 +1,6 @@
 # Typefaces
 
-Eleven typefaces are based on the lettering in the game. They're coming in version 1.6 of the [archive](../archive.md), which isn't out yet.
+Eleven typefaces are based on the lettering in the game. They're in version 1.6 of the [archive](../archive.md), in the 16-typefaces folder, to install or use on a website.
 
 In each picture, the game's own lettering comes first and the typeface is next to it, or below it on a phone. The game doesn't name its fonts, so the names are ours.
 

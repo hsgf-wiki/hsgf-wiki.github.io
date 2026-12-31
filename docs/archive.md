@@ -13,7 +13,7 @@
 
 <p class="source-title">HOT SHOTS GOLF FORE! (PS2) - EXTRACTED ASSETS AND RESEARCH</p>
 
-<p>Version 1.5 - Dec 25, 2026</p>
+<p>Version 1.6 - Dec 30, 2026</p>
 
 <p>A fan archive of everything pulled out of Hot Shots Golf Fore! for the PlayStation 2 (North American release): music, voices, sound effects, textures, 3D models, animations, cutscenes and fully rebuilt 3D courses, plus notes on how the game's files work.</p>
 
@@ -30,7 +30,7 @@
 </li>
 <li>If Google Drive gives you several zip files when downloading, extract them all into the same folder.
 </li>
-<li>Labels marked "(likely)" or "(guess)" are best guesses. Voice-line file names (caddie lines especially) are automatic speech transcriptions, so some may be inaccurate.
+<li>Labels marked "(likely)" or "(guess)" are best guesses. Voice-line file names are automatic speech transcriptions, so some may be inaccurate. The caddies' lines for normal golf were corrected by ear.
 </li>
 <li>Spotted a mistake, or have a correction, request or question about anything in this archive? Post it in #hsgf-archive on the Hot Shots Golf Discord.
 </li></ul>
@@ -53,18 +53,22 @@
                                                extra reverb
                          music\midi and soundfonts\   every song as a MIDI file, with a SoundFont
                                                (.sf2) made from that song's own instruments.
-                                               See "how to play these.txt" in that folder.</pre>
+                                               See "how to play these.txt" in that folder.
+                         music\midi and soundfonts\all instruments in one\
+                                               NEW: every song's instruments in one SoundFont, and
+                                               another in the standard MIDI order, for playing MIDIs
+                                               from other games with this game's instruments.</pre>
 
 <table>
 <tr><td>02-images</td><td>Every texture and 2D graphic (about 31,000 PNGs), in the same folders as on the disc. Gallery spectator sprites are in 02-images\database\courseNN\gallery.</td></tr>
 </table>
 
 <table>
-<tr><td>02-alpha-images</td><td>NEW: 200 pictures from the May 2004 alpha that differ from the final game: loading tips, the shop, prizes, menus and online screens.</td></tr>
+<tr><td>02-alpha-images</td><td>200 pictures from the May 2004 alpha that differ from the final game: loading tips, the shop, prizes, menus and online screens.</td></tr>
 </table>
 
 <table>
-<tr><td>02-beta-images</td><td>NEW: pictures from the June 2004, July 2004 and European betas that differ from the final games, such as the "Public Beta Version" title screen.</td></tr>
+<tr><td>02-beta-images</td><td>Pictures from the June 2004, July 2004 and European betas that differ from the final games, such as the "Public Beta Version" title screen.</td></tr>
 </table>
 
 <p><strong>03-models</strong> 3D models as glTF (best) and OBJ, with textures:</p>
@@ -75,7 +79,7 @@
 </table>
 
 <table>
-<tr><td>03-alpha-models</td><td>NEW: models from the May 2004 alpha, as glTF and OBJ: the first Allan, Jak's Jak II outfit, 19 characters left over from Minna no Golf Online, the Wonderland signs, and the Statue of Liberty, Chrysler and Empire State buildings.</td></tr>
+<tr><td>03-alpha-models</td><td>Models from the May 2004 alpha, as glTF and OBJ: the first Allan, Jak's Jak II outfit, 19 characters left over from Minna no Golf Online, the Wonderland signs, and the Statue of Liberty, Chrysler and Empire State buildings.</td></tr>
 </table>
 
 <table>
@@ -118,11 +122,11 @@
 </table>
 
 <table>
-<tr><td>12-alpha-game-text</td><td>NEW: all readable text from the May 2004 alpha, with early names and wording. Start with _highlights.txt.</td></tr>
+<tr><td>12-alpha-game-text</td><td>All readable text from the May 2004 alpha, with early names and wording. Start with _highlights.txt.</td></tr>
 </table>
 
 <table>
-<tr><td>12-beta-game-text</td><td>NEW: all readable text from the same three betas. Start with _highlights.txt.</td></tr>
+<tr><td>12-beta-game-text</td><td>All readable text from the same three betas. Start with _highlights.txt.</td></tr>
 </table>
 
 <p><strong>13-info</strong> Tables and notes about the game:</p>
@@ -131,7 +135,7 @@
 <tr><td></td><td>with real names</td></tr>
 <tr><td><a href="../game/golfers/#exact-numbers">golfer stats.csv</a></td><td>every golfer's power (carry yards), control, impact, spin and good/bad conditions, with the standard clubs, as shown in the game</td></tr>
 <tr><td><a href="../game/caddies/#file-codes">caddie names.csv</a></td><td>the same for the caddies</td></tr>
-<tr><td><a href="../guides/caddie-dialogue-trees/">caddie dialogue trees.txt</a></td><td>which caddie lines mean the shot is going in, out of bounds, etc.</td></tr>
+<tr><td><a href="../guides/caddie-dialogue-trees/">caddie dialogue trees.txt</a></td><td>UPDATED: which caddie lines mean the shot is going in, safe or in trouble, and when each line plays</td></tr>
 <tr><td><a href="../tables/hole-info/">hole info.csv</a></td><td>par, handicap (stroke index) and length of every hole on every course</td></tr>
 <tr><td><a href="../game/items/#all-shop-prices">shop prices.csv</a></td><td>every shop item with its price in points, plus the items that are never sold</td></tr>
 <tr><td><a href="../guides/shot-system/">shot system.txt</a></td><td>how the swing, impact, spin, ball flight, rolling and putting work, worked out from the game code</td></tr>
@@ -162,28 +166,25 @@
 <tr><td><a href="../guides/tournament-prizes/">tournament prizes.txt</a></td><td>all 38 Tournament prizes by rank, and how Stage Trials open</td></tr>
 <tr><td><a href="../guides/unlock-conditions/">unlock conditions.txt</a></td><td>how golfers, courses, costumes and shop items are unlocked, and the rules of all 9 Stage Trials</td></tr>
 <tr><td><a href="../guides/unused-content/">unused content.txt</a></td><td>objects, models, images and audio that are on the disc (or named in the developers' files) but never appear in the game</td></tr>
-<tr><td>SCUS-97401_D7F42600.pnach</td><td>eight PCSX2 cheats for the USA game: Sam and Hubert's unused near-hole lines and a fix for dark bars in hardware renderers (both confirmed in play), "Give me some sugar" for every caddie line (just for fun, untested in play), wind up to 255, chip-in bonuses over 300 points, minigolf points without the 50 and 5 limits, a fix for rounds freezing on "Now Loading" at hole 1 with the gallery on, and NEW: copying other golfers' victory poses in replays, as in the Japanese version. Read the notes first</td></tr>
+<tr><td>SCUS-97401_D7F42600.pnach</td><td>eight PCSX2 cheats for the USA game: Sam and Hubert's unused near-hole lines and a fix for dark bars in hardware renderers (both confirmed in play), "Give me some sugar" for every caddie line (just for fun, untested in play), wind up to 255, chip-in bonuses over 300 points, minigolf points without the 50 and 5 limits, a fix for rounds freezing on "Now Loading" at hole 1 with the gallery on, and copying other golfers' victory poses in replays, as in the Japanese version. Read the notes first</td></tr>
 </table>
 
 <p><strong>14-mods</strong> Patch files for your own ISO of the game (no game files):</p>
 <p><strong>Sly Cooper mod (replaces Hubert).xdelta</strong> Sly from Sly 3 in Hubert's place,</p>
 <pre class="wrap">                                                     with his tail, his cane as every club and his
                                                      own voice lines
-                         Jak and Ratchet costumes.xdelta   six new Jak outfits (Freedom Fighter, Jak 1,
-                                                     Klaww, Torn, Elite Guard, Krimzon Guard) and a
-                                                     tuxedo for Ratchet
-                         Minna no Golf 4 English patch (beta)\   NEW: puts the Japanese version (v2.00)
+                         Minna no Golf 4 English patch (beta)\   UPDATED: puts the Japanese version (v2.00)
                                                      in English: menus, text and pictures. The voices
                                                      stay in Japanese. Has its own README.txt
                        Read "how to install mods.txt" first.</pre>
 
-<p><strong>15-history</strong> NEW: the game's history, with links to the sources:</p>
+<p><strong>15-history</strong> The game's history, with links to the sources:</p>
 <table>
 <tr><td><a href="../history/timeline/">timeline.txt</a></td><td>release dates in each region, when each disc was made, and when online play started and ended</td></tr>
 <tr><td><a href="../history/critic-reviews/">critic reviews.txt</a></td><td>59 reviews with scores, short summaries and links</td></tr>
 <tr><td><a href="../history/videos/">videos.txt</a></td><td>links to commercials, trailers and other promo videos, plus the 2004 PGA Tour event</td></tr>
 <tr><td><a href="../history/legacy/">legacy.txt</a></td><td>guest characters, tie-ins, real golf links, sales and the series since then</td></tr>
-<tr><td><a href="../history/records/">records.txt</a></td><td>the best scores on every course, minigolf records and rare shots</td></tr>
+<tr><td><a href="../history/records/">records.txt</a></td><td>UPDATED: the best scores on every course, minigolf records and rare shots</td></tr>
 <tr><td><a href="../leaderboards/#how-to-read-them">score records.csv</a></td><td>the scores with links to every run and video</td></tr>
 <tr><td><a href="../history/credits/">credits.txt</a></td><td>who made the game, the voice actors and their roles, and how the versions' credits differ</td></tr>
 <tr><td><a href="../history/credits/#full-staff-list">credits.csv</a></td><td>every name in the credits of all the versions</td></tr>
@@ -195,6 +196,10 @@
 <tr><td>print ad\</td><td>the two-page American magazine ad</td></tr>
 <tr><td>manual\</td><td>the whole American manual (PDF, 36 pages)</td></tr>
 <tr><td>official art\</td><td>character art, the logo and 13 characters as wallpapers, plus the original files from Sony's 2005 press disc (art, screenshots, press texts)</td></tr>
+</table>
+
+<table>
+<tr><td>16-typefaces</td><td>NEW: eleven fonts based on the game's lettering, such as the wooden menu signs, the score calls and the trophy names, to install or use on a website. Where the game never uses a letter, it was designed to match. Eight also come in an outlined copy, like in the game, and the score calls and ranks in all their colors. See README.txt and the preview pictures in that folder.</td></tr>
 </table>
 
 <table>

@@ -4,7 +4,7 @@ hide: [toc]
 
 # Musashi
 
-<div class="course-top golfer-top"><div class="card person"><img src="../../../assets/img/golfers/jp-musashi.webp" alt="Musashi"><p class="stats"><span>Power <b>B</b></span> <span>Control <b>B</b></span> <span>Impact <b>C</b></span> <span>Spin <b>C</b></span></p></div><table class="facts"><tr><th>Version</th><td>Japan</td></tr><tr><th>Other names</th><td>Sam in North America</td></tr><tr><th>Voice</th><td>Kazuya Nakai</td></tr></table></div>
+<div class="course-top golfer-top"><div class="card person"><img src="../../../assets/img/golfers/jp-musashi.webp" alt="Musashi"><p class="stats"><span>Power <b>B</b></span> <span>Control <b>B</b></span> <span>Impact <b>C</b></span> <span>Spin <b>C</b></span></p></div><table class="facts"><tr><th>Version</th><td>Japan</td></tr><tr><th>Other names</th><td>Sam in North America</td></tr><tr><th>Voice, Japan</th><td>Kazuya Nakai</td></tr><tr><th>Voice, Europe</th><td>Dave Boat</td></tr></table></div>
 
 ## Best Rounds
 
