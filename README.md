@@ -54,10 +54,10 @@ run the sync again. The old "caddie dialogue trees" text file isn't used.
 pictures are `preview.jpg` (the homepage) and `preview-leaderboards.jpg`, both
 1200 x 630, in `docs/assets/img/misc`.
 
-## Records the archive doesn't have yet
+## Longest double eagles
 
-Add them to `EXTRA_RECORDS` in `tools/sync_archive.py`. Each one is skipped once
-its video is in the archive's records.txt.
+The table on the Records page is `data/longest-double-eagles.md`. Change that file
+and `docs/history/records.md` together, and add new videos to `data/videos.csv`.
 
 ## Preview
 

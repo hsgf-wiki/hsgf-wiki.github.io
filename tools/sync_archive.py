@@ -75,11 +75,6 @@ CODES = {
     "SCUS-97401_235155D7.pnach": ("May 2004 alpha", ["Unlock All Menus"]),
 }
 # Records found since the last archive: (heading in records.txt, video, HTML text). They go first in the list under it.
-EXTRA_RECORDS = [
-    ("LONGEST DOUBLE EAGLES", "https://youtu.be/BmLAnck9G2s",
-     "298 yards, NawidNation, October 27, 2026, Day Dream hole 2. It's the longest one we know of that isn't a hole-in-one on a par 4. "
-     "It was a 1W shot, and the hole was worth 840 points."),
-]
 VERSION = re.compile(r"^(\d+\.\d+)\s+([A-Z][a-z]{2} \d{1,2}, \d{4})\s+(\S.*)$")
 
 
@@ -125,17 +120,15 @@ def add_table(pages, path, heading, source):
 
 
 def add_records(page):
-    for heading, video, text in EXTRA_RECORDS:
-        if video in page:
-            continue
-        page, count = re.subn(rf"(## {re.escape(heading)}\n\n<ul>\n)", lambda m: f'{m[1]}<li>{text} <a href="{video}">{video}</a>\n</li>\n', page)
-        if count != 1:
-            raise SystemExit(f"records.txt: no list under {heading}")
     # The scores, minigolf and Advanced Mode are on the Leaderboards page. Records only has the highlights: change records.txt and this file together.
     scores = (Path(__file__).parents[1] / "data/other-scores.md").read_text(encoding="utf-8")
     page, count = re.subn(r"(?is)## Best Scores\n.*?(?=## Longest Drive\n)", lambda m: scores, page)
     if count != 1:
         raise SystemExit("records.txt: can't find the scores")
+    table = (Path(__file__).parents[1] / "data/longest-double-eagles.md").read_text(encoding="utf-8")
+    page, count = re.subn(r"(?is)## Longest Double Eagles\n.*?(?=## Rare Shots\n)", lambda m: table, page)
+    if count != 1:
+        raise SystemExit("records.txt: can't find the double eagles")
     return page
 
 
