@@ -23,7 +23,7 @@ copyright: >-
   <a href="/contact/#link-to-us"><img class="button-88" src="/assets/img/misc/hsgf-wiki-88x31.png" width="88" height="31" alt="Link to this wiki" loading="lazy"></a>
   <img class="button-88" src="/assets/img/misc/best-viewed-88x31.png" width="88" height="31" alt="Best viewed on a PlayStation 2" loading="lazy">
 extra_css: [extra.css, retro.css]
-extra_javascript: [assets/tables.js, assets/gallery.js, assets/glove.js, assets/voice.js]
+extra_javascript: [assets/tables.js, assets/gallery.js, assets/glove.js, assets/voice.js, assets/strip.js]
 nav:
   - Home: index.md
   - The Game:
