@@ -9,6 +9,7 @@ Every double eagle of 250 yards or more that we've found on video. Holes-in-one 
 | **283** | BabyMario1130 | Kamala | [Western Valley 8](../game/courses/western-valley.md#hole-8) | by 2016-10 | [Watch](https://youtu.be/4x2lBk2uUv0?t=335) |
 | **282** | BabyMario1130 | Zeus | [Western Valley 14](../game/courses/western-valley.md#hole-14) | by 2016-11 | [Watch](https://youtu.be/2mly3RL8y_c?t=88) |
 | **280** | BabyMario1130 | T-Bone | [Fujizakura 15](../game/courses/fujizakura.md#hole-15) | by 2016-10 | [Watch](https://youtu.be/4x2lBk2uUv0?t=520) |
+| **280** | NawidNation | T-Bone | [Day Dream 2](../game/courses/day-dream.md#hole-2) | by 2014-08 | [Watch](https://youtu.be/cl0WkAgU6as) |
 | **275** | Peachfanclub | Jak | [Kawana Hotel 12](../game/courses/kawana-hotel.md#hole-12) | by 2019-10 | [Watch](https://youtu.be/qhbh8ravgoY?t=180) |
 | **265** | Team Latinite | Louise | [Fujizakura 15](../game/courses/fujizakura.md#hole-15) | 2016-12 | [Watch](https://youtu.be/_bQAIaCXmLA) |
 | **262** | GamerCasual | Jak | [United Forest 2](../game/courses/united-forest.md#hole-2) | by 2014-08 | [Watch](https://youtu.be/0-bhpyDePuw) |
