@@ -25,11 +25,11 @@ To find a line, use the search at the top of the site, or [download every line a
 - **VS Mode:** these are your opponent's lines. The ones about the score depend on how many holes they're ahead or behind, and the last ones on how the match ends.
 - **Heckles:** these are for games with two or more players. With the [Hecklets](items.md) from the shop, you can press L2 or R2 to jeer at whoever is playing.
 - **Good swings:** each golfer has two. One is for a well-timed 1W drive at full power, in the strongest power mode. The other is for a super backspin, super topspin, super sidespin or skull shot.
-- **Lips out:** the ball catches the edge of the cup, swirls or turns sharply, and stays out.
+- **Swirls out:** the ball catches the edge of the cup, swirls or turns sharply, and stays out.
 - **Ahead of your best score:** if your score during a round is already better than your best for that course, your golfer says one of two lines at the start of the next hole. Some golfers have the same line twice.
 - **Z's hole results:** Z is the only golfer with other lines for these in his shop costume.
-- **Near the hole:** North American Sam and Hubert have a line for this, but the game never plays it. [A code](../codes.md#sam-and-hubert-near-hole-lines) brings it back.
-- **HSG CD/Voice:** the [CD from the shop](items.md) plays 76 lines for each golfer, including the ones that never play in a game. It only leaves out the lines for a bogey, par, birdie or eagle.
+- **Finishes within 1.64 ft of the hole:** the line plays while the ball is still on its way, when it will end up in the hole or within 1.64 ft (0.5 m) of its middle. A putt has to start at least 32.8 ft (10 m) away. [More about this line](../guides/discoveries/near-hole-voice-line.md). North American Sam and Hubert have a line for this, but the game never plays it. [A code](../codes.md#sam-and-hubert-near-hole-lines) brings it back.
+- **HSG CD/Voice:** the [CD from the shop](items.md) plays 76 lines for each golfer, including the ones that never play in a game. It only leaves out the lines for a bogey, par, birdie or eagle, and one of Falcon's that nothing in the game plays: “Still happy as a peppy!”
 - Lines under "other" are ones we can't place exactly.
 - **(?)** marks a line we aren't sure about.
 """

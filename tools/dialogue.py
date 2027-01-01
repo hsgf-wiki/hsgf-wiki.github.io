@@ -33,7 +33,7 @@ MOMENTS = {
     56: ("Keep going", "そのまま〜 (Just like that)", "A putt of at least 23 ft (7 m) is about to reach the hole. Shorter ones from 9.8 ft (3 m) can get it too if they're for eagle or better"),
     50: ("As it drops", "えー！ (Whaaat!)", "A shot from off the green goes in for par or better"),
     52: ("No way", "うそ・・・ (No way...)", "The ball hits the pin or swirls around the hole, and one second later it still hasn't dropped"),
-    57: ("So close", "惜しい〜 (So close)", "The caddie said the “Keep going” line and the putt missed, or a shot or putt from at least 9.8 ft (3 m) almost touches the hole and stops within 1.6 ft (50 cm)"),
+    57: ("So close", "惜しい〜 (So close)", "The caddie said the “Keep going” line and the putt missed, or a shot or putt from at least 9.8 ft (3 m) almost touches the hole and stops within 1.64 ft (50 cm)"),
     53: ("Aww", "あ〜あ (Aww)", "The ball rolls past the hole, or lands out of bounds or in the water, or a shot for eagle or better misses the green"),
     58: ("Yikes!", "きゃっ！ (Eek!)", "The ball nearly hits the caddie"),
     45: ("Nice approach", "Nice approach", "A short shot stops near the pin"),

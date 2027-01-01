@@ -123,8 +123,8 @@ Jak,golfer,VS Mode,Picked as a Normal opponent,I'm used to beating up monsters.,
 Allan,golfer,On the course,Good swing: full power drive,Icy!,jy_all0
 Allan,golfer,On the course,Good swing: super spin or skull shot,CLUBBY!,jy_all1
 Allan,golfer,On the course,Mis-hit,Flubber!,jy_all2
-Allan,golfer,On the course,Stops very close to the hole,Slide on!,jy_all3
-Allan,golfer,On the course,Lips out,I guess I am human.,jy_all4
+Allan,golfer,On the course,Finishes within 1.64 ft of the hole,Slide on!,jy_all3
+Allan,golfer,On the course,Swirls out,I guess I am human.,jy_all4
 Allan,golfer,On the course,"Start of a hole, ahead of your best score","Don't worry, I have no faith in you whatsoever.",jy_all5
 Allan,golfer,On the course,"Start of a hole, ahead of your best score","Way to go, baby!",jy_all6
 Allan,golfer,VS Mode,Other lines,Let's find a pool and party!,co_all_00
@@ -201,8 +201,8 @@ Allan,golfer,On the course,Award ceremony,You're a natural.,hy_all2_03
 Brad,golfer,On the course,Good swing: full power drive,Kumbaya!,jy_bra0
 Brad,golfer,On the course,Good swing: super spin or skull shot,Rock on!,jy_bra1
 Brad,golfer,On the course,Mis-hit,Most disappointing.,jy_bra2
-Brad,golfer,On the course,Stops very close to the hole,Solid!,jy_bra3
-Brad,golfer,On the course,Lips out,No sweat!,jy_bra4
+Brad,golfer,On the course,Finishes within 1.64 ft of the hole,Solid!,jy_bra3
+Brad,golfer,On the course,Swirls out,No sweat!,jy_bra4
 Brad,golfer,On the course,"Start of a hole, ahead of your best score",You're a rhinestone cowboy!,jy_bra5
 Brad,golfer,On the course,"Start of a hole, ahead of your best score",I'm like a human compass!,jy_bra6
 Brad,golfer,VS Mode,Other lines,I left my heart in Atlantic City!,co_bra_00
@@ -278,8 +278,8 @@ Brad,golfer,On the course,Award ceremony,Self help tapes work!,hy_bra2_03
 Chaos,golfer,On the course,Good swing: full power drive,Ball Crusher!,jy_cha0
 Chaos,golfer,On the course,Good swing: super spin or skull shot,Boombreaker!,jy_cha1
 Chaos,golfer,On the course,Mis-hit,"Stand still, Ball!",jy_cha2
-Chaos,golfer,On the course,Stops very close to the hole,I'm freaking out!,jy_cha3
-Chaos,golfer,On the course,Lips out,Aww no!,jy_cha4
+Chaos,golfer,On the course,Finishes within 1.64 ft of the hole,I'm freaking out!,jy_cha3
+Chaos,golfer,On the course,Swirls out,Aww no!,jy_cha4
 Chaos,golfer,On the course,"Start of a hole, ahead of your best score",I'm the Surgeon General!,jy_cha5
 Chaos,golfer,On the course,"Start of a hole, ahead of your best score",I'm gonna chew on you!,jy_cha6
 Chaos,golfer,VS Mode,Other lines,Better than community service!,co_cha_00
@@ -355,8 +355,8 @@ Chaos,golfer,On the course,Award ceremony,"What's up, Cheeseboy?",hy_cha2_03
 Emma,golfer,On the course,Good swing: full power drive,Home run!,jy_emm0
 Emma,golfer,On the course,Good swing: super spin or skull shot,Touchdown!,jy_emm1
 Emma,golfer,On the course,Mis-hit,Papa!,jy_emm2
-Emma,golfer,On the course,Stops very close to the hole,Wha.,jy_emm3
-Emma,golfer,On the course,Lips out,I don't like golf.,jy_emm4
+Emma,golfer,On the course,Finishes within 1.64 ft of the hole,Wha.,jy_emm3
+Emma,golfer,On the course,Swirls out,I don't like golf.,jy_emm4
 Emma,golfer,On the course,"Start of a hole, ahead of your best score",Go to snack bar now?,jy_emm5
 Emma,golfer,On the course,"Start of a hole, ahead of your best score",Go to snack bar now?,jy_emm6
 Emma,golfer,VS Mode,Other lines,This is scary!,co_emm_00
@@ -432,8 +432,8 @@ Emma,golfer,On the course,Award ceremony,Are you on welfare?,hy_emm2_03
 Falcon,golfer,On the course,Good swing: full power drive,Parfait!,jy_fal0
 Falcon,golfer,On the course,Good swing: super spin or skull shot,Whee!,jy_fal1
 Falcon,golfer,On the course,Mis-hit,"No, shoot!",jy_fal2
-Falcon,golfer,On the course,Stops very close to the hole,Keep going!,jy_fal3
-Falcon,golfer,On the course,Lips out,Ick.,jy_fal4
+Falcon,golfer,On the course,Finishes within 1.64 ft of the hole,Keep going!,jy_fal3
+Falcon,golfer,On the course,Swirls out,Ick.,jy_fal4
 Falcon,golfer,On the course,"Start of a hole, ahead of your best score",Good job!,jy_fal5
 Falcon,golfer,On the course,"Start of a hole, ahead of your best score",Good job!,jy_fal6
 Falcon,golfer,VS Mode,Other lines,Let's play it out.,co_fal_00
@@ -506,11 +506,12 @@ Falcon,golfer,On the course,Award ceremony,Just imagine it's a goose egg!,hy_fal
 Falcon,golfer,On the course,Award ceremony,I excel.,hy_fal2_01
 Falcon,golfer,On the course,Award ceremony,You can't golf with a bird!,hy_fal2_02
 Falcon,golfer,On the course,Award ceremony,I'd love to play again right now!,hy_fal2_03
+Falcon,golfer,On the course,Never played: left over from the award ceremony,Still happy as a peppy!,hy_fal2_orphan
 Hubert,golfer,On the course,Good swing: full power drive,Bankers!,jy_hub0
 Hubert,golfer,On the course,Good swing: super spin or skull shot,Cranker!,jy_hub1
 Hubert,golfer,On the course,Mis-hit,Unfortunate.,jy_hub2
-Hubert,golfer,On the course,Stops very close to the hole,Failure is imminent.,jy_hub3
-Hubert,golfer,On the course,Lips out,Inconceivable.,jy_hub4
+Hubert,golfer,On the course,Finishes within 1.64 ft of the hole,Failure is imminent.,jy_hub3
+Hubert,golfer,On the course,Swirls out,Inconceivable.,jy_hub4
 Hubert,golfer,On the course,"Start of a hole, ahead of your best score",I need a moist towelette.,jy_hub5
 Hubert,golfer,On the course,"Start of a hole, ahead of your best score",Can we expedite this process?,jy_hub6
 Hubert,golfer,VS Mode,Other lines,Oh this is really frightening!,co_hub_00
@@ -587,8 +588,8 @@ Hubert,golfer,On the course,Award ceremony,"From now on, call me Johnny Suave.",
 Jak,golfer,On the course,Good swing: full power drive,Shazam!,jy_jak0
 Jak,golfer,On the course,Good swing: super spin or skull shot,Bruiser!,jy_jak1
 Jak,golfer,On the course,Mis-hit,Whatever.,jy_jak2
-Jak,golfer,On the course,Stops very close to the hole,Go.,jy_jak3
-Jak,golfer,On the course,Lips out,That's it.,jy_jak4
+Jak,golfer,On the course,Finishes within 1.64 ft of the hole,Go.,jy_jak3
+Jak,golfer,On the course,Swirls out,That's it.,jy_jak4
 Jak,golfer,On the course,"Start of a hole, ahead of your best score",Let me give a shoutout to Daxter.,jy_jak5
 Jak,golfer,On the course,"Start of a hole, ahead of your best score",What I wouldn't give for a scatter gun!,jy_jak6
 Jak,golfer,VS Mode,Other lines,Sudden death's cool.,co_jak_00
@@ -665,8 +666,8 @@ Jak,golfer,On the course,Award ceremony,I usually don't talk this much.,hy_jak2_
 Kamala,golfer,On the course,Good swing: full power drive,Downtown!,jy_kam0
 Kamala,golfer,On the course,Good swing: super spin or skull shot,Future!,jy_kam1
 Kamala,golfer,On the course,Mis-hit,SONKY! (?),jy_kam2
-Kamala,golfer,On the course,Stops very close to the hole,Oh!,jy_kam3
-Kamala,golfer,On the course,Lips out,I'm a fraud.,jy_kam4
+Kamala,golfer,On the course,Finishes within 1.64 ft of the hole,Oh!,jy_kam3
+Kamala,golfer,On the course,Swirls out,I'm a fraud.,jy_kam4
 Kamala,golfer,On the course,"Start of a hole, ahead of your best score",Your next life would be even better!,jy_kam5
 Kamala,golfer,On the course,"Start of a hole, ahead of your best score",The next great conference is a DOG! (?),jy_kam6
 Kamala,golfer,VS Mode,Other lines,"Your relationship is over, honey.",co_kam_00
@@ -743,8 +744,8 @@ Kamala,golfer,On the course,Award ceremony,I want to thank my controller!,hy_kam
 Lin,golfer,On the course,Good swing: full power drive,Peace! (?),jy_lin0
 Lin,golfer,On the course,Good swing: super spin or skull shot,Poor tree! (?),jy_lin1
 Lin,golfer,On the course,Mis-hit,Darn!,jy_lin2
-Lin,golfer,On the course,Stops very close to the hole,Keep it going!,jy_lin3
-Lin,golfer,On the course,Lips out,Nun-chuck!,jy_lin4
+Lin,golfer,On the course,Finishes within 1.64 ft of the hole,Keep it going!,jy_lin3
+Lin,golfer,On the course,Swirls out,Nun-chuck!,jy_lin4
 Lin,golfer,On the course,"Start of a hole, ahead of your best score",Inside I'm jumping for joy!,jy_lin5
 Lin,golfer,On the course,"Start of a hole, ahead of your best score",You're a good master!,jy_lin6
 Lin,golfer,VS Mode,Other lines,My yin hates my yang!,co_lin_00
@@ -821,8 +822,8 @@ Lin,golfer,On the course,Award ceremony,"My personal best, I'm so proud!",hy_lin
 Louise,golfer,On the course,Good swing: full power drive,Washing machine!,jy_lou0
 Louise,golfer,On the course,Good swing: super spin or skull shot,Rubber!,jy_lou1
 Louise,golfer,On the course,Mis-hit,Wrinkles.,jy_lou2
-Louise,golfer,On the course,Stops very close to the hole,"Go in, little fella!",jy_lou3
-Louise,golfer,On the course,Lips out,Air guitar!,jy_lou4
+Louise,golfer,On the course,Finishes within 1.64 ft of the hole,"Go in, little fella!",jy_lou3
+Louise,golfer,On the course,Swirls out,Air guitar!,jy_lou4
 Louise,golfer,On the course,"Start of a hole, ahead of your best score",Nice job!,jy_lou5
 Louise,golfer,On the course,"Start of a hole, ahead of your best score",Nice job!,jy_lou6
 Louise,golfer,VS Mode,Other lines,Sudden death frightens me!,co_lou_00
@@ -899,8 +900,8 @@ Louise,golfer,On the course,Award ceremony,I got hit by a bus in '72!,hy_lou2_03
 Maya,golfer,On the course,Good swing: full power drive,Uh-huh!,jy_may0
 Maya,golfer,On the course,Good swing: super spin or skull shot,Bandana!,jy_may1
 Maya,golfer,On the course,Mis-hit,"Dang, yo!",jy_may2
-Maya,golfer,On the course,Stops very close to the hole,Just keep rolling yo!,jy_may3
-Maya,golfer,On the course,Lips out,I deserve better!,jy_may4
+Maya,golfer,On the course,Finishes within 1.64 ft of the hole,Just keep rolling yo!,jy_may3
+Maya,golfer,On the course,Swirls out,I deserve better!,jy_may4
 Maya,golfer,On the course,"Start of a hole, ahead of your best score",You can do it!,jy_may5
 Maya,golfer,On the course,"Start of a hole, ahead of your best score",You're all golf and stuff!,jy_may6
 Maya,golfer,VS Mode,Other lines,This is so not happening.,co_may_00
@@ -976,8 +977,8 @@ Maya,golfer,On the course,Award ceremony,I'm so elevated!,hy_may2_03
 Mel,golfer,On the course,Good swing: full power drive,Broom swinger! (?),jy_mel0
 Mel,golfer,On the course,Good swing: super spin or skull shot,Macaroni!,jy_mel1
 Mel,golfer,On the course,Mis-hit,Sour cream!,jy_mel2
-Mel,golfer,On the course,Stops very close to the hole,So close!,jy_mel3
-Mel,golfer,On the course,Lips out,That was for the pasta!,jy_mel4
+Mel,golfer,On the course,Finishes within 1.64 ft of the hole,So close!,jy_mel3
+Mel,golfer,On the course,Swirls out,That was for the pasta!,jy_mel4
 Mel,golfer,On the course,"Start of a hole, ahead of your best score","You're creamed corn, man!",jy_mel5
 Mel,golfer,On the course,"Start of a hole, ahead of your best score",Well shave my back!,jy_mel6
 Mel,golfer,VS Mode,Other lines,May the best man win!,co_mel_00
@@ -1054,8 +1055,8 @@ Mel,golfer,On the course,Award ceremony,Must be the boxer briefs.,hy_mel2_03
 Mike,golfer,On the course,Good swing: full power drive,Woah!,jy_mik0
 Mike,golfer,On the course,Good swing: super spin or skull shot,There it goes!,jy_mik1
 Mike,golfer,On the course,Mis-hit,Stop breathing.,jy_mik2
-Mike,golfer,On the course,Stops very close to the hole,It's tanking!,jy_mik3
-Mike,golfer,On the course,Lips out,Fine.,jy_mik4
+Mike,golfer,On the course,Finishes within 1.64 ft of the hole,It's tanking!,jy_mik3
+Mike,golfer,On the course,Swirls out,Fine.,jy_mik4
 Mike,golfer,On the course,"Start of a hole, ahead of your best score",Happy for you!,jy_mik5
 Mike,golfer,On the course,"Start of a hole, ahead of your best score",Happy for you!,jy_mik6
 Mike,golfer,VS Mode,Other lines,How exciting!,co_mik_00
@@ -1131,8 +1132,8 @@ Mike,golfer,On the course,Award ceremony,Awesomeness.,hy_mik2_03
 Misaki,golfer,On the course,Good swing: full power drive,Shhh!,jy_mis0
 Misaki,golfer,On the course,Good swing: super spin or skull shot,Assassin!,jy_mis1
 Misaki,golfer,On the course,Mis-hit,Dead bird!,jy_mis2
-Misaki,golfer,On the course,Stops very close to the hole,Roll or die!,jy_mis3
-Misaki,golfer,On the course,Lips out,The bird is out of hand!,jy_mis4
+Misaki,golfer,On the course,Finishes within 1.64 ft of the hole,Roll or die!,jy_mis3
+Misaki,golfer,On the course,Swirls out,The bird is out of hand!,jy_mis4
 Misaki,golfer,On the course,"Start of a hole, ahead of your best score",Nice job!,jy_mis5
 Misaki,golfer,On the course,"Start of a hole, ahead of your best score",Nice job!,jy_mis6
 Misaki,golfer,VS Mode,Other lines,It's natural to be nervous.,co_mis_00
@@ -1208,8 +1209,8 @@ Misaki,golfer,On the course,Award ceremony,Ninja Power!,hy_mis2_03
 Phoebe,golfer,On the course,Good swing: full power drive,Putter power! (?),jy_pho0
 Phoebe,golfer,On the course,Good swing: super spin or skull shot,Go golf! (?),jy_pho1
 Phoebe,golfer,On the course,Mis-hit,I'm dizzy!,jy_pho2
-Phoebe,golfer,On the course,Stops very close to the hole,Please?,jy_pho3
-Phoebe,golfer,On the course,Lips out,"Oh, give it to me!",jy_pho4
+Phoebe,golfer,On the course,Finishes within 1.64 ft of the hole,Please?,jy_pho3
+Phoebe,golfer,On the course,Swirls out,"Oh, give it to me!",jy_pho4
 Phoebe,golfer,On the course,"Start of a hole, ahead of your best score",You're doing so well!,jy_pho5
 Phoebe,golfer,On the course,"Start of a hole, ahead of your best score",You're doing so well!,jy_pho6
 Phoebe,golfer,VS Mode,Other lines,Seven what.,co_pho_00
@@ -1285,8 +1286,8 @@ Phoebe,golfer,On the course,Award ceremony,It's all this peer pressure!,hy_pho2_
 Ratchet,golfer,On the course,Good swing: full power drive,HA!,jy_rat0
 Ratchet,golfer,On the course,Good swing: super spin or skull shot,Ho!,jy_rat1
 Ratchet,golfer,On the course,Mis-hit,What the?,jy_rat2
-Ratchet,golfer,On the course,Stops very close to the hole,Always room for improvement.,jy_rat3
-Ratchet,golfer,On the course,Lips out,Blast!,jy_rat4
+Ratchet,golfer,On the course,Finishes within 1.64 ft of the hole,Always room for improvement.,jy_rat3
+Ratchet,golfer,On the course,Swirls out,Blast!,jy_rat4
 Ratchet,golfer,On the course,"Start of a hole, ahead of your best score",Headed for a new galactic record!,jy_rat5
 Ratchet,golfer,On the course,"Start of a hole, ahead of your best score",People always play their best against me.,jy_rat6
 Ratchet,golfer,VS Mode,Other lines,Where's the RYNO when I need it?,co_rat_00
@@ -1363,8 +1364,8 @@ Ratchet,golfer,On the course,Award ceremony,Nice job!,hy_rat2_03
 Regis,golfer,On the course,Good swing: full power drive,Barkia! (?),jy_reg0
 Regis,golfer,On the course,Good swing: super spin or skull shot,Fetch this!,jy_reg1
 Regis,golfer,On the course,Mis-hit,The cat did it!,jy_reg2
-Regis,golfer,On the course,Stops very close to the hole,Argh?,jy_reg3
-Regis,golfer,On the course,Lips out,I'm not a bird dog!,jy_reg4
+Regis,golfer,On the course,Finishes within 1.64 ft of the hole,Argh?,jy_reg3
+Regis,golfer,On the course,Swirls out,I'm not a bird dog!,jy_reg4
 Regis,golfer,On the course,"Start of a hole, ahead of your best score",I'm a good dog!,jy_reg5
 Regis,golfer,On the course,"Start of a hole, ahead of your best score",I'm a good dog!,jy_reg6
 Regis,golfer,VS Mode,Other lines,And you thought dogs were stupid.,co_reg_00
@@ -1440,8 +1441,8 @@ Regis,golfer,On the course,Award ceremony,Is there slobber on your putter?,hy_re
 Renee,golfer,On the course,Good swing: full power drive,Perfect!,jy_ren0
 Renee,golfer,On the course,Good swing: super spin or skull shot,Alright!,jy_ren1
 Renee,golfer,On the course,Mis-hit,Nuts.,jy_ren2
-Renee,golfer,On the course,Stops very close to the hole,Go in!,jy_ren3
-Renee,golfer,On the course,Lips out,I was counting on that.,jy_ren4
+Renee,golfer,On the course,Finishes within 1.64 ft of the hole,Go in!,jy_ren3
+Renee,golfer,On the course,Swirls out,I was counting on that.,jy_ren4
 Renee,golfer,On the course,"Start of a hole, ahead of your best score",We can win this!,jy_ren5
 Renee,golfer,On the course,"Start of a hole, ahead of your best score",You can do it!,jy_ren6
 Renee,golfer,VS Mode,Other lines,Let's take it to the lab.,co_ren_00
@@ -1517,8 +1518,8 @@ Renee,golfer,On the course,Award ceremony,I want the scorekeeper's name.,hy_ren2
 Sam,golfer,On the course,Good swing: full power drive,Samurai!,jy_sam0
 Sam,golfer,On the course,Good swing: super spin or skull shot,Shobu!,jy_sam1
 Sam,golfer,On the course,Mis-hit,Devil's Shoe!,jy_sam2
-Sam,golfer,On the course,Stops very close to the hole,This no good!,jy_sam3
-Sam,golfer,On the course,Lips out,Chop brick in half!,jy_sam4
+Sam,golfer,On the course,Finishes within 1.64 ft of the hole,This no good!,jy_sam3
+Sam,golfer,On the course,Swirls out,Chop brick in half!,jy_sam4
 Sam,golfer,On the course,"Start of a hole, ahead of your best score",You honorary samurai!,jy_sam5
 Sam,golfer,On the course,"Start of a hole, ahead of your best score",You're my sensei!,jy_sam6
 Sam,golfer,VS Mode,Other lines,We battle to death!,co_sam_00
@@ -1595,8 +1596,8 @@ Sam,golfer,On the course,Award ceremony,Lampshade!,hy_sam2_03
 T-Bone,golfer,On the course,Good swing: full power drive,FEUGH.,jy_tbo0
 T-Bone,golfer,On the course,Good swing: super spin or skull shot,Served!,jy_tbo1
 T-Bone,golfer,On the course,Mis-hit,Wack!,jy_tbo2
-T-Bone,golfer,On the course,Stops very close to the hole,"You best roll, ball!",jy_tbo3
-T-Bone,golfer,On the course,Lips out,Fudgesicles!,jy_tbo4
+T-Bone,golfer,On the course,Finishes within 1.64 ft of the hole,"You best roll, ball!",jy_tbo3
+T-Bone,golfer,On the course,Swirls out,Fudgesicles!,jy_tbo4
 T-Bone,golfer,On the course,"Start of a hole, ahead of your best score",My limo got a cockatoo inside.,jy_tbo5
 T-Bone,golfer,On the course,"Start of a hole, ahead of your best score",Diva-licious!,jy_tbo6
 T-Bone,golfer,VS Mode,Other lines,My real name's Tiffany.,co_tbo_00
@@ -1673,8 +1674,8 @@ T-Bone,golfer,On the course,Award ceremony,Who wants to go to 40 deuce?,hy_tbo2_
 Tiffany,golfer,On the course,Good swing: full power drive,Booyah!,jy_tif0
 Tiffany,golfer,On the course,Good swing: super spin or skull shot,Highlight!,jy_tif1
 Tiffany,golfer,On the course,Mis-hit,Crumbs!,jy_tif2
-Tiffany,golfer,On the course,Stops very close to the hole,I'm out!,jy_tif3
-Tiffany,golfer,On the course,Lips out,This is so gross.,jy_tif4
+Tiffany,golfer,On the course,Finishes within 1.64 ft of the hole,I'm out!,jy_tif3
+Tiffany,golfer,On the course,Swirls out,This is so gross.,jy_tif4
 Tiffany,golfer,On the course,"Start of a hole, ahead of your best score",I have a major wedgie.,jy_tif5
 Tiffany,golfer,On the course,"Start of a hole, ahead of your best score",Quit staring at me!,jy_tif6
 Tiffany,golfer,VS Mode,Other lines,Do I really have to keep playing?,co_tif_00
@@ -1751,8 +1752,8 @@ Tiffany,golfer,On the course,Award ceremony,You push my buttons like a pro!,hy_t
 Toni,golfer,On the course,Good swing: full power drive,Creamy!,jy_ton0
 Toni,golfer,On the course,Good swing: super spin or skull shot,Cilantro!,jy_ton1
 Toni,golfer,On the course,Mis-hit,Am angry.,jy_ton2
-Toni,golfer,On the course,Stops very close to the hole,"Come on, baby!",jy_ton3
-Toni,golfer,On the course,Lips out,The deal's dead.,jy_ton4
+Toni,golfer,On the course,Finishes within 1.64 ft of the hole,"Come on, baby!",jy_ton3
+Toni,golfer,On the course,Swirls out,The deal's dead.,jy_ton4
 Toni,golfer,On the course,"Start of a hole, ahead of your best score",You got it in you.,jy_ton5
 Toni,golfer,On the course,"Start of a hole, ahead of your best score",You're not so bad.,jy_ton6
 Toni,golfer,VS Mode,Other lines,I'm gonna cleft your palate!,co_ton_00
@@ -1829,8 +1830,8 @@ Toni,golfer,On the course,Award ceremony,Talk to the scoreboard guy!,hy_ton2_03
 Z,golfer,On the course,Good swing: full power drive,MAMMA JAMMA.,jy_zzz0
 Z,golfer,On the course,Good swing: super spin or skull shot,Pump!,jy_zzz1
 Z,golfer,On the course,Mis-hit,Malfunction.,jy_zzz2
-Z,golfer,On the course,Stops very close to the hole,Kick it hoss!,jy_zzz3
-Z,golfer,On the course,Lips out,Punch object.,jy_zzz4
+Z,golfer,On the course,Finishes within 1.64 ft of the hole,Kick it hoss!,jy_zzz3
+Z,golfer,On the course,Swirls out,Punch object.,jy_zzz4
 Z,golfer,On the course,"Start of a hole, ahead of your best score",Always get off sinking ship.,jy_zzz5
 Z,golfer,On the course,"Start of a hole, ahead of your best score",Nice button pushing.,jy_zzz6
 Z,golfer,VS Mode,Other lines,Let's get it on.,co_zzz_00
@@ -1911,8 +1912,8 @@ Z,golfer,On the course,Award ceremony,Name in lights.,hy_zzz2_03
 Zeus,golfer,On the course,Good swing: full power drive,What?,jy_zeu0
 Zeus,golfer,On the course,Good swing: super spin or skull shot,Groover!,jy_zeu1
 Zeus,golfer,On the course,Mis-hit,Drab.,jy_zeu2
-Zeus,golfer,On the course,Stops very close to the hole,Just roll.,jy_zeu3
-Zeus,golfer,On the course,Lips out,Only a matter of time.,jy_zeu4
+Zeus,golfer,On the course,Finishes within 1.64 ft of the hole,Just roll.,jy_zeu3
+Zeus,golfer,On the course,Swirls out,Only a matter of time.,jy_zeu4
 Zeus,golfer,On the course,"Start of a hole, ahead of your best score",Don't pick me again.,jy_zeu5
 Zeus,golfer,On the course,"Start of a hole, ahead of your best score",I'm supposed to encourage you here.,jy_zeu6
 Zeus,golfer,VS Mode,Other lines,"Sudden death, my favorite.",co_zeu_00
