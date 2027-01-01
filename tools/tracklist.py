@@ -1,7 +1,7 @@
 """Write the tracklist on docs/game/music.md from data/tracklist.csv.
 
 Usage: python tools/tracklist.py
-To link an upload, put its address in the video column. Lengths are one full playthrough, up to the point where the song repeats.
+To link an upload, put its address in the video column, with &list= and the playlist. Then it opens in the playlist, and the page shows one player instead of 40. Lengths are one full playthrough, up to the point where the song repeats.
 """
 import csv
 import re
@@ -23,13 +23,22 @@ def table(rows, headings):
     return "\n".join(out)
 
 
+PLAYLIST = "https://www.youtube.com/playlist?list=PLT2z8OsZsEF0"
+
+
 def main():
     rows = list(csv.DictReader(open(ROOT / "data/tracklist.csv", encoding="utf-8")))
     kind = lambda k: [r for r in rows if r["kind"] == k]
+    songs = kind("course") + kind("menu")
+    done = sum(bool(r["video"]) for r in songs)
+    more = "" if done == len(songs) else f" {done} of the {len(songs)} are up so far, and the rest are on their way."
+    listen = "NawidNation uploaded every song to YouTube." if not more else "NawidNation is uploading every song to YouTube."
     text = f"""<!-- tracks -->
 ## Tracklist
 
 The game has {len(kind('course')) + len(kind('menu'))} songs and {len(kind('jingle'))} jingles, all by Shingo Okumura. The names here just describe each one, because we haven't found song titles in the game. The length is one full playthrough. After that, the song repeats.
+
+{listen} Click a length to hear that song, or play them all here.{more} <{PLAYLIST}>
 
 <div class="tracks" markdown>
 

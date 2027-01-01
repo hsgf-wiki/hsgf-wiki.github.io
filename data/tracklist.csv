@@ -1,19 +1,19 @@
 kind,number,name,detail,length,page,video
-course,1,Mt. Sakura C.C.,Spring-Summer,0:56,mt-sakura,
-course,2,Mt. Sakura C.C.,Fall-Winter,1:17,mt-sakura,
-course,3,Aloha Beach Resort G.C.,Spring-Summer,0:59,aloha-beach-resort,
-course,4,Aloha Beach Resort G.C.,Fall-Winter,0:55,aloha-beach-resort,
-course,5,Western Valley C.C.,Spring-Summer,0:47,western-valley,
-course,6,Western Valley C.C.,Fall-Winter,0:58,western-valley,
-course,7,Bagpipe Classic,Spring-Summer,1:09,bagpipe-classic,
-course,8,Bagpipe Classic,Fall-Winter,1:00,bagpipe-classic,
-course,9,United Forest G.C.,Spring-Summer,1:02,united-forest,
-course,10,United Forest G.C.,Fall-Winter,1:11,united-forest,
-course,11,Northern Fox C.C.,Spring-Summer,1:08,northern-fox,
-course,12,Northern Fox C.C.,Fall-Winter,1:29,northern-fox,
-course,13,Day Dream G.C.,Spring-Summer,1:09,day-dream,
-course,14,Day Dream G.C.,Fall-Winter,1:17,day-dream,
-course,15,Wild Green C.C.,Spring-Summer,0:52,wild-green,
+course,1,Mt. Sakura C.C.,Spring-Summer,0:56,mt-sakura,https://www.youtube.com/watch?v=rgVO-3vrZDY&list=PLT2z8OsZsEF0
+course,2,Mt. Sakura C.C.,Fall-Winter,1:17,mt-sakura,https://www.youtube.com/watch?v=yWBV-ZREVu4&list=PLT2z8OsZsEF0
+course,3,Aloha Beach Resort G.C.,Spring-Summer,0:59,aloha-beach-resort,https://www.youtube.com/watch?v=dWL4C-kK4u8&list=PLT2z8OsZsEF0
+course,4,Aloha Beach Resort G.C.,Fall-Winter,0:55,aloha-beach-resort,https://www.youtube.com/watch?v=-suZ699fvzY&list=PLT2z8OsZsEF0
+course,5,Western Valley C.C.,Spring-Summer,0:47,western-valley,https://www.youtube.com/watch?v=NrhOjnBgPco&list=PLT2z8OsZsEF0
+course,6,Western Valley C.C.,Fall-Winter,0:58,western-valley,https://www.youtube.com/watch?v=QJzF2ugZAxU&list=PLT2z8OsZsEF0
+course,7,Bagpipe Classic,Spring-Summer,1:09,bagpipe-classic,https://www.youtube.com/watch?v=ypVtA4JpP5I&list=PLT2z8OsZsEF0
+course,8,Bagpipe Classic,Fall-Winter,1:00,bagpipe-classic,https://www.youtube.com/watch?v=MQU_ts8umeU&list=PLT2z8OsZsEF0
+course,9,United Forest G.C.,Spring-Summer,1:02,united-forest,https://www.youtube.com/watch?v=RlicnzTZ0Yc&list=PLT2z8OsZsEF0
+course,10,United Forest G.C.,Fall-Winter,1:11,united-forest,https://www.youtube.com/watch?v=14z6rlDmTuI&list=PLT2z8OsZsEF0
+course,11,Northern Fox C.C.,Spring-Summer,1:08,northern-fox,https://www.youtube.com/watch?v=wWqllvOwKUM&list=PLT2z8OsZsEF0
+course,12,Northern Fox C.C.,Fall-Winter,1:29,northern-fox,https://www.youtube.com/watch?v=klvkdGvVkxs&list=PLT2z8OsZsEF0
+course,13,Day Dream G.C.,Spring-Summer,1:09,day-dream,https://www.youtube.com/watch?v=1hibPXLN_BE&list=PLT2z8OsZsEF0
+course,14,Day Dream G.C.,Fall-Winter,1:17,day-dream,https://www.youtube.com/watch?v=CaNjMRbSYwU&list=PLT2z8OsZsEF0
+course,15,Wild Green C.C.,Spring-Summer,0:52,wild-green,https://www.youtube.com/watch?v=-SesmkKzgKo&list=PLT2z8OsZsEF0
 course,16,Wild Green C.C.,Fall-Winter,1:03,wild-green,
 course,17,Silk Road Classic,Spring-Summer,1:33,silk-road-classic,
 course,18,Silk Road Classic,Fall-Winter,2:25,silk-road-classic,

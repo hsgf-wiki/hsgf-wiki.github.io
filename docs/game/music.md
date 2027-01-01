@@ -7,27 +7,29 @@ The game doesn't stream its songs as recordings. Each one is a list of notes, pl
 
 The game has 40 songs and 18 jingles, all by Shingo Okumura. The names here just describe each one, because we haven't found song titles in the game. The length is one full playthrough. After that, the song repeats.
 
+NawidNation is uploading every song to YouTube. Click a length to hear that song, or play them all here. 15 of the 40 are up so far, and the rest are on their way. <https://www.youtube.com/playlist?list=PLT2z8OsZsEF0>
+
 <div class="tracks" markdown>
 
 ### Courses
 
 | # | Course | Season | Length |
 | --- | --- | --- | --- |
-| 1 | [Mt. Sakura C.C.](courses/mt-sakura.md) | Spring-Summer | 0:56 |
-| 2 | [Mt. Sakura C.C.](courses/mt-sakura.md) | Fall-Winter | 1:17 |
-| 3 | [Aloha Beach Resort G.C.](courses/aloha-beach-resort.md) | Spring-Summer | 0:59 |
-| 4 | [Aloha Beach Resort G.C.](courses/aloha-beach-resort.md) | Fall-Winter | 0:55 |
-| 5 | [Western Valley C.C.](courses/western-valley.md) | Spring-Summer | 0:47 |
-| 6 | [Western Valley C.C.](courses/western-valley.md) | Fall-Winter | 0:58 |
-| 7 | [Bagpipe Classic](courses/bagpipe-classic.md) | Spring-Summer | 1:09 |
-| 8 | [Bagpipe Classic](courses/bagpipe-classic.md) | Fall-Winter | 1:00 |
-| 9 | [United Forest G.C.](courses/united-forest.md) | Spring-Summer | 1:02 |
-| 10 | [United Forest G.C.](courses/united-forest.md) | Fall-Winter | 1:11 |
-| 11 | [Northern Fox C.C.](courses/northern-fox.md) | Spring-Summer | 1:08 |
-| 12 | [Northern Fox C.C.](courses/northern-fox.md) | Fall-Winter | 1:29 |
-| 13 | [Day Dream G.C.](courses/day-dream.md) | Spring-Summer | 1:09 |
-| 14 | [Day Dream G.C.](courses/day-dream.md) | Fall-Winter | 1:17 |
-| 15 | [Wild Green C.C.](courses/wild-green.md) | Spring-Summer | 0:52 |
+| 1 | [Mt. Sakura C.C.](courses/mt-sakura.md) | Spring-Summer | [0:56](https://www.youtube.com/watch?v=rgVO-3vrZDY&list=PLT2z8OsZsEF0) |
+| 2 | [Mt. Sakura C.C.](courses/mt-sakura.md) | Fall-Winter | [1:17](https://www.youtube.com/watch?v=yWBV-ZREVu4&list=PLT2z8OsZsEF0) |
+| 3 | [Aloha Beach Resort G.C.](courses/aloha-beach-resort.md) | Spring-Summer | [0:59](https://www.youtube.com/watch?v=dWL4C-kK4u8&list=PLT2z8OsZsEF0) |
+| 4 | [Aloha Beach Resort G.C.](courses/aloha-beach-resort.md) | Fall-Winter | [0:55](https://www.youtube.com/watch?v=-suZ699fvzY&list=PLT2z8OsZsEF0) |
+| 5 | [Western Valley C.C.](courses/western-valley.md) | Spring-Summer | [0:47](https://www.youtube.com/watch?v=NrhOjnBgPco&list=PLT2z8OsZsEF0) |
+| 6 | [Western Valley C.C.](courses/western-valley.md) | Fall-Winter | [0:58](https://www.youtube.com/watch?v=QJzF2ugZAxU&list=PLT2z8OsZsEF0) |
+| 7 | [Bagpipe Classic](courses/bagpipe-classic.md) | Spring-Summer | [1:09](https://www.youtube.com/watch?v=ypVtA4JpP5I&list=PLT2z8OsZsEF0) |
+| 8 | [Bagpipe Classic](courses/bagpipe-classic.md) | Fall-Winter | [1:00](https://www.youtube.com/watch?v=MQU_ts8umeU&list=PLT2z8OsZsEF0) |
+| 9 | [United Forest G.C.](courses/united-forest.md) | Spring-Summer | [1:02](https://www.youtube.com/watch?v=RlicnzTZ0Yc&list=PLT2z8OsZsEF0) |
+| 10 | [United Forest G.C.](courses/united-forest.md) | Fall-Winter | [1:11](https://www.youtube.com/watch?v=14z6rlDmTuI&list=PLT2z8OsZsEF0) |
+| 11 | [Northern Fox C.C.](courses/northern-fox.md) | Spring-Summer | [1:08](https://www.youtube.com/watch?v=wWqllvOwKUM&list=PLT2z8OsZsEF0) |
+| 12 | [Northern Fox C.C.](courses/northern-fox.md) | Fall-Winter | [1:29](https://www.youtube.com/watch?v=klvkdGvVkxs&list=PLT2z8OsZsEF0) |
+| 13 | [Day Dream G.C.](courses/day-dream.md) | Spring-Summer | [1:09](https://www.youtube.com/watch?v=1hibPXLN_BE&list=PLT2z8OsZsEF0) |
+| 14 | [Day Dream G.C.](courses/day-dream.md) | Fall-Winter | [1:17](https://www.youtube.com/watch?v=CaNjMRbSYwU&list=PLT2z8OsZsEF0) |
+| 15 | [Wild Green C.C.](courses/wild-green.md) | Spring-Summer | [0:52](https://www.youtube.com/watch?v=-SesmkKzgKo&list=PLT2z8OsZsEF0) |
 | 16 | [Wild Green C.C.](courses/wild-green.md) | Fall-Winter | 1:03 |
 | 17 | [Silk Road Classic](courses/silk-road-classic.md) | Spring-Summer | 1:33 |
 | 18 | [Silk Road Classic](courses/silk-road-classic.md) | Fall-Winter | 2:25 |
