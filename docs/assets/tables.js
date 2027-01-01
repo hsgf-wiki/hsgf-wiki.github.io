@@ -319,11 +319,39 @@ document.addEventListener("click", (event) => {
   const card = event.target.closest("a.video");
   if (!card || event.ctrlKey || event.metaKey || event.shiftKey || !event.target.closest(".screen")) return;
   event.preventDefault();
+  play(card);
+});
+
+function play(card, song) {
   const id = card.dataset.video, frame = document.createElement("iframe");
-  frame.src = `https://www.youtube-nocookie.com/embed/${id.startsWith("PL") ? `videoseries?list=${id}&` : `${id}?`}autoplay=1`;
+  const songs = songLinks(id).map(songId), first = Math.max(songs.indexOf(song), 0);
+  const order = songs.slice(first).concat(songs.slice(0, first));   // YouTube starts with the first song in this list, not the one in the address
+  const address = songs.length ? `${songs[first]}?playlist=${order}&enablejsapi=1&` : id.startsWith("PL") ? `videoseries?list=${id}&` : `${id}?`;
+  frame.src = `https://www.youtube-nocookie.com/embed/${address}autoplay=1`;
   frame.title = card.querySelector(".name").textContent;
   frame.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
   frame.allowFullscreen = true;
   frame.referrerPolicy = "strict-origin-when-cross-origin";
   card.querySelector(".screen").replaceChildren(frame);
+  if (songs.length) {
+    mark(songs[first]);
+    frame.addEventListener("load", () => frame.contentWindow.postMessage('{"event":"listening"}', "*"));   // ask the player to tell us when the song changes
+  }
+}
+
+// The tracklist on the Music page is the player's menu. The songs play in the page's order, whatever order the YouTube playlist is in.
+const songId = (link) => new URL(link.href).searchParams.get("v");
+const songLinks = (list) => [...document.querySelectorAll(`.tracks td a[href*="list=${list}"]`)];
+const mark = (song) => document.querySelectorAll(".tracks td a[href*='list=']").forEach((link) => link.closest("tr").classList.toggle("playing", songId(link) === song));
+document.addEventListener("click", (event) => {
+  const link = event.target.closest(".tracks td a[href*='list=']"), card = document.querySelector(".tracks .jukebox a.video");
+  if (!link || !card || event.ctrlKey || event.metaKey || event.shiftKey) return;
+  event.preventDefault();
+  play(card, songId(link));
+});
+window.addEventListener("message", (event) => {
+  if (!/^https:\/\/www\.youtube(-nocookie)?\.com$/.test(event.origin) || typeof event.data !== "string") return;
+  let song;
+  try { song = JSON.parse(event.data).info?.videoData?.video_id; } catch { return; }
+  if (song && document.querySelector(".tracks .jukebox iframe")) mark(song);
 });

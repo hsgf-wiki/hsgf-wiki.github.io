@@ -254,7 +254,7 @@ def course_page(number, name, group, keys, boards, wind, near):
     if number in returning.COURSES:
         facts.append(returning.row(returning.COURSES, number, "../../returning/"))
     if wind:
-        facts.append(('<a href="../../../guides/wind-guide/">Wind</a>, m/s (average)', ", ".join(f"{s} {w}" for s, w in zip(("spring", "summer", "fall", "winter"), wind)).capitalize()))
+        facts.append(('<a href="../../../guides/wind-guide/">Wind</a>, m/s', ", ".join(f"{s} {w}" for s, w in zip(("spring", "summer", "fall", "winter"), wind)).capitalize()))
     if number in JAPAN_COURSES:
         facts.append(("In Japan", '{} <span lang="ja">({})</span>'.format(*JAPAN_COURSES[number])))
     if number in COURSE_NOTES:
@@ -278,7 +278,7 @@ def courses(source, wind_text):
         holes[int(row["course"]), name].append(row)
     keys = [next(k for k in next(iter(holes.values()))[0] if k.startswith(f"length {t}")) for t in ("regular", "back")]
     winds = {m[1].strip(): re.split(r"  +", m[2].strip()) for m in
-             re.finditer(r"^ *([A-Z][A-Za-z. ]+?)  +((?:\d-\d \(\d\.\d\) *){4})$", wind_text, re.M)}
+             re.finditer(r"^ *([A-Z][A-Za-z. ]+?)  +((?:\d-\d *){4})$", wind_text, re.M)}
     boards, pages, cards, order = signs(DATA / "billboards.csv"), {}, [], sorted(holes)
     for at, (number, name) in enumerate(order):
         group = holes[number, name]

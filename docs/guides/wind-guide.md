@@ -20,23 +20,21 @@
 
 ## Wind Range by Course and Season
 
-<p>The number in brackets is the average.</p>
-
 <table>
 <tr><th>Course</th><th>Spring</th><th>Summer</th><th>Fall</th><th>Winter</th></tr>
-<tr><td>Mt. Sakura</td><td>0-6 (2.6)</td><td>0-6 (2.6)</td><td>0-6 (2.6)</td><td>0-7 (2.9)</td></tr>
-<tr><td>Aloha Beach</td><td>0-7 (3.4)</td><td>0-7 (3.4)</td><td>0-7 (3.4)</td><td>0-7 (3.7)</td></tr>
-<tr><td>Western Valley</td><td>0-7 (3.4)</td><td>0-7 (3.4)</td><td>0-7 (3.4)</td><td>0-7 (3.7)</td></tr>
-<tr><td>Bagpipe</td><td>0-8 (4.2)</td><td>0-8 (4.2)</td><td>0-8 (4.2)</td><td>0-8 (4.4)</td></tr>
-<tr><td>United Forest</td><td>3-9 (5.5)</td><td>3-9 (5.5)</td><td>3-9 (5.5)</td><td>3-9 (5.7)</td></tr>
-<tr><td>Northern Fox</td><td>0-7 (3.4)</td><td>0-7 (3.4)</td><td>0-7 (3.4)</td><td>0-7 (3.7)</td></tr>
-<tr><td>Day Dream</td><td>3-9 (5.5)</td><td>3-9 (5.5)</td><td>3-9 (5.5)</td><td>3-9 (5.7)</td></tr>
-<tr><td>Wild Green</td><td>0-8 (4.2)</td><td>0-8 (4.2)</td><td>0-8 (4.2)</td><td>0-8 (4.4)</td></tr>
-<tr><td>Silk Road</td><td>0-7 (3.4)</td><td>0-7 (3.4)</td><td>0-8 (4.2)</td><td>0-8 (4.4)</td></tr>
-<tr><td>Blue Lagoon</td><td>0-7 (3.4)</td><td>0-7 (3.4)</td><td>0-7 (3.4)</td><td>0-7 (3.7)</td></tr>
-<tr><td>Fujizakura</td><td>0-7 (3.4)</td><td>0-8 (4.2)</td><td>0-7 (3.4)</td><td>0-7 (3.7)</td></tr>
-<tr><td>Kawana</td><td>0-7 (3.4)</td><td>0-7 (3.4)</td><td>0-7 (3.4)</td><td>0-8 (4.4)</td></tr>
-<tr><td>Samurai</td><td>0-7 (3.4)</td><td>0-7 (3.4)</td><td>0-7 (3.4)</td><td>0-7 (3.7)</td></tr>
+<tr><td>Mt. Sakura</td><td>0-6</td><td>0-6</td><td>0-6</td><td>0-7</td></tr>
+<tr><td>Aloha Beach</td><td>0-7</td><td>0-7</td><td>0-7</td><td>0-7</td></tr>
+<tr><td>Western Valley</td><td>0-7</td><td>0-7</td><td>0-7</td><td>0-7</td></tr>
+<tr><td>Bagpipe</td><td>0-8</td><td>0-8</td><td>0-8</td><td>0-8</td></tr>
+<tr><td>United Forest</td><td>3-9</td><td>3-9</td><td>3-9</td><td>3-9</td></tr>
+<tr><td>Northern Fox</td><td>0-7</td><td>0-7</td><td>0-7</td><td>0-7</td></tr>
+<tr><td>Day Dream</td><td>3-9</td><td>3-9</td><td>3-9</td><td>3-9</td></tr>
+<tr><td>Wild Green</td><td>0-8</td><td>0-8</td><td>0-8</td><td>0-8</td></tr>
+<tr><td>Silk Road</td><td>0-7</td><td>0-7</td><td>0-8</td><td>0-8</td></tr>
+<tr><td>Blue Lagoon</td><td>0-7</td><td>0-7</td><td>0-7</td><td>0-7</td></tr>
+<tr><td>Fujizakura</td><td>0-7</td><td>0-8</td><td>0-7</td><td>0-7</td></tr>
+<tr><td>Kawana</td><td>0-7</td><td>0-7</td><td>0-7</td><td>0-8</td></tr>
+<tr><td>Samurai</td><td>0-7</td><td>0-7</td><td>0-7</td><td>0-7</td></tr>
 </table>
 
 ## How Often Each Wind Comes Up (%)

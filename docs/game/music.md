@@ -7,9 +7,15 @@ The game doesn't stream its songs as recordings. Each one is a list of notes, pl
 
 The game has 40 songs and 18 jingles, all by Shingo Okumura. The names here just describe each one, because we haven't found song titles in the game. The length is one full playthrough. After that, the song repeats.
 
-NawidNation is uploading every song to YouTube. Click a length to hear that song, or play them all here. 15 of the 40 are up so far, and the rest are on their way. <https://www.youtube.com/playlist?list=PLT2z8OsZsEF0>
+NawidNation is uploading every song to YouTube. Click a length to play that song in the player. The next one starts by itself. 15 of the 40 are up so far, and the rest are on their way.
 
 <div class="tracks" markdown>
+
+<div class="jukebox" markdown>
+
+<https://www.youtube.com/playlist?list=PLT2z8OsZsEF0>
+
+</div>
 
 ### Courses
 

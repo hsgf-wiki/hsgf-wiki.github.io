@@ -80,6 +80,8 @@ VERSION = re.compile(r"^(\d+\.\d+)\s+([A-Z][a-z]{2} \d{1,2}, \d{4})\s+(\S.*)$")
 
 def read(path):
     text = path.read_text(encoding="utf-8-sig").replace("\r\n", "\n")
+    if path.name == "wind guide.txt":   # the wiki leaves the averages out
+        text = re.sub(r"(\d-\d) \(\d\.\d\)", r"\1", text).replace("The number in brackets is the average.\n\n", "")
     return re.sub(r"\b([Tt])he\s+project\s+owner\b", lambda m: ("A" if m[1] == "T" else "a") + " project co-owner", text)
 
 

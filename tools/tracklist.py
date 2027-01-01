@@ -38,9 +38,15 @@ def main():
 
 The game has {len(kind('course')) + len(kind('menu'))} songs and {len(kind('jingle'))} jingles, all by Shingo Okumura. The names here just describe each one, because we haven't found song titles in the game. The length is one full playthrough. After that, the song repeats.
 
-{listen} Click a length to hear that song, or play them all here.{more} <{PLAYLIST}>
+{listen} Click a length to play that song in the player. The next one starts by itself.{more}
 
 <div class="tracks" markdown>
+
+<div class="jukebox" markdown>
+
+<{PLAYLIST}>
+
+</div>
 
 ### Courses
 
