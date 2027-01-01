@@ -269,8 +269,9 @@ def main():
     home = DOCS / "index.md"
     text, count = re.subn(r"(<!-- latest -->).*?(<!-- /latest -->)",
                           rf"\g<1>[Archive {entries[0][0]}, {entries[0][1]}](changelog.md)\g<2>", home.read_text(), flags=re.S)
-    if count != 1:
-        raise SystemExit("docs/index.md needs one <!-- latest --> marker pair")
+    # Without the markers, the NEW line announces something else. Put them back there to announce the archive again.
+    if count > 1:
+        raise SystemExit("docs/index.md has more than one <!-- latest --> marker pair")
     pages["index.md"] = text
 
     sections.apply(pages)
