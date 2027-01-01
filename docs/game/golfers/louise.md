@@ -12,7 +12,7 @@ hide: [toc]
 
 ## Best Rounds
 
-The best 10 of 42 rounds we know of with Louise, counting each player's best on each [board](../../leaderboards/index.md).
+The best 10 of 44 rounds we know of with Louise, counting each player's best on each [board](../../leaderboards/index.md).
 
 <div class="ranking golfer"><p class="bar"><strong>Louise</strong></p>
 <table><thead><tr><th class="s"><i>Score</i></th><th class="t x"><i>Points</i></th><th class="p"><i>Player</i></th><th><i>Course</i></th><th><i>Tee</i></th><th class="x"><i>Date</i></th><th class="x"><i>Proof</i></th></tr></thead><tbody>
