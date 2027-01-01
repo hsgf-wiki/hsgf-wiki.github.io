@@ -8,6 +8,8 @@ import re
 import shutil
 from pathlib import Path
 
+from select_grid import GOLFERS, grid
+
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data/character-lines.csv"
 VOICE = ROOT / "docs/assets/voice"   # an mp3 of each line, named after its clip. Without this folder the lines are plain text.
@@ -25,7 +27,9 @@ To find a line, use the search at the top of the site, or [download every line a
 - **Good swings:** each golfer has two. One is for a well-timed 1W drive at full power, in the strongest power mode. The other is for a super backspin, super topspin, super sidespin or skull shot.
 - **Lips out:** the ball catches the edge of the cup, swirls or turns sharply, and stays out.
 - **Ahead of your best score:** if your score during a round is already better than your best for that course, your golfer says one of two lines at the start of the next hole. Some golfers have the same line twice.
+- **Z's hole results:** Z is the only golfer with other lines for these in his shop costume.
 - **Near the hole:** North American Sam and Hubert have a line for this, but the game never plays it. [A code](../codes.md#sam-and-hubert-near-hole-lines) brings it back.
+- **HSG CD/Voice:** the [CD from the shop](items.md) plays 76 lines for each golfer, including the ones that never play in a game. It only leaves out the lines for a bogey, par, birdie or eagle.
 - Lines under "other" are ones we can't place exactly.
 - **(?)** marks a line we aren't sure about.
 """
@@ -72,8 +76,9 @@ def sort(lines):
 def main():
     lines = load()
     who = lambda role: list(dict.fromkeys(x["character"] for x in lines if x["role"] == role))
-    out = [HEAD.replace("To find a line,", "Click a line to hear it. To find one,") if VOICE.exists() else HEAD, "## Golfers\n"]
-    for name in sorted(who("golfer")):
+    out = [HEAD.replace("To find a line,", "Click a line to hear it. To find one,") if VOICE.exists() else HEAD, "## Golfers\n", grid(lambda name: f"#{name.lower()}") + "\n"]
+    assert sorted(GOLFERS) == sorted(who("golfer"))
+    for name in GOLFERS:
         mine = [x for x in lines if x["character"] == name and x["role"] == "golfer"]
         out.append(f'### {name}\n\n<img class="caddie" src="../../assets/img/golfers/us-{name.lower()}.webp" alt="{name}" loading="lazy">\n')
         out.append(table(sort([x for x in mine if x["where"] == "Menus"])) + "\n")

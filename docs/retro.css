@@ -361,3 +361,13 @@ img.button-88 { width: 88px; height: 31px; margin: 0 .2rem 0 0; padding: 0; bord
 .md-typeset button.say:hover { text-decoration: underline; }
 .md-typeset button.say.on { background: var(--soft); outline: 1px solid var(--frame); }
 .md-typeset button.say.on::before { border: 0; width: .46rem; height: .46rem; margin-top: .05rem; background: var(--md-typeset-a-color); }
+/* The golfers as on the Character Select screen (tools/select_grid.py) */
+.select { display: flex; flex-wrap: wrap; gap: .8rem 1.4rem; margin: 1rem 0; }
+.select > div { display: grid; grid-template-columns: repeat(4, 3.6rem); gap: .5rem .6rem; }
+.md-typeset .select a { text-align: center; font-size: .65rem; line-height: 1.3; color: inherit; text-decoration: none; }
+.select span { display: block; position: relative; aspect-ratio: 1; margin-bottom: .1rem; background: url(assets/img/select/tile.webp) 0 0 / 100% 100%; }
+.select span::before, .select span::after { content: ""; position: absolute; inset: 0; }
+.select span::before { background: url(assets/img/select/faces.webp) calc(var(--n) * 100% / 23) 0 / 2400% 200%; }
+.select a:is(:hover, :focus-visible) span::before { background-position-y: 100%; }
+.select a:is(:hover, :focus-visible) span::after { background: url(assets/img/select/hot.webp) 0 0 / 100% 100%; }
+@media (max-width: 44em) { .select > div { grid-template-columns: repeat(4, 1fr); width: 100%; } }

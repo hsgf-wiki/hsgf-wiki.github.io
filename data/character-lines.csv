@@ -1840,22 +1840,22 @@ Z,golfer,VS Mode,Other lines,Document not save.,co_zzz_03
 Z,golfer,VS Mode,Other lines,Nice one.,co_zzz_04
 Z,golfer,VS Mode,Other lines,Does not compute?,co_zzz_05
 Z,golfer,VS Mode,Other lines,Expressing anger.,co_zzz_06
-Z,golfer,VS Mode,Other lines,Angry.,co_zzz_07
+Z,golfer,VS Mode,Other lines,Angry. Angry.,co_zzz_07
 Z,golfer,VS Mode,Other lines,Keep it real.,co_zzz_09
 Z,golfer,VS Mode,Other lines,Ball go far!,co_zzz_10
 Z,golfer,VS Mode,Other lines,Weeping! Weeping!,co_zzz_11
 Z,golfer,VS Mode,Other lines,I own this course.,co_zzz_12
 Z,golfer,VS Mode,Other lines,Who wants pot pie?,co_zzz_13
 Z,golfer,On the course,Bogey or worse,Bad hole! Bad hole!,g_zzz1
-Z,golfer,On the course,Other hole results,Firing pectoral lasers!,g_zzz10
+Z,golfer,On the course,"Eagle or better, in the shop costume",Firing pectoral lasers!,g_zzz10
 Z,golfer,On the course,Par,Must lubricate.,g_zzz2
 Z,golfer,On the course,Birdie,Word up. Uh-huh. Oh. Yeah.,g_zzz3
 Z,golfer,On the course,Birdie,Magnet hands troublesome.,g_zzz4
 Z,golfer,On the course,Eagle or better,Let's go for waffles. Yeah.,g_zzz5
-Z,golfer,On the course,Eagle or better,"Neat dune pot, neat dune pot. (?)",g_zzz6
-Z,golfer,On the course,Other hole results,Must lubricate.,g_zzz7
-Z,golfer,On the course,Other hole results,Bill Popper! Huh Yeah! Take that!,g_zzz8
-Z,golfer,On the course,Other hole results,From A to Z.,g_zzz9
+Z,golfer,On the course,"Bogey or worse, in the shop costume","Neat dune pot, neat dune pot. (?)",g_zzz6
+Z,golfer,On the course,"Par, in the shop costume",Must lubricate.,g_zzz7
+Z,golfer,On the course,"Birdie, in the shop costume",Bill Popper! Huh Yeah! Take that!,g_zzz8
+Z,golfer,On the course,"Birdie, in the shop costume",From A to Z.,g_zzz9
 Z,golfer,VS Mode,Wins by 3 or more,Love you all.,vs_zzz00
 Z,golfer,VS Mode,Wins by 2,Got to thank teammates.,vs_zzz01
 Z,golfer,VS Mode,Wins by 1,Thousands of screaming women.,vs_zzz02
@@ -1863,7 +1863,7 @@ Z,golfer,VS Mode,Wins in sudden death,Life is on Mars.,vs_zzz03
 Z,golfer,VS Mode,Loses in sudden death,Robot Loser.,vs_zzz04
 Z,golfer,VS Mode,Loses by 1,I am a robot.,vs_zzz05
 Z,golfer,VS Mode,Loses by 2,I'm a poor loser.,vs_zzz06
-Z,golfer,VS Mode,Wins by 3 or more,I suck.,vs_zzz07_00
+Z,golfer,VS Mode,Loses by 3 or more,I suck. I suck.,vs_zzz07_00
 Z,golfer,VS Mode,3 or more ahead,Taste my flavor!,sc_zzz00
 Z,golfer,VS Mode,3 or more ahead,Crushing human.,sc_zzz01
 Z,golfer,VS Mode,3 or more ahead,You suck.,sc_zzz02

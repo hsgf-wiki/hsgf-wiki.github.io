@@ -14,6 +14,8 @@ import re
 from pathlib import Path
 
 DATA = Path(__file__).resolve().parent.parent / "data/caddie-lines.json"
+CLIPS = DATA.with_name("caddie-clips.json")   # the recording of each line, in the same shape
+VOICE = DATA.parents[1] / "docs/assets/voice/cu_amy1_00.mp3"   # without the recordings, the lines are plain text
 CADDIES = ["Amy", "Bertha", "Kayla", "Greg", "Simon", "Sophie", "Kaz", "Clank", "Daxter"]
 BANKS = {"cu": "In the hole", "ns": "Safe", "fs": "Trouble"}
 SWING, AIR, FORE, GREEN, UNUSED = 40, 41, 42, 73, 75
@@ -61,8 +63,27 @@ def key(line):
     return re.sub(r"[^a-z0-9 ]", "", line.lower()).strip()
 
 
+class Line(str):
+    clip = None
+
+
+def load():
+    """The lines, each with the name of its recording"""
+    lines = json.loads(DATA.read_text(encoding="utf-8"))["lines"]
+    clips = json.loads(CLIPS.read_text(encoding="utf-8"))
+    for name, banks in lines.items():
+        for bank, sets in banks.items():
+            for i, group in enumerate(sets):
+                for voice in group:
+                    group[voice] = Line(group[voice])
+                    group[voice].clip = clips[name][bank][i][voice]
+    return lines
+
+
 def quote(line):
-    return "“" + html.escape(line, quote=False) + "”"
+    """A line as a button that plays it (docs/assets/voice.js)"""
+    words = "“" + html.escape(line, quote=False) + "”"
+    return f'<button type="button" class="say" data-clip="{line.clip}">{words}</button>' if VOICE.exists() else words
 
 
 def unique(lines):
@@ -154,9 +175,8 @@ VIDEOS = {
 
 
 def page():
-    data = json.loads(DATA.read_text(encoding="utf-8"))
-    lines = data["lines"]
-    out = [INTRO]
+    lines = load()
+    out = [INTRO.replace("- Read from left", "- Click a line to hear it.\n- Read from left") if VOICE.exists() else INTRO]
     for name in CADDIES:
         banks = lines[name]
         out.append(f"## {name}\n\n<img class=\"caddie\" src=\"../../assets/img/caddies/us-{name.lower()}.webp\" alt=\"{name}\" loading=\"lazy\">\n\n"
