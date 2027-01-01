@@ -355,3 +355,9 @@ img.button-88 { width: 88px; height: 31px; margin: 0 .2rem 0 0; padding: 0; bord
 .tracks table:not([class]) { display: table; width: 27rem; max-width: 100%; }
 .tracks :is(th, td):is(:first-child, :last-child) { width: 1%; min-width: 0; white-space: nowrap; word-break: normal; overflow-wrap: normal; text-align: right; }
 .md-typeset .tracks td:nth-child(2) { white-space: normal !important; min-width: 0 !important; }
+/* Voice lines that play when clicked */
+.md-typeset button.say { display: inline; padding: .1rem .15rem .1rem 1.05rem; position: relative; text-align: left; font: inherit; color: inherit; cursor: pointer; }
+.md-typeset button.say::before { content: ""; position: absolute; left: .2rem; top: .38em; border: solid transparent; border-width: .28rem 0 .28rem .46rem; border-left-color: var(--md-typeset-a-color); }
+.md-typeset button.say:hover { text-decoration: underline; }
+.md-typeset button.say.on { background: var(--soft); outline: 1px solid var(--frame); }
+.md-typeset button.say.on::before { border: 0; width: .46rem; height: .46rem; margin-top: .05rem; background: var(--md-typeset-a-color); }
