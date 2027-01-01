@@ -65,7 +65,7 @@ CODES = {
     "SCUS-97401_D7F42600.pnach": ("USA version", [
         "Sam and Hubert near-hole lines",
         "Hardware renderer dark bar fix",
-        r"Fun\Give me some sugar - caddies only",
+        r"Fun\Gimme some sugar! - caddies only",
         r"Uncap\Wind up to 255",
         r"Uncap\Chip-in bonus over 300 points",
         r"Uncap\Minigolf points - no 50 or 5 limit",
@@ -157,7 +157,8 @@ def history(readme):
 
 def codes(path, approved):
     sections, name = {}, None
-    for line in read(path).splitlines():
+    text = read(path).replace('"Give me some sugar!"', '"Gimme some sugar!"').replace("GIVE ME SOME", "GIMME SOME").replace("Give me some sugar", "Gimme some sugar!")  # Bertha's real line
+    for line in text.splitlines():
         match = re.match(r"^\[(.+)\]\s*$", line)
         if match:
             previous = sections.get(name, [])

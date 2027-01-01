@@ -161,13 +161,13 @@ patch=1,EE,20263CE8,extended,00000000
 patch=1,EE,20263CE4,extended,08030020
 patch=1,EE,20263C90,extended,08030000
 
-[Fun\Give me some sugar - caddies only]
-// GIVE ME SOME SUGAR! (caddies only) UNTESTED IN PLAY. Just for fun: every caddie line during a round becomes
-// Bertha's "Give me some sugar!" (cu_ber3, entry 3). Golfers keep their own lines.
+[Fun\Gimme some sugar! - caddies only]
+// GIMME SOME SUGAR! (caddies only) UNTESTED IN PLAY. Just for fun: every caddie line during a round becomes
+// Bertha's "Gimme some sugar!" (cu_ber3, entry 3). Golfers keep their own lines.
 // The caddie's voice set has to load again, so restart the game and start a new round (no old save states).
 // The game drops a repeated caddie line within about 2 seconds, and Kayla still skips some lines.
 // Keep the lines in order. After turning it off, restart the game.
-description=Untested in play. Every caddie line during a round becomes "Give me some sugar!" Golfers keep their own lines.
+description=Untested in play. Every caddie line during a round becomes "Gimme some sugar!" Golfers keep their own lines.
 patch=1,EE,E00AD990,extended,0057EB6C
 patch=1,EE,E009C421,extended,0057EB6E
 patch=1,EE,E0083F00,extended,0057EB68

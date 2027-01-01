@@ -11,7 +11,7 @@
 <a class="card button pick" href="#minigolf-points-no-50-or-5-limit"><img src="../assets/img/courses/14.webp" alt="" loading="lazy" class="photo"><strong>Minigolf Points</strong><span>No 50 or -5 limit</span></a>
 <a class="card button pick" href="#copy-victory-poses-in-replays"><img src="../assets/img/items/extra-pose-cam.webp" alt="" loading="lazy" class="cut"><strong>Copy Victory Poses</strong><span>Japan&#x27;s replay trick</span></a>
 <a class="card button pick" href="#sam-and-hubert-near-hole-lines"><img src="../assets/img/golfers/us-sam.webp" alt="" loading="lazy" class="cut"><strong>Sam and Hubert Lines</strong><span>Brings back an unused voice line</span></a>
-<a class="card button pick" href="#give-me-some-sugar-caddies-only"><img src="../assets/img/caddies/us-bertha.webp" alt="" loading="lazy" class="cut"><strong>Give Me Some Sugar</strong><span>Every caddie says the same thing</span></a>
+<a class="card button pick" href="#gimme-some-sugar-caddies-only"><img src="../assets/img/caddies/us-bertha.webp" alt="" loading="lazy" class="cut"><strong>Gimme Some Sugar!</strong><span>Every caddie says the same thing</span></a>
 <a class="card button pick" href="#perfect-ai-v17"><img src="../assets/img/golfers/us-z.webp" alt="" loading="lazy" class="cut"><strong>Perfect AI v17</strong><span>The computer tries to hole every shot</span></a>
 <a class="card button pick" href="#unlock-all-menus"><img src="../assets/img/shots/alpha-main-menu.webp" alt="" loading="lazy" class="photo"><strong>Unlock All Menus</strong><span>For the May 2004 alpha</span></a>
 </div>
@@ -232,18 +232,18 @@ patch=1,EE,20263CE4,extended,08030020
 patch=1,EE,20263C90,extended,08030000
 ~~~~
 
-### Give Me Some Sugar - Caddies Only
+### Gimme Some Sugar! - Caddies Only
 
-Untested in play. Every caddie line during a round becomes "Give me some sugar!" Golfers keep their own lines.
+Untested in play. Every caddie line during a round becomes "Gimme some sugar!" Golfers keep their own lines.
 
 ~~~~text
-[Fun\Give me some sugar - caddies only]
-// GIVE ME SOME SUGAR! (caddies only) UNTESTED IN PLAY. Just for fun: every caddie line during a round becomes
-// Bertha's "Give me some sugar!" (cu_ber3, entry 3). Golfers keep their own lines.
+[Fun\Gimme some sugar! - caddies only]
+// GIMME SOME SUGAR! (caddies only) UNTESTED IN PLAY. Just for fun: every caddie line during a round becomes
+// Bertha's "Gimme some sugar!" (cu_ber3, entry 3). Golfers keep their own lines.
 // The caddie's voice set has to load again, so restart the game and start a new round (no old save states).
 // The game drops a repeated caddie line within about 2 seconds, and Kayla still skips some lines.
 // Keep the lines in order. After turning it off, restart the game.
-description=Untested in play. Every caddie line during a round becomes "Give me some sugar!" Golfers keep their own lines.
+description=Untested in play. Every caddie line during a round becomes "Gimme some sugar!" Golfers keep their own lines.
 patch=1,EE,E00AD990,extended,0057EB6C
 patch=1,EE,E009C421,extended,0057EB6E
 patch=1,EE,E0083F00,extended,0057EB68

@@ -73,7 +73,7 @@ SECTIONS = {
             ("#minigolf-points-no-50-or-5-limit", "Minigolf Points", "No 50 or -5 limit", "courses/14"),
             ("#copy-victory-poses-in-replays", "Copy Victory Poses", "Japan's replay trick", "items/extra-pose-cam"),
             ("#sam-and-hubert-near-hole-lines", "Sam and Hubert Lines", "Brings back an unused voice line", "golfers/us-sam"),
-            ("#give-me-some-sugar-caddies-only", "Give Me Some Sugar", "Every caddie says the same thing", "caddies/us-bertha"),
+            ("#gimme-some-sugar-caddies-only", "Gimme Some Sugar!", "Every caddie says the same thing", "caddies/us-bertha"),
             ("#perfect-ai-v17", "Perfect AI v17", "The computer tries to hole every shot", "golfers/us-z"),
             ("#unlock-all-menus", "Unlock All Menus", "For the May 2004 alpha", "shots/alpha-main-menu")])]),
     "mods/index.md": ("10", "golfers/us-jak", "Change how the game looks, or play the Japanese version in English.", [
