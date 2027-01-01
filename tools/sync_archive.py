@@ -191,8 +191,9 @@ def main():
            "## How to use them\n",
            "1. Put the file in PCSX2's `cheats` folder. Keep the file name.\n"
            "2. If you already have a file with that name, don't replace it. Paste the codes you want at the end of it.\n"
-           "3. In PCSX2, right-click the game, then choose **Properties > Cheats** and tick the codes.\n"
-           "4. Restart the game. Don't load an old save state.\n"]
+           "3. In PCSX2, right-click the game, then choose **Properties > Cheats**. Turn on **Enable Cheats** and tick the codes.\n"
+           "4. Restart the game. Don't load an old save state.\n",
+           (Path(__file__).parents[1] / "data/pcsx2-menus.md").read_text(encoding="utf-8")]
     for filename, (game, approved) in CODES.items():
         source = archive / "13-info" / filename
         found = codes(source, approved)
