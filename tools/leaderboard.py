@@ -49,6 +49,8 @@ SAME = {"K": "K_", "puni_9140": "ぷに (puni_9140)", "ぷに (Puni)": "ぷに (
 HEADS = ("Aya Kazuma Purin Musashi Sakura Garuda Bronson Doggie Marion Falcon Nina Z Suzuki Hitomi Sylvia Leila Cougar Vader Nanako Gonzou Shark Gloria Rin Rose "
          "Phoebe Mike Emma Sam Misaki Brad Chaos Regis Maya - Renee - Mel Allan Tiffany Kamala Toni T-Bone Lin Louise Zeus Hubert Ratchet Jak").split()
 # The icons players picked for Hiro's leaderboard
+# Players who asked for a certain golfer as their picture. Everyone else gets the one they use most.
+PICKED = {"26Steps": "Hubert"}
 ICONS = {"HY3": "Vader", "ラセツ (Rasetsu)": "Leila", "うえさん (Uesan)": "Rose", "あい (Ai)": "Gloria", "K_": "Rose", "ぷに (puni_9140)": "Aya", "あおずきん (Aozukin)": "Sakura",
          "ゆき (Yuki)": "Sylvia", "RYO": "Rose", "アマデウス (Amadeus)": "Z", "ひろうち９２ｔ (Hiro)": "Purin", "むーち (Muuchi)": "Sakura", "もっぴー (Moppii)": "Gloria",
          "しゅんY12 (Shun Y12)": "Cougar", "紅蓮 (Guren)": "Falcon", "ナカケンカイザー (Nakaken Kaiser)": "Rose"}
@@ -389,7 +391,7 @@ def player_pages(found, cups):
         boards = found.get(player, [])
         firsts, tens = sum(b[3] == 1 for b in ranked(boards)), sum(b[3] <= 10 for b in ranked(boards))
         faces = collections.Counter(b[4]["character"] for b in boards or cups[player] if b[4]["character"])
-        face = faces.most_common(1)[0][0] if faces else ""
+        face = PICKED.get(player) or (faces.most_common(1)[0][0] if faces else "")
         sums = [so_far(boards, mode) for mode in ("", "Advanced")]
         if boards:
             listing.append(f'<tr><td class="n">{overall[player]}</td><td class="p">{named(player, found, "")}</td><td class="h">{head(face, "../../")}</td><td class="n k">{math.ceil(rating(boards))}</td><td class="n k">{firsts}</td><td class="n k z">{tens}</td>'
@@ -535,7 +537,7 @@ def feature(rows):
     normal = [r for r in rows if r["course"] in COURSES and not r["mode"]]
     first = lambda some: min(some, key=lambda r: (r["score"], -int(r["points"] or 0)))
     sums = {mode: min((t, player) for player, boards in found.items() if (t := total(boards, mode)) is not None) for mode in ("", "Advanced")}
-    face = lambda player: collections.Counter(b[4]["character"] for b in found[player] if b[4]["character"]).most_common(1)[0][0]
+    face = lambda player: PICKED.get(player) or collections.Counter(b[4]["character"] for b in found[player] if b[4]["character"]).most_common(1)[0][0]
     cards = [(label, r["score"], r["player"], r["character"], f"{COURSES[r['course']][3]}, {r['date'][-10:][:4]}", list(COURSES).index(r["course"]) + 1, COURSES[r["course"]][2])
              for label, r in (("Best round", first(normal)), ("Best on video", first(r for r in normal if r["proof"] == "Video")), ("Best in Advanced Mode", first(r for r in rows if r["mode"])))]
     cards.insert(2, ("Best total", sums[""][0], sums[""][1], face(sums[""][1]), "All 12 courses, both tees", 10, f"players/{address(sums[''][1])}"))
