@@ -54,7 +54,13 @@
 .md-typeset .pictures figure { margin: 0; flex: 0 1 auto; width: auto; max-width: min(100%, 24rem); }
 .md-typeset .pictures img { height: 12rem; width: auto; max-width: 100%; object-fit: contain; border-radius: .3rem; }
 .md-typeset .pictures figcaption { margin: .3rem 0 0; font-style: normal; max-width: none; text-align: left; }
-.md-typeset img.caddie { float: right; height: 6.2rem; width: auto; max-width: 5.8rem; object-fit: contain; object-position: top right; margin: -.4rem 0 .4rem .4rem; }
+/* A caddie or golfer stands right beside their name: on the bar of an h2, next to an h3. */
+.md-typeset p:has(> img.caddie) { position: relative; height: 0; margin: 0 0 .9rem; }
+.md-typeset img.caddie { position: absolute; left: .5rem; bottom: 0; width: 5.6rem; height: 5rem; object-fit: contain; object-position: bottom; }
+.md-typeset :is(h2, h3):has(+ p > img.caddie) { margin-bottom: 0; padding-left: 6.3rem; }
+.md-typeset h2:has(+ p > img.caddie) { margin-top: 5.2rem; scroll-margin-top: 9rem; }
+.md-typeset h3:has(+ p > img.caddie) { margin-top: 1.6rem; line-height: 5rem; }
+.md-typeset h3:has(+ p > img.caddie)::before { content: none; }
 .md-typeset .tree table { min-width: 27rem; }
 .md-typeset .tree table td { vertical-align: middle; border-left: 1px solid var(--md-default-fg-color--lightest); }
 .md-typeset table:not([class]) td { vertical-align: top; }
@@ -67,7 +73,7 @@
 .md-typeset .out.fs::before { background: #d64545; }
 .md-typeset details table { font-size: .6rem; }
 @media (prefers-reduced-motion: reduce) { .md-typeset  .tiles .card > img, .md-typeset .hero .cast img { transition: none; } }
-@media (max-width: 40em) { .md-typeset img.caddie { height: 4rem; margin-top: -3.6rem; } .md-typeset .tree { clear: right; } .md-typeset .cards.small { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 40em) { .md-typeset .cards.small { grid-template-columns: repeat(2, 1fr); } }
 .md-typeset .face { display: grid; grid-template-columns: 15rem 1fr; align-items: center; gap: .6rem 1rem; padding: .7rem .9rem; background: #2f4a72; }
 .md-typeset .face img { max-width: 100%; height: auto; }
 @media (max-width: 60em) { .md-typeset .face { grid-template-columns: 1fr; } }
