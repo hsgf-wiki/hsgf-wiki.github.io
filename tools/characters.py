@@ -22,6 +22,9 @@ To find a line, use the search at the top of the site, or [download every line a
 - **Picked:** each golfer has one line for their normal outfit and one for their [shop costume](../guides/unlock-conditions.md#golfers-and-costumes-vs-mode). As a VS Mode opponent they have two others, one for Normal and one for Hard. Jak and Ratchet only have one outfit and no Hard version, so they have lines that never play. One of Jak's was for his [Jak II outfit](../guides/early-builds.md), which was cut.
 - **VS Mode:** these are your opponent's lines. The ones about the score depend on how many holes they're ahead or behind, and the last ones on how the match ends.
 - **Heckles:** these are for games with two or more players. With the [Hecklets](items.md) from the shop, you can press L2 or R2 to jeer at whoever is playing.
+- **Good swings:** each golfer has two. One is for a well-timed 1W drive at full power, in the strongest power mode. The other is for a super backspin, super topspin, super sidespin or skull shot.
+- **Lips out:** the ball catches the edge of the cup, swirls or turns sharply, and stays out.
+- **Ahead of your best score:** if your score during a round is already better than your best for that course, your golfer says one of two lines at the start of the next hole. Some golfers have the same line twice.
 - **Near the hole:** North American Sam and Hubert have a line for this, but the game never plays it. [A code](../codes.md#sam-and-hubert-near-hole-lines) brings it back.
 - Lines under "other" are ones we can't place exactly.
 - **(?)** marks a line we aren't sure about.
