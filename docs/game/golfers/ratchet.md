@@ -8,6 +8,8 @@ hide: [toc]
 
 [How to get each golfer](../../guides/unlock-conditions.md#golfers-and-costumes-vs-mode).
 
+[Everything Ratchet says](../character-dialogue.md#ratchet).
+
 ## Best Rounds
 
 The best 10 of 25 rounds we know of with Ratchet, counting each player's best on each [board](../../leaderboards/index.md).

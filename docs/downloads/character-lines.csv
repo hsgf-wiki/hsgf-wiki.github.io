@@ -1,0 +1,1989 @@
+character,role,where,moment,line,clip
+Stacey,shop,Shop,In the shop,Have a good day!,mese1_00
+Stacey,shop,Shop,In the shop,What can I do for you?,mese1_01
+Stacey,shop,Shop,In the shop,Have a nice day!,mese1_02
+Stacey,shop,Shop,In the shop,How can I help you?,mese1_04
+Stacey,shop,Shop,In the shop,Hi!,mese1_06
+Daxter,caddie,Menus,Picked as your caddie,Don't let my size fool ya!,meca_00
+Clank,caddie,Menus,Picked as your caddie,You have made an excellent choice.,meca_01
+Clank,caddie,Menus,Picked as your caddie,I've always wanted to play in a golf tournament.,meca_02
+Daxter,caddie,Menus,Picked as your caddie,"Gimme the rods, baby!",meca_03
+Sophie,caddie,Menus,Picked as your caddie,Thanks cutie.,meca_04
+Sophie,caddie,Menus,Picked as your caddie,It's awfully hot today.,meca_05
+Kaz,caddie,Menus,Picked as your caddie,Thank you for coming.,meca_06
+Simon,caddie,Menus,Picked as your caddie,Do you need a knife or fork?,meca_07
+Kaz,caddie,Menus,Picked as your caddie,I won't look at you!,meca_08
+Mochi,caddie,Menus,Picked as your caddie,Hark! Hark!,meca_09
+Simon,caddie,Menus,Picked as your caddie,Tonight's meal will be disgusting.,meca_10
+Mochi,caddie,Menus,Picked as your caddie,Rawr.,meca_11
+Kayla,caddie,Menus,Picked as your caddie,Yay!,meca_12
+Kayla,caddie,Menus,Picked as your caddie,I wanna play!,meca_13
+Greg,caddie,Menus,Picked as your caddie,I'm proud you didn't pick the maid.,meca_14
+Bertha,caddie,Menus,Picked as your caddie,Let me cook you something!,meca_15
+Greg,caddie,Menus,Picked as your caddie,Put your left hand on your right knee.,meca_16
+Bertha,caddie,Menus,Picked as your caddie,I'm gonna cook you with oil!,meca_17
+Amy,caddie,Menus,Picked as your caddie,I'll take care of you.,meca_18
+Amy,caddie,Menus,Picked as your caddie,Do you want some jello?,meca_19
+Phoebe,golfer,Menus,Picked in the normal outfit,Captain of the Squad!,mepc_00a_00
+Phoebe,golfer,Menus,Picked in the shop costume,It's only three days to homecoming!,mepc_00a_01
+Phoebe,golfer,VS Mode,Picked as a Normal opponent,Other people don't interest me.,mepc_00b_00
+Phoebe,golfer,VS Mode,Picked as a Hard opponent,I'm not giving you my number!,mepc_00b_01
+Mike,golfer,Menus,Picked in the normal outfit,You ever snowboard?,mepc_01a_00
+Mike,golfer,Menus,Picked in the shop costume,"Whatever, that's cool.",mepc_01a_01
+Mike,golfer,VS Mode,Picked as a Normal opponent,Really?,mepc_01b_00
+Mike,golfer,VS Mode,Picked as a Hard opponent,Sup? Nothing much.,mepc_01b_01
+Emma,golfer,Menus,Picked in the normal outfit,The weird stranger picked me!,mepc_02a_00
+Emma,golfer,Menus,Picked in the shop costume,I don't want to!,mepc_02a_01
+Emma,golfer,VS Mode,Picked as a Normal opponent,Swing clubs!,mepc_02b_00
+Emma,golfer,VS Mode,Picked as a Hard opponent,Does this mean you like me?,mepc_02b_01
+Sam,golfer,Menus,Picked in the normal outfit,Hamburger face!,mepc_03a_00
+Sam,golfer,Menus,Picked in the shop costume,Sword through your head!,mepc_03a_01
+Sam,golfer,VS Mode,Picked as a Normal opponent,It only gets worse!,mepc_03b_00
+Sam,golfer,VS Mode,Picked as a Hard opponent,Time for bonsai!,mepc_03b_01
+Misaki,golfer,Menus,Picked in the normal outfit,I will hit the balls for you.,mepc_04a_00
+Misaki,golfer,Menus,Picked in the shop costume,A Wise Estimation.,mepc_04a_01
+Misaki,golfer,VS Mode,Picked as a Normal opponent,I'm not going to say hiya!,mepc_04b_00
+Misaki,golfer,VS Mode,Picked as a Hard opponent,Swing fast and aim high!,mepc_04b_01
+Brad,golfer,Menus,Picked in the normal outfit,Me? You sure?,mepc_05a_00
+Brad,golfer,Menus,Picked in the shop costume,"Wait, give me a minute!",mepc_05a_01
+Brad,golfer,VS Mode,Picked as a Normal opponent,I never got picked in high school!,mepc_05b_00
+Brad,golfer,VS Mode,Picked as a Hard opponent,I gotta go move my van!,mepc_05b_01
+Chaos,golfer,Menus,Picked in the normal outfit,I am your father!,mepc_06a_00
+Chaos,golfer,Menus,Picked in the shop costume,Do your job and shut your mouth!,mepc_06a_01
+Chaos,golfer,VS Mode,Picked as a Normal opponent,Pecs ready to explode!,mepc_06b_00
+Chaos,golfer,VS Mode,Picked as a Hard opponent,Cuz I can!,mepc_06b_01
+Regis,golfer,Menus,Picked in the normal outfit,But I'm just a dog!,mepc_07a_00
+Regis,golfer,Menus,Picked in the shop costume,Not a word about the outfit.,mepc_07a_01
+Regis,golfer,VS Mode,Picked as a Normal opponent,Did you press the right button?,mepc_07b_00
+Regis,golfer,VS Mode,Picked as a Hard opponent,Let's rock this town!,mepc_07b_01
+Maya,golfer,Menus,Picked in the normal outfit,Whatever.,mepc_08a_00
+Maya,golfer,Menus,Picked in the shop costume,I'm down with that!,mepc_08a_01
+Maya,golfer,VS Mode,Picked as a Normal opponent,Hasta luego!,mepc_08b_00
+Maya,golfer,VS Mode,Picked as a Hard opponent,Have you seen my boyfriend?,mepc_08b_01
+Falcon,golfer,Menus,Picked in the normal outfit,I'm happy as a peppy!,mepc_09a_00
+Falcon,golfer,Menus,Picked in the shop costume,I just got a new outfit!,mepc_09a_01
+Falcon,golfer,VS Mode,Picked as a Normal opponent,I hate playing on hard!,mepc_09b_00
+Falcon,golfer,VS Mode,Picked as a Hard opponent,This is so exciting!,mepc_09b_01
+Renee,golfer,Menus,Picked in the normal outfit,Excellent choice!,mepc_10a_00
+Renee,golfer,Menus,Picked in the shop costume,I have a conference call in an hour.,mepc_10a_01
+Renee,golfer,VS Mode,Picked as a Normal opponent,I discovered the cure for slicing.,mepc_10b_00
+Renee,golfer,VS Mode,Picked as a Hard opponent,"You seem odd, but okay!",mepc_10b_01
+Z,golfer,Menus,Picked in the normal outfit,Take me to your leader.,mepc_11a_00
+Z,golfer,Menus,Picked in the shop costume,Uncontrollable nausea.,mepc_11a_01
+Z,golfer,VS Mode,Picked as a Normal opponent,I have a computer for a brain.,mepc_11b_00
+Z,golfer,VS Mode,Picked as a Hard opponent,Do not disassemble?,mepc_11b_01
+Mel,golfer,Menus,Picked in the normal outfit,Goin' with the old geezer.,mepc_12a_00
+Mel,golfer,Menus,Picked in the shop costume,"Guess you don't care, I'm ugly!",mepc_12a_01
+Mel,golfer,VS Mode,Picked as a Normal opponent,Did you choose me because I was cheap?,mepc_12b_00
+Mel,golfer,VS Mode,Picked as a Hard opponent,I think my foot is rotting.,mepc_12b_01
+Allan,golfer,Menus,Picked in the normal outfit,Recognize me from my hit TV show?,mepc_13a_00
+Allan,golfer,Menus,Picked in the shop costume,People sucker punch me every week!,mepc_13a_01
+Allan,golfer,VS Mode,Picked as a Normal opponent,"Couldn't resist, could ya?",mepc_13b_00
+Allan,golfer,VS Mode,Picked as a Hard opponent,A small red convertible is the key to life.,mepc_13b_01
+Tiffany,golfer,Menus,Picked in the normal outfit,I'm on fire today!,mepc_14a_00
+Tiffany,golfer,Menus,Picked in the shop costume,Do you know who my father is?,mepc_14a_01
+Tiffany,golfer,VS Mode,Picked as a Normal opponent,Brad is evil.,mepc_14b_00
+Tiffany,golfer,VS Mode,Picked as a Hard opponent,"Duh, who wouldn't pick me?",mepc_14b_01
+Kamala,golfer,Menus,Picked in the normal outfit,The prophecy has been fulfilled.,mepc_15a_00
+Kamala,golfer,Menus,Picked in the shop costume,I made you pick me.,mepc_15a_01
+Kamala,golfer,VS Mode,Picked as a Normal opponent,"Up for a challenge, child?",mepc_15b_00
+Kamala,golfer,VS Mode,Picked as a Hard opponent,I'm really a total scam artist.,mepc_15b_01
+Toni,golfer,Menus,Picked in the normal outfit,I'm a made guy.,mepc_16a_00
+Toni,golfer,Menus,Picked in the shop costume,My pinky ring has a dolphin in it.,mepc_16a_01
+Toni,golfer,VS Mode,Picked as a Normal opponent,Want an exciting career in healthcare?,mepc_16b_00
+Toni,golfer,VS Mode,Picked as a Hard opponent,"Yeah, I'm available.",mepc_16b_01
+T-Bone,golfer,Menus,Picked in the normal outfit,You got junk in your trunk?,mepc_17a_00
+T-Bone,golfer,Menus,Picked in the shop costume,You best pick me.,mepc_17a_01
+T-Bone,golfer,VS Mode,Picked as a Normal opponent,Always bet on me.,mepc_17b_00
+T-Bone,golfer,VS Mode,Picked as a Hard opponent,I'm a teddy bear.,mepc_17b_01
+Lin,golfer,Menus,Picked in the normal outfit,Only the wise choose me!,mepc_18a_00
+Lin,golfer,Menus,Picked in the shop costume,You downward facing dog.,mepc_18a_01
+Lin,golfer,VS Mode,Picked as a Normal opponent,Wait! I'm meditating!,mepc_18b_00
+Lin,golfer,VS Mode,Picked as a Hard opponent,"You feel my energy, don't you?",mepc_18b_01
+Louise,golfer,Menus,Picked in the normal outfit,Do you smell that?,mepc_19a_00
+Louise,golfer,Menus,Picked in the shop costume,I have notoriously cold thighs!,mepc_19a_01
+Louise,golfer,VS Mode,Picked as a Normal opponent,I can't taste food anymore!,mepc_19b_00
+Louise,golfer,VS Mode,Picked as a Hard opponent,"*Cough* Okay, I'm ready!",mepc_19b_01
+Zeus,golfer,Menus,Picked in the normal outfit,You're wasting my time.,mepc_20a_00
+Zeus,golfer,Menus,Picked in the shop costume,I collect foreign currency.,mepc_20a_01
+Zeus,golfer,VS Mode,Picked as a Normal opponent,Gee thanks.,mepc_20b_00
+Zeus,golfer,VS Mode,Picked as a Hard opponent,I was enjoying doing nothing.,mepc_20b_01
+Hubert,golfer,Menus,Picked in the normal outfit,"Oh, I have to be home by 9.",mepc_21a_00
+Hubert,golfer,Menus,Picked in the shop costume,"Actually, I have my own website.",mepc_21a_01
+Hubert,golfer,VS Mode,Picked as a Normal opponent,Girls are an interesting species.,mepc_21b_00
+Hubert,golfer,VS Mode,Picked as a Hard opponent,I gotta check with my babysitter first.,mepc_21b_01
+Ratchet,golfer,Menus,Picked in the normal outfit,We'll make a good team.,mepc_22a_00
+Ratchet,golfer,Menus,Picked in the shop costume,You're smarter than I thought!,mepc_22a_01
+Ratchet,golfer,VS Mode,Picked as a Normal opponent,Bring it on!,mepc_22b_00
+Ratchet,golfer,VS Mode,Picked as a Hard opponent,Let's see what you've got.,mepc_22b_01
+Jak,golfer,Menus,Picked in the normal outfit,Do action heroes play games?,mepc_23a_00
+Jak,golfer,Menus,Picked in the shop costume,Make this quick. I've got a world to save.,mepc_23a_01
+Jak,golfer,VS Mode,Picked as a Normal opponent,You wanna train before you play me.,mepc_23b_00
+Jak,golfer,VS Mode,Picked as a Hard opponent,I'm used to beating up monsters.,mepc_23b_01
+Allan,golfer,On the course,Other reactions,Icy!,jy_all0
+Allan,golfer,On the course,Good swing,CLUBBY!,jy_all1
+Allan,golfer,On the course,Mis-hit,Flubber!,jy_all2
+Allan,golfer,On the course,Stops very close to the hole,Slide on!,jy_all3
+Allan,golfer,On the course,Other reactions,I guess I am human.,jy_all4
+Allan,golfer,On the course,Other reactions,"Don't worry, I have no faith in you whatsoever.",jy_all5
+Allan,golfer,On the course,Other reactions,"Way to go, baby!",jy_all6
+Allan,golfer,VS Mode,Other lines,Let's find a pool and party!,co_all_00
+Allan,golfer,VS Mode,Other lines,The meaning of life is in leather pants.,co_all_01
+Allan,golfer,VS Mode,Other lines,You clearly need a new agent.,co_all_02
+Allan,golfer,VS Mode,Other lines,Always tip an extra dollar.,co_all_03
+Allan,golfer,VS Mode,Other lines,Women can't stand me!,co_all_04
+Allan,golfer,VS Mode,Other lines,You can carry my bag!,co_all_05
+Allan,golfer,VS Mode,Other lines,You see what happens.,co_all_06
+Allan,golfer,VS Mode,Other lines,I blame my pro.,co_all_07
+Allan,golfer,VS Mode,Other lines,Step into my office!,co_all_08
+Allan,golfer,VS Mode,Other lines,I can't afford the car I drive!,co_all_09
+Allan,golfer,VS Mode,Other lines,I am extremely nominatable.,co_all_10
+Allan,golfer,VS Mode,Other lines,I'm also a model!,co_all_11
+Allan,golfer,VS Mode,Other lines,I live for traffic!,co_all_12
+Allan,golfer,On the course,Bogey or worse,Ladies love the knuckle push-ups! Yeah!,g_all1
+Allan,golfer,On the course,Par,Better than a romantic comedy. Yeah!,g_all2
+Allan,golfer,On the course,Birdie,Tell your parents all about me!,g_all3
+Allan,golfer,On the course,Birdie,My pilot just got picked up! Woo!,g_all4
+Allan,golfer,On the course,Eagle or better,I'd like to thank nobody for helping me get here. Yah!,g_all5
+Allan,golfer,On the course,Eagle or better,"Oh, whoa, whoa, whoa, whoa!",g_all6
+Allan,golfer,VS Mode,Wins by 3 or more,Never tell her the diet isn't working!,vs_all00
+Allan,golfer,VS Mode,Wins by 2,If I leave you with one thing let it be my smile.,vs_all01
+Allan,golfer,VS Mode,Wins by 1,"You really love me, don't you?",vs_all02
+Allan,golfer,VS Mode,Wins in sudden death,"When in doubt, ask her out?",vs_all03
+Allan,golfer,VS Mode,Loses in sudden death,"Luckily, I'm so attractive.",vs_all04
+Allan,golfer,VS Mode,Loses by 1,There's nothing wrong with being a stiff!,vs_all05
+Allan,golfer,VS Mode,Loses by 2,"I produce, that's where the money is.",vs_all06
+Allan,golfer,VS Mode,Loses by 3 or more,Back to my perfect existence!,vs_all07
+Allan,golfer,VS Mode,3 or more ahead,"I'm not really a golfer, I just play one on TV.",sc_all00
+Allan,golfer,VS Mode,3 or more ahead,I have some notes on your swing!,sc_all01
+Allan,golfer,VS Mode,3 or more ahead,I wonder what the losers are doing.,sc_all02
+Allan,golfer,VS Mode,2 ahead,At the end of the day it is what it is.,sc_all03
+Allan,golfer,VS Mode,2 ahead,I've beaten better players than you!,sc_all04
+Allan,golfer,VS Mode,2 ahead,No autographs please.,sc_all05
+Allan,golfer,VS Mode,1 ahead,I am a walkin' bachelor party!,sc_all06
+Allan,golfer,VS Mode,1 ahead,Winning is what I do.,sc_all07
+Allan,golfer,VS Mode,1 ahead,What do the Groobies get here?,sc_all08
+Allan,golfer,VS Mode,1 ahead,My agent's not gonna be happy!,sc_all09
+Allan,golfer,VS Mode,Tied,"Hey, you're not going to win. Trust me.",sc_all10
+Allan,golfer,VS Mode,Tied,I think I saw this in a movie once.,sc_all11
+Allan,golfer,VS Mode,Tied,They should make a movie about this!,sc_all12
+Allan,golfer,VS Mode,Tied,There were no ties in show business.,sc_all13
+Allan,golfer,VS Mode,1 behind,"Love is grand, divorce is a hundred grand.",sc_all14
+Allan,golfer,VS Mode,1 behind,"Hey, my shrink said I wouldn't lose anymore!",sc_all15
+Allan,golfer,VS Mode,1 behind,It's not over till the credits roll!,sc_all16
+Allan,golfer,VS Mode,1 behind,I read the script. I win.,sc_all17
+Allan,golfer,VS Mode,2 behind,I need more fiber.,sc_all18
+Allan,golfer,VS Mode,2 behind,"I need an espresso, can someone work on that?",sc_all19
+Allan,golfer,VS Mode,2 behind,You must have more expensive clubs.,sc_all20
+Allan,golfer,VS Mode,3 or more behind,Maybe I'll take a few holes off and come back.,sc_all21
+Allan,golfer,VS Mode,3 or more behind,You want me to play with one arm?,sc_all22
+Allan,golfer,VS Mode,3 or more behind,I'm letting you win!,sc_all23
+Allan,golfer,Multiplayer,Heckles,You need a tanning bed.,ya_all_00
+Allan,golfer,Multiplayer,Heckles,Rawrrr.,ya_all_01
+Allan,golfer,Multiplayer,Heckles,Let your cat eat a few!,ya_all_02
+Allan,golfer,Multiplayer,Heckles,What hole were you playing?,ya_all_03
+Allan,golfer,Multiplayer,Heckles,It's called budding.,ya_all_04
+Allan,golfer,Multiplayer,Heckles,No no no!,ya_all_05
+Allan,golfer,Multiplayer,Heckles,Uh... work out more?,ya_all_06
+Allan,golfer,Multiplayer,Heckles,Aim for that tree!,ya_all_07
+Allan,golfer,Multiplayer,Heckles,Greeeat.,ya_all_08
+Allan,golfer,Multiplayer,Heckles,Cancel my lunch!,ya_all_09
+Allan,golfer,Multiplayer,Heckles,That's just gravy.,ya_all_10
+Allan,golfer,Multiplayer,Heckles,I see your name in light!,ya_all_11
+Allan,golfer,On the course,Award ceremony,I'm gonna go find another wife.,hy_all1_00
+Allan,golfer,On the course,Award ceremony,I won't play again unless there's more money.,hy_all1_01
+Allan,golfer,On the course,Award ceremony,I live to schmooze.,hy_all1_02
+Allan,golfer,On the course,Award ceremony,We need more sponsors on that scoreboard.,hy_all1_03
+Allan,golfer,On the course,Award ceremony,I'd like to thank the big man downstairs.,hy_all2_00
+Allan,golfer,On the course,Award ceremony,I'm up to my eyeballs in debt!,hy_all2_01
+Allan,golfer,On the course,Award ceremony,Ladies please form a single line!,hy_all2_02
+Allan,golfer,On the course,Award ceremony,You're a natural.,hy_all2_03
+Brad,golfer,On the course,Other reactions,Kumbaya!,jy_bra0
+Brad,golfer,On the course,Good swing,Rock on!,jy_bra1
+Brad,golfer,On the course,Mis-hit,Most disappointing.,jy_bra2
+Brad,golfer,On the course,Stops very close to the hole,Solid!,jy_bra3
+Brad,golfer,On the course,Other reactions,No sweat!,jy_bra4
+Brad,golfer,On the course,Other reactions,You're a rhinestone cowboy!,jy_bra5
+Brad,golfer,On the course,Other reactions,I'm like a human compass!,jy_bra6
+Brad,golfer,VS Mode,Other lines,I left my heart in Atlantic City!,co_bra_00
+Brad,golfer,VS Mode,Other lines,What's up with Dandruff?,co_bra_01
+Brad,golfer,VS Mode,Other lines,I'm gonna learn jiu-jitsu?,co_bra_02
+Brad,golfer,VS Mode,Other lines,Don't hit yourself!,co_bra_03
+Brad,golfer,VS Mode,Other lines,You're like awesome!,co_bra_04
+Brad,golfer,VS Mode,Other lines,Kudos to your mom!,co_bra_05
+Brad,golfer,VS Mode,Other lines,For what?,co_bra_06
+Brad,golfer,VS Mode,Other lines,What's tarnation mean?,co_bra_07
+Brad,golfer,VS Mode,Other lines,Somebody's closer!,co_bra_08
+Brad,golfer,VS Mode,Other lines,Coolio!,co_bra_09
+Brad,golfer,VS Mode,Other lines,You look like a fish!,co_bra_10
+Brad,golfer,VS Mode,Other lines,I'm not supposed to be here!,co_bra_11
+Brad,golfer,VS Mode,Other lines,How much money do I get?,co_bra_12
+Brad,golfer,On the course,Bogey or worse,"Uh, what just happened? WHOA!",g_bra1
+Brad,golfer,On the course,Par,"Oh, my hat just keeps getting bigger! Yah!",g_bra2
+Brad,golfer,On the course,Birdie,"Yeah, here birdie, birdie, birdie!",g_bra3
+Brad,golfer,On the course,Birdie,A little swimmy swimmy brah!,g_bra4
+Brad,golfer,On the course,Eagle or better,"I'm king of the course! Ha-ha, brotastic, ha-ha!",g_bra5
+Brad,golfer,VS Mode,Wins by 3 or more,"Whoa, I rule!",vs_bra00
+Brad,golfer,VS Mode,Wins by 2,"I don't have to shower with you, do I?",vs_bra01
+Brad,golfer,VS Mode,Wins by 1,"Why do people keep yelling ""fore""?",vs_bra02
+Brad,golfer,VS Mode,Wins in sudden death,Hasta luego!,vs_bra03
+Brad,golfer,VS Mode,Loses in sudden death,"I'm a motel manager, so what?",vs_bra04
+Brad,golfer,VS Mode,Loses by 1,"Have you seen my dog, Surfy?",vs_bra05
+Brad,golfer,VS Mode,Loses by 2,I gotta call my sponsor!,vs_bra06
+Brad,golfer,VS Mode,Loses by 3 or more,What are repercussions?,vs_bra07
+Brad,golfer,VS Mode,3 or more ahead,What happens if you feed a pig bacon?,sc_bra00
+Brad,golfer,VS Mode,3 or more ahead,Welcome to Spike World!,sc_bra01
+Brad,golfer,VS Mode,3 or more ahead,"You like really stink, bro!",sc_bra02
+Brad,golfer,VS Mode,2 ahead,Eat my dust!,sc_bra03
+Brad,golfer,VS Mode,2 ahead,I fell asleep on the can once!,sc_bra04
+Brad,golfer,VS Mode,2 ahead,Just a week ago I was a loser!,sc_bra05
+Brad,golfer,VS Mode,1 ahead,"This isn't water polo, bro!",sc_bra06
+Brad,golfer,VS Mode,1 ahead,Good grass today!,sc_bra07
+Brad,golfer,VS Mode,1 ahead,I'm flying high!,sc_bra08
+Brad,golfer,VS Mode,1 ahead,I need a shirt with a gator on it!,sc_bra09
+Brad,golfer,VS Mode,Tied,"Haha, I have a hubcap hat!",sc_bra10
+Brad,golfer,VS Mode,Tied,Tie goes to the surfer automatically.,sc_bra11
+Brad,golfer,VS Mode,Tied,What's a tie?,sc_bra12
+Brad,golfer,VS Mode,Tied,"I-I-I mean, wait, wh-what.",sc_bra13
+Brad,golfer,VS Mode,1 behind,Do monkey farts smell like bananas?,sc_bra14
+Brad,golfer,VS Mode,1 behind,"Dude, I'm missing high tide!",sc_bra15
+Brad,golfer,VS Mode,1 behind,Golf is like so hard!,sc_bra16
+Brad,golfer,VS Mode,1 behind,Unrighteous!,sc_bra17
+Brad,golfer,VS Mode,2 behind,Golf's for people who can't surf.,sc_bra18
+Brad,golfer,VS Mode,2 behind,Is Hokey Pokey really what it's all about?,sc_bra19
+Brad,golfer,VS Mode,2 behind,"Whoa, do I suck?",sc_bra20
+Brad,golfer,VS Mode,3 or more behind,I'm used to losing.,sc_bra21
+Brad,golfer,VS Mode,3 or more behind,"I wish I cared more, but I don't.",sc_bra22
+Brad,golfer,VS Mode,3 or more behind,"Dude, you are totally kicking my butt!",sc_bra23
+Brad,golfer,Multiplayer,Heckles,Nice pants!,ya_bra_00
+Brad,golfer,Multiplayer,Heckles,Dude!,ya_bra_01
+Brad,golfer,Multiplayer,Heckles,"You go, little dude!",ya_bra_02
+Brad,golfer,Multiplayer,Heckles,Hey you don't surf!,ya_bra_03
+Brad,golfer,Multiplayer,Heckles,Putters are cool!,ya_bra_04
+Brad,golfer,Multiplayer,Heckles,Miss it!,ya_bra_05
+Brad,golfer,Multiplayer,Heckles,Choke!,ya_bra_06
+Brad,golfer,Multiplayer,Heckles,See you on the beach!,ya_bra_07
+Brad,golfer,Multiplayer,Heckles,Can I get a woof woof?,ya_bra_08
+Brad,golfer,Multiplayer,Heckles,"Woah, dude!",ya_bra_09
+Brad,golfer,Multiplayer,Heckles,"Nice shot, Stewie!",ya_bra_10
+Brad,golfer,Multiplayer,Heckles,Catch some air!,ya_bra_11
+Brad,golfer,On the course,Award ceremony,Dude!,hy_bra1_00
+Brad,golfer,On the course,Award ceremony,"Oh, this sucks!",hy_bra1_01
+Brad,golfer,On the course,Award ceremony,The Master of Surf and Turf!,hy_bra1_02
+Brad,golfer,On the course,Award ceremony,Fancy cookies for all!,hy_bra1_03
+Brad,golfer,On the course,Award ceremony,"Yeah, buddy!",hy_bra2_00
+Brad,golfer,On the course,Award ceremony,I'm wearing rings from cereal boxes!,hy_bra2_01
+Brad,golfer,On the course,Award ceremony,I heard I get a green jacket!,hy_bra2_02
+Brad,golfer,On the course,Award ceremony,Self help tapes work!,hy_bra2_03
+Chaos,golfer,On the course,Other reactions,Ball Crusher!,jy_cha0
+Chaos,golfer,On the course,Good swing,Boombreaker!,jy_cha1
+Chaos,golfer,On the course,Mis-hit,"Stand still, Ball!",jy_cha2
+Chaos,golfer,On the course,Stops very close to the hole,I'm freaking out!,jy_cha3
+Chaos,golfer,On the course,Other reactions,Aww no!,jy_cha4
+Chaos,golfer,On the course,Other reactions,I'm the Surgeon General!,jy_cha5
+Chaos,golfer,On the course,Other reactions,I'm gonna chew on you!,jy_cha6
+Chaos,golfer,VS Mode,Other lines,Better than community service!,co_cha_00
+Chaos,golfer,VS Mode,Other lines,"Show some heart, you yellow punk!",co_cha_01
+Chaos,golfer,VS Mode,Other lines,"Enough talk, I'm the best!",co_cha_02
+Chaos,golfer,VS Mode,Other lines,"Look here, ball!",co_cha_03
+Chaos,golfer,VS Mode,Other lines,Rather stunning!,co_cha_04
+Chaos,golfer,VS Mode,Other lines,"Wow, that was good!",co_cha_05
+Chaos,golfer,VS Mode,Other lines,Don't stand so close to me!,co_cha_06
+Chaos,golfer,VS Mode,Other lines,How many stitches do you want?,co_cha_07
+Chaos,golfer,VS Mode,Other lines,Want me to honk your nose?,co_cha_08
+Chaos,golfer,VS Mode,Other lines,I can bench press you!,co_cha_09
+Chaos,golfer,VS Mode,Other lines,This sport is fixed!,co_cha_10
+Chaos,golfer,VS Mode,Other lines,"Ladies, I'll be in the parking lot.",co_cha_11
+Chaos,golfer,VS Mode,Other lines,I'm winning this hole!,co_cha_12
+Chaos,golfer,On the course,Bogey or worse,I need to lift more!,g_cha1
+Chaos,golfer,On the course,Par,The beginning of your doom!,g_cha2
+Chaos,golfer,On the course,Birdie,Your life as you know it is over! Ow!,g_cha3
+Chaos,golfer,On the course,Birdie,A birdie for the Steadicot! (?),g_cha4
+Chaos,golfer,On the course,Eagle or better,See you in your nightmares!,g_cha5
+Chaos,golfer,VS Mode,Wins by 3 or more,Go buy my doll!,vs_cha00
+Chaos,golfer,VS Mode,Wins by 2,Time for motocross!,vs_cha01
+Chaos,golfer,VS Mode,Wins by 1,There is no Santa Claus!,vs_cha02
+Chaos,golfer,VS Mode,Wins in sudden death,It's time for the cage match!,vs_cha03
+Chaos,golfer,VS Mode,Loses in sudden death,Pull my finger! Now!,vs_cha04
+Chaos,golfer,VS Mode,Loses by 1,Time for your last supper!,vs_cha05
+Chaos,golfer,VS Mode,Loses by 2,My tornado swirls for ya!,vs_cha06
+Chaos,golfer,VS Mode,Loses by 3 or more,"Keep your shirt on, lady!",vs_cha07
+Chaos,golfer,VS Mode,3 or more ahead,Who hit your face with a brick?,sc_cha00
+Chaos,golfer,VS Mode,3 or more ahead,I will always own you!,sc_cha01
+Chaos,golfer,VS Mode,3 or more ahead,You're a bug carcass!,sc_cha02
+Chaos,golfer,VS Mode,2 ahead,I'm the Undisputed Champion!,sc_cha03
+Chaos,golfer,VS Mode,2 ahead,You'll never have any of my belts!,sc_cha04
+Chaos,golfer,VS Mode,2 ahead,Take a seat and stay there!,sc_cha05
+Chaos,golfer,VS Mode,1 ahead,You want another Pile Driver?,sc_cha06
+Chaos,golfer,VS Mode,1 ahead,"Once I take you down, don't get up!",sc_cha07
+Chaos,golfer,VS Mode,1 ahead,The loser mask fits you well!,sc_cha08
+Chaos,golfer,VS Mode,1 ahead,I feel a galaxy quake coming on!,sc_cha09
+Chaos,golfer,VS Mode,Tied,The fury is coming!,sc_cha10
+Chaos,golfer,VS Mode,Tied,Go back to kindergarten!,sc_cha11
+Chaos,golfer,VS Mode,Tied,You'd be better off as my maid!,sc_cha12
+Chaos,golfer,VS Mode,Tied,Cry to mommy!,sc_cha13
+Chaos,golfer,VS Mode,1 behind,Can you see the steam from my ears?,sc_cha14
+Chaos,golfer,VS Mode,1 behind,Wrestling's not real and neither is this!,sc_cha15
+Chaos,golfer,VS Mode,1 behind,Would you like a knuckle sandwich?,sc_cha16
+Chaos,golfer,VS Mode,1 behind,I'm gonna stir fry your fingers!,sc_cha17
+Chaos,golfer,VS Mode,2 behind,You chocolate chip cookie!,sc_cha18
+Chaos,golfer,VS Mode,2 behind,"Oh, Pop goes to Weasel all right!",sc_cha19
+Chaos,golfer,VS Mode,2 behind,"Go back to sleep, buddy!",sc_cha20
+Chaos,golfer,VS Mode,3 or more behind,I frighten children!,sc_cha21
+Chaos,golfer,VS Mode,3 or more behind,Lampshade!,sc_cha22
+Chaos,golfer,VS Mode,3 or more behind,Give me something to blow up!,sc_cha23
+Chaos,golfer,Multiplayer,Heckles,I'm an anger sponge!,ya_cha_00
+Chaos,golfer,Multiplayer,Heckles,Flower Sniffer!,ya_cha_01
+Chaos,golfer,Multiplayer,Heckles,Ready for a world of darkness.,ya_cha_02
+Chaos,golfer,Multiplayer,Heckles,Shoot a couple more!,ya_cha_03
+Chaos,golfer,Multiplayer,Heckles,Price check on the loser!,ya_cha_04
+Chaos,golfer,Multiplayer,Heckles,You have somewhere to go!,ya_cha_05
+Chaos,golfer,Multiplayer,Heckles,FORE!,ya_cha_06
+Chaos,golfer,Multiplayer,Heckles,Eat my spine!,ya_cha_07
+Chaos,golfer,Multiplayer,Heckles,Mmm that's beefy.,ya_cha_08
+Chaos,golfer,Multiplayer,Heckles,You are the rock!,ya_cha_09
+Chaos,golfer,Multiplayer,Heckles,"Good job, Junior!",ya_cha_10
+Chaos,golfer,Multiplayer,Heckles,You can do it!,ya_cha_11
+Chaos,golfer,On the course,Award ceremony,Yeah!,hy_cha1_00
+Chaos,golfer,On the course,Award ceremony,I wanna rematch! again and again!,hy_cha1_01
+Chaos,golfer,On the course,Award ceremony,My muscles are gonna explode!,hy_cha1_02
+Chaos,golfer,On the course,Award ceremony,It's an absolute war out there!,hy_cha1_03
+Chaos,golfer,On the course,Award ceremony,I'm getting a bit hoarse!,hy_cha2_00
+Chaos,golfer,On the course,Award ceremony,Your back should be watched!,hy_cha2_01
+Chaos,golfer,On the course,Award ceremony,Get me a croissant!,hy_cha2_02
+Chaos,golfer,On the course,Award ceremony,"What's up, Cheeseboy?",hy_cha2_03
+Emma,golfer,On the course,Other reactions,Home run!,jy_emm0
+Emma,golfer,On the course,Good swing,Touchdown!,jy_emm1
+Emma,golfer,On the course,Mis-hit,Papa!,jy_emm2
+Emma,golfer,On the course,Stops very close to the hole,Wha.,jy_emm3
+Emma,golfer,On the course,Other reactions,I don't like golf.,jy_emm4
+Emma,golfer,On the course,Other reactions,Go to snack bar now?,jy_emm5
+Emma,golfer,On the course,Other reactions,Go to snack bar now?,jy_emm6
+Emma,golfer,VS Mode,Other lines,This is scary!,co_emm_00
+Emma,golfer,VS Mode,Other lines,But I cleaned my room!,co_emm_01
+Emma,golfer,VS Mode,Other lines,Who's hungry for liver?,co_emm_02
+Emma,golfer,VS Mode,Other lines,Funny pants!,co_emm_03
+Emma,golfer,VS Mode,Other lines,You're as tall as papa!,co_emm_04
+Emma,golfer,VS Mode,Other lines,"Go, big man!",co_emm_05
+Emma,golfer,VS Mode,Other lines,I want to swing!,co_emm_06
+Emma,golfer,VS Mode,Other lines,"Oh, not good.",co_emm_07
+Emma,golfer,VS Mode,Other lines,Box of jewels?,co_emm_08
+Emma,golfer,VS Mode,Other lines,"Birdies go ""tweety""!",co_emm_09
+Emma,golfer,VS Mode,Other lines,Where's huggy bear?,co_emm_10
+Emma,golfer,VS Mode,Other lines,We win!,co_emm_11
+Emma,golfer,VS Mode,Other lines,I'm a big girl now!,co_emm_12
+Emma,golfer,On the course,Bogey or worse,I don't like that one! (cries),g_emm1
+Emma,golfer,On the course,Par,*Yawn* all done.,g_emm2
+Emma,golfer,On the course,Birdie,"Birdie goes tweet, tweet, tweet!",g_emm3
+Emma,golfer,On the course,Birdie,I am a princess!,g_emm4
+Emma,golfer,On the course,Eagle or better,I didn't hit the ball very much!,g_emm5
+Emma,golfer,VS Mode,Wins by 3 or more,Where'd these people come from?,vs_emm00
+Emma,golfer,VS Mode,Wins by 2,I have to tell you a secret!,vs_emm01
+Emma,golfer,VS Mode,Wins by 1,I like Santa Claus!,vs_emm02
+Emma,golfer,VS Mode,Wins in sudden death,I don't wanna play!,vs_emm03
+Emma,golfer,VS Mode,Loses in sudden death,I have to go potty.,vs_emm04
+Emma,golfer,VS Mode,Loses by 1,I am not happy!,vs_emm05
+Emma,golfer,VS Mode,Loses by 2,I play those act for nothing! (?),vs_emm06
+Emma,golfer,VS Mode,Loses by 3 or more,Take me home!,vs_emm07
+Emma,golfer,VS Mode,3 or more ahead,"I win, you lose!",sc_emm00
+Emma,golfer,VS Mode,3 or more ahead,I want no glasses!,sc_emm01
+Emma,golfer,VS Mode,3 or more ahead,You'll miss all your shots!,sc_emm02
+Emma,golfer,VS Mode,2 ahead,I can fly!,sc_emm03
+Emma,golfer,VS Mode,2 ahead,I like to twirl!,sc_emm04
+Emma,golfer,VS Mode,2 ahead,Spaghetti and meatballs!,sc_emm05
+Emma,golfer,VS Mode,1 ahead,You stink like my dog!,sc_emm06
+Emma,golfer,VS Mode,1 ahead,"Go home, bogey man!",sc_emm07
+Emma,golfer,VS Mode,1 ahead,Trash face!,sc_emm08
+Emma,golfer,VS Mode,1 ahead,I took you to school!,sc_emm09
+Emma,golfer,VS Mode,Tied,You're not very nice!,sc_emm10
+Emma,golfer,VS Mode,Tied,What's a tie?,sc_emm11
+Emma,golfer,VS Mode,Tied,I won't share!,sc_emm12
+Emma,golfer,VS Mode,Tied,My lead!,sc_emm13
+Emma,golfer,VS Mode,1 behind,I don't like you!,sc_emm14
+Emma,golfer,VS Mode,1 behind,You're too hairy!,sc_emm15
+Emma,golfer,VS Mode,1 behind,I am not blonde!,sc_emm16
+Emma,golfer,VS Mode,1 behind,It's not fair!,sc_emm17
+Emma,golfer,VS Mode,2 behind,I don't like your clothes!,sc_emm18
+Emma,golfer,VS Mode,2 behind,My balloon popped!,sc_emm19
+Emma,golfer,VS Mode,2 behind,I am emotion!,sc_emm20
+Emma,golfer,VS Mode,3 or more behind,You're wearing a funny hat!,sc_emm21
+Emma,golfer,VS Mode,3 or more behind,Don't touch me!,sc_emm22
+Emma,golfer,VS Mode,3 or more behind,I have a dog named Nene!,sc_emm23
+Emma,golfer,Multiplayer,Heckles,Play bunny song!,ya_emm_00
+Emma,golfer,Multiplayer,Heckles,I have a shoe!,ya_emm_01
+Emma,golfer,Multiplayer,Heckles,Go bye-bye!,ya_emm_02
+Emma,golfer,Multiplayer,Heckles,My turn!,ya_emm_03
+Emma,golfer,Multiplayer,Heckles,We'll play pretend!,ya_emm_04
+Emma,golfer,Multiplayer,Heckles,Just tap it!,ya_emm_05
+Emma,golfer,Multiplayer,Heckles,Strike three!,ya_emm_06
+Emma,golfer,Multiplayer,Heckles,You're no good!,ya_emm_07
+Emma,golfer,Multiplayer,Heckles,Good boy!,ya_emm_08
+Emma,golfer,Multiplayer,Heckles,Ooh la la!,ya_emm_09
+Emma,golfer,Multiplayer,Heckles,Are you the tooth fairy?,ya_emm_10
+Emma,golfer,Multiplayer,Heckles,Mon ami.,ya_emm_11
+Emma,golfer,On the course,Award ceremony,Only big girls can play golf!,hy_emm1_00
+Emma,golfer,On the course,Award ceremony,I am just a little girl.,hy_emm1_01
+Emma,golfer,On the course,Award ceremony,My mama says I am the best!,hy_emm1_02
+Emma,golfer,On the course,Award ceremony,I play the piano good!,hy_emm1_03
+Emma,golfer,On the course,Award ceremony,The cherry is on top!,hy_emm2_00
+Emma,golfer,On the course,Award ceremony,Fuzzy face!,hy_emm2_01
+Emma,golfer,On the course,Award ceremony,Thank you to my fans!,hy_emm2_02
+Emma,golfer,On the course,Award ceremony,Are you on welfare?,hy_emm2_03
+Falcon,golfer,On the course,Other reactions,Parfait!,jy_fal0
+Falcon,golfer,On the course,Good swing,Whee!,jy_fal1
+Falcon,golfer,On the course,Mis-hit,"No, shoot!",jy_fal2
+Falcon,golfer,On the course,Stops very close to the hole,Keep going!,jy_fal3
+Falcon,golfer,On the course,Other reactions,Ick.,jy_fal4
+Falcon,golfer,On the course,Other reactions,Good job!,jy_fal5
+Falcon,golfer,On the course,Other reactions,Good job!,jy_fal6
+Falcon,golfer,VS Mode,Other lines,Let's play it out.,co_fal_00
+Falcon,golfer,VS Mode,Other lines,I have to do something!,co_fal_01
+Falcon,golfer,VS Mode,Other lines,I hope there's a barbecue!,co_fal_02
+Falcon,golfer,VS Mode,Other lines,You need a hug!,co_fal_03
+Falcon,golfer,VS Mode,Other lines,Were you in the army?,co_fal_04
+Falcon,golfer,VS Mode,Other lines,You're just glowing.,co_fal_05
+Falcon,golfer,VS Mode,Other lines,Not my day!,co_fal_06
+Falcon,golfer,VS Mode,Other lines,Are you serious!,co_fal_07
+Falcon,golfer,VS Mode,Other lines,Delicious!,co_fal_08
+Falcon,golfer,VS Mode,Other lines,That worked out!,co_fal_09
+Falcon,golfer,VS Mode,Other lines,Bad bird!,co_fal_10
+Falcon,golfer,VS Mode,Other lines,I can do it!,co_fal_11
+Falcon,golfer,VS Mode,Other lines,Another one for me!,co_fal_12
+Falcon,golfer,On the course,Bogey or worse,Is the hat too much?,g_fal1
+Falcon,golfer,On the course,Par,"Cute outfits, fun game!",g_fal2
+Falcon,golfer,On the course,Birdie,You should see my apartment!,g_fal3
+Falcon,golfer,On the course,Birdie,I love birdies!,g_fal4
+Falcon,golfer,On the course,Eagle or better,Let's talk about me more!,g_fal5
+Falcon,golfer,VS Mode,Wins by 3 or more,Can we do this again?,vs_fal00
+Falcon,golfer,VS Mode,Wins by 2,Who's hungry for crepes?,vs_fal01
+Falcon,golfer,VS Mode,Wins by 1,My roommate is such a slob!,vs_fal02
+Falcon,golfer,VS Mode,Wins in sudden death,That was so scary!,vs_fal03
+Falcon,golfer,VS Mode,Loses in sudden death,I don't do well with pressure.,vs_fal04
+Falcon,golfer,VS Mode,Loses by 1,I just wish everyone the best!,vs_fal05
+Falcon,golfer,VS Mode,Loses by 2,I should've called in sick!,vs_fal06
+Falcon,golfer,VS Mode,Loses by 3 or more,I lost MAJOR!,vs_fal07
+Falcon,golfer,VS Mode,3 or more ahead,This is Child's Play.,sc_fal00
+Falcon,golfer,VS Mode,3 or more ahead,Your rope is almost gone!,sc_fal01
+Falcon,golfer,VS Mode,3 or more ahead,I'm kicking your booty!,sc_fal02
+Falcon,golfer,VS Mode,2 ahead,Totally bored right now.,sc_fal03
+Falcon,golfer,VS Mode,2 ahead,The turkey's ready!,sc_fal04
+Falcon,golfer,VS Mode,2 ahead,"Come on, you sissy!",sc_fal05
+Falcon,golfer,VS Mode,1 ahead,Isn't this the best game ever?,sc_fal06
+Falcon,golfer,VS Mode,1 ahead,The grass is greener!,sc_fal07
+Falcon,golfer,VS Mode,1 ahead,Bad mocha this morning?,sc_fal08
+Falcon,golfer,VS Mode,1 ahead,"Sing, little birds!",sc_fal09
+Falcon,golfer,VS Mode,Tied,This is getting so exciting!,sc_fal10
+Falcon,golfer,VS Mode,Tied,Can you believe this?,sc_fal11
+Falcon,golfer,VS Mode,Tied,My little legs are quaking!,sc_fal12
+Falcon,golfer,VS Mode,Tied,Can I open my eyes now?,sc_fal13
+Falcon,golfer,VS Mode,1 behind,I am so bummed right now.,sc_fal14
+Falcon,golfer,VS Mode,1 behind,"Please, no pictures!",sc_fal15
+Falcon,golfer,VS Mode,1 behind,I just get so emotional!,sc_fal16
+Falcon,golfer,VS Mode,1 behind,I'm an absolute mess!,sc_fal17
+Falcon,golfer,VS Mode,2 behind,I am so jealous right now!,sc_fal18
+Falcon,golfer,VS Mode,2 behind,Will I be in the next version?,sc_fal19
+Falcon,golfer,VS Mode,2 behind,You took advantage of me!,sc_fal20
+Falcon,golfer,VS Mode,3 or more behind,I'm on the edge of a cliff!,sc_fal21
+Falcon,golfer,VS Mode,3 or more behind,"I mean, you are so rude!",sc_fal22
+Falcon,golfer,VS Mode,3 or more behind,You're off my birthday list!,sc_fal23
+Falcon,golfer,Multiplayer,Heckles,I dry clean.,ya_fal_00
+Falcon,golfer,Multiplayer,Heckles,Let me win!,ya_fal_01
+Falcon,golfer,Multiplayer,Heckles,Are you elsewhere?,ya_fal_02
+Falcon,golfer,Multiplayer,Heckles,That runs all wet! (?),ya_fal_03
+Falcon,golfer,Multiplayer,Heckles,Just kick it!,ya_fal_04
+Falcon,golfer,Multiplayer,Heckles,*sigh*,ya_fal_05
+Falcon,golfer,Multiplayer,Heckles,Three!,ya_fal_06
+Falcon,golfer,Multiplayer,Heckles,You are so slow!,ya_fal_07
+Falcon,golfer,Multiplayer,Heckles,Nice eyes!,ya_fal_08
+Falcon,golfer,Multiplayer,Heckles,New putter.,ya_fal_09
+Falcon,golfer,Multiplayer,Heckles,You are awesome!,ya_fal_10
+Falcon,golfer,Multiplayer,Heckles,Perfect form!,ya_fal_11
+Falcon,golfer,On the course,Award ceremony,You're special too!,hy_fal1_00
+Falcon,golfer,On the course,Award ceremony,Look who's getting bigger!,hy_fal1_01
+Falcon,golfer,On the course,Award ceremony,I will survive!,hy_fal1_02
+Falcon,golfer,On the course,Award ceremony,Am I glowing?,hy_fal1_03
+Falcon,golfer,On the course,Award ceremony,Just imagine it's a goose egg!,hy_fal2_00
+Falcon,golfer,On the course,Award ceremony,I excel.,hy_fal2_01
+Falcon,golfer,On the course,Award ceremony,You can't golf with a bird!,hy_fal2_02
+Falcon,golfer,On the course,Award ceremony,I'd love to play again right now!,hy_fal2_03
+Hubert,golfer,On the course,Other reactions,Bankers!,jy_hub0
+Hubert,golfer,On the course,Good swing,Cranker!,jy_hub1
+Hubert,golfer,On the course,Mis-hit,Unfortunate.,jy_hub2
+Hubert,golfer,On the course,Stops very close to the hole,Failure is imminent.,jy_hub3
+Hubert,golfer,On the course,Other reactions,Inconceivable.,jy_hub4
+Hubert,golfer,On the course,Other reactions,I need a moist towelette.,jy_hub5
+Hubert,golfer,On the course,Other reactions,Can we expedite this process?,jy_hub6
+Hubert,golfer,VS Mode,Other lines,Oh this is really frightening!,co_hub_00
+Hubert,golfer,VS Mode,Other lines,"Oh, I should have studied more.",co_hub_01
+Hubert,golfer,VS Mode,Other lines,The carrots I ate are working!,co_hub_02
+Hubert,golfer,VS Mode,Other lines,Need a tissue?,co_hub_03
+Hubert,golfer,VS Mode,Other lines,How many friends do you have?,co_hub_04
+Hubert,golfer,VS Mode,Other lines,You should be in a video game!,co_hub_05
+Hubert,golfer,VS Mode,Other lines,"Well, I fell in a wormhole.",co_hub_06
+Hubert,golfer,VS Mode,Other lines,My foot's stuck!,co_hub_07
+Hubert,golfer,VS Mode,Other lines,Who'da thunk it?,co_hub_08
+Hubert,golfer,VS Mode,Other lines,"Did you see that, mom?",co_hub_09
+Hubert,golfer,VS Mode,Other lines,Nobody calls my cell phone.,co_hub_10
+Hubert,golfer,VS Mode,Other lines,This is better than space camp.,co_hub_11
+Hubert,golfer,VS Mode,Other lines,I love aquariums!,co_hub_12
+Hubert,golfer,On the course,Bogey or worse,"Oh, what a total mind blow!",g_hub1
+Hubert,golfer,On the course,Par,I'm going to get a nose ring!,g_hub2
+Hubert,golfer,On the course,Birdie,"This is quite cool, Ka-Ching!",g_hub3
+Hubert,golfer,On the course,Birdie,I believe I'm doing the robot!,g_hub4
+Hubert,golfer,On the course,Eagle or better,The probability of this is staggering!,g_hub5
+Hubert,golfer,On the course,Eagle or better,"A rare bird, my favorite-whoa!",g_hub6
+Hubert,golfer,VS Mode,Wins by 3 or more,"Ha ha ha, the Hubert man cometh!",vs_hub00
+Hubert,golfer,VS Mode,Wins by 2,This one's for the equator.,vs_hub01
+Hubert,golfer,VS Mode,Wins by 1,I'm going to help a rainforest with the money.,vs_hub02
+Hubert,golfer,VS Mode,Wins in sudden death,I'm gonna shave my head!,vs_hub03
+Hubert,golfer,VS Mode,Loses in sudden death,I actually have no facial hair.,vs_hub04
+Hubert,golfer,VS Mode,Loses by 1,I need more riboflavin.,vs_hub05
+Hubert,golfer,VS Mode,Loses by 2,My red cell count is off.,vs_hub06
+Hubert,golfer,VS Mode,Loses by 3 or more,Darn asthma.,vs_hub07
+Hubert,golfer,VS Mode,3 or more ahead,I went to a flirting seminar last week.,sc_hub00
+Hubert,golfer,VS Mode,3 or more ahead,I didn't mean to play THIS good!,sc_hub01
+Hubert,golfer,VS Mode,3 or more ahead,Victory is imminent!,sc_hub02
+Hubert,golfer,VS Mode,2 ahead,Are you rooting for me?,sc_hub03
+Hubert,golfer,VS Mode,2 ahead,The crowd seems to be on my side.,sc_hub04
+Hubert,golfer,VS Mode,2 ahead,The grass is always greener when I win.,sc_hub05
+Hubert,golfer,VS Mode,1 ahead,My mind is microwavable right now.,sc_hub06
+Hubert,golfer,VS Mode,1 ahead,I'm also really good at poker.,sc_hub07
+Hubert,golfer,VS Mode,1 ahead,I have a spotless record!,sc_hub08
+Hubert,golfer,VS Mode,1 ahead,You wanna borrow my calculator watch?,sc_hub09
+Hubert,golfer,VS Mode,Tied,Is there a tying trophy?,sc_hub10
+Hubert,golfer,VS Mode,Tied,We're joined at the hip.,sc_hub11
+Hubert,golfer,VS Mode,Tied,"Ah, the sweet smell of equilibrium!",sc_hub12
+Hubert,golfer,VS Mode,Tied,Do I have fashion sense?,sc_hub13
+Hubert,golfer,VS Mode,1 behind,My best friend is a plant.,sc_hub14
+Hubert,golfer,VS Mode,1 behind,Why are you being a bully?,sc_hub15
+Hubert,golfer,VS Mode,1 behind,You must be cheating!,sc_hub16
+Hubert,golfer,VS Mode,1 behind,I'm beginning to dislike you.,sc_hub17
+Hubert,golfer,VS Mode,2 behind,Like I don't have enough problems.,sc_hub18
+Hubert,golfer,VS Mode,2 behind,Is this beat the geek week?,sc_hub19
+Hubert,golfer,VS Mode,2 behind,"Well, it's time for a new prescription.",sc_hub20
+Hubert,golfer,VS Mode,3 or more behind,I'm not taking this very well.,sc_hub21
+Hubert,golfer,VS Mode,3 or more behind,"Well, you-you've tarnished my self-confidence.",sc_hub22
+Hubert,golfer,VS Mode,3 or more behind,Why must you torture me like this?,sc_hub23
+Hubert,golfer,Multiplayer,Heckles,I got a speeding ticket.,ya_hub_00
+Hubert,golfer,Multiplayer,Heckles,I was raised by wolves.,ya_hub_01
+Hubert,golfer,Multiplayer,Heckles,You never passed calculus.,ya_hub_02
+Hubert,golfer,Multiplayer,Heckles,"Oh, you are no wizard.",ya_hub_03
+Hubert,golfer,Multiplayer,Heckles,You're awfully crummy.,ya_hub_04
+Hubert,golfer,Multiplayer,Heckles,Considered your current vector.,ya_hub_05
+Hubert,golfer,Multiplayer,Heckles,Is your putter too short?,ya_hub_06
+Hubert,golfer,Multiplayer,Heckles,I got lost in my backpack.,ya_hub_07
+Hubert,golfer,Multiplayer,Heckles,Oh you're the coolest person ever!,ya_hub_08
+Hubert,golfer,Multiplayer,Heckles,Outstanding G-Force!,ya_hub_09
+Hubert,golfer,Multiplayer,Heckles,Oh I'm in awe of you!,ya_hub_10
+Hubert,golfer,Multiplayer,Heckles,Did you lose a bet?,ya_hub_11
+Hubert,golfer,On the course,Award ceremony,Yahooe!,hy_hub1_00
+Hubert,golfer,On the course,Award ceremony,I always lose.,hy_hub1_01
+Hubert,golfer,On the course,Award ceremony,Some days the dew point is just right!,hy_hub1_02
+Hubert,golfer,On the course,Award ceremony,I'm a national debate champion!,hy_hub1_03
+Hubert,golfer,On the course,Award ceremony,"Oh, guess who just got cool.",hy_hub2_00
+Hubert,golfer,On the course,Award ceremony,Back to the old chalkboard.,hy_hub2_01
+Hubert,golfer,On the course,Award ceremony,Nerd power.,hy_hub2_02
+Hubert,golfer,On the course,Award ceremony,"From now on, call me Johnny Suave.",hy_hub2_03
+Jak,golfer,On the course,Other reactions,Shazam!,jy_jak0
+Jak,golfer,On the course,Good swing,Bruiser!,jy_jak1
+Jak,golfer,On the course,Mis-hit,Whatever.,jy_jak2
+Jak,golfer,On the course,Stops very close to the hole,Go.,jy_jak3
+Jak,golfer,On the course,Other reactions,That's it.,jy_jak4
+Jak,golfer,On the course,Other reactions,Let me give a shoutout to Daxter.,jy_jak5
+Jak,golfer,On the course,Other reactions,What I wouldn't give for a scatter gun!,jy_jak6
+Jak,golfer,VS Mode,Other lines,Sudden death's cool.,co_jak_00
+Jak,golfer,VS Mode,Other lines,From action hero to lousy golfer.,co_jak_01
+Jak,golfer,VS Mode,Other lines,This one's for all the eco!,co_jak_02
+Jak,golfer,VS Mode,Other lines,Not my best moment.,co_jak_03
+Jak,golfer,VS Mode,Other lines,Not bad buddy.,co_jak_04
+Jak,golfer,VS Mode,Other lines,"You're in other games, aren't you?",co_jak_05
+Jak,golfer,VS Mode,Other lines,I wouldn't miss it if it were a metalhead.,co_jak_06
+Jak,golfer,VS Mode,Other lines,You might think about practicing more.,co_jak_07
+Jak,golfer,VS Mode,Other lines,"Another swing, another victory.",co_jak_08
+Jak,golfer,VS Mode,Other lines,That's the way to be a hero.,co_jak_09
+Jak,golfer,VS Mode,Other lines,Shouldn't mess with the best.,co_jak_10
+Jak,golfer,VS Mode,Other lines,I'm better in my Titan suit.,co_jak_11
+Jak,golfer,VS Mode,Other lines,"If you make this, I may get upset.",co_jak_12
+Jak,golfer,On the course,Bogey or worse,I'm an action hero and you've got me doing this?,g_jak1
+Jak,golfer,On the course,Par,I'll put you in my next game.,g_jak2
+Jak,golfer,On the course,Birdie,Do I look like a Sunday golfer to you?,g_jak3
+Jak,golfer,On the course,Birdie,Is there eco in the next hole? Yeah.,g_jak4
+Jak,golfer,On the course,Eagle or better,That's right. I'm a grouchy golfer.,g_jak5
+Jak,golfer,On the course,Eagle or better,Yep. I guess this isn't so bad.,g_jak6
+Jak,golfer,VS Mode,Wins by 3 or more,This one's for Pecker!,vs_jak00
+Jak,golfer,VS Mode,Wins by 2,Was there ever a doubt?,vs_jak01
+Jak,golfer,VS Mode,Wins by 1,"Thanks, kid.",vs_jak02
+Jak,golfer,VS Mode,Wins in sudden death,I've been in worse situations.,vs_jak03
+Jak,golfer,VS Mode,Loses in sudden death,How did you beat the Jak-man?,vs_jak04
+Jak,golfer,VS Mode,Loses by 1,We'll be laughing about it at the Hip-Hog Saloon later.,vs_jak05
+Jak,golfer,VS Mode,Loses by 2,You don't want me to go Dark Jak on you!,vs_jak06
+Jak,golfer,VS Mode,Loses by 3 or more,This feels worse than when I fell into a pit of metal heads.,vs_jak07
+Jak,golfer,VS Mode,3 or more ahead,Looks like I still got the mojo.,sc_jak00
+Jak,golfer,VS Mode,3 or more ahead,You guys like my hair?,sc_jak01
+Jak,golfer,VS Mode,3 or more ahead,My biggest obstacles are water and sand?,sc_jak02
+Jak,golfer,VS Mode,2 ahead,Let's get it on!,sc_jak03
+Jak,golfer,VS Mode,2 ahead,What? No super upgrades for my clubs?,sc_jak04
+Jak,golfer,VS Mode,2 ahead,"Great, so are we done here?",sc_jak05
+Jak,golfer,VS Mode,1 ahead,You're a strange little man.,sc_jak06
+Jak,golfer,VS Mode,1 ahead,My future in this game is bright!,sc_jak07
+Jak,golfer,VS Mode,1 ahead,So this is what the little people do for fun.,sc_jak08
+Jak,golfer,VS Mode,1 ahead,Why couldn't this have been a football game?,sc_jak09
+Jak,golfer,VS Mode,Tied,"Not bad, little man.",sc_jak10
+Jak,golfer,VS Mode,Tied,You evened the score?,sc_jak11
+Jak,golfer,VS Mode,Tied,Is this a sick twisted joke?,sc_jak12
+Jak,golfer,VS Mode,Tied,Who's in control here?,sc_jak13
+Jak,golfer,VS Mode,1 behind,Quit playing so good!,sc_jak14
+Jak,golfer,VS Mode,1 behind,Some kid's controlling me.,sc_jak15_00
+Jak,golfer,VS Mode,1 behind,It's not my fault!,sc_jak15_01
+Jak,golfer,VS Mode,1 behind,Someone give me the life seed!,sc_jak16
+Jak,golfer,VS Mode,1 behind,"Technically, this is entrapment.",sc_jak17
+Jak,golfer,VS Mode,2 behind,I'm playing like an angst-ridden elf.,sc_jak18
+Jak,golfer,VS Mode,2 behind,Who needs rules when the world's at stake?,sc_jak19
+Jak,golfer,VS Mode,2 behind,I think my health is low.,sc_jak20
+Jak,golfer,VS Mode,3 or more behind,I need a level to destroy!,sc_jak21
+Jak,golfer,VS Mode,3 or more behind,"Blue Eco, anyone?",sc_jak22
+Jak,golfer,VS Mode,3 or more behind,"This is Baron Praxis' Revenge, isn't it?",sc_jak23
+Jak,golfer,Multiplayer,Heckles,Hurry up!,ya_jak_00
+Jak,golfer,Multiplayer,Heckles,"You'll wish you never met me, Ball.",ya_jak_01
+Jak,golfer,Multiplayer,Heckles,Even Daxter isn't this annoying.,ya_jak_02
+Jak,golfer,Multiplayer,Heckles,You might need a good dose of eco.,ya_jak_03
+Jak,golfer,Multiplayer,Heckles,Gotta make the ball work for ya!,ya_jak_04
+Jak,golfer,Multiplayer,Heckles,No sweat.,ya_jak_05
+Jak,golfer,Multiplayer,Heckles,Ooh that sounded off!,ya_jak_06
+Jak,golfer,Multiplayer,Heckles,You've gotta hurry!,ya_jak_07
+Jak,golfer,Multiplayer,Heckles,I've got your back!,ya_jak_08
+Jak,golfer,Multiplayer,Heckles,Easier than fighting bad guys.,ya_jak_09
+Jak,golfer,Multiplayer,Heckles,Nice hit.,ya_jak_10
+Jak,golfer,Multiplayer,Heckles,Show the ball who's boss!,ya_jak_11
+Jak,golfer,On the course,Award ceremony,I'm getting the hang of it!,hy_jak1_00
+Jak,golfer,On the course,Award ceremony,I can jump and spin to the hole faster.,hy_jak1_01
+Jak,golfer,On the course,Award ceremony,"I won! What'd you expect, I'm a hero!",hy_jak1_02
+Jak,golfer,On the course,Award ceremony,Just point me to the nearest bad guys.,hy_jak1_03
+Jak,golfer,On the course,Award ceremony,Onward and upward!,hy_jak2_00
+Jak,golfer,On the course,Award ceremony,"I'm sorry, I need more adventure.",hy_jak2_01
+Jak,golfer,On the course,Award ceremony,One more victory notch for my club!,hy_jak2_02
+Jak,golfer,On the course,Award ceremony,I usually don't talk this much.,hy_jak2_03
+Kamala,golfer,On the course,Other reactions,Downtown!,jy_kam0
+Kamala,golfer,On the course,Good swing,Future!,jy_kam1
+Kamala,golfer,On the course,Mis-hit,SONKY! (?),jy_kam2
+Kamala,golfer,On the course,Stops very close to the hole,Oh!,jy_kam3
+Kamala,golfer,On the course,Other reactions,I'm a fraud.,jy_kam4
+Kamala,golfer,On the course,Other reactions,Your next life would be even better!,jy_kam5
+Kamala,golfer,On the course,Other reactions,The next great conference is a DOG! (?),jy_kam6
+Kamala,golfer,VS Mode,Other lines,"Your relationship is over, honey.",co_kam_00
+Kamala,golfer,VS Mode,Other lines,"It's all a part of the plan, just wait.",co_kam_01
+Kamala,golfer,VS Mode,Other lines,Beware of people in hats!,co_kam_02
+Kamala,golfer,VS Mode,Other lines,Pickles can be dangerous.,co_kam_03
+Kamala,golfer,VS Mode,Other lines,You're on fire today!,co_kam_04
+Kamala,golfer,VS Mode,Other lines,The spirits gave you that one!,co_kam_05
+Kamala,golfer,VS Mode,Other lines,I'm starting to doubt my powers!,co_kam_06
+Kamala,golfer,VS Mode,Other lines,Your children will be criminals.,co_kam_07
+Kamala,golfer,VS Mode,Other lines,It's time for a gypsy dance!,co_kam_08
+Kamala,golfer,VS Mode,Other lines,You will be lost on a mountain.,co_kam_09
+Kamala,golfer,VS Mode,Other lines,You were an occult once.,co_kam_10
+Kamala,golfer,VS Mode,Other lines,"If I'm annoying, tell me.",co_kam_11
+Kamala,golfer,VS Mode,Other lines,The ball does not lie.,co_kam_12
+Kamala,golfer,On the course,Bogey or worse,Reality television must not last!,g_kam1
+Kamala,golfer,On the course,Par,Birds are a sign of freedom!,g_kam2
+Kamala,golfer,On the course,Birdie,I will make a lot more of these!,g_kam3
+Kamala,golfer,On the course,Birdie,I'm going to marry a farmer!,g_kam4
+Kamala,golfer,On the course,Eagle or better,I do that all the time!,g_kam5
+Kamala,golfer,On the course,Eagle or better,You better get used to this!,g_kam6
+Kamala,golfer,VS Mode,Wins by 3 or more,A doctor will diagnose you soon.,vs_kam00
+Kamala,golfer,VS Mode,Wins by 2,Once again I was right!,vs_kam01
+Kamala,golfer,VS Mode,Wins by 1,Uh-huh?,vs_kam02
+Kamala,golfer,VS Mode,Wins in sudden death,Your next date will be a social worker.,vs_kam03
+Kamala,golfer,VS Mode,Loses in sudden death,Don't cross the street for a week!,vs_kam04
+Kamala,golfer,VS Mode,Loses by 1,Throw away anything furry.,vs_kam05
+Kamala,golfer,VS Mode,Loses by 2,Kamala is sad.,vs_kam06
+Kamala,golfer,VS Mode,Loses by 3 or more,I rue this day.,vs_kam07
+Kamala,golfer,VS Mode,3 or more ahead,I will win just to let you know.,sc_kam00
+Kamala,golfer,VS Mode,3 or more ahead,"Give it up, fool!",sc_kam01
+Kamala,golfer,VS Mode,3 or more ahead,I see an easy win!,sc_kam02
+Kamala,golfer,VS Mode,2 ahead,I'm better than I predicted.,sc_kam03
+Kamala,golfer,VS Mode,2 ahead,Maybe I am a psychic.,sc_kam04
+Kamala,golfer,VS Mode,2 ahead,You can't catch me now!,sc_kam05
+Kamala,golfer,VS Mode,1 ahead,I was born on a river raft.,sc_kam06
+Kamala,golfer,VS Mode,1 ahead,"Actually, I'm from Ohio.",sc_kam07
+Kamala,golfer,VS Mode,1 ahead,"Fiddle Dee Dee, look at me!",sc_kam08
+Kamala,golfer,VS Mode,1 ahead,Don't feel bad sugar?,sc_kam09
+Kamala,golfer,VS Mode,Tied,I see an important plan in your life.,sc_kam10
+Kamala,golfer,VS Mode,Tied,Must be a full moon!,sc_kam11
+Kamala,golfer,VS Mode,Tied,Our games are in sync!,sc_kam12
+Kamala,golfer,VS Mode,Tied,This is when the wolves come out.,sc_kam13
+Kamala,golfer,VS Mode,1 behind,It might be time for a new profession!,sc_kam14
+Kamala,golfer,VS Mode,1 behind,I see your future very clearly. You lose.,sc_kam15
+Kamala,golfer,VS Mode,1 behind,Looks like you're stuck with me.,sc_kam16
+Kamala,golfer,VS Mode,1 behind,I'm getting my snake out soon.,sc_kam17
+Kamala,golfer,VS Mode,2 behind,Have you seen my chicken?,sc_kam18
+Kamala,golfer,VS Mode,2 behind,Kamala doesn't lose.,sc_kam19
+Kamala,golfer,VS Mode,2 behind,It's the clubs!,sc_kam20
+Kamala,golfer,VS Mode,3 or more behind,Why have the faiths forsaken me?,sc_kam21
+Kamala,golfer,VS Mode,3 or more behind,I curse you for playing well.,sc_kam22
+Kamala,golfer,VS Mode,3 or more behind,Don't make Kamala mad!,sc_kam23
+Kamala,golfer,Multiplayer,Heckles,"Go for it, Chubby.",ya_kam_00
+Kamala,golfer,Multiplayer,Heckles,I enjoy playing you!,ya_kam_01
+Kamala,golfer,Multiplayer,Heckles,Will you blame your parents?,ya_kam_02
+Kamala,golfer,Multiplayer,Heckles,Armageddon draws near!,ya_kam_03
+Kamala,golfer,Multiplayer,Heckles,Whiff!,ya_kam_04
+Kamala,golfer,Multiplayer,Heckles,It will miss.,ya_kam_05
+Kamala,golfer,Multiplayer,Heckles,It's not going in.,ya_kam_06
+Kamala,golfer,Multiplayer,Heckles,Don't aim at the water?,ya_kam_07
+Kamala,golfer,Multiplayer,Heckles,Good job!,ya_kam_08
+Kamala,golfer,Multiplayer,Heckles,You're good.,ya_kam_09
+Kamala,golfer,Multiplayer,Heckles,Nice shot!,ya_kam_10
+Kamala,golfer,Multiplayer,Heckles,Swing why don't you.,ya_kam_11
+Kamala,golfer,On the course,Award ceremony,I have been chosen.,hy_kam1_00
+Kamala,golfer,On the course,Award ceremony,You are all getting very sleepy.,hy_kam1_01
+Kamala,golfer,On the course,Award ceremony,I'm only 95 cents for the first minute.,hy_kam1_02
+Kamala,golfer,On the course,Award ceremony,The future is never cloudy.,hy_kam1_03
+Kamala,golfer,On the course,Award ceremony,I move on to the next plane.,hy_kam2_00
+Kamala,golfer,On the course,Award ceremony,Kamala lost!,hy_kam2_01
+Kamala,golfer,On the course,Award ceremony,Kamala won!,hy_kam2_02
+Kamala,golfer,On the course,Award ceremony,I want to thank my controller!,hy_kam2_03
+Lin,golfer,On the course,Other reactions,Peace! (?),jy_lin0
+Lin,golfer,On the course,Good swing,Poor tree! (?),jy_lin1
+Lin,golfer,On the course,Mis-hit,Darn!,jy_lin2
+Lin,golfer,On the course,Stops very close to the hole,Keep it going!,jy_lin3
+Lin,golfer,On the course,Other reactions,Nun-chuck!,jy_lin4
+Lin,golfer,On the course,Other reactions,Inside I'm jumping for joy!,jy_lin5
+Lin,golfer,On the course,Other reactions,You're a good master!,jy_lin6
+Lin,golfer,VS Mode,Other lines,My yin hates my yang!,co_lin_00
+Lin,golfer,VS Mode,Other lines,Do you have some tablets?,co_lin_01
+Lin,golfer,VS Mode,Other lines,Nirvana is all mine!,co_lin_02
+Lin,golfer,VS Mode,Other lines,Next life will be better.,co_lin_03
+Lin,golfer,VS Mode,Other lines,Make me a turtle!,co_lin_04
+Lin,golfer,VS Mode,Other lines,"Quick, throw grass!",co_lin_05
+Lin,golfer,VS Mode,Other lines,The winds are feuding.,co_lin_06
+Lin,golfer,VS Mode,Other lines,Wasn't meant to be!,co_lin_07
+Lin,golfer,VS Mode,Other lines,"Oh, great light!",co_lin_08
+Lin,golfer,VS Mode,Other lines,Incense finally pays off!,co_lin_09
+Lin,golfer,VS Mode,Other lines,The sun is on my side!,co_lin_10
+Lin,golfer,VS Mode,Other lines,I foresee my victory!,co_lin_11
+Lin,golfer,VS Mode,Other lines,I'm very enlightened!,co_lin_12
+Lin,golfer,On the course,Bogey or worse,I don't deserve a panda pet!,g_lin1
+Lin,golfer,On the course,Par,Green tea gives you green pee!,g_lin2
+Lin,golfer,On the course,Birdie,Good things come to those who win!,g_lin3
+Lin,golfer,On the course,Birdie,Now I can exhale.,g_lin4
+Lin,golfer,On the course,Eagle or better,Hot flashes are upon me! Hi-ya!,g_lin5
+Lin,golfer,On the course,Eagle or better,Hi-ya! (Quit kicking bamboo!),g_lin6
+Lin,golfer,VS Mode,Wins by 3 or more,Have you seen my panda?,vs_lin00
+Lin,golfer,VS Mode,Wins by 2,I'm going to get a hybrid car.,vs_lin01
+Lin,golfer,VS Mode,Wins by 1,Repeat hot shot golf rules!,vs_lin02
+Lin,golfer,VS Mode,Wins in sudden death,"Life is short, but course is long.",vs_lin03
+Lin,golfer,VS Mode,Loses in sudden death,Inner danger grows larger!,vs_lin04
+Lin,golfer,VS Mode,Loses by 1,I'm expressing frustration.,vs_lin05
+Lin,golfer,VS Mode,Loses by 2,I've never been more mad.,vs_lin06
+Lin,golfer,VS Mode,Loses by 3 or more,Operation shutdown has begun!,vs_lin07
+Lin,golfer,VS Mode,3 or more ahead,I'm no China doll!,sc_lin00
+Lin,golfer,VS Mode,3 or more ahead,I always win!,sc_lin01
+Lin,golfer,VS Mode,3 or more ahead,That's 4000 years of history!,sc_lin02
+Lin,golfer,VS Mode,2 ahead,You soft like noodle.,sc_lin03
+Lin,golfer,VS Mode,2 ahead,"I win, you buy dim sum.",sc_lin04
+Lin,golfer,VS Mode,2 ahead,I rock and roll!,sc_lin05
+Lin,golfer,VS Mode,1 ahead,I'm in large bed of cotton!,sc_lin06
+Lin,golfer,VS Mode,1 ahead,"I'm winning, yes!",sc_lin07
+Lin,golfer,VS Mode,1 ahead,How easy!,sc_lin08
+Lin,golfer,VS Mode,1 ahead,Beautiful and good at golf!,sc_lin09
+Lin,golfer,VS Mode,Tied,Your energy flows backwards.,sc_lin10
+Lin,golfer,VS Mode,Tied,"If you lose, I win!",sc_lin11
+Lin,golfer,VS Mode,Tied,To tie is too lose!,sc_lin12
+Lin,golfer,VS Mode,Tied,It's the Year of the Monkey!,sc_lin13
+Lin,golfer,VS Mode,1 behind,My chi is not centered!,sc_lin14
+Lin,golfer,VS Mode,1 behind,All the meditations are nothing!,sc_lin15
+Lin,golfer,VS Mode,1 behind,"I'm losing, yes?",sc_lin16
+Lin,golfer,VS Mode,1 behind,Not my best day!,sc_lin17
+Lin,golfer,VS Mode,2 behind,The answer is more Tai Chi.,sc_lin18
+Lin,golfer,VS Mode,2 behind,Where's my lucky panda?,sc_lin19
+Lin,golfer,VS Mode,2 behind,Do you have a mint?,sc_lin20
+Lin,golfer,VS Mode,3 or more behind,Time to reflect!,sc_lin21
+Lin,golfer,VS Mode,3 or more behind,I'm in the mood for ice cream.,sc_lin22
+Lin,golfer,VS Mode,3 or more behind,I'm going to my quiet place.,sc_lin23
+Lin,golfer,Multiplayer,Heckles,Call out to a bird!,ya_lin_00
+Lin,golfer,Multiplayer,Heckles,Namaste.,ya_lin_01
+Lin,golfer,Multiplayer,Heckles,You have no zen!,ya_lin_02
+Lin,golfer,Multiplayer,Heckles,I'm an only child!,ya_lin_03
+Lin,golfer,Multiplayer,Heckles,Work on your posture!,ya_lin_04
+Lin,golfer,Multiplayer,Heckles,You shall miss!,ya_lin_05
+Lin,golfer,Multiplayer,Heckles,Ball go backwards!,ya_lin_06
+Lin,golfer,Multiplayer,Heckles,Make like a tree!,ya_lin_07
+Lin,golfer,Multiplayer,Heckles,Your aura is brown!,ya_lin_08
+Lin,golfer,Multiplayer,Heckles,"See it, then do it!",ya_lin_09
+Lin,golfer,Multiplayer,Heckles,Take your shoes off!,ya_lin_10
+Lin,golfer,Multiplayer,Heckles,Belief!,ya_lin_11
+Lin,golfer,On the course,Award ceremony,I'm at peace now.,hy_lin1_00
+Lin,golfer,On the course,Award ceremony,Losing makes me stronger!,hy_lin1_01
+Lin,golfer,On the course,Award ceremony,"Yama, Yama, Yama, Yuma!",hy_lin1_02
+Lin,golfer,On the course,Award ceremony,Blow out the candle!,hy_lin1_03
+Lin,golfer,On the course,Award ceremony,I'll come back as a frog!,hy_lin2_00
+Lin,golfer,On the course,Award ceremony,Competition is unenlightened!,hy_lin2_01
+Lin,golfer,On the course,Award ceremony,Your envy is not helpful!,hy_lin2_02
+Lin,golfer,On the course,Award ceremony,"My personal best, I'm so proud!",hy_lin2_03
+Louise,golfer,On the course,Other reactions,Washing machine!,jy_lou0
+Louise,golfer,On the course,Good swing,Rubber!,jy_lou1
+Louise,golfer,On the course,Mis-hit,Wrinkles.,jy_lou2
+Louise,golfer,On the course,Stops very close to the hole,"Go in, little fella!",jy_lou3
+Louise,golfer,On the course,Other reactions,Air guitar!,jy_lou4
+Louise,golfer,On the course,Other reactions,Nice job!,jy_lou5
+Louise,golfer,On the course,Other reactions,Nice job!,jy_lou6
+Louise,golfer,VS Mode,Other lines,Sudden death frightens me!,co_lou_00
+Louise,golfer,VS Mode,Other lines,I'm cooking a roast tonight!,co_lou_01
+Louise,golfer,VS Mode,Other lines,How many fingers you see?,co_lou_02
+Louise,golfer,VS Mode,Other lines,Hope you're an organ donor!,co_lou_03
+Louise,golfer,VS Mode,Other lines,I'm an immigration attorney!,co_lou_04
+Louise,golfer,VS Mode,Other lines,My hands are wrinkly.,co_lou_05
+Louise,golfer,VS Mode,Other lines,"Oh, Shinglebangers!",co_lou_06
+Louise,golfer,VS Mode,Other lines,You look like my grandchild!,co_lou_07
+Louise,golfer,VS Mode,Other lines,D'you see where it landed?,co_lou_08
+Louise,golfer,VS Mode,Other lines,Like dimes from a slot machine!,co_lou_09
+Louise,golfer,VS Mode,Other lines,Guess you don't suck!,co_lou_10
+Louise,golfer,VS Mode,Other lines,Got this in the bag!,co_lou_11
+Louise,golfer,VS Mode,Other lines,Am I on a game show?,co_lou_12
+Louise,golfer,On the course,Bogey or worse,And I missed all my shows today!,g_lou1
+Louise,golfer,On the course,Par,Let's go play bingo!,g_lou2
+Louise,golfer,On the course,Birdie,Who's your granny?,g_lou3
+Louise,golfer,On the course,Birdie,"Well, itch my girdle!",g_lou4
+Louise,golfer,On the course,Eagle or better,Are eagles still endangered?,g_lou5
+Louise,golfer,On the course,Eagle or better,Age before beauty!,g_lou6
+Louise,golfer,VS Mode,Wins by 3 or more,I really have to use the bathroom!,vs_lou00
+Louise,golfer,VS Mode,Wins by 2,It's for old ladies everywhere!,vs_lou01
+Louise,golfer,VS Mode,Wins by 1,Wish Leonard could be here!,vs_lou02
+Louise,golfer,VS Mode,Wins in sudden death,My husband sold carpet for 20 years!,vs_lou03
+Louise,golfer,VS Mode,Loses in sudden death,Thought I had that one!,vs_lou04
+Louise,golfer,VS Mode,Loses by 1,Can you at least walk me to my car?,vs_lou05
+Louise,golfer,VS Mode,Loses by 2,I'll braid my nose hair!,vs_lou06
+Louise,golfer,VS Mode,Loses by 3 or more,When you get old you're always losing things!,vs_lou07
+Louise,golfer,VS Mode,3 or more ahead,It's over sweetie!,sc_lou00
+Louise,golfer,VS Mode,3 or more ahead,Want my husband to see this?,sc_lou01
+Louise,golfer,VS Mode,3 or more ahead,I expect extra pudding!,sc_lou02
+Louise,golfer,VS Mode,2 ahead,Are we in Spain?,sc_lou03
+Louise,golfer,VS Mode,2 ahead,My cats attack me!,sc_lou04
+Louise,golfer,VS Mode,2 ahead,Don't mess with biker chicks!,sc_lou05
+Louise,golfer,VS Mode,1 ahead,Where's the bikini contest?,sc_lou06
+Louise,golfer,VS Mode,1 ahead,Where's my electric blanket?,sc_lou07
+Louise,golfer,VS Mode,1 ahead,Not bad for an old lady!,sc_lou08
+Louise,golfer,VS Mode,1 ahead,These aren't even my own teeth!,sc_lou09
+Louise,golfer,VS Mode,Tied,My brother was a loser.,sc_lou10
+Louise,golfer,VS Mode,Tied,Can you help me with my groceries?,sc_lou11
+Louise,golfer,VS Mode,Tied,Women go bald too!,sc_lou12
+Louise,golfer,VS Mode,Tied,Sure hope this tie doesn't last!,sc_lou13
+Louise,golfer,VS Mode,1 behind,Woke up at 5:30 last night.,sc_lou14
+Louise,golfer,VS Mode,1 behind,This no way to treat a lady!,sc_lou15
+Louise,golfer,VS Mode,1 behind,You're supposed to help the elderly!,sc_lou16
+Louise,golfer,VS Mode,1 behind,Can you get my walker?,sc_lou17
+Louise,golfer,VS Mode,2 behind,Lots of open road ahead!,sc_lou18
+Louise,golfer,VS Mode,2 behind,Where's my hair net?,sc_lou19
+Louise,golfer,VS Mode,2 behind,I won't give up till I'm dead!,sc_lou20
+Louise,golfer,VS Mode,3 or more behind,I wanna go home now!,sc_lou21
+Louise,golfer,VS Mode,3 or more behind,"Oh, Louisa, come back, honey!",sc_lou22
+Louise,golfer,VS Mode,3 or more behind,How'd you get so good?,sc_lou23
+Louise,golfer,Multiplayer,Heckles,Prunes keep you regular!,ya_lou_00
+Louise,golfer,Multiplayer,Heckles,I need a nap!,ya_lou_01
+Louise,golfer,Multiplayer,Heckles,I won't remember you.,ya_lou_02
+Louise,golfer,Multiplayer,Heckles,Where to now?,ya_lou_03
+Louise,golfer,Multiplayer,Heckles,Quit pinching me!,ya_lou_04
+Louise,golfer,Multiplayer,Heckles,Did that go in?,ya_lou_05
+Louise,golfer,Multiplayer,Heckles,I need a moisturizer!,ya_lou_06
+Louise,golfer,Multiplayer,Heckles,I hate this part!,ya_lou_07
+Louise,golfer,Multiplayer,Heckles,I'm getting a new hip!,ya_lou_08
+Louise,golfer,Multiplayer,Heckles,Good job!,ya_lou_09
+Louise,golfer,Multiplayer,Heckles,"Good one, sonny!",ya_lou_10
+Louise,golfer,Multiplayer,Heckles,You're sharp!,ya_lou_11
+Louise,golfer,On the course,Award ceremony,I hope I make it to the next match!,hy_lou1_00
+Louise,golfer,On the course,Award ceremony,Back to being a lunch lady.,hy_lou1_01
+Louise,golfer,On the course,Award ceremony,I'd like to give a shout out to Gertrude!,hy_lou1_02
+Louise,golfer,On the course,Award ceremony,I got hit by a bus in '72!,hy_lou1_03
+Louise,golfer,On the course,Award ceremony,I can die a happy woman!,hy_lou2_00
+Louise,golfer,On the course,Award ceremony,The agony of my feet!,hy_lou2_01
+Louise,golfer,On the course,Award ceremony,"Even when you're old, you can still rock!",hy_lou2_02
+Louise,golfer,On the course,Award ceremony,I got hit by a bus in '72!,hy_lou2_03
+Maya,golfer,On the course,Other reactions,Uh-huh!,jy_may0
+Maya,golfer,On the course,Good swing,Bandana!,jy_may1
+Maya,golfer,On the course,Mis-hit,"Dang, yo!",jy_may2
+Maya,golfer,On the course,Stops very close to the hole,Just keep rolling yo!,jy_may3
+Maya,golfer,On the course,Other reactions,I deserve better!,jy_may4
+Maya,golfer,On the course,Other reactions,You can do it!,jy_may5
+Maya,golfer,On the course,Other reactions,You're all golf and stuff!,jy_may6
+Maya,golfer,VS Mode,Other lines,This is so not happening.,co_may_00
+Maya,golfer,VS Mode,Other lines,Did I ask for your opinion?,co_may_01
+Maya,golfer,VS Mode,Other lines,Get me a trophy yo!,co_may_02
+Maya,golfer,VS Mode,Other lines,Tell it to the judge!,co_may_03
+Maya,golfer,VS Mode,Other lines,You should teach lessons!,co_may_04
+Maya,golfer,VS Mode,Other lines,"Woah, you can hit!",co_may_05
+Maya,golfer,VS Mode,Other lines,You think you'd do better.,co_may_06
+Maya,golfer,VS Mode,Other lines,I'm not happy.,co_may_07
+Maya,golfer,VS Mode,Other lines,I know that's right!,co_may_08
+Maya,golfer,VS Mode,Other lines,Not bad!,co_may_09
+Maya,golfer,VS Mode,Other lines,You're a straight up dog!,co_may_10
+Maya,golfer,VS Mode,Other lines,For the whole enchilada!,co_may_11
+Maya,golfer,VS Mode,Other lines,Watch it drop!,co_may_12
+Maya,golfer,On the course,Bogey or worse,"Aww, forget you, ball!",g_may1
+Maya,golfer,On the course,Par,"Yo, I can hang.",g_may2
+Maya,golfer,On the course,Birdie,"Give it up, homie!",g_may3
+Maya,golfer,On the course,Birdie,That's for my mama!,g_may4
+Maya,golfer,On the course,Eagle or better,"You better step off me, yeah!",g_may5
+Maya,golfer,VS Mode,Wins by 3 or more,It's time for Chick Dominus!,vs_may00
+Maya,golfer,VS Mode,Wins by 2,Don't tell me to shut up?,vs_may01
+Maya,golfer,VS Mode,Wins by 1,You're the one with the problem!,vs_may02
+Maya,golfer,VS Mode,Wins in sudden death,"Quit following me, yo!",vs_may03
+Maya,golfer,VS Mode,Loses in sudden death,It's all the caddy's fault.,vs_may04
+Maya,golfer,VS Mode,Loses by 1,I wanna talk to the manager!,vs_may05
+Maya,golfer,VS Mode,Loses by 2,"Keep talking, punk!",vs_may06
+Maya,golfer,VS Mode,Loses by 3 or more,I'd still never go out with you!,vs_may07
+Maya,golfer,VS Mode,3 or more ahead,You are so sorry.,sc_may00
+Maya,golfer,VS Mode,3 or more ahead,How you like me now?,sc_may01
+Maya,golfer,VS Mode,3 or more ahead,You're ridiculous.,sc_may02
+Maya,golfer,VS Mode,2 ahead,"Oh, my belly's so nice!",sc_may03
+Maya,golfer,VS Mode,2 ahead,Guess who's got it going on!,sc_may04
+Maya,golfer,VS Mode,2 ahead,Look who's winning now!,sc_may05
+Maya,golfer,VS Mode,1 ahead,I think your clubs are broken.,sc_may06
+Maya,golfer,VS Mode,1 ahead,You got no game.,sc_may07
+Maya,golfer,VS Mode,1 ahead,This man just ain't right.,sc_may08
+Maya,golfer,VS Mode,1 ahead,Why are you bugging?,sc_may09
+Maya,golfer,VS Mode,Tied,You are getting so lucky!,sc_may10
+Maya,golfer,VS Mode,Tied,Get off me!,sc_may11
+Maya,golfer,VS Mode,Tied,I'm gonna tie you up.,sc_may12
+Maya,golfer,VS Mode,Tied,I'm gonna work you.,sc_may13
+Maya,golfer,VS Mode,1 behind,You got nothing!,sc_may14
+Maya,golfer,VS Mode,1 behind,Gimme a break.,sc_may15
+Maya,golfer,VS Mode,1 behind,This ain't working for me.,sc_may16
+Maya,golfer,VS Mode,1 behind,You enfuego or something.,sc_may17
+Maya,golfer,VS Mode,2 behind,"Oh, they let you out of the zoo!",sc_may18
+Maya,golfer,VS Mode,2 behind,They need to cut this grass more!,sc_may19
+Maya,golfer,VS Mode,2 behind,Maybe if y'all would shut up!,sc_may20
+Maya,golfer,VS Mode,3 or more behind,I'm gonna get my boyfriend now.,sc_may21
+Maya,golfer,VS Mode,3 or more behind,Don't even come near me.,sc_may22
+Maya,golfer,VS Mode,3 or more behind,Ya 'stuvo.,sc_may23
+Maya,golfer,Multiplayer,Heckles,Stupido!,ya_may_00
+Maya,golfer,Multiplayer,Heckles,Firme!,ya_may_01
+Maya,golfer,Multiplayer,Heckles,Who designed you?,ya_may_02
+Maya,golfer,Multiplayer,Heckles,You freak!,ya_may_03
+Maya,golfer,Multiplayer,Heckles,You better start steppin'.,ya_may_04
+Maya,golfer,Multiplayer,Heckles,"Miss it, loser!",ya_may_05
+Maya,golfer,Multiplayer,Heckles,Like pollo!,ya_may_06
+Maya,golfer,Multiplayer,Heckles,"Don't look at me, little puppet!",ya_may_07
+Maya,golfer,Multiplayer,Heckles,"Ooh, good going!",ya_may_08
+Maya,golfer,Multiplayer,Heckles,"You're pretty good, yo!",ya_may_09
+Maya,golfer,Multiplayer,Heckles,You hit that!,ya_may_10
+Maya,golfer,Multiplayer,Heckles,Swing it!,ya_may_11
+Maya,golfer,On the course,Award ceremony,Adios Amigo!,hy_may1_00
+Maya,golfer,On the course,Award ceremony,Maybe I don't practice enough.,hy_may1_01
+Maya,golfer,On the course,Award ceremony,Winning's all about me!,hy_may1_02
+Maya,golfer,On the course,Award ceremony,I get better by the day!,hy_may1_03
+Maya,golfer,On the course,Award ceremony,Somebody give me some water!,hy_may2_00
+Maya,golfer,On the course,Award ceremony,Where's my lucky bandana?,hy_may2_01
+Maya,golfer,On the course,Award ceremony,I rock this course!,hy_may2_02
+Maya,golfer,On the course,Award ceremony,I'm so elevated!,hy_may2_03
+Mel,golfer,On the course,Other reactions,Broom swinger! (?),jy_mel0
+Mel,golfer,On the course,Good swing,Macaroni!,jy_mel1
+Mel,golfer,On the course,Mis-hit,Sour cream!,jy_mel2
+Mel,golfer,On the course,Stops very close to the hole,So close!,jy_mel3
+Mel,golfer,On the course,Other reactions,That was for the pasta!,jy_mel4
+Mel,golfer,On the course,Other reactions,"You're creamed corn, man!",jy_mel5
+Mel,golfer,On the course,Other reactions,Well shave my back!,jy_mel6
+Mel,golfer,VS Mode,Other lines,May the best man win!,co_mel_00
+Mel,golfer,VS Mode,Other lines,Even a blind squirrel can find a nut!,co_mel_01
+Mel,golfer,VS Mode,Other lines,Hand cream!,co_mel_02
+Mel,golfer,VS Mode,Other lines,I still respect you.,co_mel_03
+Mel,golfer,VS Mode,Other lines,"Good show, bub!",co_mel_04
+Mel,golfer,VS Mode,Other lines,"By George, that's good!",co_mel_05
+Mel,golfer,VS Mode,Other lines,Darn Club's faulty!,co_mel_06
+Mel,golfer,VS Mode,Other lines,Will you rub my leg?,co_mel_07
+Mel,golfer,VS Mode,Other lines,The light came back on!,co_mel_08
+Mel,golfer,VS Mode,Other lines,My brother had a mullet.,co_mel_09
+Mel,golfer,VS Mode,Other lines,This iron was unkind!,co_mel_10
+Mel,golfer,VS Mode,Other lines,Another victory!,co_mel_11
+Mel,golfer,VS Mode,Other lines,This'll do it for me!,co_mel_12
+Mel,golfer,On the course,Bogey or worse,Why'd I sell the hot dog stand?,g_mel1
+Mel,golfer,On the course,Par,Let's drink some ketchup oops.,g_mel2
+Mel,golfer,On the course,Birdie,Slow and steady wins the race!,g_mel3
+Mel,golfer,On the course,Birdie,I own the world's biggest thermometer!,g_mel4
+Mel,golfer,On the course,Eagle or better,Haha! I could really use some fingernail clippers! Yeah!,g_mel5
+Mel,golfer,On the course,Eagle or better,I'd like to thank my dog!,g_mel6
+Mel,golfer,VS Mode,Wins by 3 or more,Whipped cream!,vs_mel00
+Mel,golfer,VS Mode,Wins by 2,Respect your elders!,vs_mel01
+Mel,golfer,VS Mode,Wins by 1,Someone play a happy song!,vs_mel02
+Mel,golfer,VS Mode,Wins in sudden death,Can we get some shampoo?,vs_mel03
+Mel,golfer,VS Mode,Loses in sudden death,It took the ol' bear down!,vs_mel04
+Mel,golfer,VS Mode,Loses by 1,At least there's polyester sheets.,vs_mel05
+Mel,golfer,VS Mode,Loses by 2,What's next?,vs_mel06
+Mel,golfer,VS Mode,Loses by 3 or more,I hate me.,vs_mel07
+Mel,golfer,VS Mode,3 or more ahead,That pops my goiter!,sc_mel00
+Mel,golfer,VS Mode,3 or more ahead,What ringtones do you have?,sc_mel01
+Mel,golfer,VS Mode,3 or more ahead,Time to shift it into eighth!,sc_mel02
+Mel,golfer,VS Mode,2 ahead,I once was like you and I got better!,sc_mel03
+Mel,golfer,VS Mode,2 ahead,Didn't see that one coming.,sc_mel04
+Mel,golfer,VS Mode,2 ahead,You have to win a lot to win a lot!,sc_mel05
+Mel,golfer,VS Mode,1 ahead,Took me 57 years to get this good!,sc_mel06
+Mel,golfer,VS Mode,1 ahead,Keep practicing!,sc_mel07
+Mel,golfer,VS Mode,1 ahead,Think a cloud is following me.,sc_mel08
+Mel,golfer,VS Mode,1 ahead,This is more exciting than pudding!,sc_mel09
+Mel,golfer,VS Mode,Tied,Cottage cheese!,sc_mel10
+Mel,golfer,VS Mode,Tied,Do you like my mustache?,sc_mel11
+Mel,golfer,VS Mode,Tied,Call me El Spanky!,sc_mel12
+Mel,golfer,VS Mode,Tied,Do you have any meat flavored gum?,sc_mel13
+Mel,golfer,VS Mode,1 behind,One legged ducks swim in circles!,sc_mel14
+Mel,golfer,VS Mode,1 behind,I'm barely breathing right now!,sc_mel15
+Mel,golfer,VS Mode,1 behind,My blood is two parts cortisone!,sc_mel16
+Mel,golfer,VS Mode,1 behind,Darn plastic hips!,sc_mel17
+Mel,golfer,VS Mode,2 behind,Think a stroke scares me?,sc_mel18
+Mel,golfer,VS Mode,2 behind,The student beats the teacher.,sc_mel19
+Mel,golfer,VS Mode,2 behind,I left my glasses at home.,sc_mel20
+Mel,golfer,VS Mode,3 or more behind,Am I fired?,sc_mel21
+Mel,golfer,VS Mode,3 or more behind,Welcome to the Losers Lounge!,sc_mel22
+Mel,golfer,VS Mode,3 or more behind,Nobody wants me to win!,sc_mel23
+Mel,golfer,Multiplayer,Heckles,I have horrible credit!,ya_mel_00
+Mel,golfer,Multiplayer,Heckles,Cream cheese!,ya_mel_01
+Mel,golfer,Multiplayer,Heckles,What do I smell like?,ya_mel_02
+Mel,golfer,Multiplayer,Heckles,I love spicy tuna!,ya_mel_03
+Mel,golfer,Multiplayer,Heckles,Don't throw your butter!,ya_mel_04
+Mel,golfer,Multiplayer,Heckles,Try to get it in the hole!,ya_mel_05
+Mel,golfer,Multiplayer,Heckles,Fore!,ya_mel_06
+Mel,golfer,Multiplayer,Heckles,What's that grip?,ya_mel_07
+Mel,golfer,Multiplayer,Heckles,Nice clubs!,ya_mel_08
+Mel,golfer,Multiplayer,Heckles,Heck of a putter!,ya_mel_09
+Mel,golfer,Multiplayer,Heckles,You're weird but good.,ya_mel_10
+Mel,golfer,Multiplayer,Heckles,You can do it!,ya_mel_11
+Mel,golfer,On the course,Award ceremony,Creme de Belle!,hy_mel1_00
+Mel,golfer,On the course,Award ceremony,You can't win them all.,hy_mel1_01
+Mel,golfer,On the course,Award ceremony,"If you win, you're a winner!",hy_mel1_02
+Mel,golfer,On the course,Award ceremony,The trailer is unhitched!,hy_mel1_03
+Mel,golfer,On the course,Award ceremony,Flapjacks!,hy_mel2_00
+Mel,golfer,On the course,Award ceremony,Bummer!,hy_mel2_01
+Mel,golfer,On the course,Award ceremony,This is the best day of my life!,hy_mel2_02
+Mel,golfer,On the course,Award ceremony,Must be the boxer briefs.,hy_mel2_03
+Mike,golfer,On the course,Other reactions,Woah!,jy_mik0
+Mike,golfer,On the course,Good swing,There it goes!,jy_mik1
+Mike,golfer,On the course,Mis-hit,Stop breathing.,jy_mik2
+Mike,golfer,On the course,Stops very close to the hole,It's tanking!,jy_mik3
+Mike,golfer,On the course,Other reactions,Fine.,jy_mik4
+Mike,golfer,On the course,Other reactions,Happy for you!,jy_mik5
+Mike,golfer,On the course,Other reactions,Happy for you!,jy_mik6
+Mike,golfer,VS Mode,Other lines,How exciting!,co_mik_00
+Mike,golfer,VS Mode,Other lines,Figures!,co_mik_01
+Mike,golfer,VS Mode,Other lines,Count it!,co_mik_02
+Mike,golfer,VS Mode,Other lines,Go home!,co_mik_03
+Mike,golfer,VS Mode,Other lines,Love ya!,co_mik_04
+Mike,golfer,VS Mode,Other lines,Far out!,co_mik_05
+Mike,golfer,VS Mode,Other lines,Oops.,co_mik_06
+Mike,golfer,VS Mode,Other lines,Darn.,co_mik_07
+Mike,golfer,VS Mode,Other lines,Rockin'.,co_mik_08
+Mike,golfer,VS Mode,Other lines,Cool!,co_mik_09
+Mike,golfer,VS Mode,Other lines,Am I out?,co_mik_10
+Mike,golfer,VS Mode,Other lines,This is mine.,co_mik_11
+Mike,golfer,VS Mode,Other lines,Game on!,co_mik_12
+Mike,golfer,On the course,Bogey or worse,Wow. Bummer.,g_mik1
+Mike,golfer,On the course,Par,Par. Sweet.,g_mik2
+Mike,golfer,On the course,Birdie,That's a tweeter!,g_mik3
+Mike,golfer,On the course,Birdie,This hat is hot!,g_mik4
+Mike,golfer,On the course,Eagle or better,I'm amazing!,g_mik5
+Mike,golfer,VS Mode,Wins by 3 or more,Wow.,vs_mik00
+Mike,golfer,VS Mode,Wins by 2,Far out.,vs_mik01
+Mike,golfer,VS Mode,Wins by 1,Wicked dope.,vs_mik02
+Mike,golfer,VS Mode,Wins in sudden death,Exciting!,vs_mik03
+Mike,golfer,VS Mode,Loses in sudden death,Death.,vs_mik04
+Mike,golfer,VS Mode,Loses by 1,Pity.,vs_mik05
+Mike,golfer,VS Mode,Loses by 2,Discouragement.,vs_mik06
+Mike,golfer,VS Mode,Loses by 3 or more,Downer.,vs_mik07
+Mike,golfer,VS Mode,3 or more ahead,Who cares?,sc_mik00
+Mike,golfer,VS Mode,3 or more ahead,That's funny.,sc_mik01
+Mike,golfer,VS Mode,3 or more ahead,Screech.,sc_mik02
+Mike,golfer,VS Mode,2 ahead,Trunkhead.,sc_mik03
+Mike,golfer,VS Mode,2 ahead,Nice.,sc_mik04
+Mike,golfer,VS Mode,2 ahead,Watch out!,sc_mik05
+Mike,golfer,VS Mode,1 ahead,Take it!,sc_mik06
+Mike,golfer,VS Mode,1 ahead,Shut it.,sc_mik07
+Mike,golfer,VS Mode,1 ahead,Whoopee. (?),sc_mik08
+Mike,golfer,VS Mode,1 ahead,Crackle.,sc_mik09
+Mike,golfer,VS Mode,Tied,Even Steven.,sc_mik10
+Mike,golfer,VS Mode,Tied,Unusual.,sc_mik11
+Mike,golfer,VS Mode,Tied,Scared.,sc_mik12
+Mike,golfer,VS Mode,Tied,Tie.,sc_mik13
+Mike,golfer,VS Mode,1 behind,Right on.,sc_mik14
+Mike,golfer,VS Mode,1 behind,Darn!,sc_mik15
+Mike,golfer,VS Mode,1 behind,Bummer.,sc_mik16
+Mike,golfer,VS Mode,1 behind,Let down.,sc_mik17
+Mike,golfer,VS Mode,2 behind,Too bad!,sc_mik18
+Mike,golfer,VS Mode,2 behind,"Win some, lose some.",sc_mik19
+Mike,golfer,VS Mode,2 behind,I'm out.,sc_mik20
+Mike,golfer,VS Mode,3 or more behind,Freaky Scene.,sc_mik21
+Mike,golfer,VS Mode,3 or more behind,Kick it.,sc_mik22
+Mike,golfer,VS Mode,3 or more behind,Cool.,sc_mik23
+Mike,golfer,Multiplayer,Heckles,Loser.,ya_mik_00
+Mike,golfer,Multiplayer,Heckles,Yo.,ya_mik_01
+Mike,golfer,Multiplayer,Heckles,Why try?,ya_mik_02
+Mike,golfer,Multiplayer,Heckles,"I'm good, you know.",ya_mik_03
+Mike,golfer,Multiplayer,Heckles,Oh you're shredded!,ya_mik_04
+Mike,golfer,Multiplayer,Heckles,Goofyfoot.,ya_mik_05
+Mike,golfer,Multiplayer,Heckles,Fore!,ya_mik_06
+Mike,golfer,Multiplayer,Heckles,That's your swing.,ya_mik_07
+Mike,golfer,Multiplayer,Heckles,Awesome!,ya_mik_08
+Mike,golfer,Multiplayer,Heckles,Not bad.,ya_mik_09
+Mike,golfer,Multiplayer,Heckles,"Come on, dude!",ya_mik_10
+Mike,golfer,Multiplayer,Heckles,You gonna swing?,ya_mik_11
+Mike,golfer,On the course,Award ceremony,Good job!,hy_mik1_00
+Mike,golfer,On the course,Award ceremony,I've reached a new level.,hy_mik1_01
+Mike,golfer,On the course,Award ceremony,Word.,hy_mik1_02
+Mike,golfer,On the course,Award ceremony,Seriously?,hy_mik1_03
+Mike,golfer,On the course,Award ceremony,Very nice!,hy_mik2_00
+Mike,golfer,On the course,Award ceremony,I love you.,hy_mik2_01
+Mike,golfer,On the course,Award ceremony,That's hardcore.,hy_mik2_02
+Mike,golfer,On the course,Award ceremony,Awesomeness.,hy_mik2_03
+Misaki,golfer,On the course,Other reactions,Shhh!,jy_mis0
+Misaki,golfer,On the course,Good swing,Assassin!,jy_mis1
+Misaki,golfer,On the course,Mis-hit,Dead bird!,jy_mis2
+Misaki,golfer,On the course,Stops very close to the hole,Roll or die!,jy_mis3
+Misaki,golfer,On the course,Other reactions,The bird is out of hand!,jy_mis4
+Misaki,golfer,On the course,Other reactions,Nice job!,jy_mis5
+Misaki,golfer,On the course,Other reactions,Nice job!,jy_mis6
+Misaki,golfer,VS Mode,Other lines,It's natural to be nervous.,co_mis_00
+Misaki,golfer,VS Mode,Other lines,You won't feel a thing!,co_mis_01
+Misaki,golfer,VS Mode,Other lines,I didn't expect to win.,co_mis_02
+Misaki,golfer,VS Mode,Other lines,No more mistakes.,co_mis_03
+Misaki,golfer,VS Mode,Other lines,You are skilled.,co_mis_04
+Misaki,golfer,VS Mode,Other lines,You're learning quickly!,co_mis_05
+Misaki,golfer,VS Mode,Other lines,The game doesn't matter.,co_mis_06
+Misaki,golfer,VS Mode,Other lines,I wait until match over.,co_mis_07
+Misaki,golfer,VS Mode,Other lines,"It's not you, it's me.",co_mis_08
+Misaki,golfer,VS Mode,Other lines,Why'd you bet on that horse?,co_mis_09
+Misaki,golfer,VS Mode,Other lines,Your fate is sealed.,co_mis_10
+Misaki,golfer,VS Mode,Other lines,I can taste victory!,co_mis_11
+Misaki,golfer,VS Mode,Other lines,I have you in my sights!,co_mis_12
+Misaki,golfer,On the course,Bogey or worse,I'm a horrible assassin!,g_mis1
+Misaki,golfer,On the course,Par,Do you know what steel smells like?,g_mis2
+Misaki,golfer,On the course,Birdie,What are your favorite funeral flowers?,g_mis3
+Misaki,golfer,On the course,Birdie,You are the first to ever see my face!,g_mis4
+Misaki,golfer,On the course,Eagle or better,Of injustice is not fair! (?),g_mis5
+Misaki,golfer,VS Mode,Wins by 3 or more,First I shatter your confidence.,vs_mis00
+Misaki,golfer,VS Mode,Wins by 2,Ninjas are trained to win at all costs.,vs_mis01
+Misaki,golfer,VS Mode,Wins by 1,"I had a mission, it is now complete.",vs_mis02
+Misaki,golfer,VS Mode,Wins in sudden death,Sudden death is my specialty.,vs_mis03
+Misaki,golfer,VS Mode,Loses in sudden death,I'll be in the other sudden death.,vs_mis04
+Misaki,golfer,VS Mode,Loses by 1,"I was sworn to do this, forgive me!",vs_mis05
+Misaki,golfer,VS Mode,Loses by 2,Many prefer to die playing golf.,vs_mis06
+Misaki,golfer,VS Mode,Loses by 3 or more,Any final shoutouts?,vs_mis07
+Misaki,golfer,VS Mode,3 or more ahead,I do my job.,sc_mis00
+Misaki,golfer,VS Mode,3 or more ahead,This club is a nice weapon!,sc_mis01
+Misaki,golfer,VS Mode,3 or more ahead,A golf ball could hurt someone.,sc_mis02
+Misaki,golfer,VS Mode,2 ahead,And I say goodnight.,sc_mis03
+Misaki,golfer,VS Mode,2 ahead,"Well, today isn't your birthday.",sc_mis04
+Misaki,golfer,VS Mode,2 ahead,My real name is Anonymous Assassin.,sc_mis05
+Misaki,golfer,VS Mode,1 ahead,You're on my radar!,sc_mis06
+Misaki,golfer,VS Mode,1 ahead,Just stand still for a moment.,sc_mis07
+Misaki,golfer,VS Mode,1 ahead,It's okay to be my prey.,sc_mis08
+Misaki,golfer,VS Mode,1 ahead,You have bullseyes all over you!,sc_mis09
+Misaki,golfer,VS Mode,Tied,You're becoming very sleepy.,sc_mis10
+Misaki,golfer,VS Mode,Tied,"I don't speak softly, I carry sword.",sc_mis11
+Misaki,golfer,VS Mode,Tied,I will wait until the tie is broken.,sc_mis12
+Misaki,golfer,VS Mode,Tied,I guess we shall continue.,sc_mis13
+Misaki,golfer,VS Mode,1 behind,I blew it.,sc_mis14
+Misaki,golfer,VS Mode,1 behind,"It's almost too quiet, isn't it?",sc_mis15
+Misaki,golfer,VS Mode,1 behind,It's lonely being an assassin.,sc_mis16
+Misaki,golfer,VS Mode,1 behind,I want you to be winning!,sc_mis17
+Misaki,golfer,VS Mode,2 behind,"You're not a friend, you're a paycheck!",sc_mis18
+Misaki,golfer,VS Mode,2 behind,Now you have insulted me!,sc_mis19
+Misaki,golfer,VS Mode,2 behind,It was easy to infiltrate this course.,sc_mis20
+Misaki,golfer,VS Mode,3 or more behind,A lack of security is your undoing.,sc_mis21
+Misaki,golfer,VS Mode,3 or more behind,I hope all these people won't mind.,sc_mis22
+Misaki,golfer,VS Mode,3 or more behind,"If you pay me money, I'll leave quietly.",sc_mis23
+Misaki,golfer,Multiplayer,Heckles,Hook or slice?,ya_mis_00
+Misaki,golfer,Multiplayer,Heckles,Can you press?,ya_mis_01
+Misaki,golfer,Multiplayer,Heckles,What's your favourite finger?,ya_mis_02
+Misaki,golfer,Multiplayer,Heckles,Hold the club tightly.,ya_mis_03
+Misaki,golfer,Multiplayer,Heckles,I have no address.,ya_mis_04
+Misaki,golfer,Multiplayer,Heckles,You will stop!,ya_mis_05
+Misaki,golfer,Multiplayer,Heckles,Fall!,ya_mis_06
+Misaki,golfer,Multiplayer,Heckles,Balls can explode.,ya_mis_07
+Misaki,golfer,Multiplayer,Heckles,You look good!,ya_mis_08
+Misaki,golfer,Multiplayer,Heckles,Nicely putted!,ya_mis_09
+Misaki,golfer,Multiplayer,Heckles,Hmmm.,ya_mis_10
+Misaki,golfer,Multiplayer,Heckles,You look confident!,ya_mis_11
+Misaki,golfer,On the course,Award ceremony,"Okay, I'm just an actress.",hy_mis1_00
+Misaki,golfer,On the course,Award ceremony,The score is not my concern.,hy_mis1_01
+Misaki,golfer,On the course,Award ceremony,So dishonorable!,hy_mis1_02
+Misaki,golfer,On the course,Award ceremony,I wasn't even here to win!,hy_mis1_03
+Misaki,golfer,On the course,Award ceremony,"Keep your head high, higher!",hy_mis2_00
+Misaki,golfer,On the course,Award ceremony,Just stand still for a moment.,hy_mis2_01
+Misaki,golfer,On the course,Award ceremony,Have you seen my swords?,hy_mis2_02
+Misaki,golfer,On the course,Award ceremony,Ninja Power!,hy_mis2_03
+Phoebe,golfer,On the course,Other reactions,Putter power! (?),jy_pho0
+Phoebe,golfer,On the course,Good swing,Go golf! (?),jy_pho1
+Phoebe,golfer,On the course,Mis-hit,I'm dizzy!,jy_pho2
+Phoebe,golfer,On the course,Stops very close to the hole,Please?,jy_pho3
+Phoebe,golfer,On the course,Other reactions,"Oh, give it to me!",jy_pho4
+Phoebe,golfer,On the course,Other reactions,You're doing so well!,jy_pho5
+Phoebe,golfer,On the course,Other reactions,You're doing so well!,jy_pho6
+Phoebe,golfer,VS Mode,Other lines,Seven what.,co_pho_00
+Phoebe,golfer,VS Mode,Other lines,I'm losing my tear!,co_pho_01
+Phoebe,golfer,VS Mode,Other lines,I'm all smiles!,co_pho_02
+Phoebe,golfer,VS Mode,Other lines,Not so good!,co_pho_03
+Phoebe,golfer,VS Mode,Other lines,"Good job, babe!",co_pho_04
+Phoebe,golfer,VS Mode,Other lines,Did you throw that?,co_pho_05
+Phoebe,golfer,VS Mode,Other lines,Frustrating!,co_pho_06
+Phoebe,golfer,VS Mode,Other lines,So unfair!,co_pho_07
+Phoebe,golfer,VS Mode,Other lines,Was that a good one?,co_pho_08
+Phoebe,golfer,VS Mode,Other lines,I'm grounded!,co_pho_09
+Phoebe,golfer,VS Mode,Other lines,"Come on, you guys!",co_pho_10
+Phoebe,golfer,VS Mode,Other lines,"I love you, Mom!",co_pho_11
+Phoebe,golfer,VS Mode,Other lines,I have so many trophies!,co_pho_12
+Phoebe,golfer,On the course,Bogey or worse,I'm gonna be thirty one day! POO!,g_pho1
+Phoebe,golfer,On the course,Par,I got a par everyone!,g_pho2
+Phoebe,golfer,On the course,Birdie,I don't like... kissing!,g_pho3
+Phoebe,golfer,On the course,Birdie,How do you like me now?,g_pho4
+Phoebe,golfer,On the course,Eagle or better,I got a hawk everybody! Yeah!,g_pho5
+Phoebe,golfer,VS Mode,Wins by 3 or more,Aren't you glad you picked me?,vs_pho00
+Phoebe,golfer,VS Mode,Wins by 2,When's the seventh inning stretch?,vs_pho01
+Phoebe,golfer,VS Mode,Wins by 1,Let's have a car wash!,vs_pho02
+Phoebe,golfer,VS Mode,Wins in sudden death,Don't knock it till you've teared it!,vs_pho03
+Phoebe,golfer,VS Mode,Loses in sudden death,At least I'm still class president.,vs_pho04
+Phoebe,golfer,VS Mode,Loses by 1,That's it! I'm getting a tattoo!,vs_pho05
+Phoebe,golfer,VS Mode,Loses by 2,"B-A-D, bad.",vs_pho06
+Phoebe,golfer,VS Mode,Loses by 3 or more,I let the whole school down.,vs_pho07
+Phoebe,golfer,VS Mode,3 or more ahead,You didn't notice my colored contacts.,sc_pho00
+Phoebe,golfer,VS Mode,3 or more ahead,It's gotta be the liquid diet!,sc_pho01
+Phoebe,golfer,VS Mode,3 or more ahead,Smiles breed winners!,sc_pho02
+Phoebe,golfer,VS Mode,2 ahead,"You'd go out with me, right?",sc_pho03
+Phoebe,golfer,VS Mode,2 ahead,I think I'm better than you.,sc_pho04
+Phoebe,golfer,VS Mode,2 ahead,You wouldn't have a spot on my squad.,sc_pho05
+Phoebe,golfer,VS Mode,1 ahead,Come visit our car wash fundraiser!,sc_pho06
+Phoebe,golfer,VS Mode,1 ahead,I won't tell anyone you lost to me.,sc_pho07
+Phoebe,golfer,VS Mode,1 ahead,Go wheatgrass!,sc_pho08
+Phoebe,golfer,VS Mode,1 ahead,You must really be bad.,sc_pho09
+Phoebe,golfer,VS Mode,Tied,My pigtails must be too tight!,sc_pho10
+Phoebe,golfer,VS Mode,Tied,Ties are bad! You look sad!,sc_pho11
+Phoebe,golfer,VS Mode,Tied,You better bring it!,sc_pho12
+Phoebe,golfer,VS Mode,Tied,I've seen three gophers today!,sc_pho13
+Phoebe,golfer,VS Mode,1 behind,"If you win, I'll prick you with a pin!",sc_pho14
+Phoebe,golfer,VS Mode,1 behind,Oh shoot!,sc_pho15
+Phoebe,golfer,VS Mode,1 behind,What is the dealio here?,sc_pho16
+Phoebe,golfer,VS Mode,1 behind,"If you like losing, you're a loser.",sc_pho17
+Phoebe,golfer,VS Mode,2 behind,I keep hooking!,sc_pho18
+Phoebe,golfer,VS Mode,2 behind,I need a makeover.,sc_pho19
+Phoebe,golfer,VS Mode,2 behind,I'm still special.,sc_pho20
+Phoebe,golfer,VS Mode,3 or more behind,Could it be my new shampoo?,sc_pho21
+Phoebe,golfer,VS Mode,3 or more behind,I'm giving myself detention!,sc_pho22
+Phoebe,golfer,VS Mode,3 or more behind,"I go to clubs, I don't use them!",sc_pho23
+Phoebe,golfer,Multiplayer,Heckles,You can't win!,ya_pho_00
+Phoebe,golfer,Multiplayer,Heckles,Pillow fight!,ya_pho_01
+Phoebe,golfer,Multiplayer,Heckles,I speak in rhymes!,ya_pho_02
+Phoebe,golfer,Multiplayer,Heckles,Use your nose!,ya_pho_03
+Phoebe,golfer,Multiplayer,Heckles,I'm not cheering.,ya_pho_04
+Phoebe,golfer,Multiplayer,Heckles,Miss it!,ya_pho_05
+Phoebe,golfer,Multiplayer,Heckles,Wiffer!,ya_pho_06
+Phoebe,golfer,Multiplayer,Heckles,That deserves a toe touch!,ya_pho_07
+Phoebe,golfer,Multiplayer,Heckles,You're not popular!,ya_pho_08
+Phoebe,golfer,Multiplayer,Heckles,Winner!,ya_pho_09
+Phoebe,golfer,Multiplayer,Heckles,Go team!,ya_pho_10
+Phoebe,golfer,Multiplayer,Heckles,You can do it!,ya_pho_11
+Phoebe,golfer,On the course,Award ceremony,I'm so proud of you!,hy_pho1_00
+Phoebe,golfer,On the course,Award ceremony,I'm the prettiest golfer!,hy_pho1_01
+Phoebe,golfer,On the course,Award ceremony,I'm a bad girl.,hy_pho1_02
+Phoebe,golfer,On the course,Award ceremony,I'm writing my scores down!,hy_pho1_03
+Phoebe,golfer,On the course,Award ceremony,Time for an energy bar.,hy_pho2_00
+Phoebe,golfer,On the course,Award ceremony,I'd like to thank my fingers.,hy_pho2_01
+Phoebe,golfer,On the course,Award ceremony,I should've cheated.,hy_pho2_02
+Phoebe,golfer,On the course,Award ceremony,It's all this peer pressure!,hy_pho2_03
+Ratchet,golfer,On the course,Other reactions,HA!,jy_rat0
+Ratchet,golfer,On the course,Good swing,Ho!,jy_rat1
+Ratchet,golfer,On the course,Mis-hit,What the?,jy_rat2
+Ratchet,golfer,On the course,Stops very close to the hole,Always room for improvement.,jy_rat3
+Ratchet,golfer,On the course,Other reactions,Blast!,jy_rat4
+Ratchet,golfer,On the course,Other reactions,Headed for a new galactic record!,jy_rat5
+Ratchet,golfer,On the course,Other reactions,People always play their best against me.,jy_rat6
+Ratchet,golfer,VS Mode,Other lines,Where's the RYNO when I need it?,co_rat_00
+Ratchet,golfer,VS Mode,Other lines,I'm going back to hoverboarding.,co_rat_01
+Ratchet,golfer,VS Mode,Other lines,I might pop out and blast a few robots.,co_rat_02
+Ratchet,golfer,VS Mode,Other lines,I saw that one coming!,co_rat_03
+Ratchet,golfer,VS Mode,Other lines,Want to join our team?,co_rat_04
+Ratchet,golfer,VS Mode,Other lines,Show off!,co_rat_05
+Ratchet,golfer,VS Mode,Other lines,You're no hero!,co_rat_06
+Ratchet,golfer,VS Mode,Other lines,I need a club upgrade.,co_rat_07
+Ratchet,golfer,VS Mode,Other lines,Alright!,co_rat_08
+Ratchet,golfer,VS Mode,Other lines,What's next?,co_rat_09
+Ratchet,golfer,VS Mode,Other lines,But I saved the galaxy!,co_rat_10
+Ratchet,golfer,VS Mode,Other lines,I can't wait to tell Clank.,co_rat_11
+Ratchet,golfer,VS Mode,Other lines,"After this, I'm going pro.",co_rat_12
+Ratchet,golfer,On the course,Bogey or worse,Son of a Qwark!,g_rat1
+Ratchet,golfer,On the course,Par,Close enough!,g_rat2
+Ratchet,golfer,On the course,Birdie,Anybody want an autograph.,g_rat3
+Ratchet,golfer,On the course,Birdie,Another one for Team Veldin! Ha!,g_rat4
+Ratchet,golfer,On the course,Eagle or better,Ha! Let's see Jak do that.,g_rat5
+Ratchet,golfer,On the course,Eagle or better,I can feel you idolizing me.,g_rat6
+Ratchet,golfer,VS Mode,Wins by 3 or more,Who needs Clank?,vs_rat00
+Ratchet,golfer,VS Mode,Wins by 2,This is pretty darn cool.,vs_rat01
+Ratchet,golfer,VS Mode,Wins by 1,Where's the after hours party?,vs_rat02
+Ratchet,golfer,VS Mode,Wins in sudden death,"Thought you had me scared, didn't ya?",vs_rat03
+Ratchet,golfer,VS Mode,Loses in sudden death,"Yeugh, I thought I had that one.",vs_rat04
+Ratchet,golfer,VS Mode,Loses by 1,"I'll be in my starship, crying.",vs_rat05
+Ratchet,golfer,VS Mode,Loses by 2,"Come on, best two out of three?",vs_rat06
+Ratchet,golfer,VS Mode,Loses by 3 or more,There goes my mascot status!,vs_rat07
+Ratchet,golfer,VS Mode,3 or more ahead,Are you even trying?,sc_rat00
+Ratchet,golfer,VS Mode,3 or more ahead,You've officially hit rock bottom!,sc_rat01
+Ratchet,golfer,VS Mode,3 or more ahead,That's what I'm talking about.,sc_rat02
+Ratchet,golfer,VS Mode,2 ahead,This is more fun than hoverboarding!,sc_rat03
+Ratchet,golfer,VS Mode,2 ahead,This is more fun than hoverboarding!,sc_rat04
+Ratchet,golfer,VS Mode,2 ahead,"I'm going commando, how about you?",sc_rat05
+Ratchet,golfer,VS Mode,1 ahead,Time to wrap this up.,sc_rat06
+Ratchet,golfer,VS Mode,1 ahead,You're lucky I don't have my blaster.,sc_rat07
+Ratchet,golfer,VS Mode,1 ahead,I need more action than this!,sc_rat08
+Ratchet,golfer,VS Mode,1 ahead,"Come on, let's pick up the pace!",sc_rat09
+Ratchet,golfer,VS Mode,Tied,You're better than you look.,sc_rat10
+Ratchet,golfer,VS Mode,Tied,This is getting intense!,sc_rat11
+Ratchet,golfer,VS Mode,Tied,I'm just trying to keep it interesting.,sc_rat12
+Ratchet,golfer,VS Mode,Tied,Always bet on the Lombax.,sc_rat13
+Ratchet,golfer,VS Mode,1 behind,Am I in a practical joke show?,sc_rat14
+Ratchet,golfer,VS Mode,1 behind,Are there any platinum bolts around here?,sc_rat15
+Ratchet,golfer,VS Mode,1 behind,How do I upgrade these clubs?,sc_rat16
+Ratchet,golfer,VS Mode,1 behind,"That's fine, I have unlimited lives.",sc_rat17
+Ratchet,golfer,VS Mode,2 behind,Did you take some lucky pills?,sc_rat18
+Ratchet,golfer,VS Mode,2 behind,I must be in an alternate dimension.,sc_rat19
+Ratchet,golfer,VS Mode,2 behind,"It's in my contract, I'm supposed to win!",sc_rat20
+Ratchet,golfer,VS Mode,3 or more behind,"That's it, this galaxy blows.",sc_rat21
+Ratchet,golfer,VS Mode,3 or more behind,Somebody get me my weapons!,sc_rat22
+Ratchet,golfer,VS Mode,3 or more behind,I should stick to starships and hoverboards.,sc_rat23
+Ratchet,golfer,Multiplayer,Heckles,Beats saving the galaxy!,ya_rat_00
+Ratchet,golfer,Multiplayer,Heckles,I'm the star of the show.,ya_rat_01
+Ratchet,golfer,Multiplayer,Heckles,First time playing?,ya_rat_02
+Ratchet,golfer,Multiplayer,Heckles,Aim for the little hole.,ya_rat_03
+Ratchet,golfer,Multiplayer,Heckles,This isn't your day.,ya_rat_04
+Ratchet,golfer,Multiplayer,Heckles,Try tennis!,ya_rat_05
+Ratchet,golfer,Multiplayer,Heckles,Fore! Five and six!,ya_rat_06
+Ratchet,golfer,Multiplayer,Heckles,Don't choke!,ya_rat_07
+Ratchet,golfer,Multiplayer,Heckles,Not bad.,ya_rat_08
+Ratchet,golfer,Multiplayer,Heckles,I could've made that.,ya_rat_09
+Ratchet,golfer,Multiplayer,Heckles,You've got a nice touch.,ya_rat_10
+Ratchet,golfer,Multiplayer,Heckles,Let her rip.,ya_rat_11
+Ratchet,golfer,On the course,Award ceremony,Alright!,hy_rat1_00
+Ratchet,golfer,On the course,Award ceremony,I should never have agreed to this.,hy_rat1_01
+Ratchet,golfer,On the course,Award ceremony,It's all in a day's work.,hy_rat1_02
+Ratchet,golfer,On the course,Award ceremony,Wanna be my new sidekick?,hy_rat1_03
+Ratchet,golfer,On the course,Award ceremony,Cool!,hy_rat2_00
+Ratchet,golfer,On the course,Award ceremony,Can I go back to my game now?,hy_rat2_01
+Ratchet,golfer,On the course,Award ceremony,It's all in a day's work.,hy_rat2_02
+Ratchet,golfer,On the course,Award ceremony,Nice job!,hy_rat2_03
+Regis,golfer,On the course,Other reactions,Barkia! (?),jy_reg0
+Regis,golfer,On the course,Good swing,Fetch this!,jy_reg1
+Regis,golfer,On the course,Mis-hit,The cat did it!,jy_reg2
+Regis,golfer,On the course,Stops very close to the hole,Argh?,jy_reg3
+Regis,golfer,On the course,Other reactions,I'm not a bird dog!,jy_reg4
+Regis,golfer,On the course,Other reactions,I'm a good dog!,jy_reg5
+Regis,golfer,On the course,Other reactions,I'm a good dog!,jy_reg6
+Regis,golfer,VS Mode,Other lines,And you thought dogs were stupid.,co_reg_00
+Regis,golfer,VS Mode,Other lines,I don't want the old treats!,co_reg_01
+Regis,golfer,VS Mode,Other lines,"I could eat grass, I'm so happy!",co_reg_02
+Regis,golfer,VS Mode,Other lines,How do you clean yourself?,co_reg_03
+Regis,golfer,VS Mode,Other lines,You got a lhasa apso!,co_reg_04
+Regis,golfer,VS Mode,Other lines,That'll make me drool!,co_reg_05
+Regis,golfer,VS Mode,Other lines,Go sniff yourself!,co_reg_06
+Regis,golfer,VS Mode,Other lines,My gloves are sticky!,co_reg_07
+Regis,golfer,VS Mode,Other lines,I'm howling at the moon!,co_reg_08
+Regis,golfer,VS Mode,Other lines,Good dog!,co_reg_09
+Regis,golfer,VS Mode,Other lines,It wasn't bacon!,co_reg_10
+Regis,golfer,VS Mode,Other lines,This is for me best poodle.,co_reg_11
+Regis,golfer,VS Mode,Other lines,Wahoo!,co_reg_12
+Regis,golfer,On the course,Bogey or worse,"Okay, fine. I'm not a pure breed.",g_reg1
+Regis,golfer,On the course,Par,"For best results, hit it one less. Yes!",g_reg2
+Regis,golfer,On the course,Birdie,My tail won't stop wagging.,g_reg3
+Regis,golfer,On the course,Birdie,Canned food is great!,g_reg4
+Regis,golfer,On the course,Eagle or better,Aren't I the cutest thing ever? Oh yeah!,g_reg5
+Regis,golfer,VS Mode,Wins by 3 or more,Where's the ball washer?,vs_reg00
+Regis,golfer,VS Mode,Wins by 2,"Everyone, throw me a bone!",vs_reg01
+Regis,golfer,VS Mode,Wins by 1,Consider this territory marked!,vs_reg02
+Regis,golfer,VS Mode,Wins in sudden death,I'll never stop begging.,vs_reg03
+Regis,golfer,VS Mode,Loses in sudden death,My collar feels awful tight!,vs_reg04
+Regis,golfer,VS Mode,Loses by 1,I wanna get my ears cropped.,vs_reg05
+Regis,golfer,VS Mode,Loses by 2,Do you have a sandwich bag?,vs_reg06
+Regis,golfer,VS Mode,Loses by 3 or more,"I'm not a dog, I'm a GOG!",vs_reg07
+Regis,golfer,VS Mode,3 or more ahead,You smell horrible!,sc_reg00
+Regis,golfer,VS Mode,3 or more ahead,Fetch my trophy!,sc_reg01
+Regis,golfer,VS Mode,3 or more ahead,"I'm swinging with poles, you know.",sc_reg02
+Regis,golfer,VS Mode,2 ahead,I'm biting your ankles!,sc_reg03
+Regis,golfer,VS Mode,2 ahead,I have a great sense of smell!,sc_reg04
+Regis,golfer,VS Mode,2 ahead,I'm putting you in my kennel!,sc_reg05
+Regis,golfer,VS Mode,1 ahead,Looks like your tail is a wagon.,sc_reg06
+Regis,golfer,VS Mode,1 ahead,Do you have a mint?,sc_reg07
+Regis,golfer,VS Mode,1 ahead,I'm the best and I deal with it.,sc_reg08
+Regis,golfer,VS Mode,1 ahead,I'm winning by a nose!,sc_reg09
+Regis,golfer,VS Mode,Tied,You have no sense!,sc_reg10
+Regis,golfer,VS Mode,Tied,"Watch out, boy, I'll chew you up.",sc_reg11
+Regis,golfer,VS Mode,Tied,I have a lot to do later.,sc_reg12
+Regis,golfer,VS Mode,Tied,Tie goes to the dog!,sc_reg13
+Regis,golfer,VS Mode,1 behind,"No, I won't whimper.",sc_reg14
+Regis,golfer,VS Mode,1 behind,I need a walk.,sc_reg15
+Regis,golfer,VS Mode,1 behind,I'm domesticated!,sc_reg16
+Regis,golfer,VS Mode,1 behind,"Oh no, electric fence!",sc_reg17
+Regis,golfer,VS Mode,2 behind,This dog's gone wild!,sc_reg18
+Regis,golfer,VS Mode,2 behind,Don't tell me to sit!,sc_reg19
+Regis,golfer,VS Mode,2 behind,I hate chewing gum!,sc_reg20
+Regis,golfer,VS Mode,3 or more behind,You roll over!,sc_reg21
+Regis,golfer,VS Mode,3 or more behind,My tail's between my legs.,sc_reg22
+Regis,golfer,VS Mode,3 or more behind,Doggone shame!,sc_reg23
+Regis,golfer,Multiplayer,Heckles,Bacon bacon bacon bacon.,ya_reg_00
+Regis,golfer,Multiplayer,Heckles,That's me!,ya_reg_01
+Regis,golfer,Multiplayer,Heckles,Are you from a pound?,ya_reg_02
+Regis,golfer,Multiplayer,Heckles,"Stay off me, Green!",ya_reg_03
+Regis,golfer,Multiplayer,Heckles,Fetch!,ya_reg_04
+Regis,golfer,Multiplayer,Heckles,Miss it!,ya_reg_05
+Regis,golfer,Multiplayer,Heckles,Fore!,ya_reg_06
+Regis,golfer,Multiplayer,Heckles,You're a mutt.,ya_reg_07
+Regis,golfer,Multiplayer,Heckles,You're a great player!,ya_reg_08
+Regis,golfer,Multiplayer,Heckles,You're making me drool!,ya_reg_09
+Regis,golfer,Multiplayer,Heckles,Give it your all!,ya_reg_10
+Regis,golfer,Multiplayer,Heckles,Great shot!,ya_reg_11
+Regis,golfer,On the course,Award ceremony,I'm the main dog!,hy_reg1_00
+Regis,golfer,On the course,Award ceremony,I refuse to be codependent!,hy_reg1_01
+Regis,golfer,On the course,Award ceremony,Maybe they'll let me in the club now!,hy_reg1_02
+Regis,golfer,On the course,Award ceremony,I'm gonna turn you into a bone.,hy_reg1_03
+Regis,golfer,On the course,Award ceremony,Woof! There it is!,hy_reg2_00
+Regis,golfer,On the course,Award ceremony,I'm gonna trash your shoes!,hy_reg2_01
+Regis,golfer,On the course,Award ceremony,Who's your favorite talking dog?,hy_reg2_02
+Regis,golfer,On the course,Award ceremony,Is there slobber on your putter?,hy_reg2_03
+Renee,golfer,On the course,Other reactions,Perfect!,jy_ren0
+Renee,golfer,On the course,Good swing,Alright!,jy_ren1
+Renee,golfer,On the course,Mis-hit,Nuts.,jy_ren2
+Renee,golfer,On the course,Stops very close to the hole,Go in!,jy_ren3
+Renee,golfer,On the course,Other reactions,I was counting on that.,jy_ren4
+Renee,golfer,On the course,Other reactions,We can win this!,jy_ren5
+Renee,golfer,On the course,Other reactions,You can do it!,jy_ren6
+Renee,golfer,VS Mode,Other lines,Let's take it to the lab.,co_ren_00
+Renee,golfer,VS Mode,Other lines,"Oops, I guess I made a faux pas.",co_ren_01
+Renee,golfer,VS Mode,Other lines,I invented perfection.,co_ren_02
+Renee,golfer,VS Mode,Other lines,Count to 10.,co_ren_03
+Renee,golfer,VS Mode,Other lines,Nicely done!,co_ren_04
+Renee,golfer,VS Mode,Other lines,Improbable.,co_ren_05
+Renee,golfer,VS Mode,Other lines,I'll run some tests.,co_ren_06
+Renee,golfer,VS Mode,Other lines,I'm playing with your mind.,co_ren_07
+Renee,golfer,VS Mode,Other lines,I'll speak for a grand.,co_ren_08
+Renee,golfer,VS Mode,Other lines,I doctored the ball.,co_ren_09
+Renee,golfer,VS Mode,Other lines,"Come on, help me out here!",co_ren_10
+Renee,golfer,VS Mode,Other lines,I can make my manicure!,co_ren_11
+Renee,golfer,VS Mode,Other lines,Is my driver ready?,co_ren_12
+Renee,golfer,On the course,Bogey or worse,I hate losing!,g_ren1
+Renee,golfer,On the course,Par,This keeps me on track.,g_ren2
+Renee,golfer,On the course,Birdie,Didn't break a sweat.,g_ren3
+Renee,golfer,On the course,Birdie,The right combination.,g_ren4
+Renee,golfer,On the course,Eagle or better,My calculations were correct.,g_ren5
+Renee,golfer,VS Mode,Wins by 3 or more,Success breeds me.,vs_ren00
+Renee,golfer,VS Mode,Wins by 2,My opponent had no osmosis.,vs_ren01
+Renee,golfer,VS Mode,Wins by 1,Get me away from these cretins!,vs_ren02
+Renee,golfer,VS Mode,Wins in sudden death,Of course I love me!,vs_ren03
+Renee,golfer,VS Mode,Loses in sudden death,Who designed the aqueducts here?,vs_ren04
+Renee,golfer,VS Mode,Loses by 1,This is not a controlled environment.,vs_ren05
+Renee,golfer,VS Mode,Loses by 2,"Someone will lose, and it's not me.",vs_ren06
+Renee,golfer,VS Mode,Loses by 3 or more,Word up!,vs_ren07
+Renee,golfer,VS Mode,3 or more ahead,I need to be around rich people.,sc_ren00
+Renee,golfer,VS Mode,3 or more ahead,Guess how much my shoes cost.,sc_ren01
+Renee,golfer,VS Mode,3 or more ahead,How's your stock portfolio?,sc_ren02
+Renee,golfer,VS Mode,2 ahead,Hope you have a good retirement plan.,sc_ren03
+Renee,golfer,VS Mode,2 ahead,I'll be the next woman in space.,sc_ren04
+Renee,golfer,VS Mode,2 ahead,My face is beyond perfect.,sc_ren05
+Renee,golfer,VS Mode,1 ahead,I'll be the first woman president.,sc_ren06
+Renee,golfer,VS Mode,1 ahead,This was a nice vacation. Thanks.,sc_ren07
+Renee,golfer,VS Mode,1 ahead,Let's go to lunch. You're buying.,sc_ren08
+Renee,golfer,VS Mode,1 ahead,I've never played golf before.,sc_ren09
+Renee,golfer,VS Mode,Tied,I've never tied in my life.,sc_ren10
+Renee,golfer,VS Mode,Tied,Gravity hasn't treated you well.,sc_ren11
+Renee,golfer,VS Mode,Tied,We seem to be evenly matched.,sc_ren12
+Renee,golfer,VS Mode,Tied,Who's your pro?,sc_ren13
+Renee,golfer,VS Mode,1 behind,Watch out! I can be a mad scientist!,sc_ren14
+Renee,golfer,VS Mode,1 behind,I miss my days in the Peace Corps.,sc_ren15
+Renee,golfer,VS Mode,1 behind,I will appeal this.,sc_ren16
+Renee,golfer,VS Mode,1 behind,You did your homework.,sc_ren17
+Renee,golfer,VS Mode,2 behind,This experiment is going all wrong!,sc_ren18
+Renee,golfer,VS Mode,2 behind,"So, do you work in construction?",sc_ren19
+Renee,golfer,VS Mode,2 behind,Are you out here every day?,sc_ren20
+Renee,golfer,VS Mode,3 or more behind,The Board of Trustees will call you.,sc_ren21
+Renee,golfer,VS Mode,3 or more behind,You'll be hearing from my lawyers.,sc_ren22
+Renee,golfer,VS Mode,3 or more behind,How are you cheating?,sc_ren23
+Renee,golfer,Multiplayer,Heckles,Pedestrian.,ya_ren_00
+Renee,golfer,Multiplayer,Heckles,Great!,ya_ren_01
+Renee,golfer,Multiplayer,Heckles,Need a cure for you!,ya_ren_02
+Renee,golfer,Multiplayer,Heckles,Hate playing me?,ya_ren_03
+Renee,golfer,Multiplayer,Heckles,You're a member?,ya_ren_04
+Renee,golfer,Multiplayer,Heckles,That better not go in.,ya_ren_05
+Renee,golfer,Multiplayer,Heckles,Forehead!,ya_ren_06
+Renee,golfer,Multiplayer,Heckles,Horrible form!,ya_ren_07
+Renee,golfer,Multiplayer,Heckles,Good!,ya_ren_08
+Renee,golfer,Multiplayer,Heckles,I feel challenged.,ya_ren_09
+Renee,golfer,Multiplayer,Heckles,You are good.,ya_ren_10
+Renee,golfer,Multiplayer,Heckles,You work out?,ya_ren_11
+Renee,golfer,On the course,Award ceremony,What a surprise! Improved!,hy_ren1_00
+Renee,golfer,On the course,Award ceremony,This is my Waterloo.,hy_ren1_01
+Renee,golfer,On the course,Award ceremony,Hello Limelight!,hy_ren1_02
+Renee,golfer,On the course,Award ceremony,Just as I predicted.,hy_ren1_03
+Renee,golfer,On the course,Award ceremony,Greater than perfect?,hy_ren2_00
+Renee,golfer,On the course,Award ceremony,There is no real hypothesis.,hy_ren2_01
+Renee,golfer,On the course,Award ceremony,I win again!,hy_ren2_02
+Renee,golfer,On the course,Award ceremony,I want the scorekeeper's name.,hy_ren2_03
+Sam,golfer,On the course,Other reactions,Samurai!,jy_sam0
+Sam,golfer,On the course,Good swing,Shobu!,jy_sam1
+Sam,golfer,On the course,Mis-hit,Devil's Shoe!,jy_sam2
+Sam,golfer,On the course,Stops very close to the hole,This no good!,jy_sam3
+Sam,golfer,On the course,Other reactions,Chop brick in half!,jy_sam4
+Sam,golfer,On the course,Other reactions,You honorary samurai!,jy_sam5
+Sam,golfer,On the course,Other reactions,You're my sensei!,jy_sam6
+Sam,golfer,VS Mode,Other lines,We battle to death!,co_sam_00
+Sam,golfer,VS Mode,Other lines,You're the son of my father!,co_sam_01
+Sam,golfer,VS Mode,Other lines,Revenge good!,co_sam_02
+Sam,golfer,VS Mode,Other lines,Coward man!,co_sam_03
+Sam,golfer,VS Mode,Other lines,Ponytail good!,co_sam_04
+Sam,golfer,VS Mode,Other lines,Good job!,co_sam_05
+Sam,golfer,VS Mode,Other lines,Your silence is evil!,co_sam_06
+Sam,golfer,VS Mode,Other lines,Stop coughing!,co_sam_07
+Sam,golfer,VS Mode,Other lines,Take me to city!,co_sam_08
+Sam,golfer,VS Mode,Other lines,"I, Emperor!",co_sam_09
+Sam,golfer,VS Mode,Other lines,Pants are wet!,co_sam_10
+Sam,golfer,VS Mode,Other lines,See you in sequel.,co_sam_11
+Sam,golfer,VS Mode,Other lines,I win hole!,co_sam_12
+Sam,golfer,On the course,Bogey or worse,"Oh, that is no good!",g_sam1
+Sam,golfer,On the course,Par,Master of par!,g_sam2
+Sam,golfer,On the course,Birdie,Ball disappear in hole!,g_sam3
+Sam,golfer,On the course,Birdie,Chonmage!,g_sam4
+Sam,golfer,On the course,Eagle or better,Time for pot pie!,g_sam5
+Sam,golfer,On the course,Eagle or better,Call the cleaners! HOO-AHHH!,g_sam6
+Sam,golfer,VS Mode,Wins by 3 or more,I am master of masters!,vs_sam00
+Sam,golfer,VS Mode,Wins by 2,Who wants peanuts?,vs_sam01
+Sam,golfer,VS Mode,Wins by 1,Get bored! Go fast!,vs_sam02
+Sam,golfer,VS Mode,Wins in sudden death,"Don't worry, be happy!",vs_sam03
+Sam,golfer,VS Mode,Loses in sudden death,Strangle clubs!,vs_sam04
+Sam,golfer,VS Mode,Loses by 1,Unplug system!,vs_sam05
+Sam,golfer,VS Mode,Loses by 2,I'm ashamed! Ashamed!,vs_sam06
+Sam,golfer,VS Mode,Loses by 3 or more,"Oh, I blame wife.",vs_sam07
+Sam,golfer,VS Mode,3 or more ahead,Kick your butt!,sc_sam00
+Sam,golfer,VS Mode,3 or more ahead,No chance for you!,sc_sam01
+Sam,golfer,VS Mode,3 or more ahead,Momma's boy!,sc_sam02
+Sam,golfer,VS Mode,2 ahead,Chop you like tree!,sc_sam03
+Sam,golfer,VS Mode,2 ahead,Your soup is cold!,sc_sam04
+Sam,golfer,VS Mode,2 ahead,Your club is crooked!,sc_sam05
+Sam,golfer,VS Mode,1 ahead,You have shamed course!,sc_sam06
+Sam,golfer,VS Mode,1 ahead,"Bow to me, grasshopper!",sc_sam07
+Sam,golfer,VS Mode,1 ahead,Give me your computer!,sc_sam08
+Sam,golfer,VS Mode,1 ahead,Loan shark!,sc_sam09
+Sam,golfer,VS Mode,Tied,Ties are for weak!,sc_sam10
+Sam,golfer,VS Mode,Tied,I steal your tires!,sc_sam11
+Sam,golfer,VS Mode,Tied,Sissy Mama!,sc_sam12
+Sam,golfer,VS Mode,Tied,"I'm not Thai, I'm Japanese!",sc_sam13
+Sam,golfer,VS Mode,1 behind,Look out for spider!,sc_sam14
+Sam,golfer,VS Mode,1 behind,Shut up birds!,sc_sam15
+Sam,golfer,VS Mode,1 behind,Take cold shower!,sc_sam16
+Sam,golfer,VS Mode,1 behind,I run marathon!,sc_sam17
+Sam,golfer,VS Mode,2 behind,Shut up gallery!,sc_sam18
+Sam,golfer,VS Mode,2 behind,I hate game!,sc_sam19
+Sam,golfer,VS Mode,2 behind,I find your uncle!,sc_sam20
+Sam,golfer,VS Mode,3 or more behind,No sarcasm!,sc_sam21
+Sam,golfer,VS Mode,3 or more behind,I take your gravy.,sc_sam22
+Sam,golfer,VS Mode,3 or more behind,Back to car wash!,sc_sam23
+Sam,golfer,Multiplayer,Heckles,Silly golfer!,ya_sam_00
+Sam,golfer,Multiplayer,Heckles,Shishamo!,ya_sam_01
+Sam,golfer,Multiplayer,Heckles,You aggro!,ya_sam_02
+Sam,golfer,Multiplayer,Heckles,Where my wife?,ya_sam_03
+Sam,golfer,Multiplayer,Heckles,Rat leg!,ya_sam_04
+Sam,golfer,Multiplayer,Heckles,Alien feet!,ya_sam_05
+Sam,golfer,Multiplayer,Heckles,You pot sticker!,ya_sam_06
+Sam,golfer,Multiplayer,Heckles,WASSAP!,ya_sam_07
+Sam,golfer,Multiplayer,Heckles,Not bad!,ya_sam_08
+Sam,golfer,Multiplayer,Heckles,Good putter!,ya_sam_09
+Sam,golfer,Multiplayer,Heckles,Good shot!,ya_sam_10
+Sam,golfer,Multiplayer,Heckles,Smack ball!,ya_sam_11
+Sam,golfer,On the course,Award ceremony,Can I use your cellphone?,hy_sam1_00
+Sam,golfer,On the course,Award ceremony,Don't hold press conference!,hy_sam1_01
+Sam,golfer,On the course,Award ceremony,Hold press conference!,hy_sam1_02
+Sam,golfer,On the course,Award ceremony,For my master!,hy_sam1_03
+Sam,golfer,On the course,Award ceremony,Super Sam!,hy_sam2_00
+Sam,golfer,On the course,Award ceremony,Hostile takeover!,hy_sam2_01
+Sam,golfer,On the course,Award ceremony,Fix my bangs!,hy_sam2_02
+Sam,golfer,On the course,Award ceremony,Lampshade!,hy_sam2_03
+T-Bone,golfer,On the course,Other reactions,FEUGH.,jy_tbo0
+T-Bone,golfer,On the course,Good swing,Served!,jy_tbo1
+T-Bone,golfer,On the course,Mis-hit,Wack!,jy_tbo2
+T-Bone,golfer,On the course,Stops very close to the hole,"You best roll, ball!",jy_tbo3
+T-Bone,golfer,On the course,Other reactions,Fudgesicles!,jy_tbo4
+T-Bone,golfer,On the course,Other reactions,My limo got a cockatoo inside.,jy_tbo5
+T-Bone,golfer,On the course,Other reactions,Diva-licious!,jy_tbo6
+T-Bone,golfer,VS Mode,Other lines,My real name's Tiffany.,co_tbo_00
+T-Bone,golfer,VS Mode,Other lines,Give me your fingernails.,co_tbo_01
+T-Bone,golfer,VS Mode,Other lines,You don't wanna meet my friends.,co_tbo_02
+T-Bone,golfer,VS Mode,Other lines,This course smells.,co_tbo_03
+T-Bone,golfer,VS Mode,Other lines,Who's gonna shoot you?,co_tbo_04
+T-Bone,golfer,VS Mode,Other lines,Nah mean?,co_tbo_05
+T-Bone,golfer,VS Mode,Other lines,Oh I'm bad a'ight.,co_tbo_06
+T-Bone,golfer,VS Mode,Other lines,Are you scared of me?,co_tbo_07
+T-Bone,golfer,VS Mode,Other lines,Sucka.,co_tbo_08
+T-Bone,golfer,VS Mode,Other lines,I did.,co_tbo_09
+T-Bone,golfer,VS Mode,Other lines,Other button punk.,co_tbo_10
+T-Bone,golfer,VS Mode,Other lines,Nice waste of 45 minutes.,co_tbo_11
+T-Bone,golfer,VS Mode,Other lines,I was born to win.,co_tbo_12
+T-Bone,golfer,On the course,Bogey or worse,Give me the vaccine! Just give me the vax! Give me the vaccine!,g_tbo1
+T-Bone,golfer,On the course,Par,"Yeah, give me a little skin.",g_tbo2
+T-Bone,golfer,On the course,Birdie,"How you like me now, fool?",g_tbo3
+T-Bone,golfer,On the course,Birdie,Whoo! You heard me! Ha-HA!,g_tbo4
+T-Bone,golfer,On the course,Eagle or better,You know you're in trouble now!,g_tbo5
+T-Bone,golfer,On the course,Eagle or better,Let the revolution begin.,g_tbo6
+T-Bone,golfer,VS Mode,Wins by 3 or more,"Call now, my operators are standing by.",vs_tbo00
+T-Bone,golfer,VS Mode,Wins by 2,Wasn't even close.,vs_tbo01
+T-Bone,golfer,VS Mode,Wins by 1,"Okay, that was close.",vs_tbo02
+T-Bone,golfer,VS Mode,Wins in sudden death,"Yeah, dawg.",vs_tbo03
+T-Bone,golfer,VS Mode,Loses in sudden death,Have you seen my flamethrower?,vs_tbo04
+T-Bone,golfer,VS Mode,Loses by 1,My pediatrician is the best.,vs_tbo05
+T-Bone,golfer,VS Mode,Loses by 2,Nobody laugh.,vs_tbo06
+T-Bone,golfer,VS Mode,Loses by 3 or more,"My moms ain't here, is she?",vs_tbo07
+T-Bone,golfer,VS Mode,3 or more ahead,I always vote libertarian.,sc_tbo00
+T-Bone,golfer,VS Mode,3 or more ahead,Oh yeah!,sc_tbo01
+T-Bone,golfer,VS Mode,3 or more ahead,This is for the Save the Whales Foundation.,sc_tbo02
+T-Bone,golfer,VS Mode,2 ahead,I got a summer home in Phoenix.,sc_tbo03
+T-Bone,golfer,VS Mode,2 ahead,"Yeah, let's throw a parade.",sc_tbo04
+T-Bone,golfer,VS Mode,2 ahead,I got chrome on my wheels.,sc_tbo05
+T-Bone,golfer,VS Mode,1 ahead,I'm an unstoppable force.,sc_tbo06
+T-Bone,golfer,VS Mode,1 ahead,I got four stomachs.,sc_tbo07
+T-Bone,golfer,VS Mode,1 ahead,Ain't no one gotten this close in a while.,sc_tbo08
+T-Bone,golfer,VS Mode,1 ahead,What up?,sc_tbo09
+T-Bone,golfer,VS Mode,Tied,I feel you dawg.,sc_tbo10
+T-Bone,golfer,VS Mode,Tied,"This won't last, I'm too good.",sc_tbo11
+T-Bone,golfer,VS Mode,Tied,I feel you dawg.,sc_tbo12
+T-Bone,golfer,VS Mode,Tied,You crazy!,sc_tbo13
+T-Bone,golfer,VS Mode,1 behind,This is how we do.,sc_tbo14
+T-Bone,golfer,VS Mode,1 behind,I believe gravy.,sc_tbo15
+T-Bone,golfer,VS Mode,1 behind,Think before you swing again.,sc_tbo16
+T-Bone,golfer,VS Mode,1 behind,This is work.,sc_tbo17
+T-Bone,golfer,VS Mode,2 behind,Maybe I'm getting through to you.,sc_tbo18
+T-Bone,golfer,VS Mode,2 behind,I'll see you in the parking lot.,sc_tbo19
+T-Bone,golfer,VS Mode,2 behind,Meet me outside.,sc_tbo20
+T-Bone,golfer,VS Mode,3 or more behind,Best watch your back.,sc_tbo21
+T-Bone,golfer,VS Mode,3 or more behind,I'm actually quite sensitive.,sc_tbo22
+T-Bone,golfer,VS Mode,3 or more behind,I ain't digging this.,sc_tbo23
+T-Bone,golfer,Multiplayer,Heckles,We playin' prison rules!,ya_tbo_00
+T-Bone,golfer,Multiplayer,Heckles,I'm in your head.,ya_tbo_01
+T-Bone,golfer,Multiplayer,Heckles,"You don't get it, do you?",ya_tbo_02
+T-Bone,golfer,Multiplayer,Heckles,You eat breakfast!,ya_tbo_03
+T-Bone,golfer,Multiplayer,Heckles,Going back to the country club.,ya_tbo_04
+T-Bone,golfer,Multiplayer,Heckles,Fore!,ya_tbo_05
+T-Bone,golfer,Multiplayer,Heckles,Back that ball up.,ya_tbo_06
+T-Bone,golfer,Multiplayer,Heckles,You swing like my mama.,ya_tbo_07
+T-Bone,golfer,Multiplayer,Heckles,I don't do compliments.,ya_tbo_08
+T-Bone,golfer,Multiplayer,Heckles,Holla!,ya_tbo_09
+T-Bone,golfer,Multiplayer,Heckles,Smooth swing.,ya_tbo_10
+T-Bone,golfer,Multiplayer,Heckles,You want a box of dirt?,ya_tbo_11
+T-Bone,golfer,On the course,Award ceremony,It's time for bling.,hy_tbo1_00
+T-Bone,golfer,On the course,Award ceremony,I don't like losing.,hy_tbo1_01
+T-Bone,golfer,On the course,Award ceremony,I was an Earth Science major!,hy_tbo1_02
+T-Bone,golfer,On the course,Award ceremony,I'm gonna put on my sweater.,hy_tbo1_03
+T-Bone,golfer,On the course,Award ceremony,I'm getting a new whip.,hy_tbo2_00
+T-Bone,golfer,On the course,Award ceremony,Someone's gon' get hurt.,hy_tbo2_01
+T-Bone,golfer,On the course,Award ceremony,"Yeah, save the whales!",hy_tbo2_02
+T-Bone,golfer,On the course,Award ceremony,Who wants to go to 40 deuce?,hy_tbo2_03
+Tiffany,golfer,On the course,Other reactions,Booyah!,jy_tif0
+Tiffany,golfer,On the course,Good swing,Highlight!,jy_tif1
+Tiffany,golfer,On the course,Mis-hit,Crumbs!,jy_tif2
+Tiffany,golfer,On the course,Stops very close to the hole,I'm out!,jy_tif3
+Tiffany,golfer,On the course,Other reactions,This is so gross.,jy_tif4
+Tiffany,golfer,On the course,Other reactions,I have a major wedgie.,jy_tif5
+Tiffany,golfer,On the course,Other reactions,Quit staring at me!,jy_tif6
+Tiffany,golfer,VS Mode,Other lines,Do I really have to keep playing?,co_tif_00
+Tiffany,golfer,VS Mode,Other lines,Sunless tanning lotion rules!,co_tif_01
+Tiffany,golfer,VS Mode,Other lines,I'm an attention-getter!,co_tif_02
+Tiffany,golfer,VS Mode,Other lines,Was that a pity shot?,co_tif_03
+Tiffany,golfer,VS Mode,Other lines,Do you drive a Jeep?,co_tif_04
+Tiffany,golfer,VS Mode,Other lines,Are you European?,co_tif_05
+Tiffany,golfer,VS Mode,Other lines,Ugh! Get me a juice!,co_tif_06
+Tiffany,golfer,VS Mode,Other lines,Mom!,co_tif_07
+Tiffany,golfer,VS Mode,Other lines,"Ooh, I like big clubs!",co_tif_08
+Tiffany,golfer,VS Mode,Other lines,That rolls!,co_tif_09
+Tiffany,golfer,VS Mode,Other lines,My teeth sparkle!,co_tif_10
+Tiffany,golfer,VS Mode,Other lines,This is the best!,co_tif_11
+Tiffany,golfer,VS Mode,Other lines,I heart golf!,co_tif_12
+Tiffany,golfer,On the course,Bogey or worse,I said to get the blue dress!,g_tif1
+Tiffany,golfer,On the course,Par,"This is the simple life, yeah.",g_tif2
+Tiffany,golfer,On the course,Birdie,"Mwah! Birdie! That's good, right?",g_tif3
+Tiffany,golfer,On the course,Birdie,Did somebody videotape that? Oops!,g_tif4
+Tiffany,golfer,On the course,Eagle or better,This is like so exciting!,g_tif5
+Tiffany,golfer,On the course,Eagle or better,"Call and vote for me, America! Wait!",g_tif6
+Tiffany,golfer,VS Mode,Wins by 3 or more,"He was like, we were like, whatever!",vs_tif00
+Tiffany,golfer,VS Mode,Wins by 2,"Where's the media, hello!",vs_tif01
+Tiffany,golfer,VS Mode,Wins by 1,Doesn't anyone want an autograph?,vs_tif02
+Tiffany,golfer,VS Mode,Wins in sudden death,"If there's a table, I'll dance on it!",vs_tif03
+Tiffany,golfer,VS Mode,Loses in sudden death,I sing to be annoying.,vs_tif04
+Tiffany,golfer,VS Mode,Loses by 1,"So close, and yet I lost!",vs_tif05
+Tiffany,golfer,VS Mode,Loses by 2,"Where's my bracelet, anyone?",vs_tif06
+Tiffany,golfer,VS Mode,Loses by 3 or more,I can't believe I even came here!,vs_tif07
+Tiffany,golfer,VS Mode,3 or more ahead,The Dregs of society go to golf matches.,sc_tif00
+Tiffany,golfer,VS Mode,3 or more ahead,I'm gonna be the next teen idol!,sc_tif01
+Tiffany,golfer,VS Mode,3 or more ahead,And the rich get richer!,sc_tif02
+Tiffany,golfer,VS Mode,2 ahead,Why do cute boys have to lie?,sc_tif03
+Tiffany,golfer,VS Mode,2 ahead,I'm happy as a pappy!,sc_tif04
+Tiffany,golfer,VS Mode,2 ahead,"I'm winning, I'm winning!",sc_tif05
+Tiffany,golfer,VS Mode,1 ahead,Ripped pecs are the bomb!,sc_tif06
+Tiffany,golfer,VS Mode,1 ahead,My mouth always tastes like helium.,sc_tif07
+Tiffany,golfer,VS Mode,1 ahead,Maybe you should practice more.,sc_tif08
+Tiffany,golfer,VS Mode,1 ahead,I'm on fire today!,sc_tif09
+Tiffany,golfer,VS Mode,Tied,I love heavy metal music!,sc_tif10
+Tiffany,golfer,VS Mode,Tied,Why can't I buy victory?,sc_tif11
+Tiffany,golfer,VS Mode,Tied,So do we like have the same score?,sc_tif12
+Tiffany,golfer,VS Mode,Tied,Who's keeping track of the score anyway?,sc_tif13
+Tiffany,golfer,VS Mode,1 behind,Leg warmers will make a comeback!,sc_tif14
+Tiffany,golfer,VS Mode,1 behind,This is so totally unfair!,sc_tif15
+Tiffany,golfer,VS Mode,1 behind,Makeup! Where's makeup?,sc_tif16
+Tiffany,golfer,VS Mode,1 behind,I wanna go to my trailer!,sc_tif17
+Tiffany,golfer,VS Mode,2 behind,My cat's breath smells like cat food.,sc_tif18
+Tiffany,golfer,VS Mode,2 behind,Is it possible that you quit?,sc_tif19
+Tiffany,golfer,VS Mode,2 behind,Don't make me spank you!,sc_tif20
+Tiffany,golfer,VS Mode,3 or more behind,I can't lose to a civilian!,sc_tif21
+Tiffany,golfer,VS Mode,3 or more behind,I read about losing once.,sc_tif22
+Tiffany,golfer,VS Mode,3 or more behind,Pretty girls don't lose.,sc_tif23
+Tiffany,golfer,Multiplayer,Heckles,You sound weird.,ya_tif_00
+Tiffany,golfer,Multiplayer,Heckles,Hello.,ya_tif_01
+Tiffany,golfer,Multiplayer,Heckles,You're chubby!,ya_tif_02
+Tiffany,golfer,Multiplayer,Heckles,Choke!,ya_tif_03
+Tiffany,golfer,Multiplayer,Heckles,That was extremely lame.,ya_tif_04
+Tiffany,golfer,Multiplayer,Heckles,Oops!,ya_tif_05
+Tiffany,golfer,Multiplayer,Heckles,Look out!,ya_tif_06
+Tiffany,golfer,Multiplayer,Heckles,Miss it!,ya_tif_07
+Tiffany,golfer,Multiplayer,Heckles,Great!,ya_tif_08
+Tiffany,golfer,Multiplayer,Heckles,Cool!,ya_tif_09
+Tiffany,golfer,Multiplayer,Heckles,There!,ya_tif_10
+Tiffany,golfer,Multiplayer,Heckles,Swing fast!,ya_tif_11
+Tiffany,golfer,On the course,Award ceremony,Head of the class!,hy_tif1_00
+Tiffany,golfer,On the course,Award ceremony,I'd like to announce I am not smart.,hy_tif1_01
+Tiffany,golfer,On the course,Award ceremony,Everybody freak out!,hy_tif1_02
+Tiffany,golfer,On the course,Award ceremony,Who's in the mood for chicken?,hy_tif1_03
+Tiffany,golfer,On the course,Award ceremony,"Once again, I'm perfect!",hy_tif2_00
+Tiffany,golfer,On the course,Award ceremony,And my belly button's cold!,hy_tif2_01
+Tiffany,golfer,On the course,Award ceremony,I like so won!,hy_tif2_02
+Tiffany,golfer,On the course,Award ceremony,You push my buttons like a pro!,hy_tif2_03
+Toni,golfer,On the course,Other reactions,Creamy!,jy_ton0
+Toni,golfer,On the course,Good swing,Cilantro!,jy_ton1
+Toni,golfer,On the course,Mis-hit,Am angry.,jy_ton2
+Toni,golfer,On the course,Stops very close to the hole,"Come on, baby!",jy_ton3
+Toni,golfer,On the course,Other reactions,The deal's dead.,jy_ton4
+Toni,golfer,On the course,Other reactions,You got it in you.,jy_ton5
+Toni,golfer,On the course,Other reactions,You're not so bad.,jy_ton6
+Toni,golfer,VS Mode,Other lines,I'm gonna cleft your palate!,co_ton_00
+Toni,golfer,VS Mode,Other lines,Pull the car around!,co_ton_01
+Toni,golfer,VS Mode,Other lines,It's time for a new boat!,co_ton_02
+Toni,golfer,VS Mode,Other lines,You're doing the right thing.,co_ton_03
+Toni,golfer,VS Mode,Other lines,You're a good people.,co_ton_04
+Toni,golfer,VS Mode,Other lines,You'll find yourself in the jar.,co_ton_05
+Toni,golfer,VS Mode,Other lines,It's no good!,co_ton_06
+Toni,golfer,VS Mode,Other lines,Pasta Fazool!,co_ton_07
+Toni,golfer,VS Mode,Other lines,Today is a good day.,co_ton_08
+Toni,golfer,VS Mode,Other lines,That's a souvenir!,co_ton_09
+Toni,golfer,VS Mode,Other lines,I don't know about this.,co_ton_10
+Toni,golfer,VS Mode,Other lines,This puts me in the lead!,co_ton_11
+Toni,golfer,VS Mode,Other lines,"I like you, you let me win.",co_ton_12
+Toni,golfer,On the course,Bogey or worse,Maybe I should go back... into construction!,g_ton1
+Toni,golfer,On the course,Par,From Gangster to Golfer in one week!,g_ton2
+Toni,golfer,On the course,Birdie,My crew never doubted me!,g_ton3
+Toni,golfer,On the course,Birdie,Let's sing a song!,g_ton4
+Toni,golfer,On the course,Eagle or better,I'd like to thank myself!,g_ton5
+Toni,golfer,On the course,Eagle or better,Where's the confetti?,g_ton6
+Toni,golfer,VS Mode,Wins by 3 or more,Badabing!,vs_ton00
+Toni,golfer,VS Mode,Wins by 2,The clubhouse is all mine!,vs_ton01
+Toni,golfer,VS Mode,Wins by 1,Drinks for everybody!,vs_ton02
+Toni,golfer,VS Mode,Wins in sudden death,I always win a game of Sudden Death.,vs_ton03
+Toni,golfer,VS Mode,Loses in sudden death,There's gonna be another sudden death!,vs_ton04
+Toni,golfer,VS Mode,Loses by 1,Nice has nothing to do with it.,vs_ton05
+Toni,golfer,VS Mode,Loses by 2,I'll take you out of my boat.,vs_ton06
+Toni,golfer,VS Mode,Loses by 3 or more,Ten years I'm happy to be outside.,vs_ton07
+Toni,golfer,VS Mode,3 or more ahead,I'm one of the good guys.,sc_ton00
+Toni,golfer,VS Mode,3 or more ahead,You see my gold chain.,sc_ton01
+Toni,golfer,VS Mode,3 or more ahead,Any last requests?,sc_ton02
+Toni,golfer,VS Mode,2 ahead,Did you go to college?,sc_ton03
+Toni,golfer,VS Mode,2 ahead,Good thing you stink!,sc_ton04
+Toni,golfer,VS Mode,2 ahead,"Yeah, baby!",sc_ton05
+Toni,golfer,VS Mode,1 ahead,Leave it to Dr. Toni.,sc_ton06
+Toni,golfer,VS Mode,1 ahead,Don't mess with the bull!,sc_ton07
+Toni,golfer,VS Mode,1 ahead,You ever been to Vegas?,sc_ton08
+Toni,golfer,VS Mode,1 ahead,Don't hate me because I'm good.,sc_ton09
+Toni,golfer,VS Mode,Tied,I hope you're not considering winning.,sc_ton10
+Toni,golfer,VS Mode,Tied,Have you ever been followed?,sc_ton11
+Toni,golfer,VS Mode,Tied,How would you like a hundred dollars?,sc_ton12
+Toni,golfer,VS Mode,Tied,Feeling a lucky pal.,sc_ton13
+Toni,golfer,VS Mode,1 behind,You trying to upset me.,sc_ton14
+Toni,golfer,VS Mode,1 behind,My wife does not know I'm here.,sc_ton15
+Toni,golfer,VS Mode,1 behind,This ain't over.,sc_ton16
+Toni,golfer,VS Mode,1 behind,Just getting started my friend.,sc_ton17
+Toni,golfer,VS Mode,2 behind,Can't control my bodyguard?,sc_ton18
+Toni,golfer,VS Mode,2 behind,Think before you continue.,sc_ton19
+Toni,golfer,VS Mode,2 behind,I'm cheating and I'm still losing.,sc_ton20
+Toni,golfer,VS Mode,3 or more behind,"Christopher, make the call.",sc_ton21
+Toni,golfer,VS Mode,3 or more behind,This is personal now.,sc_ton22
+Toni,golfer,VS Mode,3 or more behind,You're going to start missing.,sc_ton23
+Toni,golfer,Multiplayer,Heckles,You a cop?,ya_ton_00
+Toni,golfer,Multiplayer,Heckles,Make me an offer.,ya_ton_01
+Toni,golfer,Multiplayer,Heckles,How about a big screen TV?,ya_ton_02
+Toni,golfer,Multiplayer,Heckles,Like a cannoli.,ya_ton_03
+Toni,golfer,Multiplayer,Heckles,You call that a putt.,ya_ton_04
+Toni,golfer,Multiplayer,Heckles,Juice worth the squeeze?,ya_ton_05
+Toni,golfer,Multiplayer,Heckles,You should miss.,ya_ton_06
+Toni,golfer,Multiplayer,Heckles,While you're young!,ya_ton_07
+Toni,golfer,Multiplayer,Heckles,You hear something.,ya_ton_08
+Toni,golfer,Multiplayer,Heckles,"Showing me up, eh?",ya_ton_09
+Toni,golfer,Multiplayer,Heckles,That's terrif-!,ya_ton_10
+Toni,golfer,Multiplayer,Heckles,Take a dive kid!,ya_ton_11
+Toni,golfer,On the course,Award ceremony,I knew I could do it.,hy_ton1_00
+Toni,golfer,On the course,Award ceremony,"If you gonna beat him, hire someone!",hy_ton1_01
+Toni,golfer,On the course,Award ceremony,It's not a life for everybody.,hy_ton1_02
+Toni,golfer,On the course,Award ceremony,How do you feel about cargo pants?,hy_ton1_03
+Toni,golfer,On the course,Award ceremony,Grab your cats!,hy_ton2_00
+Toni,golfer,On the course,Award ceremony,I don't want cement shoes.,hy_ton2_01
+Toni,golfer,On the course,Award ceremony,I'd like to thank the Teamsters.,hy_ton2_02
+Toni,golfer,On the course,Award ceremony,Talk to the scoreboard guy!,hy_ton2_03
+Z,golfer,On the course,Other reactions,MAMMA JAMMA.,jy_zzz0
+Z,golfer,On the course,Good swing,Pump!,jy_zzz1
+Z,golfer,On the course,Mis-hit,Malfunction.,jy_zzz2
+Z,golfer,On the course,Stops very close to the hole,Kick it hoss!,jy_zzz3
+Z,golfer,On the course,Other reactions,Punch object.,jy_zzz4
+Z,golfer,On the course,Other reactions,Always get off sinking ship.,jy_zzz5
+Z,golfer,On the course,Other reactions,Nice button pushing.,jy_zzz6
+Z,golfer,VS Mode,Other lines,Let's get it on.,co_zzz_00
+Z,golfer,VS Mode,Other lines,Need a tissue?,co_zzz_01
+Z,golfer,VS Mode,Other lines,I'm the bomb!,co_zzz_02
+Z,golfer,VS Mode,Other lines,Document not save.,co_zzz_03
+Z,golfer,VS Mode,Other lines,Nice one.,co_zzz_04
+Z,golfer,VS Mode,Other lines,Does not compute?,co_zzz_05
+Z,golfer,VS Mode,Other lines,Expressing anger.,co_zzz_06
+Z,golfer,VS Mode,Other lines,Angry.,co_zzz_07
+Z,golfer,VS Mode,Other lines,Keep it real.,co_zzz_09
+Z,golfer,VS Mode,Other lines,Ball go far!,co_zzz_10
+Z,golfer,VS Mode,Other lines,Weeping! Weeping!,co_zzz_11
+Z,golfer,VS Mode,Other lines,I own this course.,co_zzz_12
+Z,golfer,VS Mode,Other lines,Who wants pot pie?,co_zzz_13
+Z,golfer,On the course,Bogey or worse,Bad hole! Bad hole!,g_zzz1
+Z,golfer,On the course,Other hole results,Firing pectoral lasers!,g_zzz10
+Z,golfer,On the course,Par,Must lubricate.,g_zzz2
+Z,golfer,On the course,Birdie,Word up. Uh-huh. Oh. Yeah.,g_zzz3
+Z,golfer,On the course,Birdie,Magnet hands troublesome.,g_zzz4
+Z,golfer,On the course,Eagle or better,Let's go for waffles. Yeah.,g_zzz5
+Z,golfer,On the course,Eagle or better,"Neat dune pot, neat dune pot. (?)",g_zzz6
+Z,golfer,On the course,Other hole results,Must lubricate.,g_zzz7
+Z,golfer,On the course,Other hole results,Bill Popper! Huh Yeah! Take that!,g_zzz8
+Z,golfer,On the course,Other hole results,From A to Z.,g_zzz9
+Z,golfer,VS Mode,Wins by 3 or more,Love you all.,vs_zzz00
+Z,golfer,VS Mode,Wins by 2,Got to thank teammates.,vs_zzz01
+Z,golfer,VS Mode,Wins by 1,Thousands of screaming women.,vs_zzz02
+Z,golfer,VS Mode,Wins in sudden death,Life is on Mars.,vs_zzz03
+Z,golfer,VS Mode,Loses in sudden death,Robot Loser.,vs_zzz04
+Z,golfer,VS Mode,Loses by 1,I am a robot.,vs_zzz05
+Z,golfer,VS Mode,Loses by 2,I'm a poor loser.,vs_zzz06
+Z,golfer,VS Mode,Wins by 3 or more,I suck.,vs_zzz07_00
+Z,golfer,VS Mode,3 or more ahead,Taste my flavor!,sc_zzz00
+Z,golfer,VS Mode,3 or more ahead,Crushing human.,sc_zzz01
+Z,golfer,VS Mode,3 or more ahead,You suck.,sc_zzz02
+Z,golfer,VS Mode,2 ahead,Group discount.,sc_zzz03
+Z,golfer,VS Mode,2 ahead,May I take your order.,sc_zzz04
+Z,golfer,VS Mode,2 ahead,You will not survive.,sc_zzz05
+Z,golfer,VS Mode,1 ahead,Shaking booty.,sc_zzz06
+Z,golfer,VS Mode,1 ahead,How's my driving?,sc_zzz07
+Z,golfer,VS Mode,1 ahead,Bursting with flavor.,sc_zzz08
+Z,golfer,VS Mode,1 ahead,Defcon 5.,sc_zzz09
+Z,golfer,VS Mode,Tied,Stop whining.,sc_zzz10
+Z,golfer,VS Mode,Tied,Nobody winning.,sc_zzz11
+Z,golfer,VS Mode,Tied,"Look, there's Elvis.",sc_zzz12
+Z,golfer,VS Mode,Tied,Target practice.,sc_zzz13
+Z,golfer,VS Mode,1 behind,Too much coffee.,sc_zzz14
+Z,golfer,VS Mode,1 behind,Need massage?,sc_zzz15
+Z,golfer,VS Mode,1 behind,Blockbuster.,sc_zzz16
+Z,golfer,VS Mode,1 behind,Time to reboot.,sc_zzz17
+Z,golfer,VS Mode,2 behind,Dangerous opponent.,sc_zzz18
+Z,golfer,VS Mode,2 behind,Face red.,sc_zzz19
+Z,golfer,VS Mode,2 behind,Abort mission!,sc_zzz20
+Z,golfer,VS Mode,3 or more behind,Impossible.,sc_zzz21
+Z,golfer,VS Mode,3 or more behind,Operation shutdown.,sc_zzz22
+Z,golfer,VS Mode,3 or more behind,Dry eye.,sc_zzz23
+Z,golfer,Multiplayer,Heckles,Hard knock life.,ya_zzz_00
+Z,golfer,Multiplayer,Heckles,Arming laser.,ya_zzz_01
+Z,golfer,Multiplayer,Heckles,Still using dial-up.,ya_zzz_02
+Z,golfer,Multiplayer,Heckles,Crush human.,ya_zzz_03
+Z,golfer,Multiplayer,Heckles,Flatliner.,ya_zzz_04
+Z,golfer,Multiplayer,Heckles,Your tissue is weak.,ya_zzz_05
+Z,golfer,Multiplayer,Heckles,Fore!,ya_zzz_06
+Z,golfer,Multiplayer,Heckles,Burp! Cough!,ya_zzz_07
+Z,golfer,Multiplayer,Heckles,That's what I'm talking about.,ya_zzz_08
+Z,golfer,Multiplayer,Heckles,You're good.,ya_zzz_09
+Z,golfer,Multiplayer,Heckles,For shizzle!,ya_zzz_10
+Z,golfer,Multiplayer,Heckles,Just hit it.,ya_zzz_11
+Z,golfer,On the course,Award ceremony,Downloading free upgrade.,hy_zzz1_00
+Z,golfer,On the course,Award ceremony,Who wants a piece?,hy_zzz1_01
+Z,golfer,On the course,Award ceremony,King of world.,hy_zzz1_02
+Z,golfer,On the course,Award ceremony,Update score good.,hy_zzz1_03
+Z,golfer,On the course,Award ceremony,Dead consolidation.,hy_zzz2_00
+Z,golfer,On the course,Award ceremony,Don't fake the funk!,hy_zzz2_01
+Z,golfer,On the course,Award ceremony,Dancing on ceiling.,hy_zzz2_02
+Z,golfer,On the course,Award ceremony,Name in lights.,hy_zzz2_03
+Zeus,golfer,On the course,Other reactions,What?,jy_zeu0
+Zeus,golfer,On the course,Good swing,Groover!,jy_zeu1
+Zeus,golfer,On the course,Mis-hit,Drab.,jy_zeu2
+Zeus,golfer,On the course,Stops very close to the hole,Just roll.,jy_zeu3
+Zeus,golfer,On the course,Other reactions,Only a matter of time.,jy_zeu4
+Zeus,golfer,On the course,Other reactions,Don't pick me again.,jy_zeu5
+Zeus,golfer,On the course,Other reactions,I'm supposed to encourage you here.,jy_zeu6
+Zeus,golfer,VS Mode,Other lines,"Sudden death, my favorite.",co_zeu_00
+Zeus,golfer,VS Mode,Other lines,"You have a little dog, don't you?",co_zeu_01
+Zeus,golfer,VS Mode,Other lines,I used to be the governor of Kentucky.,co_zeu_02
+Zeus,golfer,VS Mode,Other lines,He'll get over it.,co_zeu_03
+Zeus,golfer,VS Mode,Other lines,Who's your favorite band?,co_zeu_04
+Zeus,golfer,VS Mode,Other lines,This planet is boring.,co_zeu_05
+Zeus,golfer,VS Mode,Other lines,"Luckily, I don't care.",co_zeu_06
+Zeus,golfer,VS Mode,Other lines,What a depressing shot?,co_zeu_07
+Zeus,golfer,VS Mode,Other lines,Call the newspaper.,co_zeu_08
+Zeus,golfer,VS Mode,Other lines,I'm here for political gain.,co_zeu_09
+Zeus,golfer,VS Mode,Other lines,I'll live if I lose.,co_zeu_10
+Zeus,golfer,VS Mode,Other lines,I dominate.,co_zeu_11
+Zeus,golfer,VS Mode,Other lines,Cause I can.,co_zeu_12
+Zeus,golfer,On the course,Bogey or worse,Aww I pulled a hamstring!,g_zeu1
+Zeus,golfer,On the course,Par,What nebula is this?,g_zeu2
+Zeus,golfer,On the course,Birdie,Beg for salvation!,g_zeu3
+Zeus,golfer,On the course,Birdie,The cult would really be proud of me.,g_zeu4
+Zeus,golfer,On the course,Eagle or better,"Look out, humans!",g_zeu5
+Zeus,golfer,On the course,Eagle or better,Was that good enough?,g_zeu6
+Zeus,golfer,VS Mode,Wins by 3 or more,I rule!,vs_zeu00
+Zeus,golfer,VS Mode,Wins by 2,I don't photograph.,vs_zeu01
+Zeus,golfer,VS Mode,Wins by 1,I'm glad my name is Zeus.,vs_zeu02
+Zeus,golfer,VS Mode,Wins in sudden death,You think I wouldn't win sudden death?,vs_zeu03
+Zeus,golfer,VS Mode,Loses in sudden death,"Oh darn, back to my cave.",vs_zeu04
+Zeus,golfer,VS Mode,Loses by 1,How about a nice basket of fire?,vs_zeu05
+Zeus,golfer,VS Mode,Loses by 2,My dog has three legs.,vs_zeu06
+Zeus,golfer,VS Mode,Loses by 3 or more,This game is so r*******.,vs_zeu07
+Zeus,golfer,VS Mode,3 or more ahead,Aloe vera is great for abrasions.,sc_zeu00
+Zeus,golfer,VS Mode,3 or more ahead,I'll have an apocalypse with two olives.,sc_zeu01
+Zeus,golfer,VS Mode,3 or more ahead,Soup is not really good food.,sc_zeu02
+Zeus,golfer,VS Mode,2 ahead,What's your fear factor?,sc_zeu03
+Zeus,golfer,VS Mode,2 ahead,I have my dad's car.,sc_zeu04
+Zeus,golfer,VS Mode,2 ahead,"Ah, the voices return.",sc_zeu05
+Zeus,golfer,VS Mode,1 ahead,"Nope, I won't date your sister.",sc_zeu06
+Zeus,golfer,VS Mode,1 ahead,My conscience is my sin.,sc_zeu07
+Zeus,golfer,VS Mode,1 ahead,Wicked.,sc_zeu08
+Zeus,golfer,VS Mode,1 ahead,Aren't I wonderfully repulsive?,sc_zeu09
+Zeus,golfer,VS Mode,Tied,My favorite day is doomsday.,sc_zeu10
+Zeus,golfer,VS Mode,Tied,You're a boring opponent.,sc_zeu11
+Zeus,golfer,VS Mode,Tied,I like my pets hairless.,sc_zeu12
+Zeus,golfer,VS Mode,Tied,That means neither of us are winning.,sc_zeu13
+Zeus,golfer,VS Mode,1 behind,"You care if you win, don't you?",sc_zeu14
+Zeus,golfer,VS Mode,1 behind,It's not over.,sc_zeu15
+Zeus,golfer,VS Mode,1 behind,How long is this course?,sc_zeu16
+Zeus,golfer,VS Mode,1 behind,Why all the green?,sc_zeu17
+Zeus,golfer,VS Mode,2 behind,Throw me out of a moving plane.,sc_zeu18
+Zeus,golfer,VS Mode,2 behind,Wallets belong on chains.,sc_zeu19
+Zeus,golfer,VS Mode,2 behind,"Oh, woe is me.",sc_zeu20
+Zeus,golfer,VS Mode,3 or more behind,"Once a loser, always a loser.",sc_zeu21
+Zeus,golfer,VS Mode,3 or more behind,Such a bummer. Not really.,sc_zeu22
+Zeus,golfer,VS Mode,3 or more behind,This is not how I planned it.,sc_zeu23
+Zeus,golfer,Multiplayer,Heckles,Don't get injured?,ya_zeu_00
+Zeus,golfer,Multiplayer,Heckles,I really don't care.,ya_zeu_02
+Zeus,golfer,Multiplayer,Heckles,I could be at a concert.,ya_zeu_03
+Zeus,golfer,Multiplayer,Heckles,How heinous.,ya_zeu_04
+Zeus,golfer,Multiplayer,Heckles,You hold the club like a girl.,ya_zeu_05
+Zeus,golfer,Multiplayer,Heckles,Did you practice?,ya_zeu_06
+Zeus,golfer,Multiplayer,Heckles,Miss it.,ya_zeu_07
+Zeus,golfer,Multiplayer,Heckles,"Come on, Quaker.",ya_zeu_08
+Zeus,golfer,Multiplayer,Heckles,You're candy flavored.,ya_zeu_09
+Zeus,golfer,Multiplayer,Heckles,Wow.,ya_zeu_10
+Zeus,golfer,Multiplayer,Heckles,That didn't suck.,ya_zeu_11
+Zeus,golfer,Multiplayer,Heckles,I hate the Pentagon.,ya_zeu_12
+Zeus,golfer,On the course,Award ceremony,Don't make me play anymore?,hy_zeu1_00
+Zeus,golfer,On the course,Award ceremony,I'm not upset.,hy_zeu1_01
+Zeus,golfer,On the course,Award ceremony,"Check out my band ""Infected Mole"".",hy_zeu1_02
+Zeus,golfer,On the course,Award ceremony,Zeus was the god who shut up. (?),hy_zeu1_03
+Zeus,golfer,On the course,Award ceremony,I like long term persecution.,hy_zeu2_00
+Zeus,golfer,On the course,Award ceremony,You all mean nothing to me.,hy_zeu2_01
+Zeus,golfer,On the course,Award ceremony,I love persistent rain.,hy_zeu2_02
+Zeus,golfer,On the course,Award ceremony,I hate golfers.,hy_zeu2_03

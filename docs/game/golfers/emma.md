@@ -8,6 +8,8 @@ hide: [toc]
 
 [How to get each golfer](../../guides/unlock-conditions.md#golfers-and-costumes-vs-mode).
 
+[Everything Emma says](../character-dialogue.md#emma).
+
 ## Best Rounds
 
 The only round we know of with Emma, counting each player's best on each [board](../../leaderboards/index.md).

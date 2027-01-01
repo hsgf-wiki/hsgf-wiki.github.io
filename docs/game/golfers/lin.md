@@ -8,6 +8,8 @@ hide: [toc]
 
 [How to get each golfer](../../guides/unlock-conditions.md#golfers-and-costumes-vs-mode).
 
+[Everything Lin says](../character-dialogue.md#lin).
+
 ## Best Rounds
 
 All 3 rounds we know of with Lin, counting each player's best on each [board](../../leaderboards/index.md).

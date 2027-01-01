@@ -8,6 +8,8 @@ hide: [toc]
 
 [How to get each golfer](../../guides/unlock-conditions.md#golfers-and-costumes-vs-mode).
 
+[Everything Brad says](../character-dialogue.md#brad).
+
 ## Best Rounds
 
 All 3 rounds we know of with Brad, counting each player's best on each [board](../../leaderboards/index.md).

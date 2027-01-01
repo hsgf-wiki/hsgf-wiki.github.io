@@ -8,6 +8,8 @@ hide: [toc]
 
 [How to get each golfer](../../guides/unlock-conditions.md#golfers-and-costumes-vs-mode).
 
+[Everything Jak says](../character-dialogue.md#jak).
+
 ## Best Rounds
 
 The best 10 of 34 rounds we know of with Jak, counting each player's best on each [board](../../leaderboards/index.md).

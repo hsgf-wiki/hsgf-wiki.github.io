@@ -8,6 +8,8 @@ hide: [toc]
 
 [How to get each golfer](../../guides/unlock-conditions.md#golfers-and-costumes-vs-mode).
 
+[Everything Zeus says](../character-dialogue.md#zeus).
+
 ## Best Rounds
 
 The only round we know of with Zeus, counting each player's best on each [board](../../leaderboards/index.md).

@@ -8,6 +8,8 @@ hide: [toc]
 
 [How to get each golfer](../../guides/unlock-conditions.md#golfers-and-costumes-vs-mode).
 
+[Everything Tiffany says](../character-dialogue.md#tiffany).
+
 ## Best Rounds
 
 The best 10 of 17 rounds we know of with Tiffany, counting each player's best on each [board](../../leaderboards/index.md).

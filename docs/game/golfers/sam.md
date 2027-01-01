@@ -8,6 +8,8 @@ hide: [toc]
 
 [How to get each golfer](../../guides/unlock-conditions.md#golfers-and-costumes-vs-mode).
 
+[Everything Sam says](../character-dialogue.md#sam).
+
 ## Best Rounds
 
 All 2 rounds we know of with Sam, counting each player's best on each [board](../../leaderboards/index.md).

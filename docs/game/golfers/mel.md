@@ -8,6 +8,8 @@ hide: [toc]
 
 [How to get each golfer](../../guides/unlock-conditions.md#golfers-and-costumes-vs-mode).
 
+[Everything Mel says](../character-dialogue.md#mel).
+
 ## Best Rounds
 
 All 6 rounds we know of with Mel, counting each player's best on each [board](../../leaderboards/index.md).

@@ -8,6 +8,8 @@ hide: [toc]
 
 [How to get each golfer](../../guides/unlock-conditions.md#golfers-and-costumes-vs-mode).
 
+[Everything Z says](../character-dialogue.md#z).
+
 ## Best Rounds
 
 The best 10 of 12 rounds we know of with Z, counting each player's best on each [board](../../leaderboards/index.md).

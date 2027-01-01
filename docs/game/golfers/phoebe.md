@@ -8,6 +8,8 @@ hide: [toc]
 
 [How to get each golfer](../../guides/unlock-conditions.md#golfers-and-costumes-vs-mode).
 
+[Everything Phoebe says](../character-dialogue.md#phoebe).
+
 ## Best Rounds
 
 All 2 rounds we know of with Phoebe, counting each player's best on each [board](../../leaderboards/index.md).

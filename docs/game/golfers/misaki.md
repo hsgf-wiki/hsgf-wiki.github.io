@@ -8,6 +8,8 @@ hide: [toc]
 
 [How to get each golfer](../../guides/unlock-conditions.md#golfers-and-costumes-vs-mode).
 
+[Everything Misaki says](../character-dialogue.md#misaki).
+
 ## Best Rounds
 
 The best 10 of 15 rounds we know of with Misaki, counting each player's best on each [board](../../leaderboards/index.md).

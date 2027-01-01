@@ -12,6 +12,7 @@ import re
 from pathlib import Path
 
 import caddies
+import characters
 import leaderboard as boards
 import returning
 
@@ -122,6 +123,7 @@ def main():
     OUT.mkdir(exist_ok=True)
     for old in OUT.glob("*.md"):
         old.unlink()
+    talkers = characters.main()
     for name, versions in cards.items():
         version, picture, rest = versions[0]
         letters = re.search(r'<p class="stats">.*?</p>', rest)[0]
@@ -134,6 +136,7 @@ def main():
         picture = picture.replace("../../assets", "../../../assets").replace(' loading="lazy"', "")
         parts = [f"---\nhide: [toc]\n---\n\n# {name}\n", f'<div class="course-top golfer-top"><div class="card person">{picture}{letters}</div>{table(facts)}</div>\n',
                  "[How to get each golfer](../../guides/unlock-conditions.md#golfers-and-costumes-vs-mode).\n" if version == "North America" else "",
+                 f"[Everything {name} says](../character-dialogue.md#{name.lower()}).\n" if version == "North America" and name in talkers else "",
                  rounds(name, scores), f"## Exact Numbers\n\n{table(numbers(name, japan, raw))}\n"]
         if name in windows:
             parts.append("## Impact Window\n\nHow many frames the good part of the impact zone lasts, with the outer part in brackets. [How it works](../../guides/shot-system.md).\n\n"

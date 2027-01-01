@@ -8,6 +8,8 @@ hide: [toc]
 
 [How to get each golfer](../../guides/unlock-conditions.md#golfers-and-costumes-vs-mode).
 
+[Everything Falcon says](../character-dialogue.md#falcon).
+
 ## Best Rounds
 
 The best 10 of 317 rounds we know of with Falcon, counting each player's best on each [board](../../leaderboards/index.md).

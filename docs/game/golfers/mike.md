@@ -8,6 +8,8 @@ hide: [toc]
 
 [How to get each golfer](../../guides/unlock-conditions.md#golfers-and-costumes-vs-mode).
 
+[Everything Mike says](../character-dialogue.md#mike).
+
 ## Best Rounds
 
 All 7 rounds we know of with Mike, counting each player's best on each [board](../../leaderboards/index.md).

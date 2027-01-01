@@ -8,6 +8,8 @@ hide: [toc]
 
 [How to get each golfer](../../guides/unlock-conditions.md#golfers-and-costumes-vs-mode).
 
+[Everything Maya says](../character-dialogue.md#maya).
+
 ## Best Rounds
 
 All 8 rounds we know of with Maya, counting each player's best on each [board](../../leaderboards/index.md).

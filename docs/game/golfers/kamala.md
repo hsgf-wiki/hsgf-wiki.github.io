@@ -8,6 +8,8 @@ hide: [toc]
 
 [How to get each golfer](../../guides/unlock-conditions.md#golfers-and-costumes-vs-mode).
 
+[Everything Kamala says](../character-dialogue.md#kamala).
+
 ## Best Rounds
 
 The only round we know of with Kamala, counting each player's best on each [board](../../leaderboards/index.md).

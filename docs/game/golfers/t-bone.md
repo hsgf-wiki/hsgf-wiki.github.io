@@ -8,6 +8,8 @@ hide: [toc]
 
 [How to get each golfer](../../guides/unlock-conditions.md#golfers-and-costumes-vs-mode).
 
+[Everything T-Bone says](../character-dialogue.md#t-bone).
+
 ## Best Rounds
 
 The best 10 of 15 rounds we know of with T-Bone, counting each player's best on each [board](../../leaderboards/index.md).

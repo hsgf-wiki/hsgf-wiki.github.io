@@ -8,6 +8,8 @@ hide: [toc]
 
 [How to get each golfer](../../guides/unlock-conditions.md#golfers-and-costumes-vs-mode).
 
+[Everything Louise says](../character-dialogue.md#louise).
+
 ## Best Rounds
 
 The best 10 of 42 rounds we know of with Louise, counting each player's best on each [board](../../leaderboards/index.md).

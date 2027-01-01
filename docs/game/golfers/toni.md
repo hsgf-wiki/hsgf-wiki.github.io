@@ -8,6 +8,8 @@ hide: [toc]
 
 [How to get each golfer](../../guides/unlock-conditions.md#golfers-and-costumes-vs-mode).
 
+[Everything Toni says](../character-dialogue.md#toni).
+
 ## Best Rounds
 
 All 2 rounds we know of with Toni, counting each player's best on each [board](../../leaderboards/index.md).

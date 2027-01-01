@@ -8,6 +8,8 @@ hide: [toc]
 
 [How to get each golfer](../../guides/unlock-conditions.md#golfers-and-costumes-vs-mode).
 
+[Everything Chaos says](../character-dialogue.md#chaos).
+
 ## Best Rounds
 
 All 2 rounds we know of with Chaos, counting each player's best on each [board](../../leaderboards/index.md).

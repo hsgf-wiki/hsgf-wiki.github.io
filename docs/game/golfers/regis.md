@@ -8,6 +8,8 @@ hide: [toc]
 
 [How to get each golfer](../../guides/unlock-conditions.md#golfers-and-costumes-vs-mode).
 
+[Everything Regis says](../character-dialogue.md#regis).
+
 ## Best Rounds
 
 The only round we know of with Regis, counting each player's best on each [board](../../leaderboards/index.md).

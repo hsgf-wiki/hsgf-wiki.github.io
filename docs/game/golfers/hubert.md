@@ -8,6 +8,8 @@ hide: [toc]
 
 [How to get each golfer](../../guides/unlock-conditions.md#golfers-and-costumes-vs-mode).
 
+[Everything Hubert says](../character-dialogue.md#hubert).
+
 ## Best Rounds
 
 All 4 rounds we know of with Hubert, counting each player's best on each [board](../../leaderboards/index.md).
