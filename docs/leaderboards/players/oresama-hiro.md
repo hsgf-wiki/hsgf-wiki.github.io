@@ -5,7 +5,7 @@ search:
 
 # 俺様ひろ (Oresama Hiro)
 
-<div class="player"><a class="head" href="../../../game/golfers/cougar/" title="Cougar" aria-label="Cougar" style="--x:0;--y:2"></a><div><dl><div><dt>Overall</dt><dd>1,209 of 2,318</dd></div><div><dt>Rating</dt><dd>1</dd></div><div><dt>Boards</dt><dd>1</dd></div><div><dt>Best place</dt><dd>140</dd></div><div><dt>First places</dt><dd>0</dd></div><div><dt>Top 10s</dt><dd>0</dd></div><div><dt>Total</dt><dd>-19 <small>(1 of 24 boards)</small></dd></div></dl></div></div>
+<div class="player"><a class="head" href="../../../game/golfers/cougar/" title="Cougar" aria-label="Cougar" style="--x:0;--y:2"></a><div><dl><div><dt>Overall</dt><dd>1,209 of 2,318</dd></div><div><dt>Rating</dt><dd>1</dd></div><div><dt>Boards</dt><dd>1 of 48</dd></div><div><dt>Best place</dt><dd>140</dd></div><div><dt>First places</dt><dd>0</dd></div><div><dt>Top 10s</dt><dd>0</dd></div><div><dt>Total</dt><dd>-19 <small>(1 of 24 boards)</small></dd></div></dl></div></div>
 
 <div class="ranking" data-search-exclude><p class="bar"><strong>Normal Mode</strong></p>
 <table><thead><tr><th></th><th class="p"><i>Course</i></th><th><i>Tee</i></th><th class="s"><i class="art">Score</i></th><th class="t"><i class="art">Points</i></th><th class="x"></th><th class="u x"><i class="art">Status</i></th><th class="x"><i>Date</i></th><th class="x"><i>Proof</i></th></tr></thead><tbody>

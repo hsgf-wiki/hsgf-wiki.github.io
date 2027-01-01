@@ -386,7 +386,7 @@ def player_pages(found, cups):
     order = [x[:5] for x in listed]
     overall = {x[5]: order.index(x[:5]) + 1 for x in listed}
     listing = ['<div class="ranking" data-search="players" data-search-exclude><p class="bar"><strong>Players</strong></p>\n<table><thead><tr><th></th><th class="p"><i class="art">Player</i></th><th></th><th title="100 points for each 1st place, and 10% less for each place after that, added up over the boards for the 12 main courses"><i>Rating</i></th><th><i>1sts</i></th><th><i>Top&nbsp;10s</i></th>'
-             '<th class="x"><i>Boards</i></th><th class="x"><i>Total</i></th><th class="x"><i>Advanced</i></th></tr></thead><tbody>']
+             '<th class="x" title="Out of 48: the 12 main courses, from both tees, in Normal and Advanced Mode"><i>Boards</i></th><th class="x"><i>Total</i></th><th class="x"><i>Advanced</i></th></tr></thead><tbody>']
     for player in [*(x[5] for x in listed), *sorted(cups.keys() - found.keys())]:
         boards = found.get(player, [])
         firsts, tens = sum(b[3] == 1 for b in ranked(boards)), sum(b[3] <= 10 for b in ranked(boards))
@@ -395,11 +395,11 @@ def player_pages(found, cups):
         sums = [so_far(boards, mode) for mode in ("", "Advanced")]
         if boards:
             listing.append(f'<tr><td class="n">{overall[player]}</td><td class="p">{named(player, found, "")}</td><td class="h">{head(face, "../../")}</td><td class="n k">{math.ceil(rating(boards))}</td><td class="n k">{firsts}</td><td class="n k z">{tens}</td>'
-                         f'<td class="n k x">{len(boards)}</td>' + "".join(total_cell(*x) for x in sums) + "</tr>")
+                         f'<td class="n k x">{len(ranked(boards))}</td>' + "".join(total_cell(*x) for x in sums) + "</tr>")
         else:
             listing.append(f'<tr><td class="n"></td><td class="p">{named(player, cups, "")}</td><td class="h">{head(face, "../../")}</td><td class="n k"></td><td class="n k"></td><td class="n k z"></td>' + '<td class="n k x"></td>' * 3 + "</tr>")
         text, links = about.get(player, ("", ""))
-        facts = [("Overall", f"{overall[player]:,} of {len(listed):,}"), ("Rating", f"{math.ceil(rating(boards))}"), ("Boards", len(boards)), ("Best place", min(b[3] for b in ranked(boards) or boards)), ("First places", firsts), ("Top 10s", tens)] if boards else []
+        facts = [("Overall", f"{overall[player]:,} of {len(listed):,}"), ("Rating", f"{math.ceil(rating(boards))}"), ("Boards", f"{len(ranked(boards))} of 48"), ("Best place", min(b[3] for b in ranked(boards) or boards)), ("First places", firsts), ("Top 10s", tens)] if boards else []
         facts += [(label, minus(score) + ("" if count == 24 else f" <small>({count} of 24 boards)</small>")) for label, (score, count) in zip(("Total", "Advanced total"), sums) if count]
         # The site's search only has the players on many boards. The Players page has a search box for everyone.
         parts = [("" if len(boards) > 2 else "---\nsearch:\n  exclude: true\n---\n\n") + "# " + html.escape(player).replace("\\", "&#92;"), '<div class="player">' + head(face, "../../../") + "<div>" + (f"<p>{html.escape(text)}</p>" if text else "")
@@ -422,7 +422,7 @@ def player_pages(found, cups):
             parts.append("\n".join([*lines, "</tbody></table></div>"]))
         parts.append("[All players](index.md). [How to read the boards](../index.md#how-to-read-them).")
         out[f"players/{address(player)}.md"] = "\n\n".join(parts) + "\n"
-    out["players/index.md"] = (f"# Players\n\nAll {len(listed):,} players on the [Leaderboards](../index.md), sorted by **rating**. On each board, 1st place gives 100 points, and every place after that gives 10% less: 90 for 2nd, 81 for 3rd, about 39 for 10th. A player's rating is all of those added up, so playing more boards helps, but high places count most. Only the 12 main courses count, because Samurai G.C. and Mini Golf have few players. That order is a player's **overall** place. The {len(cups.keys() - found.keys())} players who only have [Big Cup](../big-cup.md) rounds are at the end, without a place.\n\nSony's rankings only had names, so two people who used the same name share a page here.\n\n**Total** and **Advanced** add up a player's best scores on the 12 main courses from both tees, 24 boards in all. A gray total is missing some of them, so it can't be compared with the others. Point at a total to see how many boards it covers.\n\n"
+    out["players/index.md"] = (f"# Players\n\nAll {len(listed):,} players on the [Leaderboards](../index.md), sorted by **rating**. On each board, 1st place gives 100 points, and every place after that gives 10% less: 90 for 2nd, 81 for 3rd, about 39 for 10th. A player's rating is all of those added up, so playing more boards helps, but high places count most. Only the 12 main courses count, because Samurai G.C. and Mini Golf have few players. That order is a player's **overall** place. **Boards** is how many of those courses' 48 boards a player is on, from both tees in Normal and Advanced Mode. The {len(cups.keys() - found.keys())} players who only have [Big Cup](../big-cup.md) rounds are at the end, without a place.\n\nSony's rankings only had names, so two people who used the same name share a page here.\n\n**Total** and **Advanced** add up a player's best scores on the 12 main courses from both tees, 24 boards in all. A gray total is missing some of them, so it can't be compared with the others. Point at a total to see how many boards it covers.\n\n"
                                + in_parts(listing).replace('href="players/', 'href="') + "\n")
     return out
 

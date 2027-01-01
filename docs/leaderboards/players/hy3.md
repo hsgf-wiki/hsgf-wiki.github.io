@@ -1,6 +1,6 @@
 # HY3
 
-<div class="player"><a class="head" href="../../../game/golfers/vader/" title="Vader" aria-label="Vader" style="--x:1;--y:2"></a><div><p>Has the lowest total over all 24 boards and helps Hiro with the leaderboard.</p><dl><div><dt>Overall</dt><dd>1 of 2,318</dd></div><div><dt>Rating</dt><dd>4263</dd></div><div><dt>Boards</dt><dd>48</dd></div><div><dt>Best place</dt><dd>1</dd></div><div><dt>First places</dt><dd>24</dd></div><div><dt>Top 10s</dt><dd>48</dd></div><div><dt>Total</dt><dd>-601</dd></div><div><dt>Advanced total</dt><dd>-559</dd></div></dl></div></div>
+<div class="player"><a class="head" href="../../../game/golfers/vader/" title="Vader" aria-label="Vader" style="--x:1;--y:2"></a><div><p>Has the lowest total over all 24 boards and helps Hiro with the leaderboard.</p><dl><div><dt>Overall</dt><dd>1 of 2,318</dd></div><div><dt>Rating</dt><dd>4263</dd></div><div><dt>Boards</dt><dd>48 of 48</dd></div><div><dt>Best place</dt><dd>1</dd></div><div><dt>First places</dt><dd>24</dd></div><div><dt>Top 10s</dt><dd>48</dd></div><div><dt>Total</dt><dd>-601</dd></div><div><dt>Advanced total</dt><dd>-559</dd></div></dl></div></div>
 
 [X (Twitter)](https://x.com/HY3JOJOJO) · [Blog](https://furikiriforjojob7.hatenablog.com/)
 
